@@ -1,6 +1,6 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-11-28T07:59:45.910967+00:00.
+Generated from the latest analytics snapshot: 2026-11-28T20:16:43.003536+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
@@ -35,16 +35,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2024/01/kalimati formati by laxman nepal.html
 - Top queries: No page-query rows
 
-### /2023/11/download-computer-softwares-by-laxman.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2023/11/download computer softwares by laxman.html | Laxman…
-- Current description: Missing
-- Recommended description: Learn about 2023/11/download computer softwares by laxman.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2023/11/download computer softwares by laxman.html
-- Top queries: No page-query rows
-
 ### /2023/01/how-to-extract-youtube-video-title.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -53,6 +43,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2023/01/how to extract youtube video title.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2023/01/how to extract youtube video title.html
+- Top queries: No page-query rows
+
+### /2023/11/download-computer-softwares-by-laxman.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2023/11/download computer softwares by laxman.html | Laxman…
+- Current description: Missing
+- Recommended description: Learn about 2023/11/download computer softwares by laxman.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2023/11/download computer softwares by laxman.html
 - Top queries: No page-query rows
 
 ### /p/privacy-policy.html — SEO score 0/100
@@ -85,16 +85,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: p/about.html
 - Top queries: No page-query rows
 
-### /p/cookies-policy.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/cookies policy.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/cookies policy.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/cookies policy.html
-- Top queries: No page-query rows
-
 ### /p/disclaimer.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -115,6 +105,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: p/link shortner generator.html
 - Top queries: No page-query rows
 
+### /p/terms-and-conditions.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/terms and conditions.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/terms and conditions.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/terms and conditions.html
+- Top queries: No page-query rows
+
 ### /2023/12/download-nepali-and-english-cursive-font.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -125,14 +125,14 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2023/12/download nepali and english cursive font.html
 - Top queries: No page-query rows
 
-### /p/terms-and-conditions.html — SEO score 0/100
+### /p/cookies-policy.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
 - Current title: Missing
-- Recommended title: p/terms and conditions.html | Laxman Nepal
+- Recommended title: p/cookies policy.html | Laxman Nepal
 - Current description: Missing
-- Recommended description: Learn about p/terms and conditions.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/terms and conditions.html
+- Recommended description: Learn about p/cookies policy.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/cookies policy.html
 - Top queries: No page-query rows
 
 ### /2024/09/convert-anything-to-anything-free.html — SEO score 0/100
@@ -205,6 +205,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2023/09/bs to ad nepali date converter ad to bs.html
 - Top queries: No page-query rows
 
+### /2024/10/top-20-websites-for-modded-apks-your.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2024/10/top 20 websites for modded apks your.html | Laxman…
+- Current description: Missing
+- Recommended description: Learn about 2024/10/top 20 websites for modded apks your.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2024/10/top 20 websites for modded apks your.html
+- Top queries: No page-query rows
+
 ### /2025/07/image-prompt.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -273,16 +283,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2024/09/free pdf to image converter tools.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2024/09/free pdf to image converter tools.html
-- Top queries: No page-query rows
-
-### /2024/10/top-20-websites-for-modded-apks-your.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2024/10/top 20 websites for modded apks your.html | Laxman…
-- Current description: Missing
-- Recommended description: Learn about 2024/10/top 20 websites for modded apks your.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2024/10/top 20 websites for modded apks your.html
 - Top queries: No page-query rows
 
 ### /2025/04/best-free-image-to-pdf-converter-online.html — SEO score 0/100
@@ -423,16 +423,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2026/02/prompt for making ai story.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2026/02/prompt for making ai story.html
-- Top queries: No page-query rows
-
-### /p/youtube-tools.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/youtube tools.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/youtube tools.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/youtube tools.html
 - Top queries: No page-query rows
 
 ### /2020/11/use-mobile-data-in-aeroplane-mode.html — SEO score 0/100
@@ -725,16 +715,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2025/04/top 10 proven online earning methods in.html
 - Top queries: No page-query rows
 
-### /2025/07/free-icon-finder-tools.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2025/07/free icon finder tools.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about 2025/07/free icon finder tools.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2025/07/free icon finder tools.html
-- Top queries: No page-query rows
-
 ### /2025/07/free-online-courses-by-laxman-nepal.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -1005,6 +985,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: p/typing test.html
 - Top queries: No page-query rows
 
+### /p/youtube-tools.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/youtube tools.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/youtube tools.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/youtube tools.html
+- Top queries: No page-query rows
+
 ### /submit-tool — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -1125,16 +1115,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: YouTube Description Extractor
 - Top queries: No page-query rows
 
-### /2025/11/youtube-title-generator.html — SEO score 40/100
-- Issues: Title length 23, Description length 57, Noindex, Thin content (129 words)
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: YouTube Title Generator
-- Recommended title: YouTube Title Generator | Laxman Nepal
-- Current description: Generate compelling YouTube titles based on your keywords
-- Recommended description: Learn about YouTube Title Generator with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: YouTube Title Generator
-- Top queries: No page-query rows
-
 ### /blogs/download-entire-youtube-channel-using-cmd — SEO score 40/100
 - Issues: Title length 13, Description length 39, Noindex, Thin content (90 words)
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -1143,6 +1123,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: This article moved.  Open the new URL .
 - Recommended description: Learn about Article moved with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Article moved
+- Top queries: No page-query rows
+
+### /2025/11/youtube-title-generator.html — SEO score 40/100
+- Issues: Title length 23, Description length 57, Noindex, Thin content (129 words)
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: YouTube Title Generator
+- Recommended title: YouTube Title Generator | Laxman Nepal
+- Current description: Generate compelling YouTube titles based on your keywords
+- Recommended description: Learn about YouTube Title Generator with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: YouTube Title Generator
 - Top queries: No page-query rows
 
 ### /feed — SEO score 40/100
