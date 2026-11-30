@@ -1,34 +1,79 @@
 {
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "source": "GitHub public repository search",
   "count": 24,
   "tools": [
     {
-      "name": "quivr",
-      "url": "https://github.com/The-Vibe-Company/quivr",
-      "description": "An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugins for formats, models and business rules.",
-      "language": "Go",
-      "stars": 39668,
-      "updatedAt": "2026-11-29T10:19:11Z",
-      "fullName": "The-Vibe-Company/quivr"
+      "name": "pytorch-lightning",
+      "url": "https://github.com/Lightning-AI/pytorch-lightning",
+      "description": "Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code changes.",
+      "language": "Python",
+      "stars": 31482,
+      "updatedAt": "2026-11-30T11:31:26Z",
+      "fullName": "Lightning-AI/pytorch-lightning"
     },
     {
-      "name": "caveman",
-      "url": "https://github.com/JuliusBrussee/caveman",
-      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-      "language": "Go",
-      "stars": 123607,
-      "updatedAt": "2026-11-29T10:19:02Z",
-      "fullName": "JuliusBrussee/caveman"
+      "name": "hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 267146,
+      "updatedAt": "2026-11-30T11:31:23Z",
+      "fullName": "NousResearch/hermes-agent"
     },
     {
-      "name": "flutter_agent_harness",
-      "url": "https://github.com/IstiN/flutter_agent_harness",
-      "description": "Fa - Factory Agent. Cross-platform AI agent harness for Dart and Flutter — streaming providers, agent loop with tools, session persistence, compaction; backend agent mode: fa behind product Go backends",
-      "language": "Dart",
-      "stars": 91,
-      "updatedAt": "2026-11-29T10:18:36Z",
-      "fullName": "IstiN/flutter_agent_harness"
+      "name": "ailmanac",
+      "url": "https://github.com/derob98/ailmanac",
+      "description": "Claude has never seen 68% of the Claude Code docs: research, interactive charts and a plugin that tells it what it missed. Plus a field guide to Claude and AI tools that says when each page was last checked, in 12 languages.",
+      "language": "MDX",
+      "stars": 8,
+      "updatedAt": "2026-11-30T11:31:19Z",
+      "fullName": "derob98/ailmanac"
+    },
+    {
+      "name": "APIbase",
+      "url": "https://github.com/whiteknightonhorse/APIbase",
+      "description": "One MCP + REST endpoint to APIbase's live tool catalog (counts: https://apibase.pro/llms.txt), plus Integrator: an MCP storefront for any shop, paid by AI agents straight to the merchant wallet. No signup, no subscription, no API key to start — pay per call in",
+      "language": "TypeScript",
+      "stars": 10,
+      "updatedAt": "2026-11-30T11:31:18Z",
+      "fullName": "whiteknightonhorse/APIbase"
+    },
+    {
+      "name": "tract",
+      "url": "https://github.com/sonos/tract",
+      "description": "Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference",
+      "language": "Rust",
+      "stars": 3144,
+      "updatedAt": "2026-11-30T11:31:13Z",
+      "fullName": "sonos/tract"
+    },
+    {
+      "name": "carla",
+      "url": "https://github.com/carla-simulator/carla",
+      "description": "Open-source simulator for autonomous driving research.",
+      "language": "C++",
+      "stars": 14733,
+      "updatedAt": "2026-11-30T11:31:09Z",
+      "fullName": "carla-simulator/carla"
+    },
+    {
+      "name": "AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
+      "language": "Python",
+      "stars": 188232,
+      "updatedAt": "2026-11-30T11:30:57Z",
+      "fullName": "Significant-Gravitas/AutoGPT"
+    },
+    {
+      "name": "magpie",
+      "url": "https://github.com/yetone/magpie",
+      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "language": "Go",
+      "stars": 43540,
+      "updatedAt": "2026-11-30T11:30:37Z",
+      "fullName": "yetone/magpie"
     },
     {
       "name": "claude-code-plugins",
@@ -36,134 +81,8 @@
       "description": "Claude Code plugin marketplace: repo-agnostic skills, hooks, agents, and MCP servers.",
       "language": "Shell",
       "stars": 33,
-      "updatedAt": "2026-11-29T10:18:23Z",
+      "updatedAt": "2026-11-30T11:30:31Z",
       "fullName": "melodic-software/claude-code-plugins"
-    },
-    {
-      "name": "interview-prep-skills",
-      "url": "https://github.com/Hazenix/interview-prep-skills",
-      "description": "Agent Skills for mock interviews, adaptive follow-ups, and resume-based interview questions.AI 技术面试陪练与简历出题，覆盖前端、Java/Go/C++ 后端和 AI 应用开发。 ",
-      "language": "Open source",
-      "stars": 256,
-      "updatedAt": "2026-11-29T10:18:07Z",
-      "fullName": "Hazenix/interview-prep-skills"
-    },
-    {
-      "name": "vpn-tizi-fanqiang",
-      "url": "https://github.com/zhaoyang51/vpn-tizi-fanqiang",
-      "description": "2026 VPN梯子翻墙 科研翻墙 科学上网翻墙 高性价比机场翻墙 代理魔法 推荐 | 纯净防风控节点（Gemini/Claude Code/Antigravity/Codex GPT） & 全网最便宜",
-      "language": "Open source",
-      "stars": 182,
-      "updatedAt": "2026-11-29T10:18:04Z",
-      "fullName": "zhaoyang51/vpn-tizi-fanqiang"
-    },
-    {
-      "name": "hive",
-      "url": "https://github.com/hivecommons/hive",
-      "description": "AI agent orchestration for open and closed source — a fully customizable fleet of AI agents covering every level of project maintenance, from brainstorming to full autonomy",
-      "language": "Go",
-      "stars": 94,
-      "updatedAt": "2026-11-29T10:18:01Z",
-      "fullName": "hivecommons/hive"
-    },
-    {
-      "name": "cherry-studio",
-      "url": "https://github.com/CherryHQ/cherry-studio",
-      "description": "Your AI workspace for models, agents, and productivity.",
-      "language": "TypeScript",
-      "stars": 53962,
-      "updatedAt": "2026-11-29T10:17:56Z",
-      "fullName": "CherryHQ/cherry-studio"
-    },
-    {
-      "name": "CowAgent",
-      "url": "https://github.com/zhayujie/CowAgent",
-      "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
-      "language": "Python",
-      "stars": 48129,
-      "updatedAt": "2026-11-29T10:17:53Z",
-      "fullName": "zhayujie/CowAgent"
-    },
-    {
-      "name": "TensorFold",
-      "url": "https://github.com/ashhart/TensorFold",
-      "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
-      "language": "Zig",
-      "stars": 2526,
-      "updatedAt": "2026-11-29T10:17:52Z",
-      "fullName": "ashhart/TensorFold"
-    },
-    {
-      "name": "reaper-mcp",
-      "url": "https://github.com/mthines/reaper-mcp",
-      "description": "Type what you hear. It measures, decides and makes the change live in your REAPER session. An MCP server for AI mixing, routing and mastering. Discord: https://discord.gg/Eg8tznuXp4",
-      "language": "TypeScript",
-      "stars": 42,
-      "updatedAt": "2026-11-29T10:17:46Z",
-      "fullName": "mthines/reaper-mcp"
-    },
-    {
-      "name": "hal0",
-      "url": "https://github.com/Hal0ai/hal0",
-      "description": "Open-source self-hosted home AI inference platform for AMD Strix Halo — multi-backend slots, OpenAI-compatible gateway, Vue 3 + FastAPI + systemd.",
-      "language": "Python",
-      "stars": 92,
-      "updatedAt": "2026-11-29T10:17:22Z",
-      "fullName": "Hal0ai/hal0"
-    },
-    {
-      "name": "free-llm-api-hub",
-      "url": "https://github.com/pacocartones/free-llm-api-hub",
-      "description": "A continuously-verified dataset of free-tier & trial-credit LLM APIs for developers. Every entry dated, sourced to the provider's own docs, and machine-readable. No hype, no dead links.",
-      "language": "JavaScript",
-      "stars": 135,
-      "updatedAt": "2026-11-29T10:17:13Z",
-      "fullName": "pacocartones/free-llm-api-hub"
-    },
-    {
-      "name": "pi-bifrost",
-      "url": "https://github.com/iamaamir/pi-bifrost",
-      "description": "Automatically route each Pi prompt to a model based on task complexity, price, speed, or context length. Smart model router for pi.",
-      "language": "TypeScript",
-      "stars": 83,
-      "updatedAt": "2026-11-29T10:16:49Z",
-      "fullName": "iamaamir/pi-bifrost"
-    },
-    {
-      "name": "mainframe",
-      "url": "https://github.com/qlan-ro/mainframe",
-      "description": "AI-native development environment for orchestrating agents",
-      "language": "HTML",
-      "stars": 44,
-      "updatedAt": "2026-11-29T10:16:41Z",
-      "fullName": "qlan-ro/mainframe"
-    },
-    {
-      "name": "avibe",
-      "url": "https://github.com/avibe-bot/avibe",
-      "description": "Make your computer a home for your AI partner. Avibe is the local-first Agent OS, with desktop apps for Mac and Windows, an iPhone app, and a command line for Linux. Vibey, its built-in AI partner, works out of the box, and developers can run Claude Code, Code",
-      "language": "Python",
-      "stars": 656,
-      "updatedAt": "2026-11-29T10:16:27Z",
-      "fullName": "avibe-bot/avibe"
-    },
-    {
-      "name": "mikrotik-mcp",
-      "url": "https://github.com/wiresage/mikrotik-mcp",
-      "description": "MCP server for Mikrotik",
-      "language": "Python",
-      "stars": 362,
-      "updatedAt": "2026-11-29T10:16:23Z",
-      "fullName": "wiresage/mikrotik-mcp"
-    },
-    {
-      "name": "KiroCrew",
-      "url": "https://github.com/kirodotdev/KiroCrew",
-      "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
-      "language": "Python",
-      "stars": 5128,
-      "updatedAt": "2026-11-29T10:15:53Z",
-      "fullName": "kirodotdev/KiroCrew"
     },
     {
       "name": "Hephaestus",
@@ -171,53 +90,134 @@
       "description": "AI mentor that helps software developers grow in the engineering practices their team values. It reads pull requests, issues and reviews and can suggest what to improve, with the evidence. Open source, self-hosted with Helm.",
       "language": "Java",
       "stars": 23,
-      "updatedAt": "2026-11-29T10:15:41Z",
+      "updatedAt": "2026-11-30T11:30:12Z",
       "fullName": "hephaestus-build/Hephaestus"
     },
     {
-      "name": "avoid-ai-writing",
-      "url": "https://github.com/conorbronsdon/avoid-ai-writing",
-      "description": "Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes.",
-      "language": "JavaScript",
-      "stars": 6412,
-      "updatedAt": "2026-11-29T10:15:37Z",
-      "fullName": "conorbronsdon/avoid-ai-writing"
+      "name": "smg",
+      "url": "https://github.com/smg-project/smg",
+      "description": "Engine-agnostic LLM gateway in Rust. Full OpenAI & Anthropic API compatibility across vLLM, TRT-LLM, TokenSpeed, SGLang, OpenAI, Gemini & more. Industry-first gRPC pipeline, KV cache-aware routing, chat history, tokenization caching, Responses API, embeddings,",
+      "language": "Rust",
+      "stars": 753,
+      "updatedAt": "2026-11-30T11:30:06Z",
+      "fullName": "smg-project/smg"
     },
     {
-      "name": "magpie",
-      "url": "https://github.com/yetone/magpie",
-      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-      "language": "Go",
-      "stars": 43059,
-      "updatedAt": "2026-11-29T10:15:31Z",
-      "fullName": "yetone/magpie"
+      "name": "vpn-tizi-fanqiang",
+      "url": "https://github.com/zhaoyang51/vpn-tizi-fanqiang",
+      "description": "2026 VPN梯子翻墙 科研翻墙 科学上网翻墙 高性价比机场翻墙 代理魔法 推荐 | 纯净防风控、家宽（Gemini/Claude Code/Antigravity/Codex GPT、跨境电商、运营） & 全网最便宜",
+      "language": "Open source",
+      "stars": 237,
+      "updatedAt": "2026-11-30T11:30:03Z",
+      "fullName": "zhaoyang51/vpn-tizi-fanqiang"
     },
     {
-      "name": "instar",
-      "url": "https://github.com/JKHeadley/instar",
-      "description": "Persistent Claude Code agents with scheduling, sessions, memory, and Telegram.",
+      "name": "nod",
+      "url": "https://github.com/n8n-io/nod",
+      "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
       "language": "TypeScript",
-      "stars": 86,
-      "updatedAt": "2026-11-29T10:15:03Z",
-      "fullName": "JKHeadley/instar"
+      "stars": 5427,
+      "updatedAt": "2026-11-30T11:29:53Z",
+      "fullName": "n8n-io/nod"
     },
     {
-      "name": "coddy-agent",
-      "url": "https://github.com/coddy-project/coddy-agent",
-      "description": "General-purpose agent in one static Go binary: console TUI, ACP server for editors, OpenAI-compatible API with embedded web UI, Telegram gateway, cron scheduler, swarm relay, remote mode. Rules, skills, subagents, hooks, MCP, background tasks, long-term memory",
+      "name": "leon",
+      "url": "https://github.com/leon-ai/leon",
+      "description": "🧠 Leon is your open-source personal assistant.",
+      "language": "TypeScript",
+      "stars": 17738,
+      "updatedAt": "2026-11-30T11:29:42Z",
+      "fullName": "leon-ai/leon"
+    },
+    {
+      "name": "ai",
+      "url": "https://github.com/TanStack/ai",
+      "description": "🤖 Type-safe, provider-agnostic TypeScript AI SDK for streaming chat, tool calling, agents, and multimodal apps across OpenAI, Anthropic, Gemini, React, Vue, Svelte, and Solid.",
+      "language": "TypeScript",
+      "stars": 3396,
+      "updatedAt": "2026-11-30T11:29:15Z",
+      "fullName": "TanStack/ai"
+    },
+    {
+      "name": "SoduWork",
+      "url": "https://github.com/mdiri-ai/SoduWork",
+      "description": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
+      "language": "JavaScript",
+      "stars": 9217,
+      "updatedAt": "2026-11-30T11:29:13Z",
+      "fullName": "mdiri-ai/SoduWork"
+    },
+    {
+      "name": "engine",
+      "url": "https://github.com/OriEra-engine/engine",
+      "description": "AI-native, mixed-reality, self-evolving open world engine. 11-layer architecture, 5 platforms (PC / Mobile / Web / AR / BCI-reserved).",
+      "language": "Rust",
+      "stars": 34,
+      "updatedAt": "2026-11-30T11:29:11Z",
+      "fullName": "OriEra-engine/engine"
+    },
+    {
+      "name": "xyne-spaces",
+      "url": "https://github.com/juspay/xyne-spaces",
+      "description": "The AI Org-OS — a collaborative platform for humans and agents. Explore: https://spaces.xyne.ai",
+      "language": "TypeScript",
+      "stars": 836,
+      "updatedAt": "2026-11-30T11:28:55Z",
+      "fullName": "juspay/xyne-spaces"
+    },
+    {
+      "name": "webagent",
+      "url": "https://github.com/ysunyang4/webagent",
+      "description": "Browser extension that connects web AI assistants (ChatGPT, Google AI Studio, Gemini, DeepSeek, Kimi, Qwen) to the local Nexus execution layer for workspace, file, and script workflows.",
+      "language": "JavaScript",
+      "stars": 199,
+      "updatedAt": "2026-11-30T11:28:50Z",
+      "fullName": "ysunyang4/webagent"
+    },
+    {
+      "name": "pilot",
+      "url": "https://github.com/qf-studio/pilot",
+      "description": "AI that ships your tickets.",
       "language": "Go",
-      "stars": 215,
-      "updatedAt": "2026-11-29T10:15:02Z",
-      "fullName": "coddy-project/coddy-agent"
+      "stars": 745,
+      "updatedAt": "2026-11-30T11:28:44Z",
+      "fullName": "qf-studio/pilot"
     },
     {
-      "name": "secfoo",
-      "url": "https://github.com/secfoo-com/secfoo",
-      "description": "AI security review CLI: SAST, secret scanning, SCA, threat modeling and architecture review with Claude Code, Copilot, Codex, Gemini, Cursor or an API key. Reads your design docs, Confluence and Jira through MCP. SARIF output for CI.",
+      "name": "evalscope",
+      "url": "https://github.com/modelscope/evalscope",
+      "description": "A streamlined and customizable framework for efficient large model (LLM, VLM, AIGC) evaluation and performance benchmarking.",
       "language": "Python",
-      "stars": 1080,
-      "updatedAt": "2026-11-29T10:14:29Z",
-      "fullName": "secfoo-com/secfoo"
+      "stars": 3752,
+      "updatedAt": "2026-11-30T11:28:39Z",
+      "fullName": "modelscope/evalscope"
+    },
+    {
+      "name": "hive",
+      "url": "https://github.com/hivecommons/hive",
+      "description": "AI agent orchestration for open and closed source — a fully customizable fleet of AI agents covering every level of project maintenance, from brainstorming to full autonomy",
+      "language": "Go",
+      "stars": 95,
+      "updatedAt": "2026-11-30T11:28:34Z",
+      "fullName": "hivecommons/hive"
+    },
+    {
+      "name": "cindy",
+      "url": "https://github.com/makecindy/cindy",
+      "description": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。",
+      "language": "TypeScript",
+      "stars": 10828,
+      "updatedAt": "2026-11-30T11:28:20Z",
+      "fullName": "makecindy/cindy"
+    },
+    {
+      "name": "flutter_agent_harness",
+      "url": "https://github.com/IstiN/flutter_agent_harness",
+      "description": "Fa - Factory Agent. Cross-platform AI agent harness for Dart and Flutter — streaming providers, agent loop with tools, session persistence, compaction; backend agent mode: fa behind product Go backends",
+      "language": "Dart",
+      "stars": 91,
+      "updatedAt": "2026-11-30T11:28:18Z",
+      "fullName": "IstiN/flutter_agent_harness"
     }
   ]
 }
