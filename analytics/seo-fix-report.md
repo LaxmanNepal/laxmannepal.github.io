@@ -1,6 +1,6 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-11-29T20:40:37.464575+00:00.
+Generated from the latest analytics snapshot: 2026-11-30T08:38:25.661005+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
@@ -13,6 +13,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about Drumkit with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Drumkit
+- Top queries: No page-query rows
+
+### /mobile-price-in-nepal/phones/samsung-galaxy-s26-plus/ — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: mobile price in nepal/phones/samsung galaxy s26 plus | Laxm…
+- Current description: Missing
+- Recommended description: Learn about mobile price in nepal/phones/samsung galaxy s26 plus with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: mobile price in nepal/phones/samsung galaxy s26 plus
 - Top queries: No page-query rows
 
 ### /story.html — SEO score 0/100
@@ -4733,16 +4743,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Compare Samsung Galaxy S26 Plus 5G price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product ima
 - Recommended description: Learn about Samsung Galaxy S26 Plus 5G Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Samsung Galaxy S26 Plus 5G Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/samsung-galaxy-s26-plus/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Samsung Galaxy S26 Plus Price in Nepal, Specs & Store Offers | La
-- Recommended title: Samsung Galaxy S26 Plus Price in Nepal | Laxman Nepal
-- Current description: Compare Samsung Galaxy S26 Plus price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images
-- Recommended description: Learn about Samsung Galaxy S26 Plus Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Samsung Galaxy S26 Plus Price in Nepal
 - Top queries: No page-query rows
 
 ### /mobile-price-in-nepal/phones/samsung-galaxy-s26-ultra-5g-12gb-256gb/ — SEO score 85/100
