@@ -1,88 +1,25 @@
 {
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "source": "GitHub public repository search",
   "count": 24,
   "tools": [
-    {
-      "name": "pytorch-lightning",
-      "url": "https://github.com/Lightning-AI/pytorch-lightning",
-      "description": "Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code changes.",
-      "language": "Python",
-      "stars": 31482,
-      "updatedAt": "2026-11-30T11:31:26Z",
-      "fullName": "Lightning-AI/pytorch-lightning"
-    },
     {
       "name": "hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 267146,
-      "updatedAt": "2026-11-30T11:31:23Z",
+      "stars": 267495,
+      "updatedAt": "2026-12-01T19:12:02Z",
       "fullName": "NousResearch/hermes-agent"
     },
     {
-      "name": "ailmanac",
-      "url": "https://github.com/derob98/ailmanac",
-      "description": "Claude has never seen 68% of the Claude Code docs: research, interactive charts and a plugin that tells it what it missed. Plus a field guide to Claude and AI tools that says when each page was last checked, in 12 languages.",
-      "language": "MDX",
-      "stars": 8,
-      "updatedAt": "2026-11-30T11:31:19Z",
-      "fullName": "derob98/ailmanac"
-    },
-    {
-      "name": "APIbase",
-      "url": "https://github.com/whiteknightonhorse/APIbase",
-      "description": "One MCP + REST endpoint to APIbase's live tool catalog (counts: https://apibase.pro/llms.txt), plus Integrator: an MCP storefront for any shop, paid by AI agents straight to the merchant wallet. No signup, no subscription, no API key to start — pay per call in",
+      "name": "webforai",
+      "url": "https://github.com/inaridiy/webforai",
+      "description": "Any HTML to the cleanest Markdown, for humans and AI agents: a TypeScript library, a CLI with an Agent Skill, and a hosted crawl/scrape API.",
       "language": "TypeScript",
-      "stars": 10,
-      "updatedAt": "2026-11-30T11:31:18Z",
-      "fullName": "whiteknightonhorse/APIbase"
-    },
-    {
-      "name": "tract",
-      "url": "https://github.com/sonos/tract",
-      "description": "Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference",
-      "language": "Rust",
-      "stars": 3144,
-      "updatedAt": "2026-11-30T11:31:13Z",
-      "fullName": "sonos/tract"
-    },
-    {
-      "name": "carla",
-      "url": "https://github.com/carla-simulator/carla",
-      "description": "Open-source simulator for autonomous driving research.",
-      "language": "C++",
-      "stars": 14733,
-      "updatedAt": "2026-11-30T11:31:09Z",
-      "fullName": "carla-simulator/carla"
-    },
-    {
-      "name": "AutoGPT",
-      "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
-      "language": "Python",
-      "stars": 188232,
-      "updatedAt": "2026-11-30T11:30:57Z",
-      "fullName": "Significant-Gravitas/AutoGPT"
-    },
-    {
-      "name": "magpie",
-      "url": "https://github.com/yetone/magpie",
-      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-      "language": "Go",
-      "stars": 43540,
-      "updatedAt": "2026-11-30T11:30:37Z",
-      "fullName": "yetone/magpie"
-    },
-    {
-      "name": "claude-code-plugins",
-      "url": "https://github.com/melodic-software/claude-code-plugins",
-      "description": "Claude Code plugin marketplace: repo-agnostic skills, hooks, agents, and MCP servers.",
-      "language": "Shell",
-      "stars": 33,
-      "updatedAt": "2026-11-30T11:30:31Z",
-      "fullName": "melodic-software/claude-code-plugins"
+      "stars": 83,
+      "updatedAt": "2026-12-01T19:12:02Z",
+      "fullName": "inaridiy/webforai"
     },
     {
       "name": "Hephaestus",
@@ -90,134 +27,197 @@
       "description": "AI mentor that helps software developers grow in the engineering practices their team values. It reads pull requests, issues and reviews and can suggest what to improve, with the evidence. Open source, self-hosted with Helm.",
       "language": "Java",
       "stars": 23,
-      "updatedAt": "2026-11-30T11:30:12Z",
+      "updatedAt": "2026-12-01T19:11:59Z",
       "fullName": "hephaestus-build/Hephaestus"
-    },
-    {
-      "name": "smg",
-      "url": "https://github.com/smg-project/smg",
-      "description": "Engine-agnostic LLM gateway in Rust. Full OpenAI & Anthropic API compatibility across vLLM, TRT-LLM, TokenSpeed, SGLang, OpenAI, Gemini & more. Industry-first gRPC pipeline, KV cache-aware routing, chat history, tokenization caching, Responses API, embeddings,",
-      "language": "Rust",
-      "stars": 753,
-      "updatedAt": "2026-11-30T11:30:06Z",
-      "fullName": "smg-project/smg"
-    },
-    {
-      "name": "vpn-tizi-fanqiang",
-      "url": "https://github.com/zhaoyang51/vpn-tizi-fanqiang",
-      "description": "2026 VPN梯子翻墙 科研翻墙 科学上网翻墙 高性价比机场翻墙 代理魔法 推荐 | 纯净防风控、家宽（Gemini/Claude Code/Antigravity/Codex GPT、跨境电商、运营） & 全网最便宜",
-      "language": "Open source",
-      "stars": 237,
-      "updatedAt": "2026-11-30T11:30:03Z",
-      "fullName": "zhaoyang51/vpn-tizi-fanqiang"
-    },
-    {
-      "name": "nod",
-      "url": "https://github.com/n8n-io/nod",
-      "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
-      "language": "TypeScript",
-      "stars": 5427,
-      "updatedAt": "2026-11-30T11:29:53Z",
-      "fullName": "n8n-io/nod"
-    },
-    {
-      "name": "leon",
-      "url": "https://github.com/leon-ai/leon",
-      "description": "🧠 Leon is your open-source personal assistant.",
-      "language": "TypeScript",
-      "stars": 17738,
-      "updatedAt": "2026-11-30T11:29:42Z",
-      "fullName": "leon-ai/leon"
-    },
-    {
-      "name": "ai",
-      "url": "https://github.com/TanStack/ai",
-      "description": "🤖 Type-safe, provider-agnostic TypeScript AI SDK for streaming chat, tool calling, agents, and multimodal apps across OpenAI, Anthropic, Gemini, React, Vue, Svelte, and Solid.",
-      "language": "TypeScript",
-      "stars": 3396,
-      "updatedAt": "2026-11-30T11:29:15Z",
-      "fullName": "TanStack/ai"
-    },
-    {
-      "name": "SoduWork",
-      "url": "https://github.com/mdiri-ai/SoduWork",
-      "description": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
-      "language": "JavaScript",
-      "stars": 9217,
-      "updatedAt": "2026-11-30T11:29:13Z",
-      "fullName": "mdiri-ai/SoduWork"
-    },
-    {
-      "name": "engine",
-      "url": "https://github.com/OriEra-engine/engine",
-      "description": "AI-native, mixed-reality, self-evolving open world engine. 11-layer architecture, 5 platforms (PC / Mobile / Web / AR / BCI-reserved).",
-      "language": "Rust",
-      "stars": 34,
-      "updatedAt": "2026-11-30T11:29:11Z",
-      "fullName": "OriEra-engine/engine"
-    },
-    {
-      "name": "xyne-spaces",
-      "url": "https://github.com/juspay/xyne-spaces",
-      "description": "The AI Org-OS — a collaborative platform for humans and agents. Explore: https://spaces.xyne.ai",
-      "language": "TypeScript",
-      "stars": 836,
-      "updatedAt": "2026-11-30T11:28:55Z",
-      "fullName": "juspay/xyne-spaces"
-    },
-    {
-      "name": "webagent",
-      "url": "https://github.com/ysunyang4/webagent",
-      "description": "Browser extension that connects web AI assistants (ChatGPT, Google AI Studio, Gemini, DeepSeek, Kimi, Qwen) to the local Nexus execution layer for workspace, file, and script workflows.",
-      "language": "JavaScript",
-      "stars": 199,
-      "updatedAt": "2026-11-30T11:28:50Z",
-      "fullName": "ysunyang4/webagent"
-    },
-    {
-      "name": "pilot",
-      "url": "https://github.com/qf-studio/pilot",
-      "description": "AI that ships your tickets.",
-      "language": "Go",
-      "stars": 745,
-      "updatedAt": "2026-11-30T11:28:44Z",
-      "fullName": "qf-studio/pilot"
-    },
-    {
-      "name": "evalscope",
-      "url": "https://github.com/modelscope/evalscope",
-      "description": "A streamlined and customizable framework for efficient large model (LLM, VLM, AIGC) evaluation and performance benchmarking.",
-      "language": "Python",
-      "stars": 3752,
-      "updatedAt": "2026-11-30T11:28:39Z",
-      "fullName": "modelscope/evalscope"
     },
     {
       "name": "hive",
       "url": "https://github.com/hivecommons/hive",
       "description": "AI agent orchestration for open and closed source — a fully customizable fleet of AI agents covering every level of project maintenance, from brainstorming to full autonomy",
       "language": "Go",
-      "stars": 95,
-      "updatedAt": "2026-11-30T11:28:34Z",
+      "stars": 96,
+      "updatedAt": "2026-12-01T19:11:47Z",
       "fullName": "hivecommons/hive"
     },
     {
-      "name": "cindy",
-      "url": "https://github.com/makecindy/cindy",
-      "description": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。",
-      "language": "TypeScript",
-      "stars": 10828,
-      "updatedAt": "2026-11-30T11:28:20Z",
-      "fullName": "makecindy/cindy"
+      "name": "moli",
+      "url": "https://github.com/lexmount/moli",
+      "description": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
+      "language": "Rust",
+      "stars": 24776,
+      "updatedAt": "2026-12-01T19:11:15Z",
+      "fullName": "lexmount/moli"
     },
     {
-      "name": "flutter_agent_harness",
-      "url": "https://github.com/IstiN/flutter_agent_harness",
-      "description": "Fa - Factory Agent. Cross-platform AI agent harness for Dart and Flutter — streaming providers, agent loop with tools, session persistence, compaction; backend agent mode: fa behind product Go backends",
+      "name": "paperclip",
+      "url": "https://github.com/paperclipai/paperclip",
+      "description": "The open-source app everyone uses to manage agents at work",
+      "language": "TypeScript",
+      "stars": 118678,
+      "updatedAt": "2026-12-01T19:11:08Z",
+      "fullName": "paperclipai/paperclip"
+    },
+    {
+      "name": "KiroCrew",
+      "url": "https://github.com/kirodotdev/KiroCrew",
+      "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
+      "language": "Python",
+      "stars": 5171,
+      "updatedAt": "2026-12-01T19:11:06Z",
+      "fullName": "kirodotdev/KiroCrew"
+    },
+    {
+      "name": "dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
-      "stars": 91,
-      "updatedAt": "2026-11-30T11:28:18Z",
-      "fullName": "IstiN/flutter_agent_harness"
+      "stars": 36109,
+      "updatedAt": "2026-12-01T19:10:48Z",
+      "fullName": "ccch1mneyyy/dsh-Go"
+    },
+    {
+      "name": "agent-of-empires",
+      "url": "https://github.com/agent-of-empires/agent-of-empires",
+      "description": "Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding.",
+      "language": "Rust",
+      "stars": 5269,
+      "updatedAt": "2026-12-01T19:10:46Z",
+      "fullName": "agent-of-empires/agent-of-empires"
+    },
+    {
+      "name": "claude-code-plugins",
+      "url": "https://github.com/melodic-software/claude-code-plugins",
+      "description": "Claude Code plugin marketplace: repo-agnostic skills, hooks, agents, and MCP servers.",
+      "language": "Shell",
+      "stars": 33,
+      "updatedAt": "2026-12-01T19:10:43Z",
+      "fullName": "melodic-software/claude-code-plugins"
+    },
+    {
+      "name": "marimo",
+      "url": "https://github.com/marimo-team/marimo",
+      "description": "A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor.",
+      "language": "Python",
+      "stars": 23831,
+      "updatedAt": "2026-12-01T19:10:28Z",
+      "fullName": "marimo-team/marimo"
+    },
+    {
+      "name": "robota",
+      "url": "https://github.com/woojubb/robota",
+      "description": "TypeScript framework for building AI agents — multi-provider (Anthropic, OpenAI, Google), tool calling, permissions, hooks, streaming, and CLI coding assistant",
+      "language": "TypeScript",
+      "stars": 21,
+      "updatedAt": "2026-12-01T19:10:12Z",
+      "fullName": "woojubb/robota"
+    },
+    {
+      "name": "token-monitor",
+      "url": "https://github.com/Javis603/token-monitor",
+      "description": "Local-first desktop widget for tracking token usage, costs, limits, and session activity across 56+ AI coding tools—including Claude Code, Codex, Antigravity, Cursor, OpenCode, OpenClaw, and more—with multi-device sync.",
+      "language": "JavaScript",
+      "stars": 4045,
+      "updatedAt": "2026-12-01T19:10:10Z",
+      "fullName": "Javis603/token-monitor"
+    },
+    {
+      "name": "ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "stars": 28224,
+      "updatedAt": "2026-12-01T19:09:39Z",
+      "fullName": "BaaRai/ARTEX"
+    },
+    {
+      "name": "neuron-lens",
+      "url": "https://github.com/stdlogits/neuron-lens",
+      "description": "A catalog of every MLP neuron and attention head of Qwen3-8B and Gemma 4 12B, read from the weights through two Jacobian lenses (R and S), from activations, and from their exact token drivers",
+      "language": "Python",
+      "stars": 115,
+      "updatedAt": "2026-12-01T19:08:33Z",
+      "fullName": "stdlogits/neuron-lens"
+    },
+    {
+      "name": "omnigent",
+      "url": "https://github.com/omnigent-ai/omnigent",
+      "description": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.",
+      "language": "Python",
+      "stars": 11626,
+      "updatedAt": "2026-12-01T19:08:12Z",
+      "fullName": "omnigent-ai/omnigent"
+    },
+    {
+      "name": "AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
+      "language": "Python",
+      "stars": 188244,
+      "updatedAt": "2026-12-01T19:08:05Z",
+      "fullName": "Significant-Gravitas/AutoGPT"
+    },
+    {
+      "name": "CrowdGPT",
+      "url": "https://github.com/Vxtzq/CrowdGPT",
+      "description": "CrowdGPT is an opensource framework that aims to train AI without any datacenters",
+      "language": "HTML",
+      "stars": 492,
+      "updatedAt": "2026-12-01T19:08:01Z",
+      "fullName": "Vxtzq/CrowdGPT"
+    },
+    {
+      "name": "awesome-ai-native",
+      "url": "https://github.com/samber/awesome-ai-native",
+      "description": "A curated list of AI-native products: apps and tools where the LLM is the product itself, not a bolted-on feature.",
+      "language": "Astro",
+      "stars": 27,
+      "updatedAt": "2026-12-01T19:07:40Z",
+      "fullName": "samber/awesome-ai-native"
+    },
+    {
+      "name": "sim",
+      "url": "https://github.com/simstudioai/sim",
+      "description": "Sim is the collaborative workspace to build, deploy, and monitor AI agents and workflows. Used by 100,000+ builders.",
+      "language": "TypeScript",
+      "stars": 30249,
+      "updatedAt": "2026-12-01T19:07:29Z",
+      "fullName": "simstudioai/sim"
+    },
+    {
+      "name": "among-us-ai",
+      "url": "https://github.com/duckxy166/among-us-ai",
+      "description": "Among Us for AI: Claude, GPT, Gemini, DeepSeek, Kimi and Grok play a social deduction game against each other, each with its own memory and secret thoughts. LLM arena by Duckxy.",
+      "language": "JavaScript",
+      "stars": 25,
+      "updatedAt": "2026-12-01T19:07:23Z",
+      "fullName": "duckxy166/among-us-ai"
+    },
+    {
+      "name": "langgraphjs",
+      "url": "https://github.com/langchain-ai/langgraphjs",
+      "description": "Framework to build resilient language agents as graphs.",
+      "language": "TypeScript",
+      "stars": 3436,
+      "updatedAt": "2026-12-01T19:07:22Z",
+      "fullName": "langchain-ai/langgraphjs"
+    },
+    {
+      "name": "TensorFold",
+      "url": "https://github.com/ashhart/TensorFold",
+      "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
+      "language": "Zig",
+      "stars": 2565,
+      "updatedAt": "2026-12-01T19:07:13Z",
+      "fullName": "ashhart/TensorFold"
+    },
+    {
+      "name": "a2ui",
+      "url": "https://github.com/a2ui-project/a2ui",
+      "description": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.",
+      "language": "TypeScript",
+      "stars": 19154,
+      "updatedAt": "2026-12-01T19:07:11Z",
+      "fullName": "a2ui-project/a2ui"
     }
   ]
 }
