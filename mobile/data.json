@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T08:34:23.431893+00:00",
-  "count": 140,
+  "updated_at": "2026-12-01T02:21:54.201007+00:00",
+  "count": 138,
   "products": [
     {
       "id": "ai-nova-2-5g",
@@ -122,25 +122,6 @@
       "original_price": null,
       "rams": [
         "8GB"
-      ],
-      "storages": [
-        "128GB"
-      ]
-    },
-    {
-      "id": "blackview-wave-10c",
-      "name": "Blackview Wave 10C",
-      "brand": "Blackview",
-      "variants": [
-        "4GB + 128GB",
-        "4GB + 32GB"
-      ],
-      "price": 14499,
-      "max_price": 17999,
-      "original_price": null,
-      "rams": [
-        "4GB",
-        "32GB"
       ],
       "storages": [
         "128GB"
@@ -491,14 +472,12 @@
       "name": "Honor X9d",
       "brand": "Honor",
       "variants": [
-        "8GB+256GB",
         "12GB+256GB"
       ],
-      "price": 54999,
+      "price": 59999,
       "max_price": 59999,
       "original_price": null,
       "rams": [
-        "8GB",
         "12GB"
       ],
       "storages": [
@@ -1974,14 +1953,12 @@
       "name": "Tecno Spark 50 4G",
       "brand": "Tecno",
       "variants": [
-        "6GB + 128GB",
-        "4GB + 128GB"
+        "6GB + 128GB"
       ],
-      "price": 29999,
+      "price": 32999,
       "max_price": 32999,
       "original_price": null,
       "rams": [
-        "4GB",
         "6GB"
       ],
       "storages": [
@@ -2010,17 +1987,15 @@
       "name": "Tecno Spark Go 3",
       "brand": "Tecno",
       "variants": [
-        "4GB+128GB",
-        "4GB+64GB"
+        "4GB+128GB"
       ],
-      "price": 21999,
+      "price": 25999,
       "max_price": 25999,
       "original_price": null,
       "rams": [
         "4GB"
       ],
       "storages": [
-        "64GB",
         "128GB"
       ]
     },
@@ -2344,35 +2319,16 @@
       "name": "ZTE Nubia A57",
       "brand": "ZTE",
       "variants": [
-        "4GB + 64GB",
-        "4GB + 128GB"
+        "4GB + 64GB"
       ],
       "price": 18999,
-      "max_price": 24499,
+      "max_price": 18999,
       "original_price": 19999,
       "rams": [
         "4GB"
       ],
       "storages": [
-        "64GB",
-        "128GB"
-      ]
-    },
-    {
-      "id": "zte-nubia-a77",
-      "name": "ZTE Nubia A77",
-      "brand": "ZTE",
-      "variants": [
-        "4GB + 128GB"
-      ],
-      "price": 25499,
-      "max_price": 25499,
-      "original_price": null,
-      "rams": [
-        "4GB"
-      ],
-      "storages": [
-        "128GB"
+        "64GB"
       ]
     },
     {
