@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T17:30:56.190974+00:00",
-  "date": "2026-12-01",
+  "updated_at": "2026-12-02T22:50:18.092709+00:00",
+  "date": "2026-12-02",
   "schedule": "daily",
   "model_variants": 269,
   "fresh_offers": 174,
@@ -58,7 +58,7 @@
     "Oliz Store": {
       "candidates": 13,
       "priced_offers_found": 13,
-      "previous_offers": 12,
+      "previous_offers": 13,
       "minimum_expected_offers": 5,
       "status": "complete",
       "errors": []
