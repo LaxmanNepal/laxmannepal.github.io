@@ -1,6 +1,6 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-01T02:28:59.645690+00:00.
+Generated from the latest analytics snapshot: 2026-12-02T02:55:42.065729+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
@@ -55,6 +55,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2023/11/download computer softwares by laxman.html
 - Top queries: No page-query rows
 
+### /p/about.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/about.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/about.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/about.html
+- Top queries: No page-query rows
+
 ### /p/privacy-policy.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -63,6 +73,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about p/privacy policy.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: p/privacy policy.html
+- Top queries: No page-query rows
+
+### /2023/12/download-nepali-and-english-cursive-font.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2023/12/download nepali and english cursive font.html | Lax…
+- Current description: Missing
+- Recommended description: Learn about 2023/12/download nepali and english cursive font.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2023/12/download nepali and english cursive font.html
 - Top queries: No page-query rows
 
 ### /2025/05/how-to-make-free-website-with-euorg.html — SEO score 0/100
@@ -75,14 +95,14 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2025/05/how to make free website with euorg.html
 - Top queries: No page-query rows
 
-### /p/about.html — SEO score 0/100
+### /p/cookies-policy.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
 - Current title: Missing
-- Recommended title: p/about.html | Laxman Nepal
+- Recommended title: p/cookies policy.html | Laxman Nepal
 - Current description: Missing
-- Recommended description: Learn about p/about.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/about.html
+- Recommended description: Learn about p/cookies policy.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/cookies policy.html
 - Top queries: No page-query rows
 
 ### /p/disclaimer.html — SEO score 0/100
@@ -103,26 +123,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about p/link shortner generator.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: p/link shortner generator.html
-- Top queries: No page-query rows
-
-### /2023/12/download-nepali-and-english-cursive-font.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2023/12/download nepali and english cursive font.html | Lax…
-- Current description: Missing
-- Recommended description: Learn about 2023/12/download nepali and english cursive font.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2023/12/download nepali and english cursive font.html
-- Top queries: No page-query rows
-
-### /p/cookies-policy.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/cookies policy.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/cookies policy.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/cookies policy.html
 - Top queries: No page-query rows
 
 ### /p/terms-and-conditions.html — SEO score 0/100
@@ -175,6 +175,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2024/02/m3um3u8 player tool by laxman nepal.html
 - Top queries: No page-query rows
 
+### /p/sitemap.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/sitemap.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/sitemap.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/sitemap.html
+- Top queries: No page-query rows
+
 ### /2023/09/bs-to-ad-nepali-date-converter-ad-to-bs.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -223,16 +233,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about p/laxman nepal.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: p/laxman nepal.html
-- Top queries: No page-query rows
-
-### /p/sitemap.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/sitemap.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/sitemap.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/sitemap.html
 - Top queries: No page-query rows
 
 ### /2023/01/how-to-convert-number-to-text-in-excel.html — SEO score 0/100
@@ -303,16 +303,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2025/05/12 best ai bots on whatsapp for chatgpt.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2025/05/12 best ai bots on whatsapp for chatgpt.html
-- Top queries: No page-query rows
-
-### /2025/06/ebook-finder.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2025/06/ebook finder.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about 2025/06/ebook finder.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2025/06/ebook finder.html
 - Top queries: No page-query rows
 
 ### /2025/07/image-prompt.html — SEO score 0/100
@@ -405,6 +395,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2024/09/top advanced ai websites everyone.html
 - Top queries: No page-query rows
 
+### /2025/06/ebook-finder.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2025/06/ebook finder.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about 2025/06/ebook finder.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2025/06/ebook finder.html
+- Top queries: No page-query rows
+
 ### /2025/06/facebook-video-downloader-save-hd.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -445,16 +445,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2023/07/free keyword generator by laxman nepal.html
 - Top queries: No page-query rows
 
-### /2024/09/convert-image-to-pdf-free-tools.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2024/09/convert image to pdf free tools.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about 2024/09/convert image to pdf free tools.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2024/09/convert image to pdf free tools.html
-- Top queries: No page-query rows
-
 ### /2024/09/top-ai-image-generators-without-sign-up.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -483,16 +473,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2025/07/qr code generator.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2025/07/qr code generator.html
-- Top queries: No page-query rows
-
-### /p/pdf.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/pdf.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/pdf.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/pdf.html
 - Top queries: No page-query rows
 
 ### /2020/11/Ananta-prasad-nepal-poem.html — SEO score 0/100
@@ -565,6 +545,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2023/09/all in one image converter online.html
 - Top queries: No page-query rows
 
+### /2024/09/convert-image-to-pdf-free-tools.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2024/09/convert image to pdf free tools.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about 2024/09/convert image to pdf free tools.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2024/09/convert image to pdf free tools.html
+- Top queries: No page-query rows
+
 ### /2024/09/netflix-free-website-watch-movies.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -615,6 +605,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: feeds/5983378448800935950/comments/default
 - Top queries: No page-query rows
 
+### /feeds/8424511176571390133/comments/default — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: feeds/8424511176571390133/comments/default | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about feeds/8424511176571390133/comments/default with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: feeds/8424511176571390133/comments/default
+- Top queries: No page-query rows
+
 ### /p/exam.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -643,6 +643,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about p/laxman nepal personal.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: p/laxman nepal personal.html
+- Top queries: No page-query rows
+
+### /p/pdf.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/pdf.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/pdf.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/pdf.html
 - Top queries: No page-query rows
 
 ### /repo.html — SEO score 0/100
@@ -745,6 +755,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: feeds/1046144900129430837/comments/default
 - Top queries: No page-query rows
 
+### /feeds/1048500633823289255/comments/default — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: feeds/1048500633823289255/comments/default | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about feeds/1048500633823289255/comments/default with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: feeds/1048500633823289255/comments/default
+- Top queries: No page-query rows
+
 ### /feeds/1220631256398583974/comments/default — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -753,6 +773,26 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about feeds/1220631256398583974/comments/default with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: feeds/1220631256398583974/comments/default
+- Top queries: No page-query rows
+
+### /feeds/1608283244189000541/comments/default — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: feeds/1608283244189000541/comments/default | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about feeds/1608283244189000541/comments/default with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: feeds/1608283244189000541/comments/default
+- Top queries: No page-query rows
+
+### /feeds/1667822153349157730/comments/default — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: feeds/1667822153349157730/comments/default | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about feeds/1667822153349157730/comments/default with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: feeds/1667822153349157730/comments/default
 - Top queries: No page-query rows
 
 ### /feeds/2225191780834094269/comments/default — SEO score 0/100
@@ -775,6 +815,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: feeds/2406666647501174781/comments/default
 - Top queries: No page-query rows
 
+### /feeds/281651256093609644/comments/default — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: feeds/281651256093609644/comments/default | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about feeds/281651256093609644/comments/default with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: feeds/281651256093609644/comments/default
+- Top queries: No page-query rows
+
 ### /feeds/2864539033535621073/comments/default — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -793,6 +843,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about feeds/4326628118561239840/comments/default with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: feeds/4326628118561239840/comments/default
+- Top queries: No page-query rows
+
+### /feeds/4611610320811848667/comments/default — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: feeds/4611610320811848667/comments/default | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about feeds/4611610320811848667/comments/default with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: feeds/4611610320811848667/comments/default
 - Top queries: No page-query rows
 
 ### /feeds/5475824140797223146/comments/default — SEO score 0/100
@@ -825,6 +885,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: feeds/6866667499176017916/comments/default
 - Top queries: No page-query rows
 
+### /feeds/7209038177100934240/comments/default — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: feeds/7209038177100934240/comments/default | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about feeds/7209038177100934240/comments/default with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: feeds/7209038177100934240/comments/default
+- Top queries: No page-query rows
+
 ### /feeds/7417067930171466915/comments/default — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -855,6 +925,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: feeds/7657767660187464561/comments/default
 - Top queries: No page-query rows
 
+### /feeds/7761122100781156341/comments/default — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: feeds/7761122100781156341/comments/default | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about feeds/7761122100781156341/comments/default with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: feeds/7761122100781156341/comments/default
+- Top queries: No page-query rows
+
 ### /feeds/7984818343643615245/comments/default — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -863,16 +943,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about feeds/7984818343643615245/comments/default with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: feeds/7984818343643615245/comments/default
-- Top queries: No page-query rows
-
-### /feeds/8424511176571390133/comments/default — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: feeds/8424511176571390133/comments/default | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about feeds/8424511176571390133/comments/default with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: feeds/8424511176571390133/comments/default
 - Top queries: No page-query rows
 
 ### /free-skills/percentage — SEO score 0/100
