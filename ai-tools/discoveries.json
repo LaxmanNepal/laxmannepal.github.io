@@ -1,34 +1,79 @@
 {
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-03",
   "source": "GitHub public repository search",
   "count": 24,
   "tools": [
+    {
+      "name": "munder-difflin",
+      "url": "https://github.com/HarnessMD/munder-difflin",
+      "description": "Coolest app to use agents. A local, multi provider and open source grok bot alternative. Build custom worlds for your claude code and codex like agents",
+      "language": "JavaScript",
+      "stars": 10377,
+      "updatedAt": "2026-12-03T00:23:59Z",
+      "fullName": "HarnessMD/munder-difflin"
+    },
+    {
+      "name": "xllama",
+      "url": "https://github.com/gianlucamazza/xllama",
+      "description": "Local language models on Xbox Series X|S consoles in Developer Mode: llama.cpp (GGUF) on CPU and a D3D12 GPU backend, and an optional OpenAI- and Ollama-compatible LAN API (off by default). Independent project, not affiliated with or endorsed by Microsoft or O",
+      "language": "C++",
+      "stars": 98,
+      "updatedAt": "2026-12-03T00:23:47Z",
+      "fullName": "gianlucamazza/xllama"
+    },
+    {
+      "name": "paperclip",
+      "url": "https://github.com/paperclipai/paperclip",
+      "description": "The open-source app everyone uses to manage agents at work",
+      "language": "TypeScript",
+      "stars": 118988,
+      "updatedAt": "2026-12-03T00:23:46Z",
+      "fullName": "paperclipai/paperclip"
+    },
+    {
+      "name": "LibreChat",
+      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal c",
+      "language": "TypeScript",
+      "stars": 47768,
+      "updatedAt": "2026-12-03T00:23:40Z",
+      "fullName": "LibreChat-AI/LibreChat"
+    },
+    {
+      "name": "cindy",
+      "url": "https://github.com/makecindy/cindy",
+      "description": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。",
+      "language": "TypeScript",
+      "stars": 10923,
+      "updatedAt": "2026-12-03T00:23:39Z",
+      "fullName": "makecindy/cindy"
+    },
+    {
+      "name": "unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 80652,
+      "updatedAt": "2026-12-03T00:23:24Z",
+      "fullName": "unslothai/unsloth"
+    },
     {
       "name": "hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 267495,
-      "updatedAt": "2026-12-01T19:12:02Z",
+      "stars": 267802,
+      "updatedAt": "2026-12-03T00:23:23Z",
       "fullName": "NousResearch/hermes-agent"
     },
     {
-      "name": "webforai",
-      "url": "https://github.com/inaridiy/webforai",
-      "description": "Any HTML to the cleanest Markdown, for humans and AI agents: a TypeScript library, a CLI with an Agent Skill, and a hosted crawl/scrape API.",
-      "language": "TypeScript",
-      "stars": 83,
-      "updatedAt": "2026-12-01T19:12:02Z",
-      "fullName": "inaridiy/webforai"
-    },
-    {
-      "name": "Hephaestus",
-      "url": "https://github.com/hephaestus-build/Hephaestus",
-      "description": "AI mentor that helps software developers grow in the engineering practices their team values. It reads pull requests, issues and reviews and can suggest what to improve, with the evidence. Open source, self-hosted with Helm.",
-      "language": "Java",
-      "stars": 23,
-      "updatedAt": "2026-12-01T19:11:59Z",
-      "fullName": "hephaestus-build/Hephaestus"
+      "name": "KiroCrew",
+      "url": "https://github.com/kirodotdev/KiroCrew",
+      "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
+      "language": "Python",
+      "stars": 5202,
+      "updatedAt": "2026-12-03T00:23:20Z",
+      "fullName": "kirodotdev/KiroCrew"
     },
     {
       "name": "hive",
@@ -36,188 +81,143 @@
       "description": "AI agent orchestration for open and closed source — a fully customizable fleet of AI agents covering every level of project maintenance, from brainstorming to full autonomy",
       "language": "Go",
       "stars": 96,
-      "updatedAt": "2026-12-01T19:11:47Z",
+      "updatedAt": "2026-12-03T00:23:14Z",
       "fullName": "hivecommons/hive"
     },
     {
-      "name": "moli",
-      "url": "https://github.com/lexmount/moli",
-      "description": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
-      "language": "Rust",
-      "stars": 24776,
-      "updatedAt": "2026-12-01T19:11:15Z",
-      "fullName": "lexmount/moli"
-    },
-    {
-      "name": "paperclip",
-      "url": "https://github.com/paperclipai/paperclip",
-      "description": "The open-source app everyone uses to manage agents at work",
-      "language": "TypeScript",
-      "stars": 118678,
-      "updatedAt": "2026-12-01T19:11:08Z",
-      "fullName": "paperclipai/paperclip"
-    },
-    {
-      "name": "KiroCrew",
-      "url": "https://github.com/kirodotdev/KiroCrew",
-      "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
+      "name": "pydantic-ai",
+      "url": "https://github.com/pydantic/pydantic-ai",
+      "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
       "language": "Python",
-      "stars": 5171,
-      "updatedAt": "2026-12-01T19:11:06Z",
-      "fullName": "kirodotdev/KiroCrew"
+      "stars": 21511,
+      "updatedAt": "2026-12-03T00:23:13Z",
+      "fullName": "pydantic/pydantic-ai"
     },
     {
-      "name": "dsh-Go",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "name": "OpenExecutive",
+      "url": "https://github.com/ForeactLabs/OpenExecutive",
+      "description": "AI-powered virtual executive team — a single coherent executive persona backed by 8 specialist agents (FastAPI + Next.js).",
+      "language": "Python",
+      "stars": 5858,
+      "updatedAt": "2026-12-03T00:22:57Z",
+      "fullName": "ForeactLabs/OpenExecutive"
+    },
+    {
+      "name": "InferenceX-app",
+      "url": "https://github.com/SemiAnalysisAI/InferenceX-app",
+      "description": "Dashboard for InferenceX™, Open Source Continuous Inference |  InferenceX 仪表板",
+      "language": "TypeScript",
+      "stars": 51,
+      "updatedAt": "2026-12-03T00:22:48Z",
+      "fullName": "SemiAnalysisAI/InferenceX-app"
+    },
+    {
+      "name": "llamadart",
+      "url": "https://github.com/leehack/llamadart",
+      "description": "Cross-platform on-device LLM inference for Dart & Flutter: GGUF via llama.cpp and LiteRT-LM on Android, iOS, macOS, Windows, Linux and web.",
       "language": "Dart",
-      "stars": 36109,
-      "updatedAt": "2026-12-01T19:10:48Z",
-      "fullName": "ccch1mneyyy/dsh-Go"
-    },
-    {
-      "name": "agent-of-empires",
-      "url": "https://github.com/agent-of-empires/agent-of-empires",
-      "description": "Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding.",
-      "language": "Rust",
-      "stars": 5269,
-      "updatedAt": "2026-12-01T19:10:46Z",
-      "fullName": "agent-of-empires/agent-of-empires"
+      "stars": 93,
+      "updatedAt": "2026-12-03T00:22:46Z",
+      "fullName": "leehack/llamadart"
     },
     {
       "name": "claude-code-plugins",
       "url": "https://github.com/melodic-software/claude-code-plugins",
       "description": "Claude Code plugin marketplace: repo-agnostic skills, hooks, agents, and MCP servers.",
       "language": "Shell",
-      "stars": 33,
-      "updatedAt": "2026-12-01T19:10:43Z",
+      "stars": 34,
+      "updatedAt": "2026-12-03T00:22:36Z",
       "fullName": "melodic-software/claude-code-plugins"
     },
     {
-      "name": "marimo",
-      "url": "https://github.com/marimo-team/marimo",
-      "description": "A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor.",
+      "name": "adk-python",
+      "url": "https://github.com/google/adk-python",
+      "description": "An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
       "language": "Python",
-      "stars": 23831,
-      "updatedAt": "2026-12-01T19:10:28Z",
-      "fullName": "marimo-team/marimo"
+      "stars": 22495,
+      "updatedAt": "2026-12-03T00:22:30Z",
+      "fullName": "google/adk-python"
     },
     {
-      "name": "robota",
-      "url": "https://github.com/woojubb/robota",
-      "description": "TypeScript framework for building AI agents — multi-provider (Anthropic, OpenAI, Google), tool calling, permissions, hooks, streaming, and CLI coding assistant",
+      "name": "dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "language": "Dart",
+      "stars": 36950,
+      "updatedAt": "2026-12-03T00:22:07Z",
+      "fullName": "ccch1mneyyy/dsh-Go"
+    },
+    {
+      "name": "qwen-code",
+      "url": "https://github.com/QwenLM/qwen-code",
+      "description": "An open-source AI coding agent that lives in your terminal.",
       "language": "TypeScript",
-      "stars": 21,
-      "updatedAt": "2026-12-01T19:10:12Z",
-      "fullName": "woojubb/robota"
+      "stars": 31097,
+      "updatedAt": "2026-12-03T00:22:03Z",
+      "fullName": "QwenLM/qwen-code"
+    },
+    {
+      "name": "rakazo",
+      "url": "https://github.com/elie222/rakazo",
+      "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
+      "language": "TypeScript",
+      "stars": 10828,
+      "updatedAt": "2026-12-03T00:21:55Z",
+      "fullName": "elie222/rakazo"
+    },
+    {
+      "name": "Deplexity",
+      "url": "https://github.com/clappingmonkey/Deplexity",
+      "description": "Export your Perplexity AI conversations, spaces, and profile",
+      "language": "Go",
+      "stars": 27,
+      "updatedAt": "2026-12-03T00:21:39Z",
+      "fullName": "clappingmonkey/Deplexity"
+    },
+    {
+      "name": "strix",
+      "url": "https://github.com/usestrix/strix",
+      "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
+      "language": "Python",
+      "stars": 78757,
+      "updatedAt": "2026-12-03T00:21:33Z",
+      "fullName": "usestrix/strix"
+    },
+    {
+      "name": "nanocode",
+      "url": "https://github.com/nanocodexyz/nanocode",
+      "description": "SDK for Frontier Embedded Agents.",
+      "language": "Rust",
+      "stars": 1020,
+      "updatedAt": "2026-12-03T00:21:01Z",
+      "fullName": "nanocodexyz/nanocode"
+    },
+    {
+      "name": "magpie",
+      "url": "https://github.com/yetone/magpie",
+      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "language": "Go",
+      "stars": 44888,
+      "updatedAt": "2026-12-03T00:20:53Z",
+      "fullName": "yetone/magpie"
+    },
+    {
+      "name": "newt-agent",
+      "url": "https://github.com/Gilamonster-Foundation/newt-agent",
+      "description": "An Experimental \"uplift\" harness ... making small models smarter.",
+      "language": "Rust",
+      "stars": 6,
+      "updatedAt": "2026-12-03T00:20:49Z",
+      "fullName": "Gilamonster-Foundation/newt-agent"
     },
     {
       "name": "token-monitor",
       "url": "https://github.com/Javis603/token-monitor",
       "description": "Local-first desktop widget for tracking token usage, costs, limits, and session activity across 56+ AI coding tools—including Claude Code, Codex, Antigravity, Cursor, OpenCode, OpenClaw, and more—with multi-device sync.",
       "language": "JavaScript",
-      "stars": 4045,
-      "updatedAt": "2026-12-01T19:10:10Z",
+      "stars": 4068,
+      "updatedAt": "2026-12-03T00:20:42Z",
       "fullName": "Javis603/token-monitor"
-    },
-    {
-      "name": "ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "language": "Go",
-      "stars": 28224,
-      "updatedAt": "2026-12-01T19:09:39Z",
-      "fullName": "BaaRai/ARTEX"
-    },
-    {
-      "name": "neuron-lens",
-      "url": "https://github.com/stdlogits/neuron-lens",
-      "description": "A catalog of every MLP neuron and attention head of Qwen3-8B and Gemma 4 12B, read from the weights through two Jacobian lenses (R and S), from activations, and from their exact token drivers",
-      "language": "Python",
-      "stars": 115,
-      "updatedAt": "2026-12-01T19:08:33Z",
-      "fullName": "stdlogits/neuron-lens"
-    },
-    {
-      "name": "omnigent",
-      "url": "https://github.com/omnigent-ai/omnigent",
-      "description": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.",
-      "language": "Python",
-      "stars": 11626,
-      "updatedAt": "2026-12-01T19:08:12Z",
-      "fullName": "omnigent-ai/omnigent"
-    },
-    {
-      "name": "AutoGPT",
-      "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
-      "language": "Python",
-      "stars": 188244,
-      "updatedAt": "2026-12-01T19:08:05Z",
-      "fullName": "Significant-Gravitas/AutoGPT"
-    },
-    {
-      "name": "CrowdGPT",
-      "url": "https://github.com/Vxtzq/CrowdGPT",
-      "description": "CrowdGPT is an opensource framework that aims to train AI without any datacenters",
-      "language": "HTML",
-      "stars": 492,
-      "updatedAt": "2026-12-01T19:08:01Z",
-      "fullName": "Vxtzq/CrowdGPT"
-    },
-    {
-      "name": "awesome-ai-native",
-      "url": "https://github.com/samber/awesome-ai-native",
-      "description": "A curated list of AI-native products: apps and tools where the LLM is the product itself, not a bolted-on feature.",
-      "language": "Astro",
-      "stars": 27,
-      "updatedAt": "2026-12-01T19:07:40Z",
-      "fullName": "samber/awesome-ai-native"
-    },
-    {
-      "name": "sim",
-      "url": "https://github.com/simstudioai/sim",
-      "description": "Sim is the collaborative workspace to build, deploy, and monitor AI agents and workflows. Used by 100,000+ builders.",
-      "language": "TypeScript",
-      "stars": 30249,
-      "updatedAt": "2026-12-01T19:07:29Z",
-      "fullName": "simstudioai/sim"
-    },
-    {
-      "name": "among-us-ai",
-      "url": "https://github.com/duckxy166/among-us-ai",
-      "description": "Among Us for AI: Claude, GPT, Gemini, DeepSeek, Kimi and Grok play a social deduction game against each other, each with its own memory and secret thoughts. LLM arena by Duckxy.",
-      "language": "JavaScript",
-      "stars": 25,
-      "updatedAt": "2026-12-01T19:07:23Z",
-      "fullName": "duckxy166/among-us-ai"
-    },
-    {
-      "name": "langgraphjs",
-      "url": "https://github.com/langchain-ai/langgraphjs",
-      "description": "Framework to build resilient language agents as graphs.",
-      "language": "TypeScript",
-      "stars": 3436,
-      "updatedAt": "2026-12-01T19:07:22Z",
-      "fullName": "langchain-ai/langgraphjs"
-    },
-    {
-      "name": "TensorFold",
-      "url": "https://github.com/ashhart/TensorFold",
-      "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
-      "language": "Zig",
-      "stars": 2565,
-      "updatedAt": "2026-12-01T19:07:13Z",
-      "fullName": "ashhart/TensorFold"
-    },
-    {
-      "name": "a2ui",
-      "url": "https://github.com/a2ui-project/a2ui",
-      "description": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.",
-      "language": "TypeScript",
-      "stars": 19154,
-      "updatedAt": "2026-12-01T19:07:11Z",
-      "fullName": "a2ui-project/a2ui"
     }
   ]
 }
