@@ -1,6 +1,6 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-02T02:55:42.065729+00:00.
+Generated from the latest analytics snapshot: 2026-12-03T07:43:33.522582+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
@@ -55,26 +55,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2023/11/download computer softwares by laxman.html
 - Top queries: No page-query rows
 
-### /p/about.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/about.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/about.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/about.html
-- Top queries: No page-query rows
-
-### /p/privacy-policy.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/privacy policy.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/privacy policy.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/privacy policy.html
-- Top queries: No page-query rows
-
 ### /2023/12/download-nepali-and-english-cursive-font.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -85,14 +65,14 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2023/12/download nepali and english cursive font.html
 - Top queries: No page-query rows
 
-### /2025/05/how-to-make-free-website-with-euorg.html — SEO score 0/100
+### /p/about.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
 - Current title: Missing
-- Recommended title: 2025/05/how to make free website with euorg.html | Laxman N…
+- Recommended title: p/about.html | Laxman Nepal
 - Current description: Missing
-- Recommended description: Learn about 2025/05/how to make free website with euorg.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2025/05/how to make free website with euorg.html
+- Recommended description: Learn about p/about.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/about.html
 - Top queries: No page-query rows
 
 ### /p/cookies-policy.html — SEO score 0/100
@@ -105,16 +85,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: p/cookies policy.html
 - Top queries: No page-query rows
 
-### /p/disclaimer.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/disclaimer.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/disclaimer.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/disclaimer.html
-- Top queries: No page-query rows
-
 ### /p/link-shortner-generator.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -123,6 +93,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about p/link shortner generator.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: p/link shortner generator.html
+- Top queries: No page-query rows
+
+### /p/privacy-policy.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/privacy policy.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/privacy policy.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/privacy policy.html
 - Top queries: No page-query rows
 
 ### /p/terms-and-conditions.html — SEO score 0/100
@@ -155,14 +135,24 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2025/01/25 trusted sites that pay in usd for.html
 - Top queries: No page-query rows
 
-### /2025/06/top-10-free-online-tools-will-save-you.html — SEO score 0/100
+### /2025/05/how-to-make-free-website-with-euorg.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
 - Current title: Missing
-- Recommended title: 2025/06/top 10 free online tools will save you.html | Laxma…
+- Recommended title: 2025/05/how to make free website with euorg.html | Laxman N…
 - Current description: Missing
-- Recommended description: Learn about 2025/06/top 10 free online tools will save you.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2025/06/top 10 free online tools will save you.html
+- Recommended description: Learn about 2025/05/how to make free website with euorg.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2025/05/how to make free website with euorg.html
+- Top queries: No page-query rows
+
+### /p/disclaimer.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/disclaimer.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/disclaimer.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/disclaimer.html
 - Top queries: No page-query rows
 
 ### /2024/02/m3um3u8-player-tool-by-laxman-nepal.html — SEO score 0/100
@@ -173,6 +163,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2024/02/m3um3u8 player tool by laxman nepal.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2024/02/m3um3u8 player tool by laxman nepal.html
+- Top queries: No page-query rows
+
+### /2025/06/top-10-free-online-tools-will-save-you.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2025/06/top 10 free online tools will save you.html | Laxma…
+- Current description: Missing
+- Recommended description: Learn about 2025/06/top 10 free online tools will save you.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2025/06/top 10 free online tools will save you.html
 - Top queries: No page-query rows
 
 ### /p/sitemap.html — SEO score 0/100
@@ -385,16 +385,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2023/10/notepad by laxman nepal.html
 - Top queries: No page-query rows
 
-### /2024/09/top-advanced-ai-websites-everyone.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2024/09/top advanced ai websites everyone.html | Laxman Nep…
-- Current description: Missing
-- Recommended description: Learn about 2024/09/top advanced ai websites everyone.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2024/09/top advanced ai websites everyone.html
-- Top queries: No page-query rows
-
 ### /2025/06/ebook-finder.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -443,6 +433,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2023/07/free keyword generator by laxman nepal.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2023/07/free keyword generator by laxman nepal.html
+- Top queries: No page-query rows
+
+### /2024/09/top-advanced-ai-websites-everyone.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2024/09/top advanced ai websites everyone.html | Laxman Nep…
+- Current description: Missing
+- Recommended description: Learn about 2024/09/top advanced ai websites everyone.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2024/09/top advanced ai websites everyone.html
 - Top queries: No page-query rows
 
 ### /2024/09/top-ai-image-generators-without-sign-up.html — SEO score 0/100
@@ -1135,16 +1135,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: p/photos.html
 - Top queries: No page-query rows
 
-### /p/sani.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/sani.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/sani.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/sani.html
-- Top queries: No page-query rows
-
 ### /p/typing-test.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -1313,6 +1303,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about Laxman NepalFree Online HEIC to JPG Converter & Instant ViewerHow To Create Google Play Store Developer Account 2026How to remove gemini logo…
 - Recommended H1: Laxman NepalFree Online HEIC to JPG Converter & Instant ViewerHow To…
+- Top queries: No page-query rows
+
+### /privacy-policy/ — SEO score 40/100
+- Issues: Title length 29, Description length 37, Noindex, Thin content (93 words)
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Privacy policy — Laxman Nepal
+- Recommended title: Privacy policy — Laxman Nepal | Laxman Nepal
+- Current description: This page has moved.  Continue here .
+- Recommended description: Learn about Privacy policy — Laxman Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Privacy policy — Laxman Nepal
 - Top queries: No page-query rows
 
 ### /2025/12/iban-checker-free.html — SEO score 55/100
