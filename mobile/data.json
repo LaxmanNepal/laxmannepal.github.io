@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T07:56:30.265976+00:00",
-  "count": 141,
+  "updated_at": "2026-12-05T20:36:32.463472+00:00",
+  "count": 140,
   "products": [
     {
       "id": "ai-nova-2-5g",
@@ -818,23 +818,6 @@
       "storages": [
         "128GB",
         "256GB"
-      ]
-    },
-    {
-      "id": "oppo-find-x10-pro-max",
-      "name": "OPPO Find X10 Pro Max",
-      "brand": "OPPO",
-      "variants": [
-        "16GB - 512GB"
-      ],
-      "price": 269999,
-      "max_price": 269999,
-      "original_price": null,
-      "rams": [
-        "16GB"
-      ],
-      "storages": [
-        "512GB"
       ]
     },
     {
