@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T20:37:49.510035+00:00",
-  "count": 142,
+  "updated_at": "2026-12-07T08:25:03.285160+00:00",
+  "count": 143,
   "products": [
     {
       "id": "ai-nova-2-5g",
@@ -459,6 +459,23 @@
       ],
       "price": 39999,
       "max_price": 39999,
+      "original_price": null,
+      "rams": [
+        "6GB"
+      ],
+      "storages": [
+        "128GB"
+      ]
+    },
+    {
+      "id": "honor-x7e-plus-4g",
+      "name": "Honor X7e Plus 4G",
+      "brand": "Honor",
+      "variants": [
+        "6GB + 128GB"
+      ],
+      "price": 50999,
+      "max_price": 50999,
       "original_price": null,
       "rams": [
         "6GB"
