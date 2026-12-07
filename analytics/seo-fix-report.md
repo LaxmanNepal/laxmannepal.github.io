@@ -1,6 +1,6 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-06T20:42:03.230157+00:00.
+Generated from the latest analytics snapshot: 2026-12-07T08:29:44.964414+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
@@ -13,16 +13,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about Drumkit with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Drumkit
-- Top queries: No page-query rows
-
-### /hi/reviews/ — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: hi/reviews | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about hi/reviews with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: hi/reviews
 - Top queries: No page-query rows
 
 ### /story.html — SEO score 0/100
@@ -2313,6 +2303,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Explore समाचार from Laxman Nepal.
 - Recommended description: Learn about समाचार with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: समाचार
+- Top queries: No page-query rows
+
+### /hi/reviews/ — SEO score 70/100
+- Issues: Description length 33, Thin content (96 words)
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: रिव्यू — Laxman Nepal | Laxman Nepal
+- Recommended title: रिव्यू | Laxman Nepal
+- Current description: Explore रिव्यू from Laxman Nepal.
+- Recommended description: Learn about रिव्यू with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: रिव्यू
 - Top queries: No page-query rows
 
 ### /hi/tools/ — SEO score 70/100
