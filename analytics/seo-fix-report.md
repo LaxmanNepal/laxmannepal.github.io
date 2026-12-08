@@ -1,6 +1,6 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-08T02:16:20.197077+00:00.
+Generated from the latest analytics snapshot: 2026-12-08T18:44:08.995010+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
@@ -75,26 +75,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: p/link shortner generator.html
 - Top queries: No page-query rows
 
-### /p/terms-and-conditions.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/terms and conditions.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/terms and conditions.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/terms and conditions.html
-- Top queries: No page-query rows
-
-### /2023/11/download-computer-softwares-by-laxman.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2023/11/download computer softwares by laxman.html | Laxman…
-- Current description: Missing
-- Recommended description: Learn about 2023/11/download computer softwares by laxman.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2023/11/download computer softwares by laxman.html
-- Top queries: No page-query rows
-
 ### /2024/09/convert-anything-to-anything-free.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -113,16 +93,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2025/01/25 trusted sites that pay in usd for.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2025/01/25 trusted sites that pay in usd for.html
-- Top queries: No page-query rows
-
-### /p/about.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/about.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/about.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/about.html
 - Top queries: No page-query rows
 
 ### /p/cookies-policy.html — SEO score 0/100
@@ -155,6 +125,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2024/02/m3um3u8 player tool by laxman nepal.html
 - Top queries: No page-query rows
 
+### /p/about.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/about.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/about.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/about.html
+- Top queries: No page-query rows
+
 ### /p/disclaimer.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -165,14 +145,14 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: p/disclaimer.html
 - Top queries: No page-query rows
 
-### /p/sitemap.html — SEO score 0/100
+### /p/terms-and-conditions.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
 - Current title: Missing
-- Recommended title: p/sitemap.html | Laxman Nepal
+- Recommended title: p/terms and conditions.html | Laxman Nepal
 - Current description: Missing
-- Recommended description: Learn about p/sitemap.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/sitemap.html
+- Recommended description: Learn about p/terms and conditions.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/terms and conditions.html
 - Top queries: No page-query rows
 
 ### /2023/09/bs-to-ad-nepali-date-converter-ad-to-bs.html — SEO score 0/100
@@ -183,6 +163,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2023/09/bs to ad nepali date converter ad to bs.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2023/09/bs to ad nepali date converter ad to bs.html
+- Top queries: No page-query rows
+
+### /2023/11/download-computer-softwares-by-laxman.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2023/11/download computer softwares by laxman.html | Laxman…
+- Current description: Missing
+- Recommended description: Learn about 2023/11/download computer softwares by laxman.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2023/11/download computer softwares by laxman.html
 - Top queries: No page-query rows
 
 ### /2024/09/svg-download-free.html — SEO score 0/100
@@ -233,6 +223,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about p/laxman nepal.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: p/laxman nepal.html
+- Top queries: No page-query rows
+
+### /p/sitemap.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/sitemap.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/sitemap.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/sitemap.html
 - Top queries: No page-query rows
 
 ### /tool.html — SEO score 0/100
@@ -405,16 +405,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2025/05/12 best ai bots on whatsapp for chatgpt.html
 - Top queries: No page-query rows
 
-### /2025/07/image-prompt.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2025/07/image prompt.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about 2025/07/image prompt.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2025/07/image prompt.html
-- Top queries: No page-query rows
-
 ### /2026/02/prompt-for-making-ai-story.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -475,24 +465,14 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2025/03/top 8 free alternatives to paid software.html
 - Top queries: No page-query rows
 
-### /2025/06/ebook-finder.html — SEO score 0/100
+### /2025/07/image-prompt.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
 - Current title: Missing
-- Recommended title: 2025/06/ebook finder.html | Laxman Nepal
+- Recommended title: 2025/07/image prompt.html | Laxman Nepal
 - Current description: Missing
-- Recommended description: Learn about 2025/06/ebook finder.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2025/06/ebook finder.html
-- Top queries: No page-query rows
-
-### /2025/06/facebook-video-downloader-save-hd.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2025/06/facebook video downloader save hd.html | Laxman Nep…
-- Current description: Missing
-- Recommended description: Learn about 2025/06/facebook video downloader save hd.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2025/06/facebook video downloader save hd.html
+- Recommended description: Learn about 2025/07/image prompt.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2025/07/image prompt.html
 - Top queries: No page-query rows
 
 ### /2025/07/qr-code-generator.html — SEO score 0/100
@@ -503,6 +483,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2025/07/qr code generator.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2025/07/qr code generator.html
+- Top queries: No page-query rows
+
+### /mobile-price-in-nepal/phones/samsung-galaxy-a53-5g-blue-128gb-8gb-128gb/ — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: mobile price in nepal/phones/samsung galaxy a53 5g blue 128…
+- Current description: Missing
+- Recommended description: Learn about mobile price in nepal/phones/samsung galaxy a53 5g blue 128gb 8gb 128gb with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: mobile price in nepal/phones/samsung galaxy a53 5g blue 128gb 8gb 128…
 - Top queries: No page-query rows
 
 ### /2020/11/Ananta-prasad-nepal-poem.html — SEO score 0/100
@@ -593,6 +583,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2024/11/how to upload your music to spotify.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2024/11/how to upload your music to spotify.html
+- Top queries: No page-query rows
+
+### /2025/06/ebook-finder.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2025/06/ebook finder.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about 2025/06/ebook finder.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2025/06/ebook finder.html
 - Top queries: No page-query rows
 
 ### /2025/11/${snippet.thumbnails.medium.url} — SEO score 0/100
@@ -725,6 +725,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: jobs/roster of field technicians for nwash data collection and verifi…
 - Top queries: No page-query rows
 
+### /mobile-price-in-nepal/phones/samsung-galaxy-a25-5g-black-128gb-8gb-128gb/ — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: mobile price in nepal/phones/samsung galaxy a25 5g black 12…
+- Current description: Missing
+- Recommended description: Learn about mobile price in nepal/phones/samsung galaxy a25 5g black 128gb 8gb 128gb with practical steps, useful tips and clear guidance from Laxman Nepa…
+- Recommended H1: mobile price in nepal/phones/samsung galaxy a25 5g black 128gb 8gb 12…
+- Top queries: No page-query rows
+
 ### /p/exam.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -805,16 +815,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2024/01
 - Top queries: No page-query rows
 
-### /2024/09/convert-image-to-pdf-free-tools.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2024/09/convert image to pdf free tools.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about 2024/09/convert image to pdf free tools.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2024/09/convert image to pdf free tools.html
-- Top queries: No page-query rows
-
 ### /2024/10/background-remover-free-tool.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -833,6 +833,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2024/10/voter list nepal.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2024/10/voter list nepal.html
+- Top queries: No page-query rows
+
+### /2025/06/facebook-video-downloader-save-hd.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2025/06/facebook video downloader save hd.html | Laxman Nep…
+- Current description: Missing
+- Recommended description: Learn about 2025/06/facebook video downloader save hd.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2025/06/facebook video downloader save hd.html
 - Top queries: No page-query rows
 
 ### /about.html — SEO score 0/100
@@ -1665,6 +1675,26 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: mobile price in nepal/phones/apple iphone 16e 128gb
 - Top queries: No page-query rows
 
+### /mobile-price-in-nepal/phones/apple-iphone-17-5g-xdr-oled-256gb/ — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: mobile price in nepal/phones/apple iphone 17 5g xdr oled 25…
+- Current description: Missing
+- Recommended description: Learn about mobile price in nepal/phones/apple iphone 17 5g xdr oled 256gb with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: mobile price in nepal/phones/apple iphone 17 5g xdr oled 256gb
+- Top queries: No page-query rows
+
+### /mobile-price-in-nepal/phones/honor-x9d-8gb-256gb/ — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: mobile price in nepal/phones/honor x9d 8gb 256gb | Laxman N…
+- Current description: Missing
+- Recommended description: Learn about mobile price in nepal/phones/honor x9d 8gb 256gb with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: mobile price in nepal/phones/honor x9d 8gb 256gb
+- Top queries: No page-query rows
+
 ### /mobile-price-in-nepal/phones/realme-p4x-4g-4gb-128gb/ — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -1673,6 +1703,26 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about mobile price in nepal/phones/realme p4x 4g 4gb 128gb with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: mobile price in nepal/phones/realme p4x 4g 4gb 128gb
+- Top queries: No page-query rows
+
+### /mobile-price-in-nepal/phones/samsung-galaxy-a25-5g-yellow-128gb-8gb-128gb/ — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: mobile price in nepal/phones/samsung galaxy a25 5g yellow 1…
+- Current description: Missing
+- Recommended description: Learn about mobile price in nepal/phones/samsung galaxy a25 5g yellow 128gb 8gb 128gb with practical steps, useful tips and clear guidance from Laxman Nep…
+- Recommended H1: mobile price in nepal/phones/samsung galaxy a25 5g yellow 128gb 8gb 1…
+- Top queries: No page-query rows
+
+### /mobile-price-in-nepal/phones/samsung-galaxy-a27-5g-8gb-256gb/ — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: mobile price in nepal/phones/samsung galaxy a27 5g 8gb 256g…
+- Current description: Missing
+- Recommended description: Learn about mobile price in nepal/phones/samsung galaxy a27 5g 8gb 256gb with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: mobile price in nepal/phones/samsung galaxy a27 5g 8gb 256gb
 - Top queries: No page-query rows
 
 ### /mobile-price-in-nepal/phones/vivo-v60-lite-5g-8gb-256gb/ — SEO score 0/100
@@ -1733,16 +1783,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about p/laxman nepal website.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: p/laxman nepal website.html
-- Top queries: No page-query rows
-
-### /p/pdf.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/pdf.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/pdf.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/pdf.html
 - Top queries: No page-query rows
 
 ### /p/photos.html — SEO score 0/100
@@ -3495,16 +3535,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Ai+ Pulse 2 Price in Nepal
 - Top queries: No page-query rows
 
-### /mobile-price-in-nepal/phones/apple-iphone-15-6-1-128gb/ — SEO score 85/100
-- Issues: Title length 64
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Apple iPhone 15 6.1 128GB Price in Nepal, Specs & Store Offers |
-- Recommended title: Apple iPhone 15 6.1 128GB Price in Nepal | Laxman Nepal
-- Current description: Compare Apple iPhone 15 6.1 128GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product imag
-- Recommended description: Learn about Apple iPhone 15 6.1 128GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Apple iPhone 15 6.1 128GB Price in Nepal
-- Top queries: No page-query rows
-
 ### /mobile-price-in-nepal/phones/apple-iphone-15/ — SEO score 85/100
 - Issues: Title length 65
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -3515,16 +3545,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Apple iPhone 15 Price in Nepal
 - Top queries: No page-query rows
 
-### /mobile-price-in-nepal/phones/apple-iphone-16-128gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Apple iPhone 16 128GB Price in Nepal, Specs & Store Offers | Laxm
-- Recommended title: Apple iPhone 16 128GB Price in Nepal | Laxman Nepal
-- Current description: Compare Apple iPhone 16 128GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
-- Recommended description: Learn about Apple iPhone 16 128GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Apple iPhone 16 128GB Price in Nepal
-- Top queries: No page-query rows
-
 ### /mobile-price-in-nepal/phones/apple-iphone-16/ — SEO score 85/100
 - Issues: Title length 65
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -3533,46 +3553,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Compare Apple iPhone 16 price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
 - Recommended description: Learn about Apple iPhone 16 Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Apple iPhone 16 Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/apple-iphone-17-5g-xdr-oled-256gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Apple iPhone 17 5G XDR OLED 256GB Price in Nepal, Specs & Store O
-- Recommended title: Apple iPhone 17 5G XDR OLED 256GB Price in Nepal | Laxman N…
-- Current description: Compare Apple iPhone 17 5G XDR OLED 256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and prod
-- Recommended description: Learn about Apple iPhone 17 5G XDR OLED 256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Apple iPhone 17 5G XDR OLED 256GB Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/apple-iphone-17-pro-5g-a19-pro-chip-triple-256gb/ — SEO score 85/100
-- Issues: Title length 64
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Apple iPhone 17 Pro 5G A19 Pro Chip Triple 256GB Price in Nepal,
-- Recommended title: Apple iPhone 17 Pro 5G A19 Pro Chip Triple 256GB Price in N…
-- Current description: Compare Apple iPhone 17 Pro 5G A19 Pro Chip Triple 256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specific
-- Recommended description: Learn about Apple iPhone 17 Pro 5G A19 Pro Chip Triple 256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Apple iPhone 17 Pro 5G A19 Pro Chip Triple 256GB Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/apple-iphone-17-pro-5g-a19-pro-chip-triple-512gb/ — SEO score 85/100
-- Issues: Title length 64
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Apple iPhone 17 Pro 5G A19 Pro Chip Triple 512GB Price in Nepal,
-- Recommended title: Apple iPhone 17 Pro 5G A19 Pro Chip Triple 512GB Price in N…
-- Current description: Compare Apple iPhone 17 Pro 5G A19 Pro Chip Triple 512GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specific
-- Recommended description: Learn about Apple iPhone 17 Pro 5G A19 Pro Chip Triple 512GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Apple iPhone 17 Pro 5G A19 Pro Chip Triple 512GB Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/apple-iphone-17-pro-5g-a19-pro-chip-triple/ — SEO score 85/100
-- Issues: Title length 64
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Apple iPhone 17 Pro 5G A19 Pro Chip Triple Price in Nepal, Specs
-- Recommended title: Apple iPhone 17 Pro 5G A19 Pro Chip Triple Price in Nepal |…
-- Current description: Compare Apple iPhone 17 Pro 5G A19 Pro Chip Triple price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications
-- Recommended description: Learn about Apple iPhone 17 Pro 5G A19 Pro Chip Triple Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Apple iPhone 17 Pro 5G A19 Pro Chip Triple Price in Nepal
 - Top queries: No page-query rows
 
 ### /mobile-price-in-nepal/phones/apple-iphone-17-pro-max-5g-a19-chip-blue-1tb/ — SEO score 85/100
@@ -3775,26 +3755,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Blackview Wave 7C Price in Nepal
 - Top queries: No page-query rows
 
-### /mobile-price-in-nepal/phones/honor-600-5g-12gb-256gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: HONOR 600 5G 12GB/256GB Price in Nepal, Specs & Store Offers | La
-- Recommended title: HONOR 600 5G 12GB/256GB Price in Nepal | Laxman Nepal
-- Current description: Compare HONOR 600 5G 12GB/256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images
-- Recommended description: Learn about HONOR 600 5G 12GB/256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: HONOR 600 5G 12GB/256GB Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/honor-600-5g-8gb-256gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: HONOR 600 5G 8GB/256GB Price in Nepal, Specs & Store Offers | Lax
-- Recommended title: HONOR 600 5G 8GB/256GB Price in Nepal | Laxman Nepal
-- Current description: Compare HONOR 600 5G 8GB/256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
-- Recommended description: Learn about HONOR 600 5G 8GB/256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: HONOR 600 5G 8GB/256GB Price in Nepal
-- Top queries: No page-query rows
-
 ### /mobile-price-in-nepal/phones/honor-600-lite-5g-8gb-256gb/ — SEO score 85/100
 - Issues: Title length 64
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -3853,16 +3813,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Compare Honor 600 price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
 - Recommended description: Learn about Honor 600 Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Honor 600 Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/honor-90-5g/ — SEO score 85/100
-- Issues: Title length 63
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Honor 90 5G Price in Nepal, Specs & Store Offers | Laxman Nepal
-- Recommended title: Honor 90 5G Price in Nepal | Laxman Nepal
-- Current description: Compare Honor 90 5G price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
-- Recommended description: Learn about Honor 90 5G Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Honor 90 5G Price in Nepal
 - Top queries: No page-query rows
 
 ### /mobile-price-in-nepal/phones/honor-magic-8-pro/ — SEO score 85/100
@@ -3935,16 +3885,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Honor X5d Plus Price in Nepal
 - Top queries: No page-query rows
 
-### /mobile-price-in-nepal/phones/honor-x6d-5g-4gb-128gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Honor X6d 5G 4GB/128GB Price in Nepal, Specs & Store Offers | Lax
-- Recommended title: Honor X6d 5G 4GB/128GB Price in Nepal | Laxman Nepal
-- Current description: Compare Honor X6d 5G 4GB/128GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
-- Recommended description: Learn about Honor X6d 5G 4GB/128GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Honor X6d 5G 4GB/128GB Price in Nepal
-- Top queries: No page-query rows
-
 ### /mobile-price-in-nepal/phones/honor-x7e-4g-6gb-256gb/ — SEO score 85/100
 - Issues: Title length 65
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -3953,6 +3893,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Compare HONOR X7e 4G 6GB/256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
 - Recommended description: Learn about HONOR X7e 4G 6GB/256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: HONOR X7e 4G 6GB/256GB Price in Nepal
+- Top queries: No page-query rows
+
+### /mobile-price-in-nepal/phones/honor-x7e-plus-4g/ — SEO score 85/100
+- Issues: Title length 65
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: HONOR X7e Plus 4G Price in Nepal, Specs & Store Offers | Laxman N
+- Recommended title: HONOR X7e Plus 4G Price in Nepal | Laxman Nepal
+- Current description: Compare HONOR X7e Plus 4G price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
+- Recommended description: Learn about HONOR X7e Plus 4G Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: HONOR X7e Plus 4G Price in Nepal
 - Top queries: No page-query rows
 
 ### /mobile-price-in-nepal/phones/honor-x8d-4g-8gb-128gb/ — SEO score 85/100
@@ -3973,26 +3923,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Compare Honor X8d 4G 8GB/256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
 - Recommended description: Learn about Honor X8d 4G 8GB/256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Honor X8d 4G 8GB/256GB Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/honor-x9d-12gb-256gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Honor X9d 12GB/256GB Price in Nepal, Specs & Store Offers | Laxma
-- Recommended title: Honor X9d 12GB/256GB Price in Nepal | Laxman Nepal
-- Current description: Compare Honor X9d 12GB/256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
-- Recommended description: Learn about Honor X9d 12GB/256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Honor X9d 12GB/256GB Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/honor-x9d-8gb-256gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Honor X9d 8GB/256GB Price in Nepal, Specs & Store Offers | Laxman
-- Recommended title: Honor X9d 8GB/256GB Price in Nepal | Laxman Nepal
-- Current description: Compare Honor X9d 8GB/256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
-- Recommended description: Learn about Honor X9d 8GB/256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Honor X9d 8GB/256GB Price in Nepal
 - Top queries: No page-query rows
 
 ### /mobile-price-in-nepal/phones/infinix-gt-30-pro-5g-12gb-256gb/ — SEO score 85/100
@@ -4023,16 +3953,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Compare Infinix GT 30 Pro price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
 - Recommended description: Learn about Infinix GT 30 Pro Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Infinix GT 30 Pro Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/infinix-gt-50-pro-5g-gaming-12gb-256gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Infinix GT 50 Pro 5G Gaming 12GB/256GB Price in Nepal, Specs & St
-- Recommended title: Infinix GT 50 Pro 5G Gaming 12GB/256GB Price in Nepal | Lax…
-- Current description: Compare Infinix GT 50 Pro 5G Gaming 12GB/256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and
-- Recommended description: Learn about Infinix GT 50 Pro 5G Gaming 12GB/256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Infinix GT 50 Pro 5G Gaming 12GB/256GB Price in Nepal
 - Top queries: No page-query rows
 
 ### /mobile-price-in-nepal/phones/infinix-gt-50-pro/ — SEO score 85/100
@@ -4635,26 +4555,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: OnePlus Nord CE5 5G 8GB/256GB Price in Nepal
 - Top queries: No page-query rows
 
-### /mobile-price-in-nepal/phones/oppo-a57-black-4gb-64gb/ — SEO score 85/100
-- Issues: Title length 64
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Oppo A57 Black / 4GB/64GB Price in Nepal, Specs & Store Offers |
-- Recommended title: Oppo A57 Black / 4GB/64GB Price in Nepal | Laxman Nepal
-- Current description: Compare Oppo A57 Black / 4GB/64GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product imag
-- Recommended description: Learn about Oppo A57 Black / 4GB/64GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Oppo A57 Black / 4GB/64GB Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/oppo-a57-green-4gb-64gb/ — SEO score 85/100
-- Issues: Title length 64
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Oppo A57 Green / 4GB/64GB Price in Nepal, Specs & Store Offers |
-- Recommended title: Oppo A57 Green / 4GB/64GB Price in Nepal | Laxman Nepal
-- Current description: Compare Oppo A57 Green / 4GB/64GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product imag
-- Recommended description: Learn about Oppo A57 Green / 4GB/64GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Oppo A57 Green / 4GB/64GB Price in Nepal
-- Top queries: No page-query rows
-
 ### /mobile-price-in-nepal/phones/oppo-a6-pro-4g/ — SEO score 85/100
 - Issues: Title length 65
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -4833,26 +4733,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Compare Poco X8 Pro price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
 - Recommended description: Learn about Poco X8 Pro Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Poco X8 Pro Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/realme-15-pro-5g-12gb-256gb/ — SEO score 85/100
-- Issues: Title length 64
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Realme 15 Pro 5G 12GB/256GB Price in Nepal, Specs & Store Offers
-- Recommended title: Realme 15 Pro 5G 12GB/256GB Price in Nepal | Laxman Nepal
-- Current description: Compare Realme 15 Pro 5G 12GB/256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product im
-- Recommended description: Learn about Realme 15 Pro 5G 12GB/256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Realme 15 Pro 5G 12GB/256GB Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/realme-15-pro-5g-12gb-512gb/ — SEO score 85/100
-- Issues: Title length 64
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Realme 15 Pro 5G 12GB/512GB Price in Nepal, Specs & Store Offers
-- Recommended title: Realme 15 Pro 5G 12GB/512GB Price in Nepal | Laxman Nepal
-- Current description: Compare Realme 15 Pro 5G 12GB/512GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product im
-- Recommended description: Learn about Realme 15 Pro 5G 12GB/512GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Realme 15 Pro 5G 12GB/512GB Price in Nepal
 - Top queries: No page-query rows
 
 ### /mobile-price-in-nepal/phones/realme-15-pro/ — SEO score 85/100
@@ -5365,66 +5245,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Samsung Galaxy A17 Price in Nepal
 - Top queries: No page-query rows
 
-### /mobile-price-in-nepal/phones/samsung-galaxy-a25-5g-black-128gb-8gb-128gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Samsung Galaxy A25 5G Black / 128GB / 8GB 128GB Price in Nepal, S
-- Recommended title: Samsung Galaxy A25 5G Black / 128GB / 8GB 128GB Price in Ne…
-- Current description: Compare Samsung Galaxy A25 5G Black / 128GB / 8GB 128GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifica
-- Recommended description: Learn about Samsung Galaxy A25 5G Black / 128GB / 8GB 128GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Samsung Galaxy A25 5G Black / 128GB / 8GB 128GB Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/samsung-galaxy-a25-5g-black-256gb-8gb-256gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Samsung Galaxy A25 5G Black / 256GB / 8GB 256GB Price in Nepal, S
-- Recommended title: Samsung Galaxy A25 5G Black / 256GB / 8GB 256GB Price in Ne…
-- Current description: Compare Samsung Galaxy A25 5G Black / 256GB / 8GB 256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifica
-- Recommended description: Learn about Samsung Galaxy A25 5G Black / 256GB / 8GB 256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Samsung Galaxy A25 5G Black / 256GB / 8GB 256GB Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/samsung-galaxy-a25-5g-blue-128gb-8gb-128gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Samsung Galaxy A25 5G Blue / 128GB / 8GB 128GB Price in Nepal, Sp
-- Recommended title: Samsung Galaxy A25 5G Blue / 128GB / 8GB 128GB Price in Nep…
-- Current description: Compare Samsung Galaxy A25 5G Blue / 128GB / 8GB 128GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specificat
-- Recommended description: Learn about Samsung Galaxy A25 5G Blue / 128GB / 8GB 128GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Samsung Galaxy A25 5G Blue / 128GB / 8GB 128GB Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/samsung-galaxy-a25-5g-blue-256gb-8gb-256gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Samsung Galaxy A25 5G Blue / 256GB / 8GB 256GB Price in Nepal, Sp
-- Recommended title: Samsung Galaxy A25 5G Blue / 256GB / 8GB 256GB Price in Nep…
-- Current description: Compare Samsung Galaxy A25 5G Blue / 256GB / 8GB 256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specificat
-- Recommended description: Learn about Samsung Galaxy A25 5G Blue / 256GB / 8GB 256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Samsung Galaxy A25 5G Blue / 256GB / 8GB 256GB Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/samsung-galaxy-a25-5g-yellow-128gb-8gb-128gb/ — SEO score 85/100
-- Issues: Title length 64
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Samsung Galaxy A25 5G Yellow / 128GB / 8GB 128GB Price in Nepal,
-- Recommended title: Samsung Galaxy A25 5G Yellow / 128GB / 8GB 128GB Price in N…
-- Current description: Compare Samsung Galaxy A25 5G Yellow / 128GB / 8GB 128GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specific
-- Recommended description: Learn about Samsung Galaxy A25 5G Yellow / 128GB / 8GB 128GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Samsung Galaxy A25 5G Yellow / 128GB / 8GB 128GB Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/samsung-galaxy-a25-5g-yellow-256gb-8gb-256gb/ — SEO score 85/100
-- Issues: Title length 64
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Samsung Galaxy A25 5G Yellow / 256GB / 8GB 256GB Price in Nepal,
-- Recommended title: Samsung Galaxy A25 5G Yellow / 256GB / 8GB 256GB Price in N…
-- Current description: Compare Samsung Galaxy A25 5G Yellow / 256GB / 8GB 256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specific
-- Recommended description: Learn about Samsung Galaxy A25 5G Yellow / 256GB / 8GB 256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Samsung Galaxy A25 5G Yellow / 256GB / 8GB 256GB Price in Nepal
-- Top queries: No page-query rows
-
 ### /mobile-price-in-nepal/phones/samsung-galaxy-a25-5g/ — SEO score 85/100
 - Issues: Title length 65
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -5433,26 +5253,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Compare Samsung Galaxy A25 5G price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
 - Recommended description: Learn about Samsung Galaxy A25 5G Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Samsung Galaxy A25 5G Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/samsung-galaxy-a27-5g-6gb-128gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Samsung Galaxy A27 5G 6GB/128GB Price in Nepal, Specs & Store Off
-- Recommended title: Samsung Galaxy A27 5G 6GB/128GB Price in Nepal | Laxman Nep…
-- Current description: Compare Samsung Galaxy A27 5G 6GB/128GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and produc
-- Recommended description: Learn about Samsung Galaxy A27 5G 6GB/128GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Samsung Galaxy A27 5G 6GB/128GB Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/samsung-galaxy-a27-5g-8gb-256gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Samsung Galaxy A27 5G 8GB/256GB Price in Nepal, Specs & Store Off
-- Recommended title: Samsung Galaxy A27 5G 8GB/256GB Price in Nepal | Laxman Nep…
-- Current description: Compare Samsung Galaxy A27 5G 8GB/256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and produc
-- Recommended description: Learn about Samsung Galaxy A27 5G 8GB/256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Samsung Galaxy A27 5G 8GB/256GB Price in Nepal
 - Top queries: No page-query rows
 
 ### /mobile-price-in-nepal/phones/samsung-galaxy-a27-5g/ — SEO score 85/100
@@ -5503,36 +5303,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Compare Samsung Galaxy A37 5G price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
 - Recommended description: Learn about Samsung Galaxy A37 5G Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Samsung Galaxy A37 5G Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/samsung-galaxy-a53-5g-black-128gb-8gb-128gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Samsung Galaxy A53 5G Black / 128GB / 8GB 128GB Price in Nepal, S
-- Recommended title: Samsung Galaxy A53 5G Black / 128GB / 8GB 128GB Price in Ne…
-- Current description: Compare Samsung Galaxy A53 5G Black / 128GB / 8GB 128GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifica
-- Recommended description: Learn about Samsung Galaxy A53 5G Black / 128GB / 8GB 128GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Samsung Galaxy A53 5G Black / 128GB / 8GB 128GB Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/samsung-galaxy-a53-5g-blue-128gb-8gb-128gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Samsung Galaxy A53 5G Blue / 128GB / 8GB 128GB Price in Nepal, Sp
-- Recommended title: Samsung Galaxy A53 5G Blue / 128GB / 8GB 128GB Price in Nep…
-- Current description: Compare Samsung Galaxy A53 5G Blue / 128GB / 8GB 128GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specificat
-- Recommended description: Learn about Samsung Galaxy A53 5G Blue / 128GB / 8GB 128GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Samsung Galaxy A53 5G Blue / 128GB / 8GB 128GB Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/samsung-galaxy-a53-5g-orange-128gb-8gb-128gb/ — SEO score 85/100
-- Issues: Title length 64
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Samsung Galaxy A53 5G Orange / 128GB / 8GB 128GB Price in Nepal,
-- Recommended title: Samsung Galaxy A53 5G Orange / 128GB / 8GB 128GB Price in N…
-- Current description: Compare Samsung Galaxy A53 5G Orange / 128GB / 8GB 128GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specific
-- Recommended description: Learn about Samsung Galaxy A53 5G Orange / 128GB / 8GB 128GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Samsung Galaxy A53 5G Orange / 128GB / 8GB 128GB Price in Nepal
 - Top queries: No page-query rows
 
 ### /mobile-price-in-nepal/phones/samsung-galaxy-a57-5g-6-9mm-ultra-slim-12gb-256gb/ — SEO score 85/100
@@ -5603,16 +5373,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Compare Samsung Galaxy S26 5G AI 12GB/256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and pr
 - Recommended description: Learn about Samsung Galaxy S26 5G AI 12GB/256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Samsung Galaxy S26 5G AI 12GB/256GB Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/samsung-galaxy-s26-fe-8gb-256gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Samsung Galaxy S26 FE 8GB/256GB Price in Nepal, Specs & Store Off
-- Recommended title: Samsung Galaxy S26 FE 8GB/256GB Price in Nepal | Laxman Nep…
-- Current description: Compare Samsung Galaxy S26 FE 8GB/256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and produc
-- Recommended description: Learn about Samsung Galaxy S26 FE 8GB/256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Samsung Galaxy S26 FE 8GB/256GB Price in Nepal
 - Top queries: No page-query rows
 
 ### /mobile-price-in-nepal/phones/samsung-galaxy-s26-fe/ — SEO score 85/100
@@ -5703,36 +5463,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Compare Samsung Galaxy S26 price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
 - Recommended description: Learn about Samsung Galaxy S26 Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Samsung Galaxy S26 Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/samsung-galaxy-z-flip-8-5g-black-12gb-256gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Samsung Galaxy Z Flip 8 5G Black / 12GB/256GB Price in Nepal, Spe
-- Recommended title: Samsung Galaxy Z Flip 8 5G Black / 12GB/256GB Price in Nepa…
-- Current description: Compare Samsung Galaxy Z Flip 8 5G Black / 12GB/256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specificati
-- Recommended description: Learn about Samsung Galaxy Z Flip 8 5G Black / 12GB/256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Samsung Galaxy Z Flip 8 5G Black / 12GB/256GB Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/samsung-galaxy-z-flip-8-5g-cream-12gb-256gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Samsung Galaxy Z Flip 8 5G Cream / 12GB/256GB Price in Nepal, Spe
-- Recommended title: Samsung Galaxy Z Flip 8 5G Cream / 12GB/256GB Price in Nepa…
-- Current description: Compare Samsung Galaxy Z Flip 8 5G Cream / 12GB/256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specificati
-- Recommended description: Learn about Samsung Galaxy Z Flip 8 5G Cream / 12GB/256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Samsung Galaxy Z Flip 8 5G Cream / 12GB/256GB Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/samsung-galaxy-z-flip-8-5g-pink-12gb-256gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Samsung Galaxy Z Flip 8 5G Pink / 12GB/256GB Price in Nepal, Spec
-- Recommended title: Samsung Galaxy Z Flip 8 5G Pink / 12GB/256GB Price in Nepal…
-- Current description: Compare Samsung Galaxy Z Flip 8 5G Pink / 12GB/256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specificatio
-- Recommended description: Learn about Samsung Galaxy Z Flip 8 5G Pink / 12GB/256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Samsung Galaxy Z Flip 8 5G Pink / 12GB/256GB Price in Nepal
 - Top queries: No page-query rows
 
 ### /mobile-price-in-nepal/phones/samsung-galaxy-z-flip-8/ — SEO score 85/100
@@ -5863,26 +5593,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Compare Vivo Y21 5G price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
 - Recommended description: Learn about Vivo Y21 5G Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Vivo Y21 5G Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/vivo-y500-4g-8gb-128gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Vivo Y500 4G 8GB/128GB Price in Nepal, Specs & Store Offers | Lax
-- Recommended title: Vivo Y500 4G 8GB/128GB Price in Nepal | Laxman Nepal
-- Current description: Compare Vivo Y500 4G 8GB/128GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
-- Recommended description: Learn about Vivo Y500 4G 8GB/128GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Vivo Y500 4G 8GB/128GB Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/vivo-y500-4g-8gb-256gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Vivo Y500 4G 8GB/256GB Price in Nepal, Specs & Store Offers | Lax
-- Recommended title: Vivo Y500 4G 8GB/256GB Price in Nepal | Laxman Nepal
-- Current description: Compare Vivo Y500 4G 8GB/256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
-- Recommended description: Learn about Vivo Y500 4G 8GB/256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Vivo Y500 4G 8GB/256GB Price in Nepal
 - Top queries: No page-query rows
 
 ### /mobile-price-in-nepal/phones/vivo-y500/ — SEO score 85/100
