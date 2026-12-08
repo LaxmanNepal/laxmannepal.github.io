@@ -1,21 +1,333 @@
 {
-  "updated": "2026-12-07T16:19:39.170665+00:00",
+  "updated": "2026-12-08T05:18:11.118917+00:00",
   "items": [
     {
-      "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ0l2UE1uWnhzN2lTRnVHeDh6OWkyRlFOWEpVSlhSZkg5RHpzYzg0N0hOMVM0NmpBTWdJdXVXRTVpQXd5RHpDVHV0M3FIc0hOTERFUHhGc0xuMmNqVlFvMVRvQlE5UlZtSUxjQmhjN1RQU0pzM3N3SXpmZnR0V0w1bUlRc0hFQ3lEYjJ2U0lHYkFUdXVNa0VyTDM2NA?oc=5",
-      "title": "Eisenkot announces formation of new Israeli government; Storms damage 103,000+ Gaza tents; U.S. admits shooting down F16 near Hormuz - Drop Site News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ0l2UE1uWnhzN2lTRnVHeDh6OWkyRlFOWEpVSlhSZkg5RHpzYzg0N0hOMVM0NmpBTWdJdXVXRTVpQXd5RHpDVHV0M3FIc0hOTERFUHhGc0xuMmNqVlFvMVRvQlE5UlZtSUxjQmhjN1RQU0pzM3N3SXpmZnR0V0w1bUlRc0hFQ3lEYjJ2U0lHYkFUdXVNa0VyTDM2NA?oc=5",
-      "source": "Drop Site News",
-      "published": "2026-12-07T16:10:37+00:00",
-      "description": "Eisenkot announces formation of new Israeli government; Storms damage 103,000+ Gaza tents; U.S. admits shooting down F16 near Hormuz &nbsp;&nbsp; Drop Site News"
+      "id": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYjFBV2ZrSkx3ck1xNkczdmduLTZVSU1ZN0VNQXh6QXAzN0I0RjJuZWpyekVoLVh6WHVtT0hXTW96ZlZ5TkkxQVFKRjdJa0dLTGRMRGl0SzZvLVpjQS1xSjd6QWVOUFAyRlZsb1hMSFhHdWxRQk9HLXgzSlJvWHpmRmhWSDlpTVNTdUdDRkpTZW56N2hDdFd0UGtjOFBYVXN1R1JVYkNvVmVVZFhBRVllSHY5dksxSF9lX29iMjhLTzVlNGtOajhtMGJ2MW9xSlhYWEQ4YtIB0wFBVV95cUxNYm5BU1hKTFpFNDh2VHYwZ1BBV3JmOGluRDNxMXVEX0Q3a3NxdDVrRnBFVktxTXFXREdRdnRHbGhaUWdzY2h0UVVzNHFGMGhIVjVmRU9sYnNhSG5uckJESHJVY3VseElaT2p3dlR5R1ZSd0F6YkFUY1BNTTdOOUhvbEcyRGNxMzN2WnZ4UHJzY1l1YV9jWnF3Y0FCVzMzWTZ5TTVFYVcwdWl4b2hTRUxIa1E4Rm1DVi1VaVc1RzhiOWxyakxJN2ljMk13U3NQVHlrd1FZ?oc=5",
+      "title": "After nine months of war with Iran, the U.S. military is still trying to understand what Trump will consider a victory - Українські Національні Новини (УНН)",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYjFBV2ZrSkx3ck1xNkczdmduLTZVSU1ZN0VNQXh6QXAzN0I0RjJuZWpyekVoLVh6WHVtT0hXTW96ZlZ5TkkxQVFKRjdJa0dLTGRMRGl0SzZvLVpjQS1xSjd6QWVOUFAyRlZsb1hMSFhHdWxRQk9HLXgzSlJvWHpmRmhWSDlpTVNTdUdDRkpTZW56N2hDdFd0UGtjOFBYVXN1R1JVYkNvVmVVZFhBRVllSHY5dksxSF9lX29iMjhLTzVlNGtOajhtMGJ2MW9xSlhYWEQ4YtIB0wFBVV95cUxNYm5BU1hKTFpFNDh2VHYwZ1BBV3JmOGluRDNxMXVEX0Q3a3NxdDVrRnBFVktxTXFXREdRdnRHbGhaUWdzY2h0UVVzNHFGMGhIVjVmRU9sYnNhSG5uckJESHJVY3VseElaT2p3dlR5R1ZSd0F6YkFUY1BNTTdOOUhvbEcyRGNxMzN2WnZ4UHJzY1l1YV9jWnF3Y0FCVzMzWTZ5TTVFYVcwdWl4b2hTRUxIa1E4Rm1DVi1VaVc1RzhiOWxyakxJN2ljMk13U3NQVHlrd1FZ?oc=5",
+      "source": "Українські Національні Новини (УНН)",
+      "published": "2026-12-08T04:49:31+00:00",
+      "description": "After nine months of war with Iran, the U.S. military is still trying to understand what Trump will consider a victory &nbsp;&nbsp; Українські Національні Новини (УНН)"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMDdWSm13SlZVZWFIZHdMWThVTzhqLXJCcndja1lCUHlobzZURmlyRUlHVEhEeUltN0lPT0otMFJuR1JrdkZZSXhLbEo5OFppdmY3c0I3RDZzQVBzQnRibnBRaU00TUZINXBOakE3X0lLemtKYjVFTVJTWk9rSlFsYlZpQ2szVjc0MkRydkxqWlZVU1U3LVNVLVFVWdIBoAFBVV95cUxOMzBzZzVVczMtVXZjV1I3Yk9nNDM4X3RaM0gzRG5sNS14TlIxSGRkREN0bkZJRUJpZ0RmcGZTaFdGdXcyb1VPS3B1QTg2RXFxS2c3RGJWdVNJZjdEeDQtTG1PSG9DeHpsUzJmVEw5cWRldlZuS3V1T1FTR0RobWlQY24wdGJCWVdIWUQxR3JtMm1ZTWM1WUlLSFRJX2tZY3hG?oc=5",
-      "title": "Iran says change in Israeli government makes no difference to it - The Times of Israel",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMDdWSm13SlZVZWFIZHdMWThVTzhqLXJCcndja1lCUHlobzZURmlyRUlHVEhEeUltN0lPT0otMFJuR1JrdkZZSXhLbEo5OFppdmY3c0I3RDZzQVBzQnRibnBRaU00TUZINXBOakE3X0lLemtKYjVFTVJTWk9rSlFsYlZpQ2szVjc0MkRydkxqWlZVU1U3LVNVLVFVWdIBoAFBVV95cUxOMzBzZzVVczMtVXZjV1I3Yk9nNDM4X3RaM0gzRG5sNS14TlIxSGRkREN0bkZJRUJpZ0RmcGZTaFdGdXcyb1VPS3B1QTg2RXFxS2c3RGJWdVNJZjdEeDQtTG1PSG9DeHpsUzJmVEw5cWRldlZuS3V1T1FTR0RobWlQY24wdGJCWVdIWUQxR3JtMm1ZTWM1WUlLSFRJX2tZY3hG?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNEM0MVQyaC1zVnlmSzl6ZnEzeXBKLUwwcUdMenNMU3dhTEx2alNqTkJJOFdZbXBNN1RSSHBrTm42Wmo3WFlHZUt6QlBvTl9Ib1dSQklCYl9IZFgzc0xjamFkbjVSV1FFTVkxT2ZOZ3VLa2ZGSGxrTnV0VzFkTUdNR1NTTDNrZEd3Z01sR3ZqWWJiSmdHeEJfVnRhVHBxQdIBpgFBVV95cUxOYWFTZkh3TXRHWHJxWnI5aG5aVTEyaEFpWU1XU0p1RllTY3E5TU1IMU9jTVhDVWZwbTlqRm9hZmV2cFRnc29WMnh3bWJGREllMjZJSjNuUXl2YjBYcTJJeExqdGJkblVFcm41TFFEYUVSbmtCcGp5OGhZVDc0N0NkbXg2RFpUeFZDLXV4SnB4SmUyN0VUc1d4dmdycGY3cWhzX3NtTVJR?oc=5",
+      "title": "Iran's Peace Offering To US With A Nuclear 'Fatwa' Reminder - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNEM0MVQyaC1zVnlmSzl6ZnEzeXBKLUwwcUdMenNMU3dhTEx2alNqTkJJOFdZbXBNN1RSSHBrTm42Wmo3WFlHZUt6QlBvTl9Ib1dSQklCYl9IZFgzc0xjamFkbjVSV1FFTVkxT2ZOZ3VLa2ZGSGxrTnV0VzFkTUdNR1NTTDNrZEd3Z01sR3ZqWWJiSmdHeEJfVnRhVHBxQdIBpgFBVV95cUxOYWFTZkh3TXRHWHJxWnI5aG5aVTEyaEFpWU1XU0p1RllTY3E5TU1IMU9jTVhDVWZwbTlqRm9hZmV2cFRnc29WMnh3bWJGREllMjZJSjNuUXl2YjBYcTJJeExqdGJkblVFcm41TFFEYUVSbmtCcGp5OGhZVDc0N0NkbXg2RFpUeFZDLXV4SnB4SmUyN0VUc1d4dmdycGY3cWhzX3NtTVJR?oc=5",
+      "source": "NDTV",
+      "published": "2026-12-08T04:16:31+00:00",
+      "description": "Iran's Peace Offering To US With A Nuclear 'Fatwa' Reminder &nbsp;&nbsp; NDTV"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE04cHVvMlFJU3FkTURJQVI4N0lQREdjMWU2RzRxWURuOHhoWEgwOE1KTTFTTGlEZlN0Wm90ME91T05sUQ?oc=5",
+      "title": "Will Congress End the U.S. Blockade of Iran? - الحرة",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE04cHVvMlFJU3FkTURJQVI4N0lQREdjMWU2RzRxWURuOHhoWEgwOE1KTTFTTGlEZlN0Wm90ME91T05sUQ?oc=5",
+      "source": "الحرة",
+      "published": "2026-12-08T03:36:39+00:00",
+      "description": "Will Congress End the U.S. Blockade of Iran? &nbsp;&nbsp; الحرة"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fS2VydFlrMm9DUGJyaWN0VWt4N3NlbUswemNvamU2Y0pxbUs0V3BWQ0dsdE9mb0VBbmlTNTFRQk5ZeG5tUmpqZXVJUkMybXJ2Nnc?oc=5",
+      "title": "War and Khamenei's death test Iran's nuclear taboo - Iran International",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fS2VydFlrMm9DUGJyaWN0VWt4N3NlbUswemNvamU2Y0pxbUs0V3BWQ0dsdE9mb0VBbmlTNTFRQk5ZeG5tUmpqZXVJUkMybXJ2Nnc?oc=5",
+      "source": "Iran International",
+      "published": "2026-12-08T03:29:07+00:00",
+      "description": "War and Khamenei's death test Iran's nuclear taboo &nbsp;&nbsp; Iran International"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcnlCY18tQzg0bk5BaTBWTUJNUGZxUGVmTDJVVlpCTHpxekNHVjYwQ2Z5Yk5tWktYdVhZTGVSMkVzejZEeWRmR2R4ZHNuZzB4ZHZTaGdTanFTRGFoQW9iQ0dDZXBDbDQtdER4WmhFNnNLd0VwLXYtZm9fSllKZUhEMExjbW1xWjgwY0h0UWF3Y0lrelVMaDAzaQ?oc=5",
+      "title": "At Doha Forum, Iran talks tough on war, nukes and protests - Amwaj.media",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcnlCY18tQzg0bk5BaTBWTUJNUGZxUGVmTDJVVlpCTHpxekNHVjYwQ2Z5Yk5tWktYdVhZTGVSMkVzejZEeWRmR2R4ZHNuZzB4ZHZTaGdTanFTRGFoQW9iQ0dDZXBDbDQtdER4WmhFNnNLd0VwLXYtZm9fSllKZUhEMExjbW1xWjgwY0h0UWF3Y0lrelVMaDAzaQ?oc=5",
+      "source": "Amwaj.media",
+      "published": "2026-12-08T03:18:07+00:00",
+      "description": "At Doha Forum, Iran talks tough on war, nukes and protests &nbsp;&nbsp; Amwaj.media"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSmYzMllONHlQc2xjWHkwc2xSdDRYNEZYbUtaN1MwekpzNzFMSEZuV3VSdnZUNWtJZEkwQWNjX2VnQkdOMTA4ZlFDLVgwQzFzV2JUMnd1XzIwTlRGd3QzR0hVb3hpQmZxZFdkbU9ieDJBV2txVnFyc3dkTUlXUEUxZkVwN3I3akRYVnlBZUk5cw?oc=5",
+      "title": "Netanyahu minister falsely claims imminent Iran strike amid government struggle - Axios",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSmYzMllONHlQc2xjWHkwc2xSdDRYNEZYbUtaN1MwekpzNzFMSEZuV3VSdnZUNWtJZEkwQWNjX2VnQkdOMTA4ZlFDLVgwQzFzV2JUMnd1XzIwTlRGd3QzR0hVb3hpQmZxZFdkbU9ieDJBV2txVnFyc3dkTUlXUEUxZkVwN3I3akRYVnlBZUk5cw?oc=5",
+      "source": "Axios",
+      "published": "2026-12-08T02:46:07+00:00",
+      "description": "Netanyahu minister falsely claims imminent Iran strike amid government struggle &nbsp;&nbsp; Axios"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4MnpBeFVWOGJGelNKbXg2N0J6a0hWS0U0SDRJbjNnbk5wTGtuc3Jzbkx5QWg4Wi1sYlNKMjZ5UGUzNmVCQ2hVejRJWFpyWWJFZldsZVFmcEQ?oc=5",
+      "title": "Iran atomic chief: Nuclear talks not authorized by supreme leader - chinadailyhk",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4MnpBeFVWOGJGelNKbXg2N0J6a0hWS0U0SDRJbjNnbk5wTGtuc3Jzbkx5QWg4Wi1sYlNKMjZ5UGUzNmVCQ2hVejRJWFpyWWJFZldsZVFmcEQ?oc=5",
+      "source": "chinadailyhk",
+      "published": "2026-12-08T02:40:18+00:00",
+      "description": "Iran atomic chief: Nuclear talks not authorized by supreme leader &nbsp;&nbsp; chinadailyhk"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb3pQaDUyQ3psTVZsbm5ZT01yaUVFS19PWjFvOWR4ME5yVzU4VUZJS1VTUnFEZkdEV2x1Xzk3UFRma1JldGtkNU4zVk8zM3ByY1owel84ZEZPV0VMdUZpQVFLY2JJenViZU5oWHlab1BhOGlUdklKNTNpQlp5dUwzTkZNV3pqUXFURmNWSUxRbDljZlczYTRmX09kQTltYU9DUng5aVYyLVZBLUhweTBEZWIxSlp2UVM3VDg3UWRn?oc=5",
+      "title": "Iran says it halted direct contacts with US but remains open to talks with Vance - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb3pQaDUyQ3psTVZsbm5ZT01yaUVFS19PWjFvOWR4ME5yVzU4VUZJS1VTUnFEZkdEV2x1Xzk3UFRma1JldGtkNU4zVk8zM3ByY1owel84ZEZPV0VMdUZpQVFLY2JJenViZU5oWHlab1BhOGlUdklKNTNpQlp5dUwzTkZNV3pqUXFURmNWSUxRbDljZlczYTRmX09kQTltYU9DUng5aVYyLVZBLUhweTBEZWIxSlp2UVM3VDg3UWRn?oc=5",
+      "source": "Anadolu Ajansı",
+      "published": "2026-12-08T02:33:57+00:00",
+      "description": "Iran says it halted direct contacts with US but remains open to talks with Vance &nbsp;&nbsp; Anadolu Ajansı"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZZi11TXJRZXoxa0pZVkgzQlRrV2tvM3VYNXVTTVFSaGxtSmlaR1BXNXcwNXE4aVZRZHdETHR0WjFLYzdIYnljN0xBWDlyWnNFX1BYSDl3?oc=5",
+      "title": "US military halted major Iran operation as doubts grow over Trump's war strategy and what is victory - Ynetnews",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZZi11TXJRZXoxa0pZVkgzQlRrV2tvM3VYNXVTTVFSaGxtSmlaR1BXNXcwNXE4aVZRZHdETHR0WjFLYzdIYnljN0xBWDlyWnNFX1BYSDl3?oc=5",
+      "source": "Ynetnews",
+      "published": "2026-12-08T02:21:10+00:00",
+      "description": "US military halted major Iran operation as doubts grow over Trump's war strategy and what is victory &nbsp;&nbsp; Ynetnews"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcXlTX2duZWFfSENyS0I4RlZibzV6bGM4cnhmQlU4QjhySmc4R3djc2JJeXc4N3hwV1NGMDlsWUpVVDJxdXY5ZnpEZlI4NEU2cEJEOXg0b2dFc3hWYzc1QV9sUVBENUNIQkE2N3hyX203TFJZd1QtSGg5SVVPcldCWC1fSXgyWk40SmhPazU5NDl2RHEyMnZ3cWZ5TU9Ra295ejd3QmZDZ0c2YmJOOW1ZTFloVU0?oc=5",
+      "title": "Iran-Linked Gas Tankers Hit as US Steps Up Blockade Pressure - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcXlTX2duZWFfSENyS0I4RlZibzV6bGM4cnhmQlU4QjhySmc4R3djc2JJeXc4N3hwV1NGMDlsWUpVVDJxdXY5ZnpEZlI4NEU2cEJEOXg0b2dFc3hWYzc1QV9sUVBENUNIQkE2N3hyX203TFJZd1QtSGg5SVVPcldCWC1fSXgyWk40SmhPazU5NDl2RHEyMnZ3cWZ5TU9Ra295ejd3QmZDZ0c2YmJOOW1ZTFloVU0?oc=5",
+      "source": "Bloomberg.com",
+      "published": "2026-12-08T01:51:00+00:00",
+      "description": "Iran-Linked Gas Tankers Hit as US Steps Up Blockade Pressure &nbsp;&nbsp; Bloomberg.com"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUnoxYzU2ZGdqcGdTbmNJSHFMeHIyNzZXSEJDbzJtcEZxLVNzdVFVM2I3M2RXbU1qTWxub01CVkVXNjFlUUhBNXpqb3dSV180LVM0SWpleTZJeFcyS0h2dkpoY1VxWEJSQV9UODJvVGtrNVV0aWhwTGp4bmVRckpYWWN4MEZpMlg2LWc1S3YwY1dLelU2Q1VfdFFXQ1E5bjdaWVI1SXVDTQ?oc=5",
+      "title": "Texas Rep. Al Green moves to impeach President Trump over Iran war - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUnoxYzU2ZGdqcGdTbmNJSHFMeHIyNzZXSEJDbzJtcEZxLVNzdVFVM2I3M2RXbU1qTWxub01CVkVXNjFlUUhBNXpqb3dSV180LVM0SWpleTZJeFcyS0h2dkpoY1VxWEJSQV9UODJvVGtrNVV0aWhwTGp4bmVRckpYWWN4MEZpMlg2LWc1S3YwY1dLelU2Q1VfdFFXQ1E5bjdaWVI1SXVDTQ?oc=5",
+      "source": "USA Today",
+      "published": "2026-12-08T01:38:00+00:00",
+      "description": "Texas Rep. Al Green moves to impeach President Trump over Iran war &nbsp;&nbsp; USA Today"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdUZUWXRwTVRqU05kbXJaTXJJSjFXOFc2dTk5UTMydlBKUzNtZEFHc2hUSHlNXzV4dF93NXFqOUFJekE5XzRiLW1YYUR0ZXlhaE5ubFV0eW9xRzM1V0J2Wm1VT1llc3E4TEtvcTJwMlpCT3VWNXJodGUtTk1DYl96RVpSUl9oRzZEcHpvYmF0cmljeF9SZTdaZlJyUzMyMWU0djA5ZnZKM292UnRySEtXQUJLZTdHQ3lTdGFZUFhCOUsydzJOb2Jfc1piX2dqb0lwenhjaW1MWldQck1PTVVhNC1ZQ1pTQdIB6wFBVV95cUxPWllrRVduVlR4dlVUV2d0RVhnTlJ2aGlZTnVoNUNINFNpTmtuY0NvY09oV0Ixc2tEbGd5S0xnZERfbVgxaDN6UkE3NnNYbHFPNUN1ZnBjVGZ2TnFfa0dGdld0UzBmbWZjVDRNazF3cF9Ha3FCQmlENGJxUTNGTUJKZFc5TEIzT3o3MlpKSU1lRERjRHI2NHE4VXpRRk03M3FVNl95QVl1dWVQT1REZ2VaeUNield4ZUFvLWd5RFdZYTBhY1d1dzNsZjY5bWdFbFBqZW9UUTgydmZmb3loNVJ6RmVWNXF5Zmc3VE9N?oc=5",
+      "title": "Trump's Iran war in strategic limbo: US military still figuring what 'victory' means - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdUZUWXRwTVRqU05kbXJaTXJJSjFXOFc2dTk5UTMydlBKUzNtZEFHc2hUSHlNXzV4dF93NXFqOUFJekE5XzRiLW1YYUR0ZXlhaE5ubFV0eW9xRzM1V0J2Wm1VT1llc3E4TEtvcTJwMlpCT3VWNXJodGUtTk1DYl96RVpSUl9oRzZEcHpvYmF0cmljeF9SZTdaZlJyUzMyMWU0djA5ZnZKM292UnRySEtXQUJLZTdHQ3lTdGFZUFhCOUsydzJOb2Jfc1piX2dqb0lwenhjaW1MWldQck1PTVVhNC1ZQ1pTQdIB6wFBVV95cUxPWllrRVduVlR4dlVUV2d0RVhnTlJ2aGlZTnVoNUNINFNpTmtuY0NvY09oV0Ixc2tEbGd5S0xnZERfbVgxaDN6UkE3NnNYbHFPNUN1ZnBjVGZ2TnFfa0dGdld0UzBmbWZjVDRNazF3cF9Ha3FCQmlENGJxUTNGTUJKZFc5TEIzT3o3MlpKSU1lRERjRHI2NHE4VXpRRk03M3FVNl95QVl1dWVQT1REZ2VaeUNield4ZUFvLWd5RFdZYTBhY1d1dzNsZjY5bWdFbFBqZW9UUTgydmZmb3loNVJ6RmVWNXF5Zmc3VE9N?oc=5",
+      "source": "The Times of India",
+      "published": "2026-12-08T00:59:00+00:00",
+      "description": "Trump's Iran war in strategic limbo: US military still figuring what 'victory' means &nbsp;&nbsp; The Times of India"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1KOWU3U2pyU2JUTFNIUkxoTUt0dGZVSENnLUJucnVGNDUxczhqNlVadjhlU0NmY0NTNTl3dlFidy14V3M1Z0VydnVaQVd1ZE8wc1lZbHVHMUttY1o0d0o0SHJMcHphWDhzMWVLYkh4R0ZvUVB3UkZj?oc=5",
+      "title": "Iran Update, December 7, 2026 - Critical Threats",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1KOWU3U2pyU2JUTFNIUkxoTUt0dGZVSENnLUJucnVGNDUxczhqNlVadjhlU0NmY0NTNTl3dlFidy14V3M1Z0VydnVaQVd1ZE8wc1lZbHVHMUttY1o0d0o0SHJMcHphWDhzMWVLYkh4R0ZvUVB3UkZj?oc=5",
+      "source": "Critical Threats",
+      "published": "2026-12-07T23:59:42+00:00",
+      "description": "Iran Update, December 7, 2026 &nbsp;&nbsp; Critical Threats"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONFhXdjhwVjdBX3RuMnJqX3N4bjFZUHprcHVYY2g0bTJnbi12Z3VrLW04UTcwNzZXZGNPSmhaYTNuLUoyaDlDZmprVDJ3bjVaeXJuSnk0eV9hdi1JYlJFeVRhaEJWRHJfdlNVMmw2aldUdUJ6MlVmMmZVX0VDczhyZHJTTDVaM3FrdHF6ZkY5T1AyajlreGN4Tk96SXVSUi1QdnZQdTR3Vjd3cVZxdHNQMm9YcHVUN01WS2hEVjNYOERlM3lxUENzWHZyZ3ZXTm9DLUhMRw?oc=5",
+      "title": "Iran steps up attacks in the Strait of Hormuz — but CIA says Trump is waiting out desperate regime - New York Post",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONFhXdjhwVjdBX3RuMnJqX3N4bjFZUHprcHVYY2g0bTJnbi12Z3VrLW04UTcwNzZXZGNPSmhaYTNuLUoyaDlDZmprVDJ3bjVaeXJuSnk0eV9hdi1JYlJFeVRhaEJWRHJfdlNVMmw2aldUdUJ6MlVmMmZVX0VDczhyZHJTTDVaM3FrdHF6ZkY5T1AyajlreGN4Tk96SXVSUi1QdnZQdTR3Vjd3cVZxdHNQMm9YcHVUN01WS2hEVjNYOERlM3lxUENzWHZyZ3ZXTm9DLUhMRw?oc=5",
+      "source": "New York Post",
+      "published": "2026-12-07T23:21:00+00:00",
+      "description": "Iran steps up attacks in the Strait of Hormuz — but CIA says Trump is waiting out desperate regime &nbsp;&nbsp; New York Post"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV0p2UEdhZWtTUlBiQlhvb0t4ejdKVEpGbEZLVlR3cG93RUJtakQ4NG9ZSUxDSk0tZ1RObElsRWg1bll4VWxodWdPdzlIZndZa2N5RXBoUjN0X283MXZhLXB6Y3hTd2dJbEVTbjFkell2NmdOUHNZeDZWNDV4U25Qd016SVNfNUU?oc=5",
+      "title": "Iran says three oil tankers hit mines in Strait of Hormuz - Ticker News",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV0p2UEdhZWtTUlBiQlhvb0t4ejdKVEpGbEZLVlR3cG93RUJtakQ4NG9ZSUxDSk0tZ1RObElsRWg1bll4VWxodWdPdzlIZndZa2N5RXBoUjN0X283MXZhLXB6Y3hTd2dJbEVTbjFkell2NmdOUHNZeDZWNDV4U25Qd016SVNfNUU?oc=5",
+      "source": "Ticker News",
+      "published": "2026-12-07T23:18:44+00:00",
+      "description": "Iran says three oil tankers hit mines in Strait of Hormuz &nbsp;&nbsp; Ticker News"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRTWdNZmtxNEVLa0tzbl9BZm5rWGVjUTZzRkxvV0c0R1RWR0ZMQTlXVVFGcm5HUzJTODVtaGVjclp0RFhZeHh1UTFEQksxcUNmVVJGNTEwNzJMMnFxX2JsZ2kzNlA1QQ?oc=5",
+      "title": "'No Child Should Pay the Price of War,' Says UNICEF Official on Visit to Site of US School Massacre in Iran - Common Dreams",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRTWdNZmtxNEVLa0tzbl9BZm5rWGVjUTZzRkxvV0c0R1RWR0ZMQTlXVVFGcm5HUzJTODVtaGVjclp0RFhZeHh1UTFEQksxcUNmVVJGNTEwNzJMMnFxX2JsZ2kzNlA1QQ?oc=5",
+      "source": "Common Dreams",
+      "published": "2026-12-07T23:17:30+00:00",
+      "description": "'No Child Should Pay the Price of War,' Says UNICEF Official on Visit to Site of US School Massacre in Iran &nbsp;&nbsp; Common Dreams"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY2ZDMENBU2RreHRIVm9QU2VzRTNTWEtvbFE5SG90eS10ZzhpRzc1RF9WLUtieHpGOXBQMXBsZjhpZ0NyODlvUTQ4NXh4b2tidTljUEJUbDNOek9hbllMWmh5dDBZeU0xd0VnNGRNWEN3bFlFRUdKVWd6WmZ5bXk1b29MZ1R3QzZmblBRMXVFekhnWlVtOVN1NkJJY1dYS1Fkc2F2RU9NVkUxRHE3UEVQVG0tRjZGX3dhV0p2SE9Cd0hNdw?oc=5",
+      "title": "Tanker attack exposes Dubai ship manager’s fight to overturn US sanctions - TradeWinds News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY2ZDMENBU2RreHRIVm9QU2VzRTNTWEtvbFE5SG90eS10ZzhpRzc1RF9WLUtieHpGOXBQMXBsZjhpZ0NyODlvUTQ4NXh4b2tidTljUEJUbDNOek9hbllMWmh5dDBZeU0xd0VnNGRNWEN3bFlFRUdKVWd6WmZ5bXk1b29MZ1R3QzZmblBRMXVFekhnWlVtOVN1NkJJY1dYS1Fkc2F2RU9NVkUxRHE3UEVQVG0tRjZGX3dhV0p2SE9Cd0hNdw?oc=5",
+      "source": "TradeWinds News",
+      "published": "2026-12-07T23:12:29+00:00",
+      "description": "Tanker attack exposes Dubai ship manager’s fight to overturn US sanctions &nbsp;&nbsp; TradeWinds News"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOalVmSkRWUkFudUdpYmdkWGRRbk9rX1gtV3lCdU9lZHZEcGJTQzVaZFNsQms1UWdQT2tibWpQLWFWZENGdWt5X1I0Y3g3eHliTy0wcUdqck5lOHJNaW9IT3RfbHJySE9PMkE3NU9zY3d0eDFieEp2N2dOYXducFh3NkgzRmRDSUViM3VvUEhiUXhFdFl6OWJMNVl0aml5Mko5bXc?oc=5",
+      "title": "Iran Expert: War’s Absence From Headlines Doesn’t Mean It Stopped - The Media Line",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOalVmSkRWUkFudUdpYmdkWGRRbk9rX1gtV3lCdU9lZHZEcGJTQzVaZFNsQms1UWdQT2tibWpQLWFWZENGdWt5X1I0Y3g3eHliTy0wcUdqck5lOHJNaW9IT3RfbHJySE9PMkE3NU9zY3d0eDFieEp2N2dOYXducFh3NkgzRmRDSUViM3VvUEhiUXhFdFl6OWJMNVl0aml5Mko5bXc?oc=5",
+      "source": "The Media Line",
+      "published": "2026-12-07T23:03:35+00:00",
+      "description": "Iran Expert: War’s Absence From Headlines Doesn’t Mean It Stopped &nbsp;&nbsp; The Media Line"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBranE2RDE4S3lqUEVPUXF5dXlTNkI1R3p4ZnFia1pzQVNWRmpvakpRaTk2N2FCSVBrZUFUZmIyQ0g4c2MxTTFUM09uVlp3MEZXc2c?oc=5",
+      "title": "Would Eisenkot take Israel back to war with Iran? - Iran International",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBranE2RDE4S3lqUEVPUXF5dXlTNkI1R3p4ZnFia1pzQVNWRmpvakpRaTk2N2FCSVBrZUFUZmIyQ0g4c2MxTTFUM09uVlp3MEZXc2c?oc=5",
+      "source": "Iran International",
+      "published": "2026-12-07T22:38:00+00:00",
+      "description": "Would Eisenkot take Israel back to war with Iran? &nbsp;&nbsp; Iran International"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORk4xOGJkRFlWSDZjZ01NQ0t2TXFvTHpHV3p3MEVIWlNqTUZtdHhnSDBPNEJWcUV1MEp3MldHTF9ycVhlVlA0djU2d0tqVFV5czZ6cndhYzFacVJZV3lnNzBsX2kzVVZ5RlU5WTdyQmpMS1BHUmlSREM2SHdKcllKVDlVUEVNNDhtNHo0?oc=5",
+      "title": "LNG Tanker Ablaze After Projectile Strike in Strait of Hormuz - gCaptain",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORk4xOGJkRFlWSDZjZ01NQ0t2TXFvTHpHV3p3MEVIWlNqTUZtdHhnSDBPNEJWcUV1MEp3MldHTF9ycVhlVlA0djU2d0tqVFV5czZ6cndhYzFacVJZV3lnNzBsX2kzVVZ5RlU5WTdyQmpMS1BHUmlSREM2SHdKcllKVDlVUEVNNDhtNHo0?oc=5",
+      "source": "gCaptain",
+      "published": "2026-12-07T22:27:56+00:00",
+      "description": "LNG Tanker Ablaze After Projectile Strike in Strait of Hormuz &nbsp;&nbsp; gCaptain"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdFVTNC1PV1FIOExHQ0xPTVZHbDZIM0RkNVpyVXJDb1l5NXJjaDhoN2ctUVRaZWtVeTV3ckxNWTZiNEJEYlE1WGdpempiY2JhX2lrbGZIbUFlMk8wS2MzZHFGTlZTTkpOYzRvYUdYaUhKOGNHcDVOZjJ0bkVuTUx1UXdnTWktUndk?oc=5",
+      "title": "Navy Records Reveal Extent of Suicide Problem During Iran War - The New Republic",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdFVTNC1PV1FIOExHQ0xPTVZHbDZIM0RkNVpyVXJDb1l5NXJjaDhoN2ctUVRaZWtVeTV3ckxNWTZiNEJEYlE1WGdpempiY2JhX2lrbGZIbUFlMk8wS2MzZHFGTlZTTkpOYzRvYUdYaUhKOGNHcDVOZjJ0bkVuTUx1UXdnTWktUndk?oc=5",
+      "source": "The New Republic",
+      "published": "2026-12-07T22:08:26+00:00",
+      "description": "Navy Records Reveal Extent of Suicide Problem During Iran War &nbsp;&nbsp; The New Republic"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LNzZNVmlweXJrZ2kybzlyQ3pRLUV6NzB0Vl9DRjVfU2hoQXFlckxDSHFBRi0zZGRaaHJsX192LUVTVjJkYUpLY0VuZ3laWmxHZE4tQ0tRSjN0dVdQ?oc=5",
+      "title": "Top US commander asks what 'victory' in Iran looks like, underscoring confusion over Trump's strategy - MSN",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LNzZNVmlweXJrZ2kybzlyQ3pRLUV6NzB0Vl9DRjVfU2hoQXFlckxDSHFBRi0zZGRaaHJsX192LUVTVjJkYUpLY0VuZ3laWmxHZE4tQ0tRSjN0dVdQ?oc=5",
+      "source": "MSN",
+      "published": "2026-12-07T22:06:45+00:00",
+      "description": "Top US commander asks what 'victory' in Iran looks like, underscoring confusion over Trump's strategy &nbsp;&nbsp; MSN"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNckRqTnpLQjlPRTRxNUJwcU0wVGlyTzFpSGdJMmpsYVdQR1JGeHBxbnB6M0s2cnN1bFZtVWQ3LUJ4RVpUVjRNM210WjZkQXZ6M3RnNVRPOWZfQTlyaklVTFZTYXZ5NUlmaC1OMDhISWJuSWFyVjB2TG1tZFBtcXhLQ1hsblJMOUpoRWEyYmJQbmZHeDZwa2FUUkg4WkxpaFcteS1PWWNTT2VMYlRfbURZN3ZLa0VmUW12VTdYamhn?oc=5",
+      "title": "Iran’s supreme leader has not authorized nuclear talks with US: Nuclear chief - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNckRqTnpLQjlPRTRxNUJwcU0wVGlyTzFpSGdJMmpsYVdQR1JGeHBxbnB6M0s2cnN1bFZtVWQ3LUJ4RVpUVjRNM210WjZkQXZ6M3RnNVRPOWZfQTlyaklVTFZTYXZ5NUlmaC1OMDhISWJuSWFyVjB2TG1tZFBtcXhLQ1hsblJMOUpoRWEyYmJQbmZHeDZwa2FUUkg4WkxpaFcteS1PWWNTT2VMYlRfbURZN3ZLa0VmUW12VTdYamhn?oc=5",
+      "source": "Anadolu Ajansı",
+      "published": "2026-12-07T21:40:50+00:00",
+      "description": "Iran’s supreme leader has not authorized nuclear talks with US: Nuclear chief &nbsp;&nbsp; Anadolu Ajansı"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRC1oY0w4ZmZWNDR4amxYdXFMR19ISTFnN0JjTWJxajAwTlY1ZTBIMDl4SEpYUjFuVVMtb1djWEItLXdFNHZEeW1xMzdkTlllYkhTNHBOVGNocHlWZmZBSXQyTzBYUFdaR1lUdllISXh4eFBiZ0lxQTQ1TlBRZjNMeXYybFBFb0YxMlhLUjZXaDBncUg1UHlYT2ZWa3FfWHM2NEJjUndyckZSNkVpcmtYZWtXUFc2YUlsNEs4QnVSaGpVSGh0TkhVX09CWEtzUThzak9FeQ?oc=5",
+      "title": "The New York Times. . Since the Iran-backed Houthis took control of the Bab al-Mandab Strait, every trip out to sea has become a gamble for Yemeni fishermen who have made a living on the water for generations. Even if they return without being shot, most locals cannot afford what they catch. Here’s what they told us. - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRC1oY0w4ZmZWNDR4amxYdXFMR19ISTFnN0JjTWJxajAwTlY1ZTBIMDl4SEpYUjFuVVMtb1djWEItLXdFNHZEeW1xMzdkTlllYkhTNHBOVGNocHlWZmZBSXQyTzBYUFdaR1lUdllISXh4eFBiZ0lxQTQ1TlBRZjNMeXYybFBFb0YxMlhLUjZXaDBncUg1UHlYT2ZWa3FfWHM2NEJjUndyckZSNkVpcmtYZWtXUFc2YUlsNEs4QnVSaGpVSGh0TkhVX09CWEtzUThzak9FeQ?oc=5",
+      "source": "Facebook",
+      "published": "2026-12-07T21:25:04+00:00",
+      "description": "The New York Times. . Since the Iran-backed Houthis took control of the Bab al-Mandab Strait, every trip out to sea has become a gamble for Yemeni fishermen who have made a living on the water for generations. Even if they return without being shot, most locals cannot afford what they catch. Here’s what they told us. &nbsp;&nbsp; Facebook"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQkNCV2pPUXlSNmFHcWdjNHhFekRPM2ZsMC1MN1RxNFZRZ29lOHBDUlFuZGNUYVkxRk9DSm54ZnJKUUNwS3J5LVpUZERNYlRhU0F5Y0pJYVF3dlZSdGxlQVNBRV9RY2Y4a0VwRExDYXdZMjg4RXZxalhEUEExSEt6RzJzWlgwUExrN28wdGFpUWRNMTNmWl9iVGFHYk1rUdIBowFBVV95cUxPTkxxWlRjRU5CQ3hwc0p0Mkh4UFlpWlFsdkNiYmREZjZURDJLd0tKYUE2WXRrdXgxTGpoV0tCN2d5MDh1czRTYldza3RCT2c5REhsOFk2S2VrOFpYR3VSaHJ3Wm5YQVZyS3FHWEhDcmNkb1duQ0NCMnJUOXQxSTJRdlh0SmY3THFTWWFZeHBZcVB6eURLMmxfTE5ES0xIMVBfbm1N?oc=5",
+      "title": "Report says Trump refused to accept call from Netanyahu last week; WH denies it - The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQkNCV2pPUXlSNmFHcWdjNHhFekRPM2ZsMC1MN1RxNFZRZ29lOHBDUlFuZGNUYVkxRk9DSm54ZnJKUUNwS3J5LVpUZERNYlRhU0F5Y0pJYVF3dlZSdGxlQVNBRV9RY2Y4a0VwRExDYXdZMjg4RXZxalhEUEExSEt6RzJzWlgwUExrN28wdGFpUWRNMTNmWl9iVGFHYk1rUdIBowFBVV95cUxPTkxxWlRjRU5CQ3hwc0p0Mkh4UFlpWlFsdkNiYmREZjZURDJLd0tKYUE2WXRrdXgxTGpoV0tCN2d5MDh1czRTYldza3RCT2c5REhsOFk2S2VrOFpYR3VSaHJ3Wm5YQVZyS3FHWEhDcmNkb1duQ0NCMnJUOXQxSTJRdlh0SmY3THFTWWFZeHBZcVB6eURLMmxfTE5ES0xIMVBfbm1N?oc=5",
       "source": "The Times of Israel",
-      "published": "2026-12-07T16:04:21+00:00",
-      "description": "Iran says change in Israeli government makes no difference to it &nbsp;&nbsp; The Times of Israel"
+      "published": "2026-12-07T21:15:00+00:00",
+      "description": "Report says Trump refused to accept call from Netanyahu last week; WH denies it &nbsp;&nbsp; The Times of Israel"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0ya3JWVUN0Mnk3RUlnZXFCdVJBTkE3RUVubmFmdlkyMGE0TEdrMzIzM291bXZ0N2hLbWRmVjF4RFJSeWJqbW9MWXE1LS1fZkFIa0NBSHZzcklieHdxTlB6ZFBfcHAzUUxJcFVnMnFxb09lbE5ZRUFtX0dKSQ?oc=5",
+      "title": "Top US commander asks what ‘victory’ in Iran looks like, underscoring confusion over Trump’s strategy - CNN",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0ya3JWVUN0Mnk3RUlnZXFCdVJBTkE3RUVubmFmdlkyMGE0TEdrMzIzM291bXZ0N2hLbWRmVjF4RFJSeWJqbW9MWXE1LS1fZkFIa0NBSHZzcklieHdxTlB6ZFBfcHAzUUxJcFVnMnFxb09lbE5ZRUFtX0dKSQ?oc=5",
+      "source": "CNN",
+      "published": "2026-12-07T21:14:22+00:00",
+      "description": "Top US commander asks what ‘victory’ in Iran looks like, underscoring confusion over Trump’s strategy &nbsp;&nbsp; CNN"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ0JIaE16eTYyZ0NubDhYVjFhNWhYeUtacGxQSnRWS1F1RDVwVEktSkY0S1FiUnlSaFVzY1RTNVE0cFJVdzNIYndoRFlGYUJmTmVzREY3VXlWaXpoUGp2a2EybjJxX3FJTElVUTh6TUh0TGhOakllWGdwcGlHcVV2SVk5OTJQb2dTeS1pRnVaU3oxMDFGQjd1WndFLUZxTUJ2RXVrS0lqc0wwQ3VYYm4tUmVTcXJITmdicTlZ?oc=5",
+      "title": "Trump declined Netanyahu call, has no immediate plans to strike Iran: Israeli media - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ0JIaE16eTYyZ0NubDhYVjFhNWhYeUtacGxQSnRWS1F1RDVwVEktSkY0S1FiUnlSaFVzY1RTNVE0cFJVdzNIYndoRFlGYUJmTmVzREY3VXlWaXpoUGp2a2EybjJxX3FJTElVUTh6TUh0TGhOakllWGdwcGlHcVV2SVk5OTJQb2dTeS1pRnVaU3oxMDFGQjd1WndFLUZxTUJ2RXVrS0lqc0wwQ3VYYm4tUmVTcXJITmdicTlZ?oc=5",
+      "source": "Anadolu Ajansı",
+      "published": "2026-12-07T21:08:23+00:00",
+      "description": "Trump declined Netanyahu call, has no immediate plans to strike Iran: Israeli media &nbsp;&nbsp; Anadolu Ajansı"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQllkamtZdU15X3F6VGo2cGRWbzVtQnBVUVpoc3duWWVRT2pRQkg4Um5FVl8wVldqVUZCYmtiUF9CTDFLTjZrZENkSU90SkdPVWVXTjE5QURQb2tYMjlOUE9Ra0d5WTVzNndrcUlSbXEtTTByQU9mVlR2a0M3UXM0dENta0FRZV9kVzFSaWoyaEp2NE4xczBnWk9lOFptUS1aV2FuUy1LU3NxTVlHd3BVMmZB0gG3AUFVX3lxTFBiZ2lDTmVoS28xY0I1Z1ZqMTZkVjVnS3h6ZW8xZFBUS1BPQ0F1TnhaUzNCNmVOX3dPeWxMX3kyd0tfbGhkdlJrSERsa0xpVUlLZ0dnc3ZVb2lUUmgwekdOWDlSa1hVZl9wVVlRNEE3NE1TcFpsNkdQMExqTFJCTHNKUGszZDlnQTZUbG4wM0hFV1lESzVtRTViQWF2MGNMVWdQSU54R2NNMWFxY3F2QjRGWW5PbzBLQQ?oc=5",
+      "title": "Iran live updates: Ball in America's court, Araghchi says amid stalled peace talks - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQllkamtZdU15X3F6VGo2cGRWbzVtQnBVUVpoc3duWWVRT2pRQkg4Um5FVl8wVldqVUZCYmtiUF9CTDFLTjZrZENkSU90SkdPVWVXTjE5QURQb2tYMjlOUE9Ra0d5WTVzNndrcUlSbXEtTTByQU9mVlR2a0M3UXM0dENta0FRZV9kVzFSaWoyaEp2NE4xczBnWk9lOFptUS1aV2FuUy1LU3NxTVlHd3BVMmZB0gG3AUFVX3lxTFBiZ2lDTmVoS28xY0I1Z1ZqMTZkVjVnS3h6ZW8xZFBUS1BPQ0F1TnhaUzNCNmVOX3dPeWxMX3kyd0tfbGhkdlJrSERsa0xpVUlLZ0dnc3ZVb2lUUmgwekdOWDlSa1hVZl9wVVlRNEE3NE1TcFpsNkdQMExqTFJCTHNKUGszZDlnQTZUbG4wM0hFV1lESzVtRTViQWF2MGNMVWdQSU54R2NNMWFxY3F2QjRGWW5PbzBLQQ?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-07T21:06:00+00:00",
+      "description": "Iran live updates: Ball in America's court, Araghchi says amid stalled peace talks &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcGpJUlltTlVyTFh4VDctSE5xeWg1akFIb0pOR09GWVVpNW16NmV2SWZWSVRzSFhYTWdiYmxramtMS1VrQXM1T1p6MHFYd1NtR3ZpeUhnY05LVTVOQmxIR3BtTjZlQk83OU5ad2JvOF9abzRoZ1RMV3ZKNVJXM2F4Rm1MbmFpSlhuU0JiZlBfcWdZWEd3OWc?oc=5",
+      "title": "LNG tanker hit by unidentified projectile near Strait of Hormuz - Middle East Online",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcGpJUlltTlVyTFh4VDctSE5xeWg1akFIb0pOR09GWVVpNW16NmV2SWZWSVRzSFhYTWdiYmxramtMS1VrQXM1T1p6MHFYd1NtR3ZpeUhnY05LVTVOQmxIR3BtTjZlQk83OU5ad2JvOF9abzRoZ1RMV3ZKNVJXM2F4Rm1MbmFpSlhuU0JiZlBfcWdZWEd3OWc?oc=5",
+      "source": "Middle East Online",
+      "published": "2026-12-07T20:54:42+00:00",
+      "description": "LNG tanker hit by unidentified projectile near Strait of Hormuz &nbsp;&nbsp; Middle East Online"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEZ2JqVmhuSE5zd2pLSTllVEZwemF3SkdTZG14cjF0MzB2RjJIRUtzcXhCLVd4QXFGXy13OVZwNmNNTUpfVjJTUWZYUkhWS0tTQURWQkFFczdRaWowN3d2d254V09qeGNHbUltQWRDamVRbVNVWHpN0gF8QVVfeXFMT0lvaEhTTXNpVUQ3NWo4Qm9zQXZqT1BQWHJkRDN4YmNmTXZvMUFFSTRMQk5zU2FYWHBVTEh5WlhpWEN0bUhmaEJGY0l2a2duTUFZMXVpMVB2WlFvQm5EVFQzRnJ1Y3JCT3haNzhIdUtjTVQ5M1lvM0J5UnRyOA?oc=5",
+      "title": "Army soldiers' accounts of Iranian attack that killed 6 in Kuwait contradict Army's findings - AP report - LiveNOW from FOX",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEZ2JqVmhuSE5zd2pLSTllVEZwemF3SkdTZG14cjF0MzB2RjJIRUtzcXhCLVd4QXFGXy13OVZwNmNNTUpfVjJTUWZYUkhWS0tTQURWQkFFczdRaWowN3d2d254V09qeGNHbUltQWRDamVRbVNVWHpN0gF8QVVfeXFMT0lvaEhTTXNpVUQ3NWo4Qm9zQXZqT1BQWHJkRDN4YmNmTXZvMUFFSTRMQk5zU2FYWHBVTEh5WlhpWEN0bUhmaEJGY0l2a2duTUFZMXVpMVB2WlFvQm5EVFQzRnJ1Y3JCT3haNzhIdUtjTVQ5M1lvM0J5UnRyOA?oc=5",
+      "source": "LiveNOW from FOX",
+      "published": "2026-12-07T20:40:15+00:00",
+      "description": "Army soldiers' accounts of Iranian attack that killed 6 in Kuwait contradict Army's findings - AP report &nbsp;&nbsp; LiveNOW from FOX"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fc2hfNXA5Ync4a1BGTWY5b3VHOXlNNVQwbU5MVFMxM19wYk90YnhFR05vbXZNZ3ZFd3JMd3RXYzNBdVByNy15Vndyak84aTBvNVdqWTQ3bw?oc=5",
+      "title": "Security Council LIVE: Updates on Iran’s nuclear programme - UN News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fc2hfNXA5Ync4a1BGTWY5b3VHOXlNNVQwbU5MVFMxM19wYk90YnhFR05vbXZNZ3ZFd3JMd3RXYzNBdVByNy15Vndyak84aTBvNVdqWTQ3bw?oc=5",
+      "source": "UN News",
+      "published": "2026-12-07T19:39:41+00:00",
+      "description": "Security Council LIVE: Updates on Iran’s nuclear programme &nbsp;&nbsp; UN News"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RazVVRHhITXdYZXlCLXdValNkc3cxTjJfZno2dFFLVUFfdVdtNUR4N3pWSVVBb3JBdWNaRGYwTHF2dXZ0ZEE1eS04UkxYUXZfd0xtWUlUUDFlcUpiUzdNZ0J4SmdOWVhpNlpJT3RqU1RMT0R2ZVVn?oc=5",
+      "title": "Eisenkot moves to form 38th government; Trump reiterates vow to deny Iran nukes TV7 Israel - 7 Dec. - TV7 Israel News",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RazVVRHhITXdYZXlCLXdValNkc3cxTjJfZno2dFFLVUFfdVdtNUR4N3pWSVVBb3JBdWNaRGYwTHF2dXZ0ZEE1eS04UkxYUXZfd0xtWUlUUDFlcUpiUzdNZ0J4SmdOWVhpNlpJT3RqU1RMT0R2ZVVn?oc=5",
+      "source": "TV7 Israel News",
+      "published": "2026-12-07T19:37:47+00:00",
+      "description": "Eisenkot moves to form 38th government; Trump reiterates vow to deny Iran nukes TV7 Israel - 7 Dec. &nbsp;&nbsp; TV7 Israel News"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbndRQXNKYzRKSjFFRl9hTzBrN20tcWoxMnhUaGZSaU1TR0NrN2FvckMzbFAxSzVMcmV1X2xOZXZzV0tpZ1RHSzFZN1Zib1B4b3dtZkxCVFVGdW5YQjluZEJoNFBZMXJqTmkxREZJS3JfSDJTU3QyR3R5Z2ZuMUxHT3JzdDlnaHY4SXRTeWptZkZMQmEzbUZkdHRfeGN3VkdlbExIOXZnU3FkYjN3SzBfOGg0eEpDRmtsaGcxVVBHanpYQQ?oc=5",
+      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz - Ars Technica",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbndRQXNKYzRKSjFFRl9hTzBrN20tcWoxMnhUaGZSaU1TR0NrN2FvckMzbFAxSzVMcmV1X2xOZXZzV0tpZ1RHSzFZN1Zib1B4b3dtZkxCVFVGdW5YQjluZEJoNFBZMXJqTmkxREZJS3JfSDJTU3QyR3R5Z2ZuMUxHT3JzdDlnaHY4SXRTeWptZkZMQmEzbUZkdHRfeGN3VkdlbExIOXZnU3FkYjN3SzBfOGg0eEpDRmtsaGcxVVBHanpYQQ?oc=5",
+      "source": "Ars Technica",
+      "published": "2026-12-07T19:02:43+00:00",
+      "description": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz &nbsp;&nbsp; Ars Technica"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdUtsdzNzcDN5ZVl0VVlCSlc2bVAtcWhROHpaVURuMG9LTGpqbU9sWko4SF85T2d3V3h1VXcySThYcUpZWHFMaV9GbTVUaUVoWVduVUNWQzJCTFNQOHlOMGpndk0zZHZta1hkeWxsUzNSa1lHcHRhV2Y1Rm91RHZfdnotRm54YTRaa29xRVUydkxjOWdqOEdiSy1iX3FJeGdTVjNBem90RnR1Q05aYng5RURNVC1SV2FWMkJfUlRfRFo2cWhGMklSTE1tcE9nLXNjYlpF?oc=5",
+      "title": "Iran war needs independent probe similar to 9/11 Commission, Senate Democrats say - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdUtsdzNzcDN5ZVl0VVlCSlc2bVAtcWhROHpaVURuMG9LTGpqbU9sWko4SF85T2d3V3h1VXcySThYcUpZWHFMaV9GbTVUaUVoWVduVUNWQzJCTFNQOHlOMGpndk0zZHZta1hkeWxsUzNSa1lHcHRhV2Y1Rm91RHZfdnotRm54YTRaa29xRVUydkxjOWdqOEdiSy1iX3FJeGdTVjNBem90RnR1Q05aYng5RURNVC1SV2FWMkJfUlRfRFo2cWhGMklSTE1tcE9nLXNjYlpF?oc=5",
+      "source": "The Washington Post",
+      "published": "2026-12-07T19:00:00+00:00",
+      "description": "Iran war needs independent probe similar to 9/11 Commission, Senate Democrats say &nbsp;&nbsp; The Washington Post"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YcmdVWTdaLXFVSGdFUl8wR0ZNWFpyMGtRcHJsV1p6aF9iTzgyZjVSQXdrTGw4alZhUUJGVnR5NzROaTBFcEpTeTFkMlhNQzhxaVhKdnI4M2d3RENxcEx3NmhhaUNIVVFYRk1qMDVFdmt6Y2pranfSAXhBVV95cUxNdkFZeV81ZVhWZUVTTEk4bUI4YzJla1FBNDVIZlgwOGVqUkxkVmdQZmVQYXg1Nl95S2t1d0xWckc1NTlSRDRGMDg3VkRQZFYtejFGaTdnNzhuTnFRRUZtQUp1ckkxZ1kyd2pMRW1oR1ZjNmhCU1NNX0M?oc=5",
+      "title": "Iran's Supreme Leader Has Not Authorized Nuclear Talks With US, Says Atomic Energy Chief - Radio Free Europe/Radio Liberty",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YcmdVWTdaLXFVSGdFUl8wR0ZNWFpyMGtRcHJsV1p6aF9iTzgyZjVSQXdrTGw4alZhUUJGVnR5NzROaTBFcEpTeTFkMlhNQzhxaVhKdnI4M2d3RENxcEx3NmhhaUNIVVFYRk1qMDVFdmt6Y2pranfSAXhBVV95cUxNdkFZeV81ZVhWZUVTTEk4bUI4YzJla1FBNDVIZlgwOGVqUkxkVmdQZmVQYXg1Nl95S2t1d0xWckc1NTlSRDRGMDg3VkRQZFYtejFGaTdnNzhuTnFRRUZtQUp1ckkxZ1kyd2pMRW1oR1ZjNmhCU1NNX0M?oc=5",
+      "source": "Radio Free Europe/Radio Liberty",
+      "published": "2026-12-07T18:16:32+00:00",
+      "description": "Iran's Supreme Leader Has Not Authorized Nuclear Talks With US, Says Atomic Energy Chief &nbsp;&nbsp; Radio Free Europe/Radio Liberty"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sdmFXS2ZaX2lKdzFSOGhQck4tazh0V2p0Ti14YlE5QUYyQ29kM25pS3FDUHhVR0gzbHQtN1haUWJBc1JkNjJ1VnotMTBLVkY2cDdvclFqZHN5SGdvUXFVNkE3VHVmemJLSFE?oc=5",
+      "title": "Iran's Ayatollah Mojtaba Khamenei gives no permission for nuclear talks - The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sdmFXS2ZaX2lKdzFSOGhQck4tazh0V2p0Ti14YlE5QUYyQ29kM25pS3FDUHhVR0gzbHQtN1haUWJBc1JkNjJ1VnotMTBLVkY2cDdvclFqZHN5SGdvUXFVNkE3VHVmemJLSFE?oc=5",
+      "source": "The Jerusalem Post",
+      "published": "2026-12-07T18:15:10+00:00",
+      "description": "Iran's Ayatollah Mojtaba Khamenei gives no permission for nuclear talks &nbsp;&nbsp; The Jerusalem Post"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOQUVnVlhpQ0E5cDVlX0p5WFJIRFY3dm9JTUZfUlJRbFlZOHdiaFc2eWdyUTc4VkxzNmVwY1FTdXpUS01ZbWd3Q3BhLVZOMUlESFo3ZUxLQ2tEdUh1elVwU0I4T0NtZ21FelZlUHNiWnV4TVJLWVd6bG9FaVpCaWNsQWllaWF1SnZVNnpTalFORkozRFlOcFZaV0U0Nmdmal9TTW1vWWpJSEdRZGtyY3pVRnlVQ2duRmJIa09vNzNITFNKUnYzVzJBQW1mdGgyWWJkT0VFYVFrNlhmdW9GN2YwSUR5VENueXM1X2ZLcnducXlNRWNkbEdnWVFZemdBZmF3MGVvb2k5d20ydw?oc=5",
+      "title": "Analysis • Netanyahu might still order an Iran strike before Eisenkot takes power - Haaretz",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOQUVnVlhpQ0E5cDVlX0p5WFJIRFY3dm9JTUZfUlJRbFlZOHdiaFc2eWdyUTc4VkxzNmVwY1FTdXpUS01ZbWd3Q3BhLVZOMUlESFo3ZUxLQ2tEdUh1elVwU0I4T0NtZ21FelZlUHNiWnV4TVJLWVd6bG9FaVpCaWNsQWllaWF1SnZVNnpTalFORkozRFlOcFZaV0U0Nmdmal9TTW1vWWpJSEdRZGtyY3pVRnlVQ2duRmJIa09vNzNITFNKUnYzVzJBQW1mdGgyWWJkT0VFYVFrNlhmdW9GN2YwSUR5VENueXM1X2ZLcnducXlNRWNkbEdnWVFZemdBZmF3MGVvb2k5d20ydw?oc=5",
+      "source": "Haaretz",
+      "published": "2026-12-07T18:08:00+00:00",
+      "description": "Analysis • Netanyahu might still order an Iran strike before Eisenkot takes power &nbsp;&nbsp; Haaretz"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSHlROFB3eWFGaDhkd2g0NzBneUh2cjFwS2UxTkxKSUw0Y1hnVUh4R2w5NU9SaWNGYlVwMFlCckc5dVZhM0JLZVJua1hfXzk1MTNpam02eHlxeVBMalFkU1A5SlBwT2VsT2JCODh3TnZ4SXRTRHdfcURtdGRRRVRUb2wyQmNGLWpnYk83ZjlkQUxuc3N1MmtEWFowMzh0SXZ5V1R6NkMwV0xEM3pPODhiTzVCaEtSNUxjekRUOGUyQTAzTzVqUUMzcEF4ZlNmaTlB0gHeAUFVX3lxTE1QSUxqTG5RYWZMMkZxOGRyRmw1LUtDM3B6cnlVU0FVTDBZSDlhVHZEZnhPYXhBLTY4TTk1OHpVWGlYRnl0T1RINFNYRVlPbUFEWTV6TVI5enNraUFOZlVMSjJ5Qnp6ZmNkcm9MU2hvenRhTXA4c3gzMVU5M3YxUmhZbFBqNEJuVzFBTkp4OG56Mk1CajdoMHFkWXJlQW9LWGh2MjU0cDQtNTBrVWYwOC1vaHdfQ2dFZDRmRTJVZkd6TmNvVEhmcTY0UkZqeVNsYnlXTF8wVmVHRFlQSWRqQQ?oc=5",
+      "title": "23 Indians aboard Hong Kong-flagged tanker hit by projectile off UAE coast; crew safe - The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSHlROFB3eWFGaDhkd2g0NzBneUh2cjFwS2UxTkxKSUw0Y1hnVUh4R2w5NU9SaWNGYlVwMFlCckc5dVZhM0JLZVJua1hfXzk1MTNpam02eHlxeVBMalFkU1A5SlBwT2VsT2JCODh3TnZ4SXRTRHdfcURtdGRRRVRUb2wyQmNGLWpnYk83ZjlkQUxuc3N1MmtEWFowMzh0SXZ5V1R6NkMwV0xEM3pPODhiTzVCaEtSNUxjekRUOGUyQTAzTzVqUUMzcEF4ZlNmaTlB0gHeAUFVX3lxTE1QSUxqTG5RYWZMMkZxOGRyRmw1LUtDM3B6cnlVU0FVTDBZSDlhVHZEZnhPYXhBLTY4TTk1OHpVWGlYRnl0T1RINFNYRVlPbUFEWTV6TVI5enNraUFOZlVMSjJ5Qnp6ZmNkcm9MU2hvenRhTXA4c3gzMVU5M3YxUmhZbFBqNEJuVzFBTkp4OG56Mk1CajdoMHFkWXJlQW9LWGh2MjU0cDQtNTBrVWYwOC1vaHdfQ2dFZDRmRTJVZkd6TmNvVEhmcTY0UkZqeVNsYnlXTF8wVmVHRFlQSWRqQQ?oc=5",
+      "source": "The New Indian Express",
+      "published": "2026-12-07T17:56:50+00:00",
+      "description": "23 Indians aboard Hong Kong-flagged tanker hit by projectile off UAE coast; crew safe &nbsp;&nbsp; The New Indian Express"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aWjNEUks5Y2c3ckVOMWdJTXRmLTFvUU93aWtSUFpiVU1STk1CMEZLeXUyWDRUaXQ2T0xUV0RpUnFXM0RndUNQeEZQOUdJRmhwSjJYUy1Kc08?oc=5",
+      "title": "Trump touts US industrial revival, defends decision to attack Iran - TRT World",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aWjNEUks5Y2c3ckVOMWdJTXRmLTFvUU93aWtSUFpiVU1STk1CMEZLeXUyWDRUaXQ2T0xUV0RpUnFXM0RndUNQeEZQOUdJRmhwSjJYUy1Kc08?oc=5",
+      "source": "TRT World",
+      "published": "2026-12-07T16:50:54+00:00",
+      "description": "Trump touts US industrial revival, defends decision to attack Iran &nbsp;&nbsp; TRT World"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVHJrZXYyMmItWC1yUVRHcTYtbTUwRXg0akY4Rkd4bUFyQmtyOHJtWnN0OXNXSDV0UTZfWmxReGdvMDlfYjZTb1podUh4LUplRFJpeEZXbEJfVUlrUkg3VV9ja1FfWHNfbUtjMEFaTGpKUFBkQzlFZndiOGhRTmxUWjc3VFJEYzdEajlWUFhHYlpRcko3aGRxVFVtdHhxUllmMDR0YlpuXzlTdHNwMndoUVNPU3E?oc=5",
+      "title": "Six Tankers Attacked in Four Days as U.S. Disables Blockade Runner and Loses F-16 Near Hormuz - gCaptain",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVHJrZXYyMmItWC1yUVRHcTYtbTUwRXg0akY4Rkd4bUFyQmtyOHJtWnN0OXNXSDV0UTZfWmxReGdvMDlfYjZTb1podUh4LUplRFJpeEZXbEJfVUlrUkg3VV9ja1FfWHNfbUtjMEFaTGpKUFBkQzlFZndiOGhRTmxUWjc3VFJEYzdEajlWUFhHYlpRcko3aGRxVFVtdHhxUllmMDR0YlpuXzlTdHNwMndoUVNPU3E?oc=5",
+      "source": "gCaptain",
+      "published": "2026-12-07T16:24:41+00:00",
+      "description": "Six Tankers Attacked in Four Days as U.S. Disables Blockade Runner and Loses F-16 Near Hormuz &nbsp;&nbsp; gCaptain"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QUUY2R195VmRGOFRhRHlTU0VpdGg0aVgtcS16bmZSaXl4dHJoaXZ3VXQxcHNWeWp4X3RtMHZkT2x1QjVuM3htWEtWUFZISnhkZUVveTNBLUMwZlRCRFRnTVRZTDNIZGpzNmhHZUdDSTV2eEU4aEU5NA?oc=5",
+      "title": "Hormuz tanker struck: 2 incidents hit Gulf shipping - DNE Africa",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QUUY2R195VmRGOFRhRHlTU0VpdGg0aVgtcS16bmZSaXl4dHJoaXZ3VXQxcHNWeWp4X3RtMHZkT2x1QjVuM3htWEtWUFZISnhkZUVveTNBLUMwZlRCRFRnTVRZTDNIZGpzNmhHZUdDSTV2eEU4aEU5NA?oc=5",
+      "source": "DNE Africa",
+      "published": "2026-12-07T16:20:54+00:00",
+      "description": "Hormuz tanker struck: 2 incidents hit Gulf shipping &nbsp;&nbsp; DNE Africa"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNblFHMFNXYWd4WFdlMkdROS1tdEp1TVJlNi1fblM1N1dSWlUtT0FFbXhDaldIdWtIOWxFVTJQT3pKSkRsQjJHZWZzeUpDbWgzRXA5VklwOWR3cGlnMmpLWkkyY2xjd1d1a21ZT29ycExMMy00MjN6VENYc3RtN0dYTzJBd2hQelB2Rk1zMS1ZQ3JCWmJ6aGlVRHJIR2VvdFZDMXRnNUQySDPSAbABQVVfeXFMT1ZISkNDOXJEdTJ4RklsZ0ZYRS1PMDE3LTBvVUx1d3hiNmhSS3ZvemU0LWxocHdLcHBHU1hPVjJhQTRZRVowbXZRVUs0UGd6NFg3V2xzSVBVaHhrVDNiQXg5OTZyTFNyTEdvbXhmLXl6ZkR6T0xFaUlqYUNWN21sM0NFTXFkQV9zTXlrbVNxSTBvZFZpX01XXy1jamoxX1h4SEdoLUlUOHVlYzF5ZlY4bDY?oc=5",
@@ -26,36 +338,20 @@
       "description": "Attacks On Ships In Strait Of Hormuz More-Than-Double In October &nbsp;&nbsp; NDTV"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZUNSaXpGLUw5RnNoWmhUWmZQQmNIRDlzR0M2ZHVnQTB2cUJZb2NHLVlBcHd3MGlMcEJLZS1rV1N0RVJ3XzRXUHdicXBqTFp1QVdyQl9XY3gxV1JDTnkwbzdvVWlIQTNEdmoyQmMxZEpqTjVJcFlEWl9zOGdqcHBwZ00yN3ZXekN3S2NEY1JrME1EclhWNFc5djQtTW5FeUs0NEVONlRtOXJNMXJqb0FCa2U2YXVfaEhINFU5LWVEOTZKSGxHV1lTMjVKMmI?oc=5",
-      "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island | Saudi Arabia - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZUNSaXpGLUw5RnNoWmhUWmZQQmNIRDlzR0M2ZHVnQTB2cUJZb2NHLVlBcHd3MGlMcEJLZS1rV1N0RVJ3XzRXUHdicXBqTFp1QVdyQl9XY3gxV1JDTnkwbzdvVWlIQTNEdmoyQmMxZEpqTjVJcFlEWl9zOGdqcHBwZ00yN3ZXekN3S2NEY1JrME1EclhWNFc5djQtTW5FeUs0NEVONlRtOXJNMXJqb0FCa2U2YXVfaEhINFU5LWVEOTZKSGxHV1lTMjVKMmI?oc=5",
-      "source": "The Guardian",
-      "published": "2026-12-07T15:50:00+00:00",
-      "description": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island | Saudi Arabia &nbsp;&nbsp; The Guardian"
+      "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQXzFyUzVzWEdKQ0ZTcWNLYWZfV3QtOVhFTENlTVZTSURtcGVxUUJjeDhrV2VHeDBZdmRkcVZwU2NOWjEzazd4eloxeE9lS1E1d1BkOFpMRjVLZTJ1dkVPdm5FM1JMa3k3UEpPdW1leDd1VXdGRk9sMXVucXBHT2hYRWdVMGVSSE5HUmM1SThJRWVmWVZhU1JYOGk3UXF5YXRXdmg0eGJzR2llVUxRdmpxRFVwLUNfQdIBuwFBVV95cUxNOU9rX0RCX1JTeTlWT1ZBSU9GMzZSRkRfTm1aanI5NHBYSnFWdWpmbjZwX2duSktQV1NOTWJTY0JQSmJRblBxcTFFbzJycjkyM3VRWGtTYThUd25MZEl1MHhORTFXSDdGdHBaV0U2bHQwdUJwb0hPTmJjLWlrQjE2VF9HZWNIS2RVRlFIbTFJLWpPZW5fdlhhN2otR2NpcFNTaERoaDNtQ3k4eDFpYWhBVTFWakxIem1ybWJn?oc=5",
+      "title": "Katz: Eisenkot ‘rushed’ to form government to stave off Iran strike; Yashar: ‘Outright lie’ - The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQXzFyUzVzWEdKQ0ZTcWNLYWZfV3QtOVhFTENlTVZTSURtcGVxUUJjeDhrV2VHeDBZdmRkcVZwU2NOWjEzazd4eloxeE9lS1E1d1BkOFpMRjVLZTJ1dkVPdm5FM1JMa3k3UEpPdW1leDd1VXdGRk9sMXVucXBHT2hYRWdVMGVSSE5HUmM1SThJRWVmWVZhU1JYOGk3UXF5YXRXdmg0eGJzR2llVUxRdmpxRFVwLUNfQdIBuwFBVV95cUxNOU9rX0RCX1JTeTlWT1ZBSU9GMzZSRkRfTm1aanI5NHBYSnFWdWpmbjZwX2duSktQV1NOTWJTY0JQSmJRblBxcTFFbzJycjkyM3VRWGtTYThUd25MZEl1MHhORTFXSDdGdHBaV0U2bHQwdUJwb0hPTmJjLWlrQjE2VF9HZWNIS2RVRlFIbTFJLWpPZW5fdlhhN2otR2NpcFNTaERoaDNtQ3k4eDFpYWhBVTFWakxIem1ybWJn?oc=5",
+      "source": "The Times of Israel",
+      "published": "2026-12-07T15:27:00+00:00",
+      "description": "Katz: Eisenkot ‘rushed’ to form government to stave off Iran strike; Yashar: ‘Outright lie’ &nbsp;&nbsp; The Times of Israel"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTmdnTjJtT3RqbVBUb3lWUURFWlNuN19PNVVrTFZIbERaTGVENmpJa3hLX05JVTZ1ODVPZlBodFY0dEE2QVBXdERIa2xVejNVRWU0Q29TRTNhZUZGR3dOeFFjYWVxVEY3QVRHdHZGQkFqd0Q2a2ExMUVRQ3hnTTAtd040WVFFbVp2MFhLTkl0TQ?oc=5",
-      "title": "Gulf railway gains momentum as Hormuz attacks strengthen case for IMEC - The Jerusalem Post",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTmdnTjJtT3RqbVBUb3lWUURFWlNuN19PNVVrTFZIbERaTGVENmpJa3hLX05JVTZ1ODVPZlBodFY0dEE2QVBXdERIa2xVejNVRWU0Q29TRTNhZUZGR3dOeFFjYWVxVEY3QVRHdHZGQkFqd0Q2a2ExMUVRQ3hnTTAtd040WVFFbVp2MFhLTkl0TQ?oc=5",
-      "source": "The Jerusalem Post",
-      "published": "2026-12-07T15:42:50+00:00",
-      "description": "Gulf railway gains momentum as Hormuz attacks strengthen case for IMEC &nbsp;&nbsp; The Jerusalem Post"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wdVdLWG1iSVU0R3NBVTM3ZUx1Y1N3Uzl6NU91Rkx5R2JuMG1xcC1yNzg1bXV1bGE4Q01HYlR5bHdDb19NMUNoNTBfSQ?oc=5",
-      "title": "Khamenei has not authorized nuclear negotiations with US: Iran’s nuclear chief - The New Region",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wdVdLWG1iSVU0R3NBVTM3ZUx1Y1N3Uzl6NU91Rkx5R2JuMG1xcC1yNzg1bXV1bGE4Q01HYlR5bHdDb19NMUNoNTBfSQ?oc=5",
-      "source": "The New Region",
-      "published": "2026-12-07T15:00:41+00:00",
-      "description": "Khamenei has not authorized nuclear negotiations with US: Iran’s nuclear chief &nbsp;&nbsp; The New Region"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVkVMenlPay1oa0tCTElKUWZmNVhpdzFPSXA2ZGdIVXpRSEQtaXJ5bE5HVHdfRkduRHNELWRHaVZtNXBXa0NjMXlBM1JvTGQteGZrM2xUZUdJUUpBV2pUcDRYbldBVkZwdEhJbHVDZWNZSmNEVl9yb2k3VkRHbG1pWlE2eURoQ1hQRFRMYllLNWZWNWNEakJCbFZyZzBoVmZKUWl4aUxfenF5dmxhOUxGUFVWUm9vR2c?oc=5",
-      "title": "Iran's Nuclear Chief Says Supreme Leader has not Authorized Nuclear Talks - Kurdistan24",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVkVMenlPay1oa0tCTElKUWZmNVhpdzFPSXA2ZGdIVXpRSEQtaXJ5bE5HVHdfRkduRHNELWRHaVZtNXBXa0NjMXlBM1JvTGQteGZrM2xUZUdJUUpBV2pUcDRYbldBVkZwdEhJbHVDZWNZSmNEVl9yb2k3VkRHbG1pWlE2eURoQ1hQRFRMYllLNWZWNWNEakJCbFZyZzBoVmZKUWl4aUxfenF5dmxhOUxGUFVWUm9vR2c?oc=5",
-      "source": "Kurdistan24",
-      "published": "2026-12-07T14:32:35+00:00",
-      "description": "Iran's Nuclear Chief Says Supreme Leader has not Authorized Nuclear Talks &nbsp;&nbsp; Kurdistan24"
+      "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdGtFcDZKSDFwcTM3cmNnTkI5bk4yYnNieVVMMWt5WjZ0d0UzWGRXRGdyRU5DZzA1NElhcGlJTUN6ZFplaUVBYUtqWmkyLXRZMDFVR2FwWS1xM0JrSWNzR0ZZanVJSm5MY2RJSllGMUxtU0FyZVhtRmlubnZjbWFvUzVuN1VlcmdTNG13XzE3ZWZNdnFOZWhjdFMtamxDbDRlT1hRMUlUajR3amdxQm5WOVluWkpkYUItZjJGN2N3WdIBxAFBVV95cUxNNkhXWXR4UElXME95M0xuYnRTaEJZcmpQbjZYOVBJRGEySzlDajZqLThnZ3FpTjZXcVpIMS1DY25TVlQta3NsMUFhSFRpTjdkTExJbXEyQWdWbDVHaTcxUzluYVVrdktiVGJQU2M2TW92TnlpQ09wYVJVcVU1ZFZkaF9xVXB3Z0FPbUU3bWU5amhRTW1wNEVDdTVIYnIteTlORjdjOTVmMlRjbDVQZTMzQzBQVU1EVjhaT19zT2N1UTNvMDkz?oc=5",
+      "title": "Iran war updates: Hormuz tanker hit, over 500 Houthi sites struck in Yemen - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdGtFcDZKSDFwcTM3cmNnTkI5bk4yYnNieVVMMWt5WjZ0d0UzWGRXRGdyRU5DZzA1NElhcGlJTUN6ZFplaUVBYUtqWmkyLXRZMDFVR2FwWS1xM0JrSWNzR0ZZanVJSm5MY2RJSllGMUxtU0FyZVhtRmlubnZjbWFvUzVuN1VlcmdTNG13XzE3ZWZNdnFOZWhjdFMtamxDbDRlT1hRMUlUajR3amdxQm5WOVluWkpkYUItZjJGN2N3WdIBxAFBVV95cUxNNkhXWXR4UElXME95M0xuYnRTaEJZcmpQbjZYOVBJRGEySzlDajZqLThnZ3FpTjZXcVpIMS1DY25TVlQta3NsMUFhSFRpTjdkTExJbXEyQWdWbDVHaTcxUzluYVVrdktiVGJQU2M2TW92TnlpQ09wYVJVcVU1ZFZkaF9xVXB3Z0FPbUU3bWU5amhRTW1wNEVDdTVIYnIteTlORjdjOTVmMlRjbDVQZTMzQzBQVU1EVjhaT19zT2N1UTNvMDkz?oc=5",
+      "source": "Al Jazeera",
+      "published": "2026-12-07T15:15:28+00:00",
+      "description": "Iran war updates: Hormuz tanker hit, over 500 Houthi sites struck in Yemen &nbsp;&nbsp; Al Jazeera"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNXNySlQ0N2E3TG45RXdOa1lvb3d6eWhJRDNxWW1qQTNsd3YyUnNubGFYNnNVNEdvaEtlMlNVQW43QUVyRW5nc2hzSEdyZ3J4aE5DdjlxXzN3alFkSzh4QnFWYm9sQWNoX1NoNFhrQkFCYnphSHJkMURWUzd1Z0VTVHpNRFN5eUxNaDlSWE1jd3dJQ2lYWWhReV80YVVjM3d0NWxldWZFVmY3WF9yYUxwSEI0dw?oc=5",
@@ -74,14 +370,6 @@
       "description": "Iran Mocks US Downing of F-16 After ‘Friendly Fire’ Name Change &nbsp;&nbsp; Newsweek"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeTF2VWNXVktKSHlnaDBmbGh2ZDlsRlJWT21qdkI5eTBySWxfczZIZjBJbDl6eHBTc2dLRFoyNzF4Qm9HU0tvYldWR1V0SzJIWFJjSGEySTFkUlhpdV9VUWRVb1RTTFBVNEtNZXVvWUc5aGYtWnNnQVdZdVh5a3BGVUVDUUhWNm9XV0hzbVVIemd6aXk3TmtHTXpaWE5fNFp6?oc=5",
-      "title": "Gadi Eisenkot backs Iran attacks after accusations he rushed announcement - The Times",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeTF2VWNXVktKSHlnaDBmbGh2ZDlsRlJWT21qdkI5eTBySWxfczZIZjBJbDl6eHBTc2dLRFoyNzF4Qm9HU0tvYldWR1V0SzJIWFJjSGEySTFkUlhpdV9VUWRVb1RTTFBVNEtNZXVvWUc5aGYtWnNnQVdZdVh5a3BGVUVDUUhWNm9XV0hzbVVIemd6aXk3TmtHTXpaWE5fNFp6?oc=5",
-      "source": "The Times",
-      "published": "2026-12-07T14:10:00+00:00",
-      "description": "Gadi Eisenkot backs Iran attacks after accusations he rushed announcement &nbsp;&nbsp; The Times"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa1F1bHFCWThnVU9NM19Xb3FibDl1RFJmM1JwYVl6eWdqVEc4V2JSM043VGVoQ2NlSi1kRDZNMmlHTzdSTjVmTjZMbm1PT3IwRkxIM2p4dVY0ZFhnQzBrMjlzWEFxaW9Cb19LOG0zZzctVHFna1E2MV8zOGRoMkN3RHhNaWg0Ql9XUVVCd0ZzbW5JQVJjTkVwT1dRR3NJVXdFSkVabzhwajRhdVZwRzdWdtIBtgFBVV95cUxOdDJCWHNnUGppbTNBaENzWUNXcmtORURiczcxN3EtbF9mQ0E2a1dxYV9sU2M0Mi1yLUJ4LTVMTXV0NmJpN2VlTWpSNEltajVSejEtWDc1d1o5Ykt0VjZWa3dTOXBSOFZNcHhNVTYtWEpyWHpfVXBtZUcyUEdqcTlDck1lNFVuR0pOSk42c0o1ZjZGSEpPTFlLSm5iamtmN0xqR3R6dndBVVFXSVhyZnVjdWw0QWxhdw?oc=5",
       "title": "Students’ Day reminds Iranians of the cost of US sanctions on education - Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa1F1bHFCWThnVU9NM19Xb3FibDl1RFJmM1JwYVl6eWdqVEc4V2JSM043VGVoQ2NlSi1kRDZNMmlHTzdSTjVmTjZMbm1PT3IwRkxIM2p4dVY0ZFhnQzBrMjlzWEFxaW9Cb19LOG0zZzctVHFna1E2MV8zOGRoMkN3RHhNaWg0Ql9XUVVCd0ZzbW5JQVJjTkVwT1dRR3NJVXdFSkVabzhwajRhdVZwRzdWdtIBtgFBVV95cUxOdDJCWHNnUGppbTNBaENzWUNXcmtORURiczcxN3EtbF9mQ0E2a1dxYV9sU2M0Mi1yLUJ4LTVMTXV0NmJpN2VlTWpSNEltajVSejEtWDc1d1o5Ykt0VjZWa3dTOXBSOFZNcHhNVTYtWEpyWHpfVXBtZUcyUEdqcTlDck1lNFVuR0pOSk42c0o1ZjZGSEpPTFlLSm5iamtmN0xqR3R6dndBVVFXSVhyZnVjdWw0QWxhdw?oc=5",
@@ -98,28 +386,12 @@
       "description": "U.S. Strikes Tanker Trying to Breach Blockade Against Iran &nbsp;&nbsp; Crude Oil Prices Today | OilPrice.com"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcXlTX2duZWFfSENyS0I4RlZibzV6bGM4cnhmQlU4QjhySmc4R3djc2JJeXc4N3hwV1NGMDlsWUpVVDJxdXY5ZnpEZlI4NEU2cEJEOXg0b2dFc3hWYzc1QV9sUVBENUNIQkE2N3hyX203TFJZd1QtSGg5SVVPcldCWC1fSXgyWk40SmhPazU5NDl2RHEyMnZ3cWZ5TU9Ra295ejd3QmZDZ0c2YmJOOW1ZTFloVU0?oc=5",
-      "title": "Iran-Linked Gas Tankers Struck as US Steps Up Blockade Pressure - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcXlTX2duZWFfSENyS0I4RlZibzV6bGM4cnhmQlU4QjhySmc4R3djc2JJeXc4N3hwV1NGMDlsWUpVVDJxdXY5ZnpEZlI4NEU2cEJEOXg0b2dFc3hWYzc1QV9sUVBENUNIQkE2N3hyX203TFJZd1QtSGg5SVVPcldCWC1fSXgyWk40SmhPazU5NDl2RHEyMnZ3cWZ5TU9Ra295ejd3QmZDZ0c2YmJOOW1ZTFloVU0?oc=5",
-      "source": "Bloomberg.com",
-      "published": "2026-12-07T12:57:30+00:00",
-      "description": "Iran-Linked Gas Tankers Struck as US Steps Up Blockade Pressure &nbsp;&nbsp; Bloomberg.com"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT3FJa0VGLVZsd3RUa0hiT1ZlQl9wdFJnRnRJUHhBYkFPZkVqOEdZS0xLMFl1M21mQzFSQlRaV21NMjlKWEhJTkJGM2ZFc282QW0xZlNrWUUzY1hVWlJfNElyLTRYdlBRNksxVFFTaGlldkEwOTZudEVUZjJNN18yNmJGOUM3SEFIay1WVjJkTkhhZHRzQXhQeWYydVU?oc=5",
       "title": "Iran’s Doctrine of Deniability and the Gulf’s Deterrence Dilemma - Middle East Council on Global Affairs",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT3FJa0VGLVZsd3RUa0hiT1ZlQl9wdFJnRnRJUHhBYkFPZkVqOEdZS0xLMFl1M21mQzFSQlRaV21NMjlKWEhJTkJGM2ZFc282QW0xZlNrWUUzY1hVWlJfNElyLTRYdlBRNksxVFFTaGlldkEwOTZudEVUZjJNN18yNmJGOUM3SEFIay1WVjJkTkhhZHRzQXhQeWYydVU?oc=5",
       "source": "Middle East Council on Global Affairs",
       "published": "2026-12-07T12:52:51+00:00",
       "description": "Iran’s Doctrine of Deniability and the Gulf’s Deterrence Dilemma &nbsp;&nbsp; Middle East Council on Global Affairs"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUjVjbnBVRGtNRVMwZnk4dnprYnJ0SE9idjJIM1Y2U3hlbFd2VkxqX2pPV3BqZ2hldzZXNF9Bay16NkpKVC1MYmhRbjE3TEFhMjdSa0x5Z0lPYnI4VUNQWUU3U3lvNmJOQW5sVkMyNkZRc2ZxWkJRWWNvdVdWbGFIVWNVbkRfZmQ3WTlzajhzckxiY1FhRldITWFMTW9zbnBVMV9UbVYwX00zRkVGTnlUd0ZoYlFQSzBlcHNKNXdfMENZOEc4bzE40gHMAUFVX3lxTE1mSkQ1TzZ6RWJSNTV6dzZ1eGNyZXhvNTBuRWZZMFJ6TWxKV2hBRWpGWXNIRTBHWGU1SFl5M1NOTkpXckRwcXBMSVM3cHl3MUtaR0VERXlMdk5kV1Y5LVMzOGRrUXZqajFYd1RCMjUwUnFfZVZNaVVvdmZCMGcxOV9GWlUtT1hwTlVvcHdrUDMzOVB5YUNEQkw0VDNNTDk5bWZ3TjF6RVpkM2ZFNWFrQVdOUDlueVdVQWRwUmNEMERxRlRhYzZvUWdOV1FOZA?oc=5",
-      "title": "Iran says US sanctions won’t increase Washington’s diplomatic leverage - Al Arabiya English",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUjVjbnBVRGtNRVMwZnk4dnprYnJ0SE9idjJIM1Y2U3hlbFd2VkxqX2pPV3BqZ2hldzZXNF9Bay16NkpKVC1MYmhRbjE3TEFhMjdSa0x5Z0lPYnI4VUNQWUU3U3lvNmJOQW5sVkMyNkZRc2ZxWkJRWWNvdVdWbGFIVWNVbkRfZmQ3WTlzajhzckxiY1FhRldITWFMTW9zbnBVMV9UbVYwX00zRkVGTnlUd0ZoYlFQSzBlcHNKNXdfMENZOEc4bzE40gHMAUFVX3lxTE1mSkQ1TzZ6RWJSNTV6dzZ1eGNyZXhvNTBuRWZZMFJ6TWxKV2hBRWpGWXNIRTBHWGU1SFl5M1NOTkpXckRwcXBMSVM3cHl3MUtaR0VERXlMdk5kV1Y5LVMzOGRrUXZqajFYd1RCMjUwUnFfZVZNaVVvdmZCMGcxOV9GWlUtT1hwTlVvcHdrUDMzOVB5YUNEQkw0VDNNTDk5bWZ3TjF6RVpkM2ZFNWFrQVdOUDlueVdVQWRwUmNEMERxRlRhYzZvUWdOV1FOZA?oc=5",
-      "source": "Al Arabiya English",
-      "published": "2026-12-07T12:43:00+00:00",
-      "description": "Iran says US sanctions won’t increase Washington’s diplomatic leverage &nbsp;&nbsp; Al Arabiya English"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GSWJaTWFITVZoNTVSSGlpZUYyOXFFTDlRNWhrUWZGNFpEa084bENlRktTZkFnT2xWdXRXR0VjMkdQU0hvczRsaENkX3F5c1BfRE8tZGxXZWZBSzR1?oc=5",
@@ -138,36 +410,12 @@
       "description": "Does the US have an exit strategy for the Iran war? &nbsp;&nbsp; Al Jazeera"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdUtsdzNzcDN5ZVl0VVlCSlc2bVAtcWhROHpaVURuMG9LTGpqbU9sWko4SF85T2d3V3h1VXcySThYcUpZWHFMaV9GbTVUaUVoWVduVUNWQzJCTFNQOHlOMGpndk0zZHZta1hkeWxsUzNSa1lHcHRhV2Y1Rm91RHZfdnotRm54YTRaa29xRVUydkxjOWdqOEdiSy1iX3FJeGdTVjNBem90RnR1Q05aYng5RURNVC1SV2FWMkJfUlRfRFo2cWhGMklSTE1tcE9nLXNjYlpF?oc=5",
-      "title": "Iran war needs independent probe similar to 9/11 Commission, Senate Democrats say - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdUtsdzNzcDN5ZVl0VVlCSlc2bVAtcWhROHpaVURuMG9LTGpqbU9sWko4SF85T2d3V3h1VXcySThYcUpZWHFMaV9GbTVUaUVoWVduVUNWQzJCTFNQOHlOMGpndk0zZHZta1hkeWxsUzNSa1lHcHRhV2Y1Rm91RHZfdnotRm54YTRaa29xRVUydkxjOWdqOEdiSy1iX3FJeGdTVjNBem90RnR1Q05aYng5RURNVC1SV2FWMkJfUlRfRFo2cWhGMklSTE1tcE9nLXNjYlpF?oc=5",
-      "source": "The Washington Post",
-      "published": "2026-12-07T11:00:38+00:00",
-      "description": "Iran war needs independent probe similar to 9/11 Commission, Senate Democrats say &nbsp;&nbsp; The Washington Post"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdHVqQjlTeDhHMjJVTUNoczY2c0twWnZNVmEzcGNqQ2VyeVF2bDdEVGo4Z21fM2RwekQxckRxNVZFR2xyZnAteE8tUnJscEJ0N0hoYnkwcjd6UGo3dE9vdjhHM01kWUFIeXFzN21BeUlvaUt4X2ltVm1DclR1OXFRQnlldXJZWFlqXzlaa3N3TUk0dEpmVGFz?oc=5",
-      "title": "Iran and US Target Commercial Ships in Strait of Hormuz - Sea News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdHVqQjlTeDhHMjJVTUNoczY2c0twWnZNVmEzcGNqQ2VyeVF2bDdEVGo4Z21fM2RwekQxckRxNVZFR2xyZnAteE8tUnJscEJ0N0hoYnkwcjd6UGo3dE9vdjhHM01kWUFIeXFzN21BeUlvaUt4X2ltVm1DclR1OXFRQnlldXJZWFlqXzlaa3N3TUk0dEpmVGFz?oc=5",
-      "source": "Sea News",
-      "published": "2026-12-07T10:53:21+00:00",
-      "description": "Iran and US Target Commercial Ships in Strait of Hormuz &nbsp;&nbsp; Sea News"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YWDlMeUNTNlhEMnFTRFpadTIxdDBTamdTSlUzck5UQWNJTnU1cUVReXhXdG4zR1l5c1FTS0ZiQnY5STFLSGwtdDdjUlIyRWh0a2lQS3ROX1Q4blk?oc=5",
       "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says - BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YWDlMeUNTNlhEMnFTRFpadTIxdDBTamdTSlUzck5UQWNJTnU1cUVReXhXdG4zR1l5c1FTS0ZiQnY5STFLSGwtdDdjUlIyRWh0a2lQS3ROX1Q4blk?oc=5",
       "source": "BBC",
       "published": "2026-12-07T10:49:32+00:00",
       "description": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says &nbsp;&nbsp; BBC"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcndnX3NIWjk1RHpDTVJqRHJzQTM1WVkwWkJJTExFbWc0S1hEazFWNWNiT1V3bTFnUFdMY05Hc3RMZG9NVlBWb3BSUDA3T0FXQWRlOTZpSmt4amRoNTVWalpuTXpkSlFhYmQ3OVJ6amxlNXpXaFpVckgzTVNDQ0lMaE5zSUFEcG9K0gGcAUFVX3lxTFAyQ3NDUHR6TE40Y0o0Y29fbVpBeVJ1eE01Z09Za21Mb2k3U3dvbVpBVG5uRXV1VUtQT29mbjFISm9lNG5SY0JmaHh5NXFlemhpNU1xREh3Ny0yZVowTkZLTWk4aTI0SnBtWm0yd2haQ29TWmJ6aDBvb2pEcThfbWp3SW96ZTFjOGZkSk12UXdTb0pKUDBLSlpxTTNDWA?oc=5",
-      "title": "Iran rejects US pressure, says Israeli leadership change makes no difference - Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcndnX3NIWjk1RHpDTVJqRHJzQTM1WVkwWkJJTExFbWc0S1hEazFWNWNiT1V3bTFnUFdMY05Hc3RMZG9NVlBWb3BSUDA3T0FXQWRlOTZpSmt4amRoNTVWalpuTXpkSlFhYmQ3OVJ6amxlNXpXaFpVckgzTVNDQ0lMaE5zSUFEcG9K0gGcAUFVX3lxTFAyQ3NDUHR6TE40Y0o0Y29fbVpBeVJ1eE01Z09Za21Mb2k3U3dvbVpBVG5uRXV1VUtQT29mbjFISm9lNG5SY0JmaHh5NXFlemhpNU1xREh3Ny0yZVowTkZLTWk4aTI0SnBtWm0yd2haQ29TWmJ6aDBvb2pEcThfbWp3SW96ZTFjOGZkSk12UXdTb0pKUDBLSlpxTTNDWA?oc=5",
-      "source": "Chosunbiz",
-      "published": "2026-12-07T10:46:00+00:00",
-      "description": "Iran rejects US pressure, says Israeli leadership change makes no difference &nbsp;&nbsp; Chosunbiz"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeG5tbk5rWXAyWjdMdEU2N09LWXFfZTJGWUYzZHZ4VmhxaDZlYVVGU1d2ZWFlY2p4aTBobkFSRU1xaTRlekxUSm5uM0dNUkMxaW5PQ2lFU1NTd2g4LWJROTMwbEhKSjN6X0FDRUtvRk1nMHVRTWhkOXktSi1HZm1yU1BsNXBoWUozNE9jeEc4VnI3YTlfc3JkZ1lTUXVhSDg?oc=5",
@@ -178,20 +426,20 @@
       "description": "Iran says US sanctions won’t raise diplomatic leverage &nbsp;&nbsp; Arab News"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPajA0SFNBUFc5bHhNSVRyVGIwYnlJeGw5bDJ6TS1aVERtWTJRWU5uLU9rSXBTeGZvdkozNEZ0eVdvTHczTHFaZGpWWWZ2WS1tTzdxS3lGOW1jVDFzTnVVbHl4N3hiM1NzNFdYX0JCOHBaUXJuZVJ5NGZNa3RFeDFXTkRUSFVIX3NmdEFjT0lFZzNqaHl4blE?oc=5",
-      "title": "U.S. Ambassador to the Holy See Made Massive Stock Trades as the Iran War Roiled Markets - NOTUS",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPajA0SFNBUFc5bHhNSVRyVGIwYnlJeGw5bDJ6TS1aVERtWTJRWU5uLU9rSXBTeGZvdkozNEZ0eVdvTHczTHFaZGpWWWZ2WS1tTzdxS3lGOW1jVDFzTnVVbHl4N3hiM1NzNFdYX0JCOHBaUXJuZVJ5NGZNa3RFeDFXTkRUSFVIX3NmdEFjT0lFZzNqaHl4blE?oc=5",
-      "source": "NOTUS",
-      "published": "2026-12-07T10:09:50+00:00",
-      "description": "U.S. Ambassador to the Holy See Made Massive Stock Trades as the Iran War Roiled Markets &nbsp;&nbsp; NOTUS"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaU9lRlVBVnMzU2RjS3l3WWtSOG05dmEyTEVwajJtM21TYmhtY2QxSERxcTVRUzNXWkVDQWVOVndvWHdTcE0wSVpZeEVhMVlsQUFlaTFvbWxkMkoyTjl2eVFaTHdsNGFCOFhkOG1JdXdvVGxDUVhHeEVGVUlOSWxSVzRlY1Q4X0RfNEgzSjB30gGTAUFVX3lxTE9NNnlUbHhzdnZrTF8yUTMyQi1QUnZVX0xzQzFpSnlub2VDU1pWQWRkOTVHd01ybDAtb0k0Q0R3UzJqb3NJVk93VXZOMkZNcDJISF9QaTBvVnlSM3N3b3NuQzM3RXRNS0ExSTVaelRJaDh3cUZzYVNCa200WHRvWTE3Y2VtSEZyWDFtZGZ0bXZWOHozTQ?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaU9lRlVBVnMzU2RjS3l3WWtSOG05dmEyTEVwajJtM21TYmhtY2QxSERxcTVRUzNXWkVDQWVOVndvWHdTcE0wSVpZeEVhMVlsQUFlaTFvbWxkMkoyTjl2eVFaTHdsNGFCOFhkOG1JdXdvVGxDUVhHeEVGVUlOSWxSVzRlY1Q4X0RfNEgzSjB3?oc=5",
       "title": "Protests in Lebanon, strikes in Yemen, and stalled US-Iran talks - The New Arab",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaU9lRlVBVnMzU2RjS3l3WWtSOG05dmEyTEVwajJtM21TYmhtY2QxSERxcTVRUzNXWkVDQWVOVndvWHdTcE0wSVpZeEVhMVlsQUFlaTFvbWxkMkoyTjl2eVFaTHdsNGFCOFhkOG1JdXdvVGxDUVhHeEVGVUlOSWxSVzRlY1Q4X0RfNEgzSjB30gGTAUFVX3lxTE9NNnlUbHhzdnZrTF8yUTMyQi1QUnZVX0xzQzFpSnlub2VDU1pWQWRkOTVHd01ybDAtb0k0Q0R3UzJqb3NJVk93VXZOMkZNcDJISF9QaTBvVnlSM3N3b3NuQzM3RXRNS0ExSTVaelRJaDh3cUZzYVNCa200WHRvWTE3Y2VtSEZyWDFtZGZ0bXZWOHozTQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaU9lRlVBVnMzU2RjS3l3WWtSOG05dmEyTEVwajJtM21TYmhtY2QxSERxcTVRUzNXWkVDQWVOVndvWHdTcE0wSVpZeEVhMVlsQUFlaTFvbWxkMkoyTjl2eVFaTHdsNGFCOFhkOG1JdXdvVGxDUVhHeEVGVUlOSWxSVzRlY1Q4X0RfNEgzSjB3?oc=5",
       "source": "The New Arab",
       "published": "2026-12-07T10:03:26+00:00",
       "description": "Protests in Lebanon, strikes in Yemen, and stalled US-Iran talks &nbsp;&nbsp; The New Arab"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HUUpxQmVJMldzZ2Z3SDNzNkhRU1RVdG12WUs5UHpoRVhEYlB2V3ZXaG5nUFZPdGtKYzk2QWx6SkwtMmVEcGJoaHEzNUhnN1JrY2trRS1sYXN0SlJmU3VuMXNCQjFsZmU4UHFDVmdlWlAteGJudHozN2Z5V0w0ZlU?oc=5",
+      "title": "UPDATES: US War on Iran, Day 284 — Trump Administration Split Over Next Move - EA WorldView",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HUUpxQmVJMldzZ2Z3SDNzNkhRU1RVdG12WUs5UHpoRVhEYlB2V3ZXaG5nUFZPdGtKYzk2QWx6SkwtMmVEcGJoaHEzNUhnN1JrY2trRS1sYXN0SlJmU3VuMXNCQjFsZmU4UHFDVmdlWlAteGJudHozN2Z5V0w0ZlU?oc=5",
+      "source": "EA WorldView",
+      "published": "2026-12-07T09:43:19+00:00",
+      "description": "UPDATES: US War on Iran, Day 284 — Trump Administration Split Over Next Move &nbsp;&nbsp; EA WorldView"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQak1uaWRja1VhNV9ETmRTVFYySlZDcWhMdjJ0X1JXSWxhcjNpbnM4eXo1YzVXMFhzcExEMjJFei03NmR5cGVZcnlvY1BIdEsyc241Tzd0bUdBOWxWd2VreXdLenZVVXN1ZFE1dU1oZTl5ZmFWSGdqUWt4eFFKZGpDeDdWazJGY2xDYVo5aDFkUnBnUzUxU1AzSDN1Qms?oc=5",
@@ -202,28 +450,12 @@
       "description": "‘Friendly Fire’ Term Dropped After U.S. Fighter Jet ‘Incorrectly Targeted’ &nbsp;&nbsp; Time Magazine"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMmduUWQ0eVZqTTlZYWlEZzlYQlpMTVVNZ1dmSFF1RVZJTzhDRjRCc1lqRnpreEMxRnlSZjBqWHlfZzBVVVVYWkhtdDJmZWlTTmZ4NGExcnYtaUMwaE5kUnFIeUlaOHlHbVlqWVplZ1ZIZjFZVXRzRVRKOWIzNDRPS1BfTnU?oc=5",
-      "title": "US strikes Iran-linked tanker after blockade warnings ignored - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMmduUWQ0eVZqTTlZYWlEZzlYQlpMTVVNZ1dmSFF1RVZJTzhDRjRCc1lqRnpreEMxRnlSZjBqWHlfZzBVVVVYWkhtdDJmZWlTTmZ4NGExcnYtaUMwaE5kUnFIeUlaOHlHbVlqWVplZ1ZIZjFZVXRzRVRKOWIzNDRPS1BfTnU?oc=5",
-      "source": "Yahoo",
-      "published": "2026-12-07T08:54:28+00:00",
-      "description": "US strikes Iran-linked tanker after blockade warnings ignored &nbsp;&nbsp; Yahoo"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaXZCYkFLak05RkYyY3dZUXBaV21Fcjh0emVESUNkRTBiOE5QODlMajNPaFdfZzZERTlWRGpSMnN5aE5VU1o5OE1nUldqRlZRd3dtd1ZhXzVTMjhhUzFzZ3NVSERWZ0lHNHcxZkZaYVhoSDZ6ZXI5LWlJZ3dtSzQ2WVJ1Q2FreFVo?oc=5",
-      "title": "Qatar seeks to shield US defence partnership from Iran tensions - The Arab Weekly",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaXZCYkFLak05RkYyY3dZUXBaV21Fcjh0emVESUNkRTBiOE5QODlMajNPaFdfZzZERTlWRGpSMnN5aE5VU1o5OE1nUldqRlZRd3dtd1ZhXzVTMjhhUzFzZ3NVSERWZ0lHNHcxZkZaYVhoSDZ6ZXI5LWlJZ3dtSzQ2WVJ1Q2FreFVo?oc=5",
-      "source": "The Arab Weekly",
-      "published": "2026-12-07T08:28:53+00:00",
-      "description": "Qatar seeks to shield US defence partnership from Iran tensions &nbsp;&nbsp; The Arab Weekly"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUk5hNVVkUUYwcG02MnhIYmo2RmVNRVdzZWpBREJuOFY3OC1mX0dqcVNITmM5NW9RNWtlUE9XOWZYT0FjRnRTVklWZlpUSERwdDNOdk9iLXlSSC1CZ1JYQzhBOHl0ZFBPMnNTLWVhV2NvNEo4SUJyQWk5MGFEeVFSa0RvZ1h1Z084aU9ZUFMxdmxJMTI5N0dISk9iSDhjd9IBowFBVV95cUxNbnhEMmF3bTdaNjlmQXdETDdYTzV3N215UkpBVENrYV9TQnRjOWs5dXlOQWdyWWFReXE1TWhxT1FMa2F4MEFVaE9WVHhHTGtyWWV3cEE3VnE2dWZncnFQcFd6cTR5QVh0cGpRSm9xTndjZUJvRkdoWEc4ZmppTXdHSmw1U2VoczljSktVdFhTMUdMdWdRU0Mzek1qYmJNRy1JSldz?oc=5",
-      "title": "US military attacks LPG tanker in Gulf of Oman - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUk5hNVVkUUYwcG02MnhIYmo2RmVNRVdzZWpBREJuOFY3OC1mX0dqcVNITmM5NW9RNWtlUE9XOWZYT0FjRnRTVklWZlpUSERwdDNOdk9iLXlSSC1CZ1JYQzhBOHl0ZFBPMnNTLWVhV2NvNEo4SUJyQWk5MGFEeVFSa0RvZ1h1Z084aU9ZUFMxdmxJMTI5N0dISk9iSDhjd9IBowFBVV95cUxNbnhEMmF3bTdaNjlmQXdETDdYTzV3N215UkpBVENrYV9TQnRjOWs5dXlOQWdyWWFReXE1TWhxT1FMa2F4MEFVaE9WVHhHTGtyWWV3cEE3VnE2dWZncnFQcFd6cTR5QVh0cGpRSm9xTndjZUJvRkdoWEc4ZmppTXdHSmw1U2VoczljSktVdFhTMUdMdWdRU0Mzek1qYmJNRy1JSldz?oc=5",
-      "source": "Al Jazeera",
-      "published": "2026-12-07T08:08:11+00:00",
-      "description": "US military attacks LPG tanker in Gulf of Oman &nbsp;&nbsp; Al Jazeera"
+      "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdHVqQjlTeDhHMjJVTUNoczY2c0twWnZNVmEzcGNqQ2VyeVF2bDdEVGo4Z21fM2RwekQxckRxNVZFR2xyZnAteE8tUnJscEJ0N0hoYnkwcjd6UGo3dE9vdjhHM01kWUFIeXFzN21BeUlvaUt4X2ltVm1DclR1OXFRQnlldXJZWFlqXzlaa3N3TUk0dEpmVGFz?oc=5",
+      "title": "Iran and US Target Commercial Ships in Strait of Hormuz - Sea News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdHVqQjlTeDhHMjJVTUNoczY2c0twWnZNVmEzcGNqQ2VyeVF2bDdEVGo4Z21fM2RwekQxckRxNVZFR2xyZnAteE8tUnJscEJ0N0hoYnkwcjd6UGo3dE9vdjhHM01kWUFIeXFzN21BeUlvaUt4X2ltVm1DclR1OXFRQnlldXJZWFlqXzlaa3N3TUk0dEpmVGFz?oc=5",
+      "source": "Sea News",
+      "published": "2026-12-07T07:53:21+00:00",
+      "description": "Iran and US Target Commercial Ships in Strait of Hormuz &nbsp;&nbsp; Sea News"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU2h5dzQ5dkUyRDl1UXBmcHJNUXljeElQYTFTcEN5V1o3QWpQUWNJR3E1Rl9SQXRvaUpwM2xxckJiRGNQZEVfZDRCQmhVSVdLdVVaNE5FUnFuVF9YXzAwMVJlaGFTOVN0MGY1cXZTXzE1THFhS0JzZVowcmxtVlR0LVlPRFhINDJxZmFrRTRxU1BIYm9qSzlsSW80VU9iM3pQbTJN?oc=5",
@@ -242,244 +474,12 @@
       "description": "Iran offers to reopen Strait of Hormuz in 2 days if US meets 7 demands &nbsp;&nbsp; The Business Standard"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZTh6aXVVNnZGR2RXaUQ0NlgyNE9LcE1GTmxQclNTc1luRTJvakstbGNEZ2ZZUGd2TlVUMmgyelQ1aUtxN1BGMmpublI1ZU8yWDVIUTEyZVNZemhvR0N1TlRDZmJiTkRfQ0dJYlNEa2JKQ19lRjZlNm5UWWRFN1ZzOHBReFB1LTNNTkl5eUNKZ1Z5U094NElISW5ObEpER1AxY19YcF9qdHUxUnhNZUFEZzlmNC14Zw?oc=5",
-      "title": "How Iran could be exploiting busy smuggling routes to threaten Gulf shipping - The Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZTh6aXVVNnZGR2RXaUQ0NlgyNE9LcE1GTmxQclNTc1luRTJvakstbGNEZ2ZZUGd2TlVUMmgyelQ1aUtxN1BGMmpublI1ZU8yWDVIUTEyZVNZemhvR0N1TlRDZmJiTkRfQ0dJYlNEa2JKQ19lRjZlNm5UWWRFN1ZzOHBReFB1LTNNTkl5eUNKZ1Z5U094NElISW5ObEpER1AxY19YcF9qdHUxUnhNZUFEZzlmNC14Zw?oc=5",
-      "source": "The Business Standard",
-      "published": "2026-12-07T06:17:02+00:00",
-      "description": "How Iran could be exploiting busy smuggling routes to threaten Gulf shipping &nbsp;&nbsp; The Business Standard"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ0p0VXZSOFd1cElWNVBvbERsUnJ1NW1rZTFGN3RQOHVBVFg0Q3RKYWtxRmk1U3FHX3Flb0pTeWp0LXR2SXFVbWpnRzhtQTAyZnJSa3V5dnhJX25xZXplMGRHSzZqYnRlOWNVU1VtcjI2bzQ0bkdFSWRmS0p5SjlOT2Z0bUlMdnBhVjlyWHg2SGd2WHRFc0pRNEoxZXdKN3dwZWZlZVFhMA?oc=5",
       "title": "Iran hits five ships in Gulf of Oman targeting STS operations - Seatrade Maritime News",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ0p0VXZSOFd1cElWNVBvbERsUnJ1NW1rZTFGN3RQOHVBVFg0Q3RKYWtxRmk1U3FHX3Flb0pTeWp0LXR2SXFVbWpnRzhtQTAyZnJSa3V5dnhJX25xZXplMGRHSzZqYnRlOWNVU1VtcjI2bzQ0bkdFSWRmS0p5SjlOT2Z0bUlMdnBhVjlyWHg2SGd2WHRFc0pRNEoxZXdKN3dwZWZlZVFhMA?oc=5",
       "source": "Seatrade Maritime News",
       "published": "2026-12-07T05:20:49+00:00",
       "description": "Iran hits five ships in Gulf of Oman targeting STS operations &nbsp;&nbsp; Seatrade Maritime News"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbUw2Z2VKc0c2Mlcwdk1SaVBIMUJjMTE0aWlLWDN3Mnc2MExocVRpUkN2cnJMM3VSOGhKOHBLRDhSQzEzNHhOdUE3OVdfUlFpdkdGYWZ6UlJwQXZ2UmtBdzhrcVdxUzFtT2wtd082RGsxd3E1XzFBUGt3bWxRX1NsSGs2ODJUSUhVRnpKQXhxQWMxdmdBUjYwUXhB?oc=5",
-      "title": "Russian engines could someday put the US in Iran’s missile range - Asia Times",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbUw2Z2VKc0c2Mlcwdk1SaVBIMUJjMTE0aWlLWDN3Mnc2MExocVRpUkN2cnJMM3VSOGhKOHBLRDhSQzEzNHhOdUE3OVdfUlFpdkdGYWZ6UlJwQXZ2UmtBdzhrcVdxUzFtT2wtd082RGsxd3E1XzFBUGt3bWxRX1NsSGs2ODJUSUhVRnpKQXhxQWMxdmdBUjYwUXhB?oc=5",
-      "source": "Asia Times",
-      "published": "2026-12-07T04:07:34+00:00",
-      "description": "Russian engines could someday put the US in Iran’s missile range &nbsp;&nbsp; Asia Times"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzVVcGFqTmltRmM3UnN1eEZyYVhLUlRaLVUtamtsNWJ5SGFPZjk0NlZwdG1YWDJ5WEdNZXJtLW9zX3c5NjBQMFc3bHpIbWhjQU9IeUF0dnZHN1BYN1FEekU3RGJIdzJZQkVMQVctMWdPTVM1MDBvSFpDMGJDVXo2YzQ0WTExdmtvQVlQQ3Y0TTVLcU15ODBmLXY2WlRURGMwc05oa2plT2tqMlJtdHAzS3FOUVlROW5vMlppcGxONWNBNU80OV83d1Fhc0hlenBP?oc=5",
-      "title": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzVVcGFqTmltRmM3UnN1eEZyYVhLUlRaLVUtamtsNWJ5SGFPZjk0NlZwdG1YWDJ5WEdNZXJtLW9zX3c5NjBQMFc3bHpIbWhjQU9IeUF0dnZHN1BYN1FEekU3RGJIdzJZQkVMQVctMWdPTVM1MDBvSFpDMGJDVXo2YzQ0WTExdmtvQVlQQ3Y0TTVLcU15ODBmLXY2WlRURGMwc05oa2plT2tqMlJtdHAzS3FOUVlROW5vMlppcGxONWNBNU80OV83d1Fhc0hlenBP?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-07T02:28:09+00:00",
-      "description": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says &nbsp;&nbsp; Reuters"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5TkgwZlhsWDk2UGRqUFg0SHRCUGlDVTNjeVphNlY2RWpTMlNKVVh6ZVBnRXZ0UlVYMEIxYjZFSDdIbjA2SHdKLWpZUHNPb0xWaXFMV3p3?oc=5",
-      "title": "US military strikes commercial tanker attempting to breach Iran blockade - Fox News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5TkgwZlhsWDk2UGRqUFg0SHRCUGlDVTNjeVphNlY2RWpTMlNKVVh6ZVBnRXZ0UlVYMEIxYjZFSDdIbjA2SHdKLWpZUHNPb0xWaXFMV3p3?oc=5",
-      "source": "Fox News",
-      "published": "2026-12-07T02:19:21+00:00",
-      "description": "US military strikes commercial tanker attempting to breach Iran blockade &nbsp;&nbsp; Fox News"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdlNYVFNmTlFQd0lGeUpNdU1wQmRPRjF0YUNmbkNaNzhHcTFxMkE3VEZNQkJrSE4wOXRYZHdpc2JnbGo3ZHpqbXIyTEhJdFlKZmVSdmVib0NzcEtrNzhTUTlyMk43MHUxOEZqQXFjeXVZNVdHU2p5UHdqSFBWQ2xONjZBV3JfZEFoa3lNY3ZqbjBTQ0lxY3ZXUWtvZXAzdGxLYzNHVlRLMzhlb3RERUE?oc=5",
-      "title": "A Wartime Middle East Is Learning the Limits of American Power - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdlNYVFNmTlFQd0lGeUpNdU1wQmRPRjF0YUNmbkNaNzhHcTFxMkE3VEZNQkJrSE4wOXRYZHdpc2JnbGo3ZHpqbXIyTEhJdFlKZmVSdmVib0NzcEtrNzhTUTlyMk43MHUxOEZqQXFjeXVZNVdHU2p5UHdqSFBWQ2xONjZBV3JfZEFoa3lNY3ZqbjBTQ0lxY3ZXUWtvZXAzdGxLYzNHVlRLMzhlb3RERUE?oc=5",
-      "source": "WSJ",
-      "published": "2026-12-07T00:00:00+00:00",
-      "description": "A Wartime Middle East Is Learning the Limits of American Power &nbsp;&nbsp; WSJ Iran live updates: Ball in America's court, Araghchi says amid stalled peace talks &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos Iran says U.S. has signaled interest in Hormuz plan despite Trump’s rhetoric &nbsp;&nbsp; MS NOW"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zMUR1dUhuRk5vdnZvMFdYeDhjMnFscEIzQUJlQ256aWJlNFlhemVoN01UbS1OMjYwSUFJMkFZTms2OTJmc2d1WXJVUllvOTI2UVRBMHNR?oc=5",
-      "title": "US strikes Iran-linked tanker in Gulf of Oman - Fox News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zMUR1dUhuRk5vdnZvMFdYeDhjMnFscEIzQUJlQ256aWJlNFlhemVoN01UbS1OMjYwSUFJMkFZTms2OTJmc2d1WXJVUllvOTI2UVRBMHNR?oc=5",
-      "source": "Fox News",
-      "published": "2026-12-06T23:45:44+00:00",
-      "description": "US strikes Iran-linked tanker in Gulf of Oman &nbsp;&nbsp; Fox News"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbVplVV81S3l0UDAtdTdmbkREdFM5Z3ZiTC1ib0kzQ1BBRDhRSlpicEJIcm1WRk5aOWpHMklWRjcteW1ROVlUQmJJM3JfMWV0YkNjUERTSVJ5RWxJakJ6UGp2cmFSZ05CaHFVcEI2aDdjcVd5UGFsNFczbTItajFDZG11c08?oc=5",
-      "title": "Iran Update, December 6, 2026 - Institute for the Study of War",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbVplVV81S3l0UDAtdTdmbkREdFM5Z3ZiTC1ib0kzQ1BBRDhRSlpicEJIcm1WRk5aOWpHMklWRjcteW1ROVlUQmJJM3JfMWV0YkNjUERTSVJ5RWxJakJ6UGp2cmFSZ05CaHFVcEI2aDdjcVd5UGFsNFczbTItajFDZG11c08?oc=5",
-      "source": "Institute for the Study of War",
-      "published": "2026-12-06T23:23:37+00:00",
-      "description": "Iran Update, December 6, 2026 &nbsp;&nbsp; Institute for the Study of War"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wU3JhbFFEOFRlNHdreE9GbXNMVFcwcUJ2N1dTeFVpUXlmOW82MVNNOTNGWjV3Vzh5WG9oRWJlaFpOR05ITG9CSW1rTElLSDc3YVE?oc=5",
-      "title": "As oil revenue dries up, the Islamic Republic’s grip is tested - Iran International",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wU3JhbFFEOFRlNHdreE9GbXNMVFcwcUJ2N1dTeFVpUXlmOW82MVNNOTNGWjV3Vzh5WG9oRWJlaFpOR05ITG9CSW1rTElLSDc3YVE?oc=5",
-      "source": "Iran International",
-      "published": "2026-12-06T23:23:02+00:00",
-      "description": "As oil revenue dries up, the Islamic Republic’s grip is tested &nbsp;&nbsp; Iran International"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWGVGR0Z6U19hbS1icU1hMy05VjVoZDZaNF9Hd29wMGtvVDJkMXgzQ0cyWS1fcW85V2wxclhqQ2RBYXhvMEZaSmxVSkhEVmlhaUhTUXhNQUlwbkNnQ01oOHlXRzVjM0hMY2JBMDZJVEtDZ194YTZfWEIteEVET0FnTEZ2R211U1BZUE5BNTc2Und1UTJUR0I1eTFzekVDb3ZlOTlyeDltQnBPZmhwYnhoSDNrZ2JpdUE2RUZDWkFYS3A4ajllRnVWUVVuZ2ExQjVRdnJfV3MxVQ?oc=5",
-      "title": "Iran’s IRGC Navy Says Five Oil Tankers Caught Fire After Severe Explosions in Strait of Hormuz: who 12 outlets blamed - NewsCord",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWGVGR0Z6U19hbS1icU1hMy05VjVoZDZaNF9Hd29wMGtvVDJkMXgzQ0cyWS1fcW85V2wxclhqQ2RBYXhvMEZaSmxVSkhEVmlhaUhTUXhNQUlwbkNnQ01oOHlXRzVjM0hMY2JBMDZJVEtDZ194YTZfWEIteEVET0FnTEZ2R211U1BZUE5BNTc2Und1UTJUR0I1eTFzekVDb3ZlOTlyeDltQnBPZmhwYnhoSDNrZ2JpdUE2RUZDWkFYS3A4ajllRnVWUVVuZ2ExQjVRdnJfV3MxVQ?oc=5",
-      "source": "NewsCord",
-      "published": "2026-12-06T23:22:46+00:00",
-      "description": "Iran’s IRGC Navy Says Five Oil Tankers Caught Fire After Severe Explosions in Strait of Hormuz: who 12 outlets blamed &nbsp;&nbsp; NewsCord"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb2ZhYkhkMEpNY2dyY2xyYmhRM3lNUUJ0Nm5nVEhVTE5tVTk2Ri1EbkR4dmxTQWZvWU9zeUlIN3NxWWRfb1IxVDVmMXZHX1l0WUpfOGN5dzdNblNudmhiUGtPT3pZSjcxSmM2Wmw2cVBYNUJFZFZSVWRLS1ZkdUx1c0s3QURUeXpxWV8xOGtSSjhTUjE4MTFZ0gGcAUFVX3lxTE9GM1FPT2Z2cnpjeGU1U2E5WHJDall0c0RpOEVUcUxJRnRlYkVmUTJBQ0RGZHdjZWx4SFU1Z3pBQzBwTklpQl95ZlpYcC1zUHY3aE54U253UEkxN2w2OUpvX2xsRVFVWW9yczVIbXdwZmd3Q1VFYlNqYy1xckYtaTh1TmROcDFBQUJGRVJ5RXBuWjcyMGxrMmtZQng4ag?oc=5",
-      "title": "US military disables tanker attempting to break Iran naval blockade in Gulf of Oman - The Hill",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb2ZhYkhkMEpNY2dyY2xyYmhRM3lNUUJ0Nm5nVEhVTE5tVTk2Ri1EbkR4dmxTQWZvWU9zeUlIN3NxWWRfb1IxVDVmMXZHX1l0WUpfOGN5dzdNblNudmhiUGtPT3pZSjcxSmM2Wmw2cVBYNUJFZFZSVWRLS1ZkdUx1c0s3QURUeXpxWV8xOGtSSjhTUjE4MTFZ0gGcAUFVX3lxTE9GM1FPT2Z2cnpjeGU1U2E5WHJDall0c0RpOEVUcUxJRnRlYkVmUTJBQ0RGZHdjZWx4SFU1Z3pBQzBwTklpQl95ZlpYcC1zUHY3aE54U253UEkxN2w2OUpvX2xsRVFVWW9yczVIbXdwZmd3Q1VFYlNqYy1xckYtaTh1TmROcDFBQUJGRVJ5RXBuWjcyMGxrMmtZQng4ag?oc=5",
-      "source": "The Hill",
-      "published": "2026-12-06T23:22:00+00:00",
-      "description": "US military disables tanker attempting to break Iran naval blockade in Gulf of Oman &nbsp;&nbsp; The Hill"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeGV6UmV6WG1ZSTM0TER2VHRlSDU0NDk2eV9IRHgwZ3M2MzNreEdFanJiS1BiSnlpdmdYV3hjZ0VheUV0bWFUUV9wdlNlRHRpeE9BbUYwMUNSUVRxUjZjeW5jbmh4VjM1OGZyYkdaTVM2eUZDTUNOXzR5c3VTdDQtZlh1ZUJqUUY0QnVRTEV5WVBtOG9xN3dfQlctSHh4YUlGZVQ4akVrSC1QX09tYUJPRtIBtgFBVV95cUxOLWloMzRqN05jb2xHaU1Mb3A0VXZEaFY2cWNIUTNSV01rRm1IVVZEbWlkTUR4SktMY1NGUm0walZFZmJyV280bVdjdy1mNUNvelJJemowY1ZWN21fS0lSdnlBdkctTlBsZDU5QXYtQ2R3M0R3UTdZMkhYeGZZaVpjMGwzSm1fVzdwWlN2c1hJWl9qYVpGUVBOUW1GTlFvUlZCZno2Nnd1ak5LVzR6ZTdrRnJmMXhkdw?oc=5",
-      "title": "US strikes Iran-linked tanker in Gulf of Oman as crew repeatedly ignores blockade warnings - Fox News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeGV6UmV6WG1ZSTM0TER2VHRlSDU0NDk2eV9IRHgwZ3M2MzNreEdFanJiS1BiSnlpdmdYV3hjZ0VheUV0bWFUUV9wdlNlRHRpeE9BbUYwMUNSUVRxUjZjeW5jbmh4VjM1OGZyYkdaTVM2eUZDTUNOXzR5c3VTdDQtZlh1ZUJqUUY0QnVRTEV5WVBtOG9xN3dfQlctSHh4YUlGZVQ4akVrSC1QX09tYUJPRtIBtgFBVV95cUxOLWloMzRqN05jb2xHaU1Mb3A0VXZEaFY2cWNIUTNSV01rRm1IVVZEbWlkTUR4SktMY1NGUm0walZFZmJyV280bVdjdy1mNUNvelJJemowY1ZWN21fS0lSdnlBdkctTlBsZDU5QXYtQ2R3M0R3UTdZMkhYeGZZaVpjMGwzSm1fVzdwWlN2c1hJWl9qYVpGUVBOUW1GTlFvUlZCZno2Nnd1ak5LVzR6ZTdrRnJmMXhkdw?oc=5",
-      "source": "Fox News",
-      "published": "2026-12-06T23:17:39+00:00",
-      "description": "US strikes Iran-linked tanker in Gulf of Oman as crew repeatedly ignores blockade warnings &nbsp;&nbsp; Fox News"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN0h2WHJtZXpXS0cwX2JiaVQ5aHh2bWZQMWZSSjdRSE1QTElnc29TLWgxYzBkR250QzI0dnZmN1RjSVlNNHZLZ0c3YkpMaVhTczZheTB0QkVRZ2p3S05wTVoxV2N2MTlmckJDaVhXeDc1R2I5LVRhdXlRMWRoOW94MTlYSDQ1TVpyZWdDbHIxNjRZQQ?oc=5",
-      "title": "Israel’s Netanyahu Faces Ouster: What It Means for Trump - Newsweek",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN0h2WHJtZXpXS0cwX2JiaVQ5aHh2bWZQMWZSSjdRSE1QTElnc29TLWgxYzBkR250QzI0dnZmN1RjSVlNNHZLZ0c3YkpMaVhTczZheTB0QkVRZ2p3S05wTVoxV2N2MTlmckJDaVhXeDc1R2I5LVRhdXlRMWRoOW94MTlYSDQ1TVpyZWdDbHIxNjRZQQ?oc=5",
-      "source": "Newsweek",
-      "published": "2026-12-06T22:34:00+00:00",
-      "description": "Israel’s Netanyahu Faces Ouster: What It Means for Trump &nbsp;&nbsp; Newsweek"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSU9INVo2VUt1V0VELUcwdXlYakpCRU5OZ09VbmdwU21ZdjVVVnd5LVJaNkpra2hfXzlmVUlrTkJyNFpGcFRxd1o2TE5PcGJZMzd5MDZvMmVVT3d0OGhOTlZ1UGx1SnpwSzZhNlRfQ1JmSlJRQWJ2T0FMZTFLOHlqd3I0VDQ3NkxmOEhfbGcxNUpqbTZUTzJrMktSal9KWjlQcGdUQmlMUHpiS21KbUUyYk15UVpfUEpKQjFuVGhWUGYzSTBFa2pkY2lvT091S2NSV284aXpiSll1YTA?oc=5",
-      "title": "F-16 that went down near Iran was mistakenly targeted by U.S. aircraft, military says - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSU9INVo2VUt1V0VELUcwdXlYakpCRU5OZ09VbmdwU21ZdjVVVnd5LVJaNkpra2hfXzlmVUlrTkJyNFpGcFRxd1o2TE5PcGJZMzd5MDZvMmVVT3d0OGhOTlZ1UGx1SnpwSzZhNlRfQ1JmSlJRQWJ2T0FMZTFLOHlqd3I0VDQ3NkxmOEhfbGcxNUpqbTZUTzJrMktSal9KWjlQcGdUQmlMUHpiS21KbUUyYk15UVpfUEpKQjFuVGhWUGYzSTBFa2pkY2lvT091S2NSV284aXpiSll1YTA?oc=5",
-      "source": "The Washington Post",
-      "published": "2026-12-06T22:31:43+00:00",
-      "description": "F-16 that went down near Iran was mistakenly targeted by U.S. aircraft, military says &nbsp;&nbsp; The Washington Post"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcFJvLXJWM1RmWUZrTm44NWRwUklULTlSc0stNlRabTFPRTEtUGNmdHctbGU0WkNGR0t5QURIMDlqNE9JV3JlR2FmbjBmbnI5Rl9JcW9McWZ3MGVjUjdzV2ZXaU45Z3JFSXhiTkJIM2FqN3RjckhJY3JHNjdUU3NVREF2bkJta1ZPcy1OOW53c25lY3ExaGxCdF8ySTBfWENlNE5OdDItTENFMWMwU2Y0cWg0bjVXTVdmR0dTa2xoTHk?oc=5",
-      "title": "U.S. Says Friendly Fire Brought Down F-16 Near Strait of Hormuz - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcFJvLXJWM1RmWUZrTm44NWRwUklULTlSc0stNlRabTFPRTEtUGNmdHctbGU0WkNGR0t5QURIMDlqNE9JV3JlR2FmbjBmbnI5Rl9JcW9McWZ3MGVjUjdzV2ZXaU45Z3JFSXhiTkJIM2FqN3RjckhJY3JHNjdUU3NVREF2bkJta1ZPcy1OOW53c25lY3ExaGxCdF8ySTBfWENlNE5OdDItTENFMWMwU2Y0cWg0bjVXTVdmR0dTa2xoTHk?oc=5",
-      "source": "WSJ",
-      "published": "2026-12-06T22:25:00+00:00",
-      "description": "U.S. Says Friendly Fire Brought Down F-16 Near Strait of Hormuz &nbsp;&nbsp; WSJ"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRGJ0c0lBQ3FBX1ByQkVQRVFhOUktMi1EYmhuMkd6QXhaTnBZNXU5M2k4NWhsY2lEUk5jLWc2LXdGQmdmdFpMaEtuT2J5TVBXMmhzVXRDY3RYS3c5ZXhxMlNRdnNqN1cyeUJ2Zy1MS3NIeUNBeW1zQ0hmMkpubHFnNEYyc0VQWjRZR2Q5WVk3dEJJeG03NzJsTFo5VzhnblUtaGxmU0Z1bGU4TDBPU29ydnFYNjdrYVlzNmZ2dkk1VXJkd25LZDBwc05zMFRFUdIB0wFBVV95cUxPVVlBX2FJM1FtMUxkUmJaVFRzRG15dWlwTmh5YlNLMXdSanV1TkFwWTc4emdic0FvOFBTZ25wNjRNbVlBSUdPYnZrbFVjQWVYeHVMeUhfaXQ0T0hUM1E1UUN2X3FzQnI2VWN5SzQ0MnVvaDQtT1g0T0ZJcHZUMjRnbnpCamFTWDhjekx2UTFKM1ktclhtX013SjlraEZsU3p2a1RWc1hzRkI3TG9RZTNrbnBUM1VpSGFzOHRXdGNvRmZsTmZXY2hmSnlqNHkweWE1NkxR?oc=5",
-      "title": "F-16 crashed near Strait of Hormuz after 'incorrect targeting' by another U.S. aircraft, military says - PBS",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRGJ0c0lBQ3FBX1ByQkVQRVFhOUktMi1EYmhuMkd6QXhaTnBZNXU5M2k4NWhsY2lEUk5jLWc2LXdGQmdmdFpMaEtuT2J5TVBXMmhzVXRDY3RYS3c5ZXhxMlNRdnNqN1cyeUJ2Zy1MS3NIeUNBeW1zQ0hmMkpubHFnNEYyc0VQWjRZR2Q5WVk3dEJJeG03NzJsTFo5VzhnblUtaGxmU0Z1bGU4TDBPU29ydnFYNjdrYVlzNmZ2dkk1VXJkd25LZDBwc05zMFRFUdIB0wFBVV95cUxPVVlBX2FJM1FtMUxkUmJaVFRzRG15dWlwTmh5YlNLMXdSanV1TkFwWTc4emdic0FvOFBTZ25wNjRNbVlBSUdPYnZrbFVjQWVYeHVMeUhfaXQ0T0hUM1E1UUN2X3FzQnI2VWN5SzQ0MnVvaDQtT1g0T0ZJcHZUMjRnbnpCamFTWDhjekx2UTFKM1ktclhtX013SjlraEZsU3p2a1RWc1hzRkI3TG9RZTNrbnBUM1VpSGFzOHRXdGNvRmZsTmZXY2hmSnlqNHkweWE1NkxR?oc=5",
-      "source": "PBS",
-      "published": "2026-12-06T21:49:24+00:00",
-      "description": "F-16 crashed near Strait of Hormuz after 'incorrect targeting' by another U.S. aircraft, military says &nbsp;&nbsp; PBS"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWHNVTWZvVWItUktaLWtwVUZfbTF2V1NpVDQ5MUlHcTRnUXF6LXR4TXp1MDNSeTFlTTZRWWl5Q3B1aWt0N2VIRnhMS0QwWngxZGpvdG8zYzdoNnRENjI2ZUxUbjRjVXBaUWJYZEFHRGRzS0t3SGZCVGt6MVdlc1FYRjMzWWlyb3RqODZSZU9sRzlUb1lDSW9DVTlGZUlxbEd3SDh5YzN4MG10R0xr0gGyAUFVX3lxTFBHRnNxX3pPSkRfNXBQQU9WYmwwTGh5NGtxckZuUmplb1lVdWdwVjF3RzZweVN4RWVrXzExaWZMSHM4eEFyRnFINjJNazdqaHN2QVZPWTFqbjAzVnZpR2dDU29DNl9GQVIyWTI4YmRONl9pV3doLUpaRXJsOGpEZ09OVGktdGJ3SVNwVnVoemJwRHAzOTNkaS1Zek8wUTVORlh6ak9ZM3RtLTRuYU10VEw2cUE?oc=5",
-      "title": "Iran warns civilian planes could be mistaken for military aircraft as new missile debuts - Fox News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWHNVTWZvVWItUktaLWtwVUZfbTF2V1NpVDQ5MUlHcTRnUXF6LXR4TXp1MDNSeTFlTTZRWWl5Q3B1aWt0N2VIRnhMS0QwWngxZGpvdG8zYzdoNnRENjI2ZUxUbjRjVXBaUWJYZEFHRGRzS0t3SGZCVGt6MVdlc1FYRjMzWWlyb3RqODZSZU9sRzlUb1lDSW9DVTlGZUlxbEd3SDh5YzN4MG10R0xr0gGyAUFVX3lxTFBHRnNxX3pPSkRfNXBQQU9WYmwwTGh5NGtxckZuUmplb1lVdWdwVjF3RzZweVN4RWVrXzExaWZMSHM4eEFyRnFINjJNazdqaHN2QVZPWTFqbjAzVnZpR2dDU29DNl9GQVIyWTI4YmRONl9pV3doLUpaRXJsOGpEZ09OVGktdGJ3SVNwVnVoemJwRHAzOTNkaS1Zek8wUTVORlh6ak9ZM3RtLTRuYU10VEw2cUE?oc=5",
-      "source": "Fox News",
-      "published": "2026-12-06T21:36:41+00:00",
-      "description": "Iran warns civilian planes could be mistaken for military aircraft as new missile debuts &nbsp;&nbsp; Fox News"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVi1CUl83VjBwcjExQlY0dmtSdmJMcHFuN3hnLWZUZWlSQXNSREJZM2paZnU5MDMzdHlYY3FvcWRqNE11N1Y4MkVYZEdJYTVieXQxc0xibEktYzRqWEJ0a2otdEVONGN5MXlxVEQyYkpnX3hYb0xseWZXTnJWZ3lDTFNuakcxMk9kWkdwamhYM1IzOFEySE5zaXdSTlo5amFWWUc1RTMwY3NRMXliMDljcEkyUVBvd2pY0gHAAUFVX3lxTFBDYmh1S2RjeldvMm5tcTlrSW9WY3dVbWdxRDRZQ2pPV3hzSHpNLTJqT0pJa2lMZXQ0SXprTzJxcTQxcW55UlByWHQzRzZSUTBCcTJnRE90U1otZlJvcUJSek1YTDhNWkV3NnYxQ1EwRlJJdFpER0lDRnhsS3NvdUNtRnR6bVVXRVZzcmRwNUhnYUpWeC1WanN0ak9sdWJxMGNtbXZUTEJld1dDNmFLYk10WjBMRTJwQkRhajFra3R1OA?oc=5",
-      "title": "U.S. military says F-16 went down in the Mideast after ‘incorrect targeting' by another U.S. aircraft - NBC4 Washington",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVi1CUl83VjBwcjExQlY0dmtSdmJMcHFuN3hnLWZUZWlSQXNSREJZM2paZnU5MDMzdHlYY3FvcWRqNE11N1Y4MkVYZEdJYTVieXQxc0xibEktYzRqWEJ0a2otdEVONGN5MXlxVEQyYkpnX3hYb0xseWZXTnJWZ3lDTFNuakcxMk9kWkdwamhYM1IzOFEySE5zaXdSTlo5amFWWUc1RTMwY3NRMXliMDljcEkyUVBvd2pY0gHAAUFVX3lxTFBDYmh1S2RjeldvMm5tcTlrSW9WY3dVbWdxRDRZQ2pPV3hzSHpNLTJqT0pJa2lMZXQ0SXprTzJxcTQxcW55UlByWHQzRzZSUTBCcTJnRE90U1otZlJvcUJSek1YTDhNWkV3NnYxQ1EwRlJJdFpER0lDRnhsS3NvdUNtRnR6bVVXRVZzcmRwNUhnYUpWeC1WanN0ak9sdWJxMGNtbXZUTEJld1dDNmFLYk10WjBMRTJwQkRhajFra3R1OA?oc=5",
-      "source": "NBC4 Washington",
-      "published": "2026-12-06T21:32:09+00:00",
-      "description": "U.S. military says F-16 went down in the Mideast after ‘incorrect targeting' by another U.S. aircraft &nbsp;&nbsp; NBC4 Washington"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS080bDRzdC1DcWtqYjM5SlBrOVIxazdnN05BcEhuVGs1VVRDOHJoSVZSc01QeS1aNGVOeDZPM0FobTF0cTNnblNjNnFJMXlkajViLVE1dGpkNlRaVzZLWUdIZHEwODZEMFJ5b3RON29FUExxWGp4Y0VsMEFuNlFlNXNqMFFYWFFVT3Z1R3VwRdIBlAFBVV95cUxNRjFXazluc2ZkZ3hQb0pueUs2QjFqejMzWGNrU2pBSGk3TENOZkJXS0xzUTRRamdzM2NYM3JIbENrVHRTZlBVTUNfTWcwdWxHS0VOTzhOUGl5YTVBYXlyaFpaQnpWdVdEekwtbFhUaHVZS05VNE02Zmx2WTBWa2xxNTJTNDdaTlJTOWplc3ZtZ0RieXcy?oc=5",
-      "title": "Alternative trade routes take shape | Gulf Times - Gulf Times",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS080bDRzdC1DcWtqYjM5SlBrOVIxazdnN05BcEhuVGs1VVRDOHJoSVZSc01QeS1aNGVOeDZPM0FobTF0cTNnblNjNnFJMXlkajViLVE1dGpkNlRaVzZLWUdIZHEwODZEMFJ5b3RON29FUExxWGp4Y0VsMEFuNlFlNXNqMFFYWFFVT3Z1R3VwRdIBlAFBVV95cUxNRjFXazluc2ZkZ3hQb0pueUs2QjFqejMzWGNrU2pBSGk3TENOZkJXS0xzUTRRamdzM2NYM3JIbENrVHRTZlBVTUNfTWcwdWxHS0VOTzhOUGl5YTVBYXlyaFpaQnpWdVdEekwtbFhUaHVZS05VNE02Zmx2WTBWa2xxNTJTNDdaTlJTOWplc3ZtZ0RieXcy?oc=5",
-      "source": "Gulf Times",
-      "published": "2026-12-06T21:00:00+00:00",
-      "description": "Alternative trade routes take shape | Gulf Times &nbsp;&nbsp; Gulf Times"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSUxMUmhNRVJYVzdRa1JCRHJodHZzRUFtcUQzSHRHbFl3ZG4ybV9mdl9NdDRhcUd5cnpRcXNBTU5qZWtubzdtQXNib21tRDdTMTl2a2kwZVBiSnQtRk8xbm1vb0IwYlpVSFRPSlVmYnRPUWJzcGtKR2JYRWlZQ2JfVktGdkNKRnF2VUkyVFJCaHUySV9abHJOallwRGRVU0JPaEE?oc=5",
-      "title": "Iran threatens Gulf states with attacks beyond US bases: Lawmaker - The New Region",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSUxMUmhNRVJYVzdRa1JCRHJodHZzRUFtcUQzSHRHbFl3ZG4ybV9mdl9NdDRhcUd5cnpRcXNBTU5qZWtubzdtQXNib21tRDdTMTl2a2kwZVBiSnQtRk8xbm1vb0IwYlpVSFRPSlVmYnRPUWJzcGtKR2JYRWlZQ2JfVktGdkNKRnF2VUkyVFJCaHUySV9abHJOallwRGRVU0JPaEE?oc=5",
-      "source": "The New Region",
-      "published": "2026-12-06T20:51:57+00:00",
-      "description": "Iran threatens Gulf states with attacks beyond US bases: Lawmaker &nbsp;&nbsp; The New Region"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQanJTUHVsSXpBTHBRYXhab1g1T2tMTFZKTTMwX0U4MzFFNTNLQnRfaXJjd1RVMTJKY2hsdDVuSVBpRGZrM0NtYk1NdWR4QVV3NnJkNkRFMHd4b0JnY2NnVm1aUXJ2aGNIVE51S0QtTzE2d0tfdUdOejJFUXNyVGlFS2REdHB1WDNXdVItb0pyOA?oc=5",
-      "title": "Downing of U.S. F-16 fighter jet near Strait of Hormuz confirmed as friendly fire, CENTCOM says - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQanJTUHVsSXpBTHBRYXhab1g1T2tMTFZKTTMwX0U4MzFFNTNLQnRfaXJjd1RVMTJKY2hsdDVuSVBpRGZrM0NtYk1NdWR4QVV3NnJkNkRFMHd4b0JnY2NnVm1aUXJ2aGNIVE51S0QtTzE2d0tfdUdOejJFUXNyVGlFS2REdHB1WDNXdVItb0pyOA?oc=5",
-      "source": "CBS News",
-      "published": "2026-12-06T20:45:00+00:00",
-      "description": "Downing of U.S. F-16 fighter jet near Strait of Hormuz confirmed as friendly fire, CENTCOM says &nbsp;&nbsp; CBS News"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xQlhSUzkwbW9FNzZGYUxOMmdvc1lONVpIX3JyYy1McWJRMjN4b3JZMUg5TnhxbnozdE5qNXNxc1AyV29MSW5TSjRBT0NkRF9fUTNwY0xzdW82NlBva3ZXMHZGWmtKajN5RF9tRzNEWWJqeWdkcHJIMg?oc=5",
-      "title": "Military doctors’ report reveals details on Iran war casualties - Task & Purpose",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xQlhSUzkwbW9FNzZGYUxOMmdvc1lONVpIX3JyYy1McWJRMjN4b3JZMUg5TnhxbnozdE5qNXNxc1AyV29MSW5TSjRBT0NkRF9fUTNwY0xzdW82NlBva3ZXMHZGWmtKajN5RF9tRzNEWWJqeWdkcHJIMg?oc=5",
-      "source": "Task & Purpose",
-      "published": "2026-12-06T20:27:41+00:00",
-      "description": "Military doctors’ report reveals details on Iran war casualties &nbsp;&nbsp; Task & Purpose"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HUUpxQmVJMldzZ2Z3SDNzNkhRU1RVdG12WUs5UHpoRVhEYlB2V3ZXaG5nUFZPdGtKYzk2QWx6SkwtMmVEcGJoaHEzNUhnN1JrY2trRS1sYXN0SlJmU3VuMXNCQjFsZmU4UHFDVmdlWlAteGJudHozN2Z5V0w0ZlU?oc=5",
-      "title": "UPDATES: US War on Iran, Day 283 — Trump Administration Split Over Next Move - EA WorldView",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HUUpxQmVJMldzZ2Z3SDNzNkhRU1RVdG12WUs5UHpoRVhEYlB2V3ZXaG5nUFZPdGtKYzk2QWx6SkwtMmVEcGJoaHEzNUhnN1JrY2trRS1sYXN0SlJmU3VuMXNCQjFsZmU4UHFDVmdlWlAteGJudHozN2Z5V0w0ZlU?oc=5",
-      "source": "EA WorldView",
-      "published": "2026-12-06T20:24:37+00:00",
-      "description": "UPDATES: US War on Iran, Day 283 — Trump Administration Split Over Next Move &nbsp;&nbsp; EA WorldView"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdUhEcnA3cElRYlo1U01tVFc3UXV0MG5aQldKZlJocnNyaG9NUEp1NzBkc1Zzbk5hbTgySkpKQi1HVUxCa1I5aFVXLXNTdDk3di0xdUtZT0xMbGVoVzhoMGY3cVZ2ZnZqWUpZdU51Zlp4OVlFcmV5MWh6VUdPeEt1dzVSRVByTFhBWmdHZ1ZlaXEzUGxRS293TklPQ1psYVJZTDlBdHJMajNxZVpXMDBlcTBR?oc=5",
-      "title": "Trump is exercising \"strategic patience\" as Iran's oil revenue will run out by end of year, CIA says - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdUhEcnA3cElRYlo1U01tVFc3UXV0MG5aQldKZlJocnNyaG9NUEp1NzBkc1Zzbk5hbTgySkpKQi1HVUxCa1I5aFVXLXNTdDk3di0xdUtZT0xMbGVoVzhoMGY3cVZ2ZnZqWUpZdU51Zlp4OVlFcmV5MWh6VUdPeEt1dzVSRVByTFhBWmdHZ1ZlaXEzUGxRS293TklPQ1psYVJZTDlBdHJMajNxZVpXMDBlcTBR?oc=5",
-      "source": "CBS News",
-      "published": "2026-12-06T20:17:00+00:00",
-      "description": "Trump is exercising \"strategic patience\" as Iran's oil revenue will run out by end of year, CIA says &nbsp;&nbsp; CBS News"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZzhsZkJ3ajUwQ3lHSUpVLVpoNlAzVjhrRkZ6c3FXdUNySTE2RWZPS2NQdS1venJhTlBCUjVEUTlkMGV1U212bkdfOXpWeElZNnFjUkJzb1hZNkdMU3BVNFFyUnBKczVyeGZ2ZFVaVWFHdzh6RVNjeDI0OENRT2RKZ2djMmdIYnJqTVRsTFR3aG1nd1l5d3pUUlN4R1NtYTJ5X3Jta19kT29UYUJNQ0gtc09RQ1VWazIzZWfSAb8BQVVfeXFMTjBqMW0zSGE0WTROZmtoZUlFMTNSTVFDTWNaRjdaMW1sNV9JQnpsMnNHbWpzTmIta29HRVpjSThVYWJISnFoMEJBWkZibzQxRXJFaXVrTmJYWVBlOGFzanVXc2pjRW05N0FtQTBpNEFzcmg3d1k1UzUtakl2SUo0RVZkczNieGdxUnBGUVIyZlJTLXUweUUxVk1JYTVmOVg1LVpQQXB2ZG5XRmpxVmh4MWt4empMdW10U0tsNDhqNjg?oc=5",
-      "title": "Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis - PBS",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZzhsZkJ3ajUwQ3lHSUpVLVpoNlAzVjhrRkZ6c3FXdUNySTE2RWZPS2NQdS1venJhTlBCUjVEUTlkMGV1U212bkdfOXpWeElZNnFjUkJzb1hZNkdMU3BVNFFyUnBKczVyeGZ2ZFVaVWFHdzh6RVNjeDI0OENRT2RKZ2djMmdIYnJqTVRsTFR3aG1nd1l5d3pUUlN4R1NtYTJ5X3Jta19kT29UYUJNQ0gtc09RQ1VWazIzZWfSAb8BQVVfeXFMTjBqMW0zSGE0WTROZmtoZUlFMTNSTVFDTWNaRjdaMW1sNV9JQnpsMnNHbWpzTmIta29HRVpjSThVYWJISnFoMEJBWkZibzQxRXJFaXVrTmJYWVBlOGFzanVXc2pjRW05N0FtQTBpNEFzcmg3d1k1UzUtakl2SUo0RVZkczNieGdxUnBGUVIyZlJTLXUweUUxVk1JYTVmOVg1LVpQQXB2ZG5XRmpxVmh4MWt4empMdW10U0tsNDhqNjg?oc=5",
-      "source": "PBS",
-      "published": "2026-12-06T18:34:55+00:00",
-      "description": "Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis &nbsp;&nbsp; PBS"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTlNqYldVSFFPdFJIX3J1WlhuRnNHcVVjUjBTMkc4ZEZya1dnTWFFQXd1Nk9KbHRENUdFV2tlellYaWNObzN0bGdqeDNCeWJwNDc3S2h3ZVUzcjdxQ2d4Nk1SRWJSWHhVZHRUcXdfSW5qeEdYd3I4Z25LZFg4cTlldWFNaDFXQkdTN3c?oc=5",
-      "title": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTlNqYldVSFFPdFJIX3J1WlhuRnNHcVVjUjBTMkc4ZEZya1dnTWFFQXd1Nk9KbHRENUdFV2tlellYaWNObzN0bGdqeDNCeWJwNDc3S2h3ZVUzcjdxQ2d4Nk1SRWJSWHhVZHRUcXdfSW5qeEdYd3I4Z25LZFg4cTlldWFNaDFXQkdTN3c?oc=5",
-      "source": "NBC News",
-      "published": "2026-12-06T17:20:08+00:00",
-      "description": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis &nbsp;&nbsp; NBC News"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaTdhcmdiMEg5YktBYmhrcWY2cC05dUtzTWRxYnZnZHBjSFRwNjF6TzVnb3dZQU5naTlwd1hkMkdDVFdwV2p2Z3ptVF9jMGYwS3RRQUo0QzN6Mkw5TDhoeWxqV0pGTWZYejluU0VLUmhxQXNQeURDdDRxdFJzUW8tc0hUWElYZ0ZFbU5SOWFXWklkU2NzMnVTTGp3?oc=5",
-      "title": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis - NPR",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaTdhcmdiMEg5YktBYmhrcWY2cC05dUtzTWRxYnZnZHBjSFRwNjF6TzVnb3dZQU5naTlwd1hkMkdDVFdwV2p2Z3ptVF9jMGYwS3RRQUo0QzN6Mkw5TDhoeWxqV0pGTWZYejluU0VLUmhxQXNQeURDdDRxdFJzUW8tc0hUWElYZ0ZFbU5SOWFXWklkU2NzMnVTTGp3?oc=5",
-      "source": "NPR",
-      "published": "2026-12-06T17:13:38+00:00",
-      "description": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis &nbsp;&nbsp; NPR"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUFM5N0x2Qm4zM3lLSGVnU2RwTTNLdG1ZSWNwNzRKdTZneEtWSk1pS2pQYWlxRVBrT200UlVpQS04TlhFTzRUNmJnUmZzQWJuZ0dONlBnaVJsbDN1WUw2azRXSXhuck5ERHdYWkhMczMxeGNvOXFLMG5QdVVMNkR5R1pjWWo2RUI3TDZYVWE1S0pFVlVXS0o2N2FoejJPZFZCSXFhVzBycjdreHJ4TmxKWU9EOV85RXNnVzRNanR0X2lqN2hYeno40gHMAUFVX3lxTE1wX3ZzYkxTTTJ5Rk5SWGdDcGk0Yk1pbW9ScXZmVEsteUxtNzFyYTItRi1fV0F1cHFJcVNJM3JUNnlwdUdLNlYyOVkyREdoRVFqcUZTR1pqVm5sYVc2MnpnQ1RWNW5lby1iTmh5S2lpOE9NUFRNSXpDaXBJaWFmaEdRemdhZ0tWX3E4MFFnNl9uOUNSTkRkcDB2NTlPS0R5QUIzWjI1Z1NMVmZhLTVxZDNBcTlxVXJWOHVUSDFWQjBFRWd3eVViMFVzaEtGNg?oc=5",
-      "title": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUFM5N0x2Qm4zM3lLSGVnU2RwTTNLdG1ZSWNwNzRKdTZneEtWSk1pS2pQYWlxRVBrT200UlVpQS04TlhFTzRUNmJnUmZzQWJuZ0dONlBnaVJsbDN1WUw2azRXSXhuck5ERHdYWkhMczMxeGNvOXFLMG5QdVVMNkR5R1pjWWo2RUI3TDZYVWE1S0pFVlVXS0o2N2FoejJPZFZCSXFhVzBycjdreHJ4TmxKWU9EOV85RXNnVzRNanR0X2lqN2hYeno40gHMAUFVX3lxTE1wX3ZzYkxTTTJ5Rk5SWGdDcGk0Yk1pbW9ScXZmVEsteUxtNzFyYTItRi1fV0F1cHFJcVNJM3JUNnlwdUdLNlYyOVkyREdoRVFqcUZTR1pqVm5sYVc2MnpnQ1RWNW5lby1iTmh5S2lpOE9NUFRNSXpDaXBJaWFmaEdRemdhZ0tWX3E4MFFnNl9uOUNSTkRkcDB2NTlPS0R5QUIzWjI1Z1NMVmZhLTVxZDNBcTlxVXJWOHVUSDFWQjBFRWd3eVViMFVzaEtGNg?oc=5",
-      "source": "Al Jazeera",
-      "published": "2026-12-06T16:00:28+00:00",
-      "description": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty &nbsp;&nbsp; Al Jazeera"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGJzaWFhaW9oOEhiOVFGZHFWQS1RZ0tIRVRldU5yMGxkLWdvakExb0VkLXBNZkNTU1dOajVWMFRHdGxqU2pyVUFpOHVHZWNGOFVrbWFQLU04UVFUZjRzWG9pUzZ0YlhlNFdBWHduSUthd0FJcFlJLUk0VzZGNEFUSUR3SFk5Uy1ESGl1TXk3WjY?oc=5",
-      "title": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGJzaWFhaW9oOEhiOVFGZHFWQS1RZ0tIRVRldU5yMGxkLWdvakExb0VkLXBNZkNTU1dOajVWMFRHdGxqU2pyVUFpOHVHZWNGOFVrbWFQLU04UVFUZjRzWG9pUzZ0YlhlNFdBWHduSUthd0FJcFlJLUk0VzZGNEFUSUR3SFk5Uy1ESGl1TXk3WjY?oc=5",
-      "source": "The Guardian",
-      "published": "2026-12-06T15:40:00+00:00",
-      "description": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting &nbsp;&nbsp; The Guardian"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43RFlhUU43aVZWdjZid3hNVmVJSm9HUFNRbmJQeE9DUi1ZcUg4VklhMmFCWUV1cUE4NjZqMlpvWUtKYm1YUHh0UEN6cFh0M09WVnFkMEJvUkJJdHVjcUNzNGNKcUNCQUhGb3Q4Wmdfakdyc05OY0t6bzhYTQ?oc=5",
-      "title": "Tehran is still bustling, but the cost of war is everywhere - CNN",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43RFlhUU43aVZWdjZid3hNVmVJSm9HUFNRbmJQeE9DUi1ZcUg4VklhMmFCWUV1cUE4NjZqMlpvWUtKYm1YUHh0UEN6cFh0M09WVnFkMEJvUkJJdHVjcUNzNGNKcUNCQUhGb3Q4Wmdfakdyc05OY0t6bzhYTQ?oc=5",
-      "source": "CNN",
-      "published": "2026-12-06T13:46:30+00:00",
-      "description": "Tehran is still bustling, but the cost of war is everywhere &nbsp;&nbsp; CNN"
     }
   ],
   "note": "Aggregated Google News RSS headlines. Headlines are not independently verified."
