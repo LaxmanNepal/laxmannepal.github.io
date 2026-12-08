@@ -1,6 +1,6 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-07T08:29:44.964414+00:00.
+Generated from the latest analytics snapshot: 2026-12-08T02:16:20.197077+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
@@ -25,16 +25,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: story.html
 - Top queries: No page-query rows
 
-### /2024/01/kalimati-formati-by-laxman-nepal.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2024/01/kalimati formati by laxman nepal.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about 2024/01/kalimati formati by laxman nepal.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2024/01/kalimati formati by laxman nepal.html
-- Top queries: No page-query rows
-
 ### /repo.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -43,6 +33,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about repo.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: repo.html
+- Top queries: No page-query rows
+
+### /2024/01/kalimati-formati-by-laxman-nepal.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2024/01/kalimati formati by laxman nepal.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about 2024/01/kalimati formati by laxman nepal.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2024/01/kalimati formati by laxman nepal.html
 - Top queries: No page-query rows
 
 ### /2023/01/how-to-extract-youtube-video-title.html — SEO score 0/100
@@ -65,16 +65,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2023/12/download nepali and english cursive font.html
 - Top queries: No page-query rows
 
-### /p/about.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/about.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/about.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/about.html
-- Top queries: No page-query rows
-
 ### /p/link-shortner-generator.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -83,6 +73,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about p/link shortner generator.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: p/link shortner generator.html
+- Top queries: No page-query rows
+
+### /p/terms-and-conditions.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/terms and conditions.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/terms and conditions.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/terms and conditions.html
 - Top queries: No page-query rows
 
 ### /2023/11/download-computer-softwares-by-laxman.html — SEO score 0/100
@@ -115,6 +115,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2025/01/25 trusted sites that pay in usd for.html
 - Top queries: No page-query rows
 
+### /p/about.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/about.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/about.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/about.html
+- Top queries: No page-query rows
+
 ### /p/cookies-policy.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -123,16 +133,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about p/cookies policy.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: p/cookies policy.html
-- Top queries: No page-query rows
-
-### /p/disclaimer.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/disclaimer.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/disclaimer.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/disclaimer.html
 - Top queries: No page-query rows
 
 ### /p/privacy-policy.html — SEO score 0/100
@@ -145,16 +145,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: p/privacy policy.html
 - Top queries: No page-query rows
 
-### /p/terms-and-conditions.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/terms and conditions.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/terms and conditions.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/terms and conditions.html
-- Top queries: No page-query rows
-
 ### /2024/02/m3um3u8-player-tool-by-laxman-nepal.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -165,14 +155,14 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2024/02/m3um3u8 player tool by laxman nepal.html
 - Top queries: No page-query rows
 
-### /2025/06/top-10-free-online-tools-will-save-you.html — SEO score 0/100
+### /p/disclaimer.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
 - Current title: Missing
-- Recommended title: 2025/06/top 10 free online tools will save you.html | Laxma…
+- Recommended title: p/disclaimer.html | Laxman Nepal
 - Current description: Missing
-- Recommended description: Learn about 2025/06/top 10 free online tools will save you.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2025/06/top 10 free online tools will save you.html
+- Recommended description: Learn about p/disclaimer.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/disclaimer.html
 - Top queries: No page-query rows
 
 ### /p/sitemap.html — SEO score 0/100
@@ -225,14 +215,14 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2025/05/how to make free website with euorg.html
 - Top queries: No page-query rows
 
-### /p/contact-us.html — SEO score 0/100
+### /2025/06/top-10-free-online-tools-will-save-you.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
 - Current title: Missing
-- Recommended title: p/contact us.html | Laxman Nepal
+- Recommended title: 2025/06/top 10 free online tools will save you.html | Laxma…
 - Current description: Missing
-- Recommended description: Learn about p/contact us.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/contact us.html
+- Recommended description: Learn about 2025/06/top 10 free online tools will save you.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2025/06/top 10 free online tools will save you.html
 - Top queries: No page-query rows
 
 ### /p/laxman-nepal.html — SEO score 0/100
@@ -313,6 +303,26 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2025/04/best free image to pdf converter online.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2025/04/best free image to pdf converter online.html
+- Top queries: No page-query rows
+
+### /channel.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: channel.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about channel.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: channel.html
+- Top queries: No page-query rows
+
+### /p/contact-us.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/contact us.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/contact us.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/contact us.html
 - Top queries: No page-query rows
 
 ### /p/google-drive-download-link-generator.html — SEO score 0/100
@@ -415,16 +425,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2026/02/prompt for making ai story.html
 - Top queries: No page-query rows
 
-### /channel.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: channel.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about channel.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: channel.html
-- Top queries: No page-query rows
-
 ### /2023/07/age-calculator-tool-by-laxman-nepal.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -513,16 +513,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2020/11/Ananta prasad nepal poem.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2020/11/Ananta prasad nepal poem.html
-- Top queries: No page-query rows
-
-### /2020/11/use-mobile-data-in-aeroplane-mode.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2020/11/use mobile data in aeroplane mode.html | Laxman Nep…
-- Current description: Missing
-- Recommended description: Learn about 2020/11/use mobile data in aeroplane mode.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2020/11/use mobile data in aeroplane mode.html
 - Top queries: No page-query rows
 
 ### /2021/07/youtube-video-downloader-online-tool.html — SEO score 0/100
@@ -675,6 +665,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: jobs/associate environment officer kathmandu unesco united nations ed…
 - Top queries: No page-query rows
 
+### /jobs/development-coordination-officer-environment-and-climate-change-kathma — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: jobs/development coordination officer environment and clima…
+- Current description: Missing
+- Recommended description: Learn about jobs/development coordination officer environment and climate change kathma with practical steps, useful tips and clear guidance from Laxman N…
+- Recommended H1: jobs/development coordination officer environment and climate change…
+- Top queries: No page-query rows
+
 ### /jobs/fleet-and-logistics-officer-international-federation-of-red-cross-and — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -683,6 +683,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about jobs/fleet and logistics officer international federation of red cross and with practical steps, useful tips and clear guidance from Laxman Ne…
 - Recommended H1: jobs/fleet and logistics officer international federation of red cros…
+- Top queries: No page-query rows
+
+### /jobs/market-coordinator-meal-officer-rastriya-rojgar-prawardhan-kendra-rrpk — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: jobs/market coordinator meal officer rastriya rojgar prawar…
+- Current description: Missing
+- Recommended description: Learn about jobs/market coordinator meal officer rastriya rojgar prawardhan kendra rrpk with practical steps, useful tips and clear guidance from Laxman N…
+- Recommended H1: jobs/market coordinator meal officer rastriya rojgar prawardhan kendr…
 - Top queries: No page-query rows
 
 ### /jobs/planning-officer-no-2-ft-two-positions-based-in-surkhet-and-janakpur-n — SEO score 0/100
@@ -763,6 +773,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about topics/idea 02.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: topics/idea 02.html
+- Top queries: No page-query rows
+
+### /2020/11/use-mobile-data-in-aeroplane-mode.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2020/11/use mobile data in aeroplane mode.html | Laxman Nep…
+- Current description: Missing
+- Recommended description: Learn about 2020/11/use mobile data in aeroplane mode.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2020/11/use mobile data in aeroplane mode.html
 - Top queries: No page-query rows
 
 ### /2022/09/kalimati-format — SEO score 0/100
@@ -1315,6 +1335,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: jobs/ai capacity development consultant office wide upskilling and ed…
 - Top queries: No page-query rows
 
+### /jobs/assessment-in-emergencies-consultant-kathmandu-nepal-8-months-remotely — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: jobs/assessment in emergencies consultant kathmandu nepal 8…
+- Current description: Missing
+- Recommended description: Learn about jobs/assessment in emergencies consultant kathmandu nepal 8 months remotely with practical steps, useful tips and clear guidance from Laxman N…
+- Recommended H1: jobs/assessment in emergencies consultant kathmandu nepal 8 months re…
+- Top queries: No page-query rows
+
 ### /jobs/call-for-applications-consultants-for-medical-team-adra-nepal — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -1343,6 +1373,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about jobs/drivers based at kathmandu and rasuwa people in need pin with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: jobs/drivers based at kathmandu and rasuwa people in need pin
+- Top queries: No page-query rows
+
+### /jobs/emergency-response-coordinator-consultant-one-heart-worldwide — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: jobs/emergency response coordinator consultant one heart wo…
+- Current description: Missing
+- Recommended description: Learn about jobs/emergency response coordinator consultant one heart worldwide with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: jobs/emergency response coordinator consultant one heart worldwide
 - Top queries: No page-query rows
 
 ### /jobs/finance-and-administration-officer-humanitarian-response-cbm-global-ne — SEO score 0/100
@@ -1395,6 +1435,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: jobs/information management consultant kathmandu unicef united nation…
 - Top queries: No page-query rows
 
+### /jobs/m-e-and-documentation-officer-tpo-nepal — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: jobs/m e and documentation officer tpo nepal | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about jobs/m e and documentation officer tpo nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: jobs/m e and documentation officer tpo nepal
+- Top queries: No page-query rows
+
 ### /jobs/mhpss-officer-handicap-international — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -1413,6 +1463,26 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about jobs/mhpss officer handicap international federation hi with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: jobs/mhpss officer handicap international federation hi
+- Top queries: No page-query rows
+
+### /jobs/national-institutional-capacity-assessment-consultant-kathmandu-unicef — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: jobs/national institutional capacity assessment consultant…
+- Current description: Missing
+- Recommended description: Learn about jobs/national institutional capacity assessment consultant kathmandu unicef with practical steps, useful tips and clear guidance from Laxman N…
+- Recommended H1: jobs/national institutional capacity assessment consultant kathmandu…
+- Top queries: No page-query rows
+
+### /jobs/national-intern-full-or-part-time-peace-brigades-international — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: jobs/national intern full or part time peace brigades inter…
+- Current description: Missing
+- Recommended description: Learn about jobs/national intern full or part time peace brigades international with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: jobs/national intern full or part time peace brigades international
 - Top queries: No page-query rows
 
 ### /jobs/national-intern-full-or-part-time-peace-brigades-international/ — SEO score 0/100
@@ -1475,6 +1545,26 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: jobs/project associate advocacy forum nepal
 - Top queries: No page-query rows
 
+### /jobs/project-coordinator-crs-nepal — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: jobs/project coordinator crs nepal | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about jobs/project coordinator crs nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: jobs/project coordinator crs nepal
+- Top queries: No page-query rows
+
+### /jobs/psychiatric-nursespsychologist-tpo-nepal — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: jobs/psychiatric nursespsychologist tpo nepal | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about jobs/psychiatric nursespsychologist tpo nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: jobs/psychiatric nursespsychologist tpo nepal
+- Top queries: No page-query rows
+
 ### /jobs/psychiatrist-md-tpo-nepal — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -1503,6 +1593,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about jobs/roster of field technicians for nwash data collection and verification with practical steps, useful tips and clear guidance from Laxman N…
 - Recommended H1: jobs/roster of field technicians for nwash data collection and verifi…
+- Top queries: No page-query rows
+
+### /jobs/vacancy-american-embassy-kathmandu-us-embassy-kathmandu — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: jobs/vacancy american embassy kathmandu us embassy kathmand…
+- Current description: Missing
+- Recommended description: Learn about jobs/vacancy american embassy kathmandu us embassy kathmandu with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: jobs/vacancy american embassy kathmandu us embassy kathmandu
 - Top queries: No page-query rows
 
 ### /jobs/vacancy-gandaki-province-government-gandaki-province-government-of-nep — SEO score 0/100
@@ -3845,16 +3945,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Honor X6d 5G 4GB/128GB Price in Nepal
 - Top queries: No page-query rows
 
-### /mobile-price-in-nepal/phones/honor-x7d-4g-8gb-256gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Honor X7d 4G 8GB/256GB Price in Nepal, Specs & Store Offers | Lax
-- Recommended title: Honor X7d 4G 8GB/256GB Price in Nepal | Laxman Nepal
-- Current description: Compare Honor X7d 4G 8GB/256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
-- Recommended description: Learn about Honor X7d 4G 8GB/256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Honor X7d 4G 8GB/256GB Price in Nepal
-- Top queries: No page-query rows
-
 ### /mobile-price-in-nepal/phones/honor-x7e-4g-6gb-256gb/ — SEO score 85/100
 - Issues: Title length 65
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -5775,36 +5865,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Vivo Y21 5G Price in Nepal
 - Top queries: No page-query rows
 
-### /mobile-price-in-nepal/phones/vivo-y31d-6gb-128gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Vivo Y31d 6GB/128GB Price in Nepal, Specs & Store Offers | Laxman
-- Recommended title: Vivo Y31d 6GB/128GB Price in Nepal | Laxman Nepal
-- Current description: Compare Vivo Y31d 6GB/128GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
-- Recommended description: Learn about Vivo Y31d 6GB/128GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Vivo Y31d 6GB/128GB Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/vivo-y31d-8gb-128gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Vivo Y31d 8GB/128GB Price in Nepal, Specs & Store Offers | Laxman
-- Recommended title: Vivo Y31d 8GB/128GB Price in Nepal | Laxman Nepal
-- Current description: Compare Vivo Y31d 8GB/128GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
-- Recommended description: Learn about Vivo Y31d 8GB/128GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Vivo Y31d 8GB/128GB Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/vivo-y31d-8gb-256gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Vivo Y31d 8GB/256GB Price in Nepal, Specs & Store Offers | Laxman
-- Recommended title: Vivo Y31d 8GB/256GB Price in Nepal | Laxman Nepal
-- Current description: Compare Vivo Y31d 8GB/256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
-- Recommended description: Learn about Vivo Y31d 8GB/256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Vivo Y31d 8GB/256GB Price in Nepal
-- Top queries: No page-query rows
-
 ### /mobile-price-in-nepal/phones/vivo-y500-4g-8gb-128gb/ — SEO score 85/100
 - Issues: Title length 65
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -6575,16 +6635,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Rapid Tags Generator
 - Top queries: No page-query rows
 
-### /blogs — SEO score 85/100
-- Issues: Thin content (34 words)
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Blogs & Tutorials | Laxman Nepal
-- Recommended title: Blogs & Tutorials | Laxman Nepal
-- Current description: Laxman Nepal practical tutorials about YouTube, AI, Windows, command-line tools and useful digital workflows.
-- Recommended description: Learn about Blogs & Tutorials with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Blogs & Tutorials
-- Top queries: No page-query rows
-
 ### /2025/11/youtube-channel-info-extractor.html — SEO score 85/100
 - Issues: Noindex
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -6596,6 +6646,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Top queries: No page-query rows
 
 ### /blogs/index.html — SEO score 85/100
+- Issues: Thin content (34 words)
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Blogs & Tutorials | Laxman Nepal
+- Recommended title: Blogs & Tutorials | Laxman Nepal
+- Current description: Laxman Nepal practical tutorials about YouTube, AI, Windows, command-line tools and useful digital workflows.
+- Recommended description: Learn about Blogs & Tutorials with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Blogs & Tutorials
+- Top queries: No page-query rows
+
+### /blogs — SEO score 85/100
 - Issues: Thin content (34 words)
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
 - Current title: Blogs & Tutorials | Laxman Nepal
