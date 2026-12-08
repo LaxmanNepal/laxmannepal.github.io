@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-07T09:58:17.822820+00:00",
-  "date": "2026-12-07",
+  "updated_at": "2026-12-08T11:56:29.201262+00:00",
+  "date": "2026-12-08",
   "schedule": "daily",
-  "model_variants": 265,
-  "fresh_offers": 170,
+  "model_variants": 232,
+  "fresh_offers": 137,
   "stale_offers": 103,
   "stores": {
     "Brother Mart": {
-      "candidates": 346,
-      "priced_offers_found": 145,
-      "previous_offers": 149,
-      "minimum_expected_offers": 53,
+      "candidates": 277,
+      "priced_offers_found": 112,
+      "previous_offers": 145,
+      "minimum_expected_offers": 51,
       "status": "complete",
       "errors": []
     },
