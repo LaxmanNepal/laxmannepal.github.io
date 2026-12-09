@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T18:39:24.192529+00:00",
+  "updated_at": "2026-12-09T11:34:21.367589+00:00",
   "count": 136,
   "products": [
     {
@@ -128,6 +128,25 @@
       ]
     },
     {
+      "id": "blackview-wave-10c",
+      "name": "Blackview Wave 10C",
+      "brand": "Blackview",
+      "variants": [
+        "4GB + 128GB",
+        "4GB + 32GB"
+      ],
+      "price": 14499,
+      "max_price": 17999,
+      "original_price": null,
+      "rams": [
+        "4GB",
+        "32GB"
+      ],
+      "storages": [
+        "128GB"
+      ]
+    },
+    {
       "id": "blackview-wave-2c",
       "name": "Blackview Wave 2C",
       "brand": "Blackview",
@@ -234,23 +253,6 @@
       ],
       "storages": [
         "256GB",
-        "512GB"
-      ]
-    },
-    {
-      "id": "honor-magic-8-pro",
-      "name": "Honor Magic 8 Pro",
-      "brand": "Honor",
-      "variants": [
-        "12GB+512GB"
-      ],
-      "price": 179999,
-      "max_price": 179999,
-      "original_price": 199999,
-      "rams": [
-        "12GB"
-      ],
-      "storages": [
         "512GB"
       ]
     },
@@ -470,12 +472,14 @@
       "name": "Honor X9d",
       "brand": "Honor",
       "variants": [
-        "12GB+256GB"
+        "12GB+256GB",
+        "8GB+256GB"
       ],
-      "price": 59999,
+      "price": 54999,
       "max_price": 59999,
       "original_price": null,
       "rams": [
+        "8GB",
         "12GB"
       ],
       "storages": [
@@ -911,11 +915,11 @@
       "name": "OnePlus Nord 6",
       "brand": "OnePlus",
       "variants": [
-        "8GB+256GB",
-        "12GB+512GB"
+        "12GB+512GB",
+        "8GB+256GB"
       ],
-      "price": 89999,
-      "max_price": 100999,
+      "price": 99999,
+      "max_price": 109999,
       "original_price": null,
       "rams": [
         "8GB",
@@ -1947,12 +1951,14 @@
       "brand": "Vivo",
       "variants": [
         "12GB+256GB",
-        "12GB+512GB"
+        "12GB+512GB",
+        "8GB+256GB"
       ],
-      "price": 102999,
+      "price": 84999,
       "max_price": 122999,
       "original_price": null,
       "rams": [
+        "8GB",
         "12GB"
       ],
       "storages": [
