@@ -1,6 +1,6 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-09T11:38:12.111075+00:00.
+Generated from the latest analytics snapshot: 2026-12-10T03:17:30.750261+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
@@ -165,16 +165,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2023/09/bs to ad nepali date converter ad to bs.html
 - Top queries: No page-query rows
 
-### /2023/11/download-computer-softwares-by-laxman.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2023/11/download computer softwares by laxman.html | Laxman…
-- Current description: Missing
-- Recommended description: Learn about 2023/11/download computer softwares by laxman.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2023/11/download computer softwares by laxman.html
-- Top queries: No page-query rows
-
 ### /2024/09/svg-download-free.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -195,26 +185,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2024/10/top 20 websites for modded apks your.html
 - Top queries: No page-query rows
 
-### /2025/05/how-to-make-free-website-with-euorg.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2025/05/how to make free website with euorg.html | Laxman N…
-- Current description: Missing
-- Recommended description: Learn about 2025/05/how to make free website with euorg.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2025/05/how to make free website with euorg.html
-- Top queries: No page-query rows
-
-### /2025/06/top-10-free-online-tools-will-save-you.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2025/06/top 10 free online tools will save you.html | Laxma…
-- Current description: Missing
-- Recommended description: Learn about 2025/06/top 10 free online tools will save you.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2025/06/top 10 free online tools will save you.html
-- Top queries: No page-query rows
-
 ### /p/laxman-nepal.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -223,16 +193,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about p/laxman nepal.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: p/laxman nepal.html
-- Top queries: No page-query rows
-
-### /p/sitemap.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/sitemap.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/sitemap.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/sitemap.html
 - Top queries: No page-query rows
 
 ### /tool.html — SEO score 0/100
@@ -285,6 +245,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2023/07/qr code generator by laxman nepal.html
 - Top queries: No page-query rows
 
+### /2023/11/download-computer-softwares-by-laxman.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2023/11/download computer softwares by laxman.html | Laxman…
+- Current description: Missing
+- Recommended description: Learn about 2023/11/download computer softwares by laxman.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2023/11/download computer softwares by laxman.html
+- Top queries: No page-query rows
+
 ### /2024/09/free-pdf-to-image-converter-tools.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -303,6 +273,26 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2025/04/best free image to pdf converter online.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2025/04/best free image to pdf converter online.html
+- Top queries: No page-query rows
+
+### /2025/05/how-to-make-free-website-with-euorg.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2025/05/how to make free website with euorg.html | Laxman N…
+- Current description: Missing
+- Recommended description: Learn about 2025/05/how to make free website with euorg.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2025/05/how to make free website with euorg.html
+- Top queries: No page-query rows
+
+### /2025/06/top-10-free-online-tools-will-save-you.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2025/06/top 10 free online tools will save you.html | Laxma…
+- Current description: Missing
+- Recommended description: Learn about 2025/06/top 10 free online tools will save you.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2025/06/top 10 free online tools will save you.html
 - Top queries: No page-query rows
 
 ### /channel.html — SEO score 0/100
@@ -333,6 +323,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about p/google drive download link generator.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: p/google drive download link generator.html
+- Top queries: No page-query rows
+
+### /p/sitemap.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/sitemap.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/sitemap.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/sitemap.html
 - Top queries: No page-query rows
 
 ### /2020/11/Ekadashi.html — SEO score 0/100
@@ -733,6 +733,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about mobile price in nepal/phones/samsung galaxy a25 5g black 128gb 8gb 128gb with practical steps, useful tips and clear guidance from Laxman Nepa…
 - Recommended H1: mobile price in nepal/phones/samsung galaxy a25 5g black 128gb 8gb 12…
+- Top queries: No page-query rows
+
+### /mobile-price-in-nepal/phones/vivo-v60-lite-5g-12gb-256gb/ — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: mobile price in nepal/phones/vivo v60 lite 5g 12gb 256gb |…
+- Current description: Missing
+- Recommended description: Learn about mobile price in nepal/phones/vivo v60 lite 5g 12gb 256gb with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: mobile price in nepal/phones/vivo v60 lite 5g 12gb 256gb
 - Top queries: No page-query rows
 
 ### /p/exam.html — SEO score 0/100
@@ -1693,6 +1703,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about mobile price in nepal/phones/honor x9d 8gb 256gb with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: mobile price in nepal/phones/honor x9d 8gb 256gb
+- Top queries: No page-query rows
+
+### /mobile-price-in-nepal/phones/nothing-phone-4a-5g-8gb-256gb/ — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: mobile price in nepal/phones/nothing phone 4a 5g 8gb 256gb…
+- Current description: Missing
+- Recommended description: Learn about mobile price in nepal/phones/nothing phone 4a 5g 8gb 256gb with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: mobile price in nepal/phones/nothing phone 4a 5g 8gb 256gb
 - Top queries: No page-query rows
 
 ### /mobile-price-in-nepal/phones/realme-p4x-4g-4gb-128gb/ — SEO score 0/100
