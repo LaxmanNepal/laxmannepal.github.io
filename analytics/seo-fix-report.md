@@ -1,6 +1,6 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-10T03:17:30.750261+00:00.
+Generated from the latest analytics snapshot: 2026-12-10T23:01:02.037966+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
@@ -65,16 +65,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2023/12/download nepali and english cursive font.html
 - Top queries: No page-query rows
 
-### /p/link-shortner-generator.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/link shortner generator.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/link shortner generator.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/link shortner generator.html
-- Top queries: No page-query rows
-
 ### /2024/09/convert-anything-to-anything-free.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -95,14 +85,24 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2025/01/25 trusted sites that pay in usd for.html
 - Top queries: No page-query rows
 
-### /p/cookies-policy.html — SEO score 0/100
+### /p/disclaimer.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
 - Current title: Missing
-- Recommended title: p/cookies policy.html | Laxman Nepal
+- Recommended title: p/disclaimer.html | Laxman Nepal
 - Current description: Missing
-- Recommended description: Learn about p/cookies policy.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/cookies policy.html
+- Recommended description: Learn about p/disclaimer.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/disclaimer.html
+- Top queries: No page-query rows
+
+### /p/link-shortner-generator.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/link shortner generator.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/link shortner generator.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/link shortner generator.html
 - Top queries: No page-query rows
 
 ### /p/privacy-policy.html — SEO score 0/100
@@ -135,14 +135,14 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: p/about.html
 - Top queries: No page-query rows
 
-### /p/disclaimer.html — SEO score 0/100
+### /p/cookies-policy.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
 - Current title: Missing
-- Recommended title: p/disclaimer.html | Laxman Nepal
+- Recommended title: p/cookies policy.html | Laxman Nepal
 - Current description: Missing
-- Recommended description: Learn about p/disclaimer.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/disclaimer.html
+- Recommended description: Learn about p/cookies policy.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/cookies policy.html
 - Top queries: No page-query rows
 
 ### /p/terms-and-conditions.html — SEO score 0/100
@@ -173,26 +173,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2024/09/svg download free.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2024/09/svg download free.html
-- Top queries: No page-query rows
-
-### /2024/10/top-20-websites-for-modded-apks-your.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2024/10/top 20 websites for modded apks your.html | Laxman…
-- Current description: Missing
-- Recommended description: Learn about 2024/10/top 20 websites for modded apks your.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2024/10/top 20 websites for modded apks your.html
-- Top queries: No page-query rows
-
-### /p/laxman-nepal.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/laxman nepal.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/laxman nepal.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/laxman nepal.html
 - Top queries: No page-query rows
 
 ### /tool.html — SEO score 0/100
@@ -265,6 +245,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2024/09/free pdf to image converter tools.html
 - Top queries: No page-query rows
 
+### /2024/10/top-20-websites-for-modded-apks-your.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2024/10/top 20 websites for modded apks your.html | Laxman…
+- Current description: Missing
+- Recommended description: Learn about 2024/10/top 20 websites for modded apks your.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2024/10/top 20 websites for modded apks your.html
+- Top queries: No page-query rows
+
 ### /2025/04/best-free-image-to-pdf-converter-online.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -323,6 +313,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about p/google drive download link generator.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: p/google drive download link generator.html
+- Top queries: No page-query rows
+
+### /p/laxman-nepal.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/laxman nepal.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/laxman nepal.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/laxman nepal.html
 - Top queries: No page-query rows
 
 ### /p/sitemap.html — SEO score 0/100
@@ -455,26 +455,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2024/09/top ai image generators without sign up.html
 - Top queries: No page-query rows
 
-### /2025/03/top-8-free-alternatives-to-paid-software.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2025/03/top 8 free alternatives to paid software.html | Lax…
-- Current description: Missing
-- Recommended description: Learn about 2025/03/top 8 free alternatives to paid software.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2025/03/top 8 free alternatives to paid software.html
-- Top queries: No page-query rows
-
-### /2025/07/image-prompt.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2025/07/image prompt.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about 2025/07/image prompt.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2025/07/image prompt.html
-- Top queries: No page-query rows
-
 ### /2025/07/qr-code-generator.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -593,6 +573,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2025/06/ebook finder.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2025/06/ebook finder.html
+- Top queries: No page-query rows
+
+### /2025/07/image-prompt.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2025/07/image prompt.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about 2025/07/image prompt.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2025/07/image prompt.html
 - Top queries: No page-query rows
 
 ### /2025/11/${snippet.thumbnails.medium.url} — SEO score 0/100
@@ -845,14 +835,14 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2024/10/voter list nepal.html
 - Top queries: No page-query rows
 
-### /2025/06/facebook-video-downloader-save-hd.html — SEO score 0/100
+### /2025/03/top-8-free-alternatives-to-paid-software.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
 - Current title: Missing
-- Recommended title: 2025/06/facebook video downloader save hd.html | Laxman Nep…
+- Recommended title: 2025/03/top 8 free alternatives to paid software.html | Lax…
 - Current description: Missing
-- Recommended description: Learn about 2025/06/facebook video downloader save hd.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2025/06/facebook video downloader save hd.html
+- Recommended description: Learn about 2025/03/top 8 free alternatives to paid software.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2025/03/top 8 free alternatives to paid software.html
 - Top queries: No page-query rows
 
 ### /about.html — SEO score 0/100
@@ -4525,26 +4515,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: OnePlus Nord 5 Price in Nepal
 - Top queries: No page-query rows
 
-### /mobile-price-in-nepal/phones/oneplus-nord-6-5g-12gb-256gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: OnePlus Nord 6 5G 12GB/256GB Price in Nepal, Specs & Store Offers
-- Recommended title: OnePlus Nord 6 5G 12GB/256GB Price in Nepal | Laxman Nepal
-- Current description: Compare OnePlus Nord 6 5G 12GB/256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product i
-- Recommended description: Learn about OnePlus Nord 6 5G 12GB/256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: OnePlus Nord 6 5G 12GB/256GB Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/oneplus-nord-6-5g-8gb-256gb/ — SEO score 85/100
-- Issues: Title length 64
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: OnePlus Nord 6 5G 8GB/256GB Price in Nepal, Specs & Store Offers
-- Recommended title: OnePlus Nord 6 5G 8GB/256GB Price in Nepal | Laxman Nepal
-- Current description: Compare OnePlus Nord 6 5G 8GB/256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product im
-- Recommended description: Learn about OnePlus Nord 6 5G 8GB/256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: OnePlus Nord 6 5G 8GB/256GB Price in Nepal
-- Top queries: No page-query rows
-
 ### /mobile-price-in-nepal/phones/oneplus-nord-6/ — SEO score 85/100
 - Issues: Title length 65
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -4553,16 +4523,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Compare OnePlus Nord 6 price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
 - Recommended description: Learn about OnePlus Nord 6 Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: OnePlus Nord 6 Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/oneplus-nord-ce-6-5g-8gb-256gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: OnePlus Nord CE 6 5G 8GB/256GB Price in Nepal, Specs & Store Offe
-- Recommended title: OnePlus Nord CE 6 5G 8GB/256GB Price in Nepal | Laxman Nepal
-- Current description: Compare OnePlus Nord CE 6 5G 8GB/256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product
-- Recommended description: Learn about OnePlus Nord CE 6 5G 8GB/256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: OnePlus Nord CE 6 5G 8GB/256GB Price in Nepal
 - Top queries: No page-query rows
 
 ### /mobile-price-in-nepal/phones/oneplus-nord-ce5-5g-8gb-256gb/ — SEO score 85/100
