@@ -1,6 +1,6 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-10T23:01:02.037966+00:00.
+Generated from the latest analytics snapshot: 2026-12-11T15:21:11.969654+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
