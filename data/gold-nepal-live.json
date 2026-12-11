@@ -1,12 +1,12 @@
 {
   "status": "verified",
-  "last_attempted_at": "2026-12-10T21:10:01.931637+00:00",
+  "last_attempted_at": "2026-12-11T22:13:37.190370+00:00",
   "latest": {
-    "date": "2026-12-10",
-    "updated_at": "2026-12-10T21:10:01.931637+00:00",
-    "fine_gold_tola": 255700,
-    "tejabi_gold_tola": 253100,
-    "silver_tola": 3335,
+    "date": "2026-12-11",
+    "updated_at": "2026-12-11T22:13:37.190370+00:00",
+    "fine_gold_tola": 248400,
+    "tejabi_gold_tola": 245900,
+    "silver_tola": 3135,
     "source": "Ashesh.com.np · FENEGOSIDA feed",
     "source_url": "https://www.ashesh.com.np/gold/widget.php?api=872076p237&header_color=0077e5",
     "unit": "NPR per tola"
@@ -498,6 +498,16 @@
       "fine_gold_tola": 255700,
       "tejabi_gold_tola": 253100,
       "silver_tola": 3335,
+      "source": "Ashesh.com.np · FENEGOSIDA feed",
+      "source_url": "https://www.ashesh.com.np/gold/widget.php?api=872076p237&header_color=0077e5",
+      "unit": "NPR per tola"
+    },
+    {
+      "date": "2026-12-11",
+      "updated_at": "2026-12-11T22:13:37.190370+00:00",
+      "fine_gold_tola": 248400,
+      "tejabi_gold_tola": 245900,
+      "silver_tola": 3135,
       "source": "Ashesh.com.np · FENEGOSIDA feed",
       "source_url": "https://www.ashesh.com.np/gold/widget.php?api=872076p237&header_color=0077e5",
       "unit": "NPR per tola"
