@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T22:56:19.056123+00:00",
+  "updated_at": "2026-12-11T15:16:16.596508+00:00",
   "count": 136,
   "products": [
     {
@@ -920,8 +920,8 @@
       "variants": [
         "8GB+256GB"
       ],
-      "price": 59999,
-      "max_price": 59999,
+      "price": 64999,
+      "max_price": 64999,
       "original_price": null,
       "rams": [
         "8GB"
