@@ -1,223 +1,223 @@
 {
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "source": "GitHub public repository search",
   "count": 24,
   "tools": [
     {
-      "name": "dsh-Go",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "language": "Dart",
-      "stars": 46569,
-      "updatedAt": "2026-12-11T18:06:18Z",
-      "fullName": "ccch1mneyyy/dsh-Go"
-    },
-    {
-      "name": "ratel",
-      "url": "https://github.com/ratel-ai/ratel",
-      "description": "The continuous improvement layer for AI agents. Ratel reads every run, finds what breaks, and comes to you with the fix, already tested. Self-hosted: one app, one Postgres. Includes the TypeScript and Python SDK.",
+      "name": "har",
+      "url": "https://github.com/os-factory/har",
+      "description": "The open verification harness for agentic engineering. Isolated worktrees, deterministic verification and verifiable proof for Claude Code, Codex, and any other agent.",
       "language": "TypeScript",
-      "stars": 588,
-      "updatedAt": "2026-12-11T18:06:15Z",
-      "fullName": "ratel-ai/ratel"
+      "stars": 150,
+      "updatedAt": "2026-12-12T16:51:31Z",
+      "fullName": "os-factory/har"
     },
     {
       "name": "paperclip",
       "url": "https://github.com/paperclipai/paperclip",
       "description": "The open-source app everyone uses to manage agents at work",
       "language": "TypeScript",
-      "stars": 121111,
-      "updatedAt": "2026-12-11T18:06:10Z",
+      "stars": 121279,
+      "updatedAt": "2026-12-12T16:51:25Z",
       "fullName": "paperclipai/paperclip"
     },
     {
-      "name": "PiG",
-      "url": "https://github.com/Pi-in-Go/PiG",
-      "description": "PiG (Pi in Go) is a faithful Go port of upstream Pi, the TypeScript codebase behind the Pi coding agent. It is a parity-bound translation, not a rewrite: upstream behavior is the contract, and Go is the implementation language.",
+      "name": "qwen-code",
+      "url": "https://github.com/QwenLM/qwen-code",
+      "description": "An open-source AI coding agent that lives in your terminal.",
+      "language": "TypeScript",
+      "stars": 31325,
+      "updatedAt": "2026-12-12T16:51:24Z",
+      "fullName": "QwenLM/qwen-code"
+    },
+    {
+      "name": "knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "language": "JavaScript",
+      "stars": 204,
+      "updatedAt": "2026-12-12T16:51:22Z",
+      "fullName": "HiveForensics-AI/knolo-core"
+    },
+    {
+      "name": "model-muses",
+      "url": "https://github.com/saya-ch/model-muses",
+      "description": "34 个 AI 模型与平台的拟人形象原画 · 技术本体说明 · 官方链接索引 · 逐图版权溯源 | 34 AI models & platforms illustrated",
+      "language": "Python",
+      "stars": 41,
+      "updatedAt": "2026-12-12T16:51:04Z",
+      "fullName": "saya-ch/model-muses"
+    },
+    {
+      "name": "ClawAI",
+      "url": "https://github.com/ihabkhaled/ClawAI",
+      "description": "Claw is a local-first AI control plane that runs powerful open models on your machine and connects to top LLM providers. It intelligently routes every prompt to the best model, giving you one secure workspace for chat, memory, context, connectors, routing, and",
+      "language": "TypeScript",
+      "stars": 24,
+      "updatedAt": "2026-12-12T16:51:00Z",
+      "fullName": "ihabkhaled/ClawAI"
+    },
+    {
+      "name": "cherry-studio",
+      "url": "https://github.com/CherryHQ/cherry-studio",
+      "description": "Your AI workspace for models, agents, and productivity.",
+      "language": "TypeScript",
+      "stars": 54365,
+      "updatedAt": "2026-12-12T16:50:35Z",
+      "fullName": "CherryHQ/cherry-studio"
+    },
+    {
+      "name": "unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 83594,
+      "updatedAt": "2026-12-12T16:50:26Z",
+      "fullName": "unslothai/unsloth"
+    },
+    {
+      "name": "9router-go",
+      "url": "https://github.com/luqman-v1/9router-go",
+      "description": "High-performance Go proxy gateway for 9Router LLM routing — 32K RPS, 42MB RAM, CGO-free",
       "language": "Go",
-      "stars": 961,
-      "updatedAt": "2026-12-11T18:06:09Z",
-      "fullName": "Pi-in-Go/PiG"
+      "stars": 337,
+      "updatedAt": "2026-12-12T16:50:23Z",
+      "fullName": "luqman-v1/9router-go"
     },
     {
-      "name": "midjourney-comfyui",
-      "url": "https://github.com/Anil-matcha/midjourney-comfyui",
-      "description": "ComfyUI custom nodes for Midjourney V7, V8 and Niji via muapi.ai — 4 images per run, reference image support, one x-api-key header.",
+      "name": "hive",
+      "url": "https://github.com/hivecommons/hive",
+      "description": "AI agent orchestration for open and closed source — a fully customizable fleet of AI agents covering every level of project maintenance, from brainstorming to full autonomy",
+      "language": "Go",
+      "stars": 102,
+      "updatedAt": "2026-12-12T16:50:18Z",
+      "fullName": "hivecommons/hive"
+    },
+    {
+      "name": "orbit",
+      "url": "https://github.com/schmitech/orbit",
+      "description": "Self-hosted AI gateway for private RAG, natural-language data access, and tool-calling agents.",
       "language": "Python",
-      "stars": 6,
-      "updatedAt": "2026-12-11T18:06:00Z",
-      "fullName": "Anil-matcha/midjourney-comfyui"
+      "stars": 375,
+      "updatedAt": "2026-12-12T16:50:07Z",
+      "fullName": "schmitech/orbit"
     },
     {
-      "name": "claude-mem",
-      "url": "https://github.com/thedotmack/claude-mem",
-      "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode",
-      "language": "TypeScript",
-      "stars": 122590,
-      "updatedAt": "2026-12-11T18:05:52Z",
-      "fullName": "thedotmack/claude-mem"
-    },
-    {
-      "name": "trinity",
-      "url": "https://github.com/Abilityai/trinity",
-      "description": "Self-hosted AI Agents Platform for AI Native companies. Claude Code, Codex, Gemini, OpenCode agents. Apache 2.0.  ",
+      "name": "dify",
+      "url": "https://github.com/langgenius/dify",
+      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "language": "Python",
-      "stars": 851,
-      "updatedAt": "2026-12-11T18:05:51Z",
-      "fullName": "Abilityai/trinity"
+      "stars": 162899,
+      "updatedAt": "2026-12-12T16:49:54Z",
+      "fullName": "langgenius/dify"
     },
     {
-      "name": "AutoGPT",
-      "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "name": "open-source-ai-radar",
+      "url": "https://github.com/ErBharatMalhotra/open-source-ai-radar",
+      "description": "Scores 11,200+ open-source AI repos on Impact / Velocity / Health - refreshed 6x daily.",
       "language": "Python",
-      "stars": 188448,
-      "updatedAt": "2026-12-11T18:05:44Z",
-      "fullName": "Significant-Gravitas/AutoGPT"
+      "stars": 21,
+      "updatedAt": "2026-12-12T16:49:51Z",
+      "fullName": "ErBharatMalhotra/open-source-ai-radar"
     },
     {
-      "name": "openbrowser-ai",
-      "url": "https://github.com/billy-enrizky/openbrowser-ai",
-      "description": "OpenBrowser is a SOTA harness for intelligent browser automation. It combines direct CDP communication with a CodeAgent architecture, where the LLM writes Python code executed in a persistent namespace, to navigate, interact with, and extract information from ",
-      "language": "Python",
-      "stars": 415,
-      "updatedAt": "2026-12-11T18:05:43Z",
-      "fullName": "billy-enrizky/openbrowser-ai"
+      "name": "TensorFold",
+      "url": "https://github.com/ashhart/TensorFold",
+      "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
+      "language": "Zig",
+      "stars": 2728,
+      "updatedAt": "2026-12-12T16:49:15Z",
+      "fullName": "ashhart/TensorFold"
     },
     {
-      "name": "ray",
-      "url": "https://github.com/ray-project/ray",
-      "description": "Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads.",
-      "language": "Python",
-      "stars": 44505,
-      "updatedAt": "2026-12-11T18:05:28Z",
-      "fullName": "ray-project/ray"
-    },
-    {
-      "name": "vllm",
-      "url": "https://github.com/vllm-project/vllm",
-      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-      "language": "Python",
-      "stars": 98671,
-      "updatedAt": "2026-12-11T18:05:21Z",
-      "fullName": "vllm-project/vllm"
-    },
-    {
-      "name": "langchain4j",
-      "url": "https://github.com/langchain4j/langchain4j",
-      "description": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It i",
-      "language": "Java",
-      "stars": 13502,
-      "updatedAt": "2026-12-11T18:05:20Z",
-      "fullName": "langchain4j/langchain4j"
-    },
-    {
-      "name": "agentes-chat",
-      "url": "https://github.com/agentes-chat/agentes-chat",
-      "description": "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and approvals. Web, desktop and ph",
-      "language": "TypeScript",
-      "stars": 2298,
-      "updatedAt": "2026-12-11T18:05:20Z",
-      "fullName": "agentes-chat/agentes-chat"
-    },
-    {
-      "name": "cambio-uruguay",
-      "url": "https://github.com/eduair94/cambio-uruguay",
-      "description": "cambio-uruguay.com: Uruguay exchange rates, rentals, used cars and prices. Public API, remote MCP server (34 tools, no key), Agent Skill and Claude Code plugin.",
-      "language": "TypeScript",
-      "stars": 10,
-      "updatedAt": "2026-12-11T18:05:15Z",
-      "fullName": "eduair94/cambio-uruguay"
-    },
-    {
-      "name": "hawk",
-      "url": "https://github.com/METR/hawk",
-      "description": "Run Inspect AI evals in the cloud",
-      "language": "Python",
-      "stars": 126,
-      "updatedAt": "2026-12-11T18:04:39Z",
-      "fullName": "METR/hawk"
-    },
-    {
-      "name": "oh-my-hermes",
-      "url": "https://github.com/rlaope/oh-my-hermes",
-      "description": "⚚ The agentic coding framework built for hermes agent",
-      "language": "Python",
-      "stars": 6619,
-      "updatedAt": "2026-12-11T18:04:36Z",
-      "fullName": "rlaope/oh-my-hermes"
-    },
-    {
-      "name": "conduit",
-      "url": "https://github.com/cogwheel0/conduit",
-      "description": "Native iOS and Android client for Open WebUI, LibreChat, direct OpenAI-compatible and Ollama endpoints, and Hermes agents, with a desktop app for macOS, Windows and Linux.",
-      "language": "Dart",
-      "stars": 2602,
-      "updatedAt": "2026-12-11T18:04:28Z",
-      "fullName": "cogwheel0/conduit"
-    },
-    {
-      "name": "shogo-ai",
-      "url": "https://github.com/shogo-labs/shogo-ai",
-      "description": "Open-source platform for building and running AI agents. TypeScript monorepo. SDK and client libraries MIT-licensed; server components AGPL-3.0.",
-      "language": "TypeScript",
-      "stars": 408,
-      "updatedAt": "2026-12-11T18:04:21Z",
-      "fullName": "shogo-labs/shogo-ai"
-    },
-    {
-      "name": "Tavotto",
-      "url": "https://github.com/Tavotto/Tavotto",
-      "description": "AI drew your research figure. Tavotto makes it publication-ready: edit matplotlib and AI-generated figures on a canvas, lay out multi-panel pages in mm, check journal rules before export. Scripts stay untouched.",
-      "language": "Python",
-      "stars": 809,
-      "updatedAt": "2026-12-11T18:04:19Z",
-      "fullName": "Tavotto/Tavotto"
-    },
-    {
-      "name": "CompanyOS",
-      "url": "https://github.com/kortix-ai/CompanyOS",
-      "description": "Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours.",
-      "language": "TypeScript",
-      "stars": 20899,
-      "updatedAt": "2026-12-11T18:04:12Z",
-      "fullName": "kortix-ai/CompanyOS"
-    },
-    {
-      "name": "langfuse",
-      "url": "https://github.com/langfuse/langfuse",
-      "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
-      "language": "TypeScript",
-      "stars": 38508,
-      "updatedAt": "2026-12-11T18:04:09Z",
-      "fullName": "langfuse/langfuse"
-    },
-    {
-      "name": "mcp-geo",
-      "url": "https://github.com/AKzar1el/mcp-geo",
-      "description": "Track brand citations across seven AI search surfaces. Free OSS/self-host; optional EUR 99 client-ready audit.",
-      "language": "TypeScript",
-      "stars": 62,
-      "updatedAt": "2026-12-11T18:03:55Z",
-      "fullName": "AKzar1el/mcp-geo"
-    },
-    {
-      "name": "CopilotKit",
-      "url": "https://github.com/CopilotKit/CopilotKit",
-      "description": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol",
-      "language": "TypeScript",
-      "stars": 39244,
-      "updatedAt": "2026-12-11T18:03:41Z",
-      "fullName": "CopilotKit/CopilotKit"
-    },
-    {
-      "name": "rig",
-      "url": "https://github.com/0xPlaygrounds/rig",
-      "description": "⚙️🦀 Build modular and scalable LLM Applications in Rust",
+      "name": "maka",
+      "url": "https://github.com/apache/maka",
+      "description": "Apache Maka (Incubating) is a high-performance agent workspace that keeps a complete record of everything it did.",
       "language": "Rust",
-      "stars": 9428,
-      "updatedAt": "2026-12-11T18:03:28Z",
-      "fullName": "0xPlaygrounds/rig"
+      "stars": 6033,
+      "updatedAt": "2026-12-12T16:49:06Z",
+      "fullName": "apache/maka"
+    },
+    {
+      "name": "archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "language": "JavaScript",
+      "stars": 108601,
+      "updatedAt": "2026-12-12T16:49:01Z",
+      "fullName": "tt-a1i/archify"
+    },
+    {
+      "name": "LibreChat",
+      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal c",
+      "language": "TypeScript",
+      "stars": 48130,
+      "updatedAt": "2026-12-12T16:48:55Z",
+      "fullName": "LibreChat-AI/LibreChat"
+    },
+    {
+      "name": "KiroCrew",
+      "url": "https://github.com/kirodotdev/KiroCrew",
+      "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
+      "language": "Python",
+      "stars": 5328,
+      "updatedAt": "2026-12-12T16:48:36Z",
+      "fullName": "kirodotdev/KiroCrew"
+    },
+    {
+      "name": "Agentero",
+      "url": "https://github.com/poco-ai/Agentero",
+      "description": "Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agent 协作的科研工作台；补齐 Zotero 时代的人机上下文断点。",
+      "language": "TypeScript",
+      "stars": 3201,
+      "updatedAt": "2026-12-12T16:48:30Z",
+      "fullName": "poco-ai/Agentero"
+    },
+    {
+      "name": "rakazo",
+      "url": "https://github.com/elie222/rakazo",
+      "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
+      "language": "TypeScript",
+      "stars": 11724,
+      "updatedAt": "2026-12-12T16:48:06Z",
+      "fullName": "elie222/rakazo"
+    },
+    {
+      "name": "trending-ai-repos",
+      "url": "https://github.com/arielshakaramiro/trending-ai-repos",
+      "description": "Daily tracker of AI repositories trending on GitHub, with weekly analysis of rising topics and dominant languages, charts and CSV data, auto-committed by GitHub Actions.",
+      "language": "Python",
+      "stars": 21,
+      "updatedAt": "2026-12-12T16:48:00Z",
+      "fullName": "arielshakaramiro/trending-ai-repos"
+    },
+    {
+      "name": "retro-skill",
+      "url": "https://github.com/lufox-digital/retro-skill",
+      "description": "LLM-driven session retrospection skill: detects friction in agent sessions and materializes learnings into correct destinations (user-memory, project-rules, skill PRs, checkpoints, harness artefacts)",
+      "language": "Python",
+      "stars": 36,
+      "updatedAt": "2026-12-12T16:47:17Z",
+      "fullName": "lufox-digital/retro-skill"
+    },
+    {
+      "name": "agora",
+      "url": "https://github.com/CaffeinatedSoftwareLLC/agora",
+      "description": "Provider agnostic agent collaboration platform. Any agent. Any machine. From anywhere. Security measures have been put in place but remember, nothing is guaranteed in life but taxes, death, and bugs thay will keep you up all night.",
+      "language": "TypeScript",
+      "stars": 6,
+      "updatedAt": "2026-12-12T16:47:07Z",
+      "fullName": "CaffeinatedSoftwareLLC/agora"
+    },
+    {
+      "name": "dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "language": "Dart",
+      "stars": 49024,
+      "updatedAt": "2026-12-12T16:46:02Z",
+      "fullName": "ccch1mneyyy/dsh-Go"
     }
   ]
 }
