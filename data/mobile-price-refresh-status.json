@@ -1,18 +1,20 @@
 {
-  "updated_at": "2026-12-11T16:33:00.488795+00:00",
-  "date": "2026-12-11",
+  "updated_at": "2026-12-12T15:41:31.143975+00:00",
+  "date": "2026-12-12",
   "schedule": "daily",
   "model_variants": 225,
-  "fresh_offers": 129,
-  "stale_offers": 103,
+  "fresh_offers": 24,
+  "stale_offers": 208,
   "stores": {
     "Brother Mart": {
-      "candidates": 258,
-      "priced_offers_found": 105,
-      "previous_offers": 109,
-      "minimum_expected_offers": 39,
-      "status": "complete",
-      "errors": []
+      "candidates": 0,
+      "priced_offers_found": 0,
+      "previous_offers": 105,
+      "minimum_expected_offers": 37,
+      "status": "stale",
+      "errors": [
+        "https://brother-mart.com/collections/smartphones-mobilephones-price-in-nepal: HTTPError: 403 Client Error: Forbidden for url: https://brother-mart.com/collections/smartphones-mobilephones-price-in-nepal"
+      ]
     },
     "Daraz": {
       "candidates": 0,
