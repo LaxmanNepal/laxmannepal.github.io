@@ -1,6 +1,6 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-11T15:21:11.969654+00:00.
+Generated from the latest analytics snapshot: 2026-12-12T09:45:00.453514+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
@@ -75,14 +75,14 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2024/09/convert anything to anything free.html
 - Top queries: No page-query rows
 
-### /2025/01/25-trusted-sites-that-pay-in-usd-for.html — SEO score 0/100
+### /p/cookies-policy.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
 - Current title: Missing
-- Recommended title: 2025/01/25 trusted sites that pay in usd for.html | Laxman…
+- Recommended title: p/cookies policy.html | Laxman Nepal
 - Current description: Missing
-- Recommended description: Learn about 2025/01/25 trusted sites that pay in usd for.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2025/01/25 trusted sites that pay in usd for.html
+- Recommended description: Learn about p/cookies policy.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/cookies policy.html
 - Top queries: No page-query rows
 
 ### /p/disclaimer.html — SEO score 0/100
@@ -105,16 +105,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: p/link shortner generator.html
 - Top queries: No page-query rows
 
-### /p/privacy-policy.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/privacy policy.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/privacy policy.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/privacy policy.html
-- Top queries: No page-query rows
-
 ### /2024/02/m3um3u8-player-tool-by-laxman-nepal.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -123,6 +113,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2024/02/m3um3u8 player tool by laxman nepal.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2024/02/m3um3u8 player tool by laxman nepal.html
+- Top queries: No page-query rows
+
+### /2025/01/25-trusted-sites-that-pay-in-usd-for.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2025/01/25 trusted sites that pay in usd for.html | Laxman…
+- Current description: Missing
+- Recommended description: Learn about 2025/01/25 trusted sites that pay in usd for.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2025/01/25 trusted sites that pay in usd for.html
 - Top queries: No page-query rows
 
 ### /p/about.html — SEO score 0/100
@@ -135,14 +135,14 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: p/about.html
 - Top queries: No page-query rows
 
-### /p/cookies-policy.html — SEO score 0/100
+### /p/privacy-policy.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
 - Current title: Missing
-- Recommended title: p/cookies policy.html | Laxman Nepal
+- Recommended title: p/privacy policy.html | Laxman Nepal
 - Current description: Missing
-- Recommended description: Learn about p/cookies policy.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/cookies policy.html
+- Recommended description: Learn about p/privacy policy.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/privacy policy.html
 - Top queries: No page-query rows
 
 ### /p/terms-and-conditions.html — SEO score 0/100
@@ -445,16 +445,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2024/09/top advanced ai websites everyone.html
 - Top queries: No page-query rows
 
-### /2024/09/top-ai-image-generators-without-sign-up.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2024/09/top ai image generators without sign up.html | Laxm…
-- Current description: Missing
-- Recommended description: Learn about 2024/09/top ai image generators without sign up.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2024/09/top ai image generators without sign up.html
-- Top queries: No page-query rows
-
 ### /2025/07/qr-code-generator.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -553,6 +543,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2024/09/top 10 ways to make money online in 2024.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2024/09/top 10 ways to make money online in 2024.html
+- Top queries: No page-query rows
+
+### /2024/09/top-ai-image-generators-without-sign-up.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2024/09/top ai image generators without sign up.html | Laxm…
+- Current description: Missing
+- Recommended description: Learn about 2024/09/top ai image generators without sign up.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2024/09/top ai image generators without sign up.html
 - Top queries: No page-query rows
 
 ### /2024/11/how-to-upload-your-music-to-spotify.html — SEO score 0/100
@@ -3515,26 +3515,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Ai+ Nova 2 5G Price in Nepal
 - Top queries: No page-query rows
 
-### /mobile-price-in-nepal/phones/ai-pulse-2-4gb-64gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Ai+ Pulse 2 4GB/64GB Price in Nepal, Specs & Store Offers | Laxma
-- Recommended title: Ai+ Pulse 2 4GB/64GB Price in Nepal | Laxman Nepal
-- Current description: Compare Ai+ Pulse 2 4GB/64GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
-- Recommended description: Learn about Ai+ Pulse 2 4GB/64GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Ai+ Pulse 2 4GB/64GB Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/ai-pulse-2-6gb-128gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Ai+ Pulse 2 6GB/128GB Price in Nepal, Specs & Store Offers | Laxm
-- Recommended title: Ai+ Pulse 2 6GB/128GB Price in Nepal | Laxman Nepal
-- Current description: Compare Ai+ Pulse 2 6GB/128GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
-- Recommended description: Learn about Ai+ Pulse 2 6GB/128GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Ai+ Pulse 2 6GB/128GB Price in Nepal
-- Top queries: No page-query rows
-
 ### /mobile-price-in-nepal/phones/ai-pulse-2/ — SEO score 85/100
 - Issues: Title length 63
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -3913,26 +3893,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Compare HONOR X7e Plus 4G price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
 - Recommended description: Learn about HONOR X7e Plus 4G Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: HONOR X7e Plus 4G Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/honor-x8d-4g-8gb-128gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Honor X8d 4G 8GB/128GB Price in Nepal, Specs & Store Offers | Lax
-- Recommended title: Honor X8d 4G 8GB/128GB Price in Nepal | Laxman Nepal
-- Current description: Compare Honor X8d 4G 8GB/128GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
-- Recommended description: Learn about Honor X8d 4G 8GB/128GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Honor X8d 4G 8GB/128GB Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/honor-x8d-4g-8gb-256gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Honor X8d 4G 8GB/256GB Price in Nepal, Specs & Store Offers | Lax
-- Recommended title: Honor X8d 4G 8GB/256GB Price in Nepal | Laxman Nepal
-- Current description: Compare Honor X8d 4G 8GB/256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
-- Recommended description: Learn about Honor X8d 4G 8GB/256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Honor X8d 4G 8GB/256GB Price in Nepal
 - Top queries: No page-query rows
 
 ### /mobile-price-in-nepal/phones/infinix-gt-30-pro-5g-12gb-256gb/ — SEO score 85/100
