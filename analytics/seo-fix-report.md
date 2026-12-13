@@ -1,6 +1,6 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-13T04:37:38.435876+00:00.
+Generated from the latest analytics snapshot: 2026-12-13T21:53:38.747289+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
@@ -13,16 +13,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about Drumkit with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Drumkit
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/motorola-moto-g57-power/ — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: mobile price in nepal/phones/motorola moto g57 power | Laxm…
-- Current description: Missing
-- Recommended description: Learn about mobile price in nepal/phones/motorola moto g57 power with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: mobile price in nepal/phones/motorola moto g57 power
 - Top queries: No page-query rows
 
 ### /story.html — SEO score 0/100
@@ -85,16 +75,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2024/09/convert anything to anything free.html
 - Top queries: No page-query rows
 
-### /p/disclaimer.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/disclaimer.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/disclaimer.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/disclaimer.html
-- Top queries: No page-query rows
-
 ### /p/link-shortner-generator.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -125,14 +105,14 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2025/01/25 trusted sites that pay in usd for.html
 - Top queries: No page-query rows
 
-### /p/about.html — SEO score 0/100
+### /p/disclaimer.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
 - Current title: Missing
-- Recommended title: p/about.html | Laxman Nepal
+- Recommended title: p/disclaimer.html | Laxman Nepal
 - Current description: Missing
-- Recommended description: Learn about p/about.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/about.html
+- Recommended description: Learn about p/disclaimer.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/disclaimer.html
 - Top queries: No page-query rows
 
 ### /p/terms-and-conditions.html — SEO score 0/100
@@ -163,6 +143,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2024/09/svg download free.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2024/09/svg download free.html
+- Top queries: No page-query rows
+
+### /p/about.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/about.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/about.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/about.html
 - Top queries: No page-query rows
 
 ### /p/cookies-policy.html — SEO score 0/100
@@ -255,16 +245,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2024/10/top 20 websites for modded apks your.html
 - Top queries: No page-query rows
 
-### /2025/04/best-free-image-to-pdf-converter-online.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2025/04/best free image to pdf converter online.html | Laxm…
-- Current description: Missing
-- Recommended description: Learn about 2025/04/best free image to pdf converter online.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2025/04/best free image to pdf converter online.html
-- Top queries: No page-query rows
-
 ### /2025/05/how-to-make-free-website-with-euorg.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -275,6 +255,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2025/05/how to make free website with euorg.html
 - Top queries: No page-query rows
 
+### /2025/06/facebook-video-downloader-save-hd.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2025/06/facebook video downloader save hd.html | Laxman Nep…
+- Current description: Missing
+- Recommended description: Learn about 2025/06/facebook video downloader save hd.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2025/06/facebook video downloader save hd.html
+- Top queries: No page-query rows
+
 ### /channel.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -283,16 +273,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about channel.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: channel.html
-- Top queries: No page-query rows
-
-### /p/contact-us.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/contact us.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/contact us.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/contact us.html
 - Top queries: No page-query rows
 
 ### /p/google-drive-download-link-generator.html — SEO score 0/100
@@ -385,14 +365,14 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2023/10/notepad by laxman nepal.html
 - Top queries: No page-query rows
 
-### /2023/11/download-computer-softwares-by-laxman.html — SEO score 0/100
+### /2025/04/best-free-image-to-pdf-converter-online.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
 - Current title: Missing
-- Recommended title: 2023/11/download computer softwares by laxman.html | Laxman…
+- Recommended title: 2025/04/best free image to pdf converter online.html | Laxm…
 - Current description: Missing
-- Recommended description: Learn about 2023/11/download computer softwares by laxman.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2023/11/download computer softwares by laxman.html
+- Recommended description: Learn about 2025/04/best free image to pdf converter online.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2025/04/best free image to pdf converter online.html
 - Top queries: No page-query rows
 
 ### /2025/05/12-best-ai-bots-on-whatsapp-for-chatgpt.html — SEO score 0/100
@@ -415,6 +395,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2026/02/prompt for making ai story.html
 - Top queries: No page-query rows
 
+### /p/contact-us.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/contact us.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/contact us.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/contact us.html
+- Top queries: No page-query rows
+
 ### /2023/07/age-calculator-tool-by-laxman-nepal.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -435,6 +425,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2023/07/free keyword generator by laxman nepal.html
 - Top queries: No page-query rows
 
+### /2023/11/download-computer-softwares-by-laxman.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2023/11/download computer softwares by laxman.html | Laxman…
+- Current description: Missing
+- Recommended description: Learn about 2023/11/download computer softwares by laxman.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2023/11/download computer softwares by laxman.html
+- Top queries: No page-query rows
+
 ### /2024/09/top-advanced-ai-websites-everyone.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -443,16 +443,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2024/09/top advanced ai websites everyone.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2024/09/top advanced ai websites everyone.html
-- Top queries: No page-query rows
-
-### /2025/06/top-10-free-online-tools-will-save-you.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2025/06/top 10 free online tools will save you.html | Laxma…
-- Current description: Missing
-- Recommended description: Learn about 2025/06/top 10 free online tools will save you.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2025/06/top 10 free online tools will save you.html
 - Top queries: No page-query rows
 
 ### /2025/07/qr-code-generator.html — SEO score 0/100
@@ -583,6 +573,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2025/06/ebook finder.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2025/06/ebook finder.html
+- Top queries: No page-query rows
+
+### /2025/06/top-10-free-online-tools-will-save-you.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2025/06/top 10 free online tools will save you.html | Laxma…
+- Current description: Missing
+- Recommended description: Learn about 2025/06/top 10 free online tools will save you.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2025/06/top 10 free online tools will save you.html
 - Top queries: No page-query rows
 
 ### /2025/07/image-prompt.html — SEO score 0/100
@@ -2725,6 +2725,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Advanced YouTube Video SEO Analyzer
 - Top queries: No page-query rows
 
+### /github/ — SEO score 70/100
+- Issues: H1 count 0, Thin content (6 words)
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: GitHub Explorer — Discover Open-Source Projects
+- Recommended title: GitHub Explorer — Discover Open-Source Projects | Laxman Ne…
+- Current description: Discover useful GitHub repositories across AI, developer tools, apps, libraries, games and more.
+- Recommended description: Learn about GitHub Explorer — Discover Open-Source Projects with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: GitHub Explorer — Discover Open-Source Projects
+- Top queries: No page-query rows
+
 ### /github/githubnepal/ — SEO score 70/100
 - Issues: H1 count 0, Thin content (4 words)
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2745,14 +2755,14 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Advanced YouTube Video SEO Analyzer
 - Top queries: No page-query rows
 
-### /github/ — SEO score 70/100
+### /github/android/ — SEO score 70/100
 - Issues: H1 count 0, Thin content (6 words)
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: GitHub Explorer — Discover Open-Source Projects
-- Recommended title: GitHub Explorer — Discover Open-Source Projects | Laxman Ne…
-- Current description: Discover useful GitHub repositories across AI, developer tools, apps, libraries, games and more.
-- Recommended description: Learn about GitHub Explorer — Discover Open-Source Projects with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: GitHub Explorer — Discover Open-Source Projects
+- Current title: Android Apps and Games — GitHub Explorer
+- Recommended title: Android Apps and Games — GitHub Explorer | Laxman Nepal
+- Current description: Explore Android applications and Android/mobile games from public GitHub repositories.
+- Recommended description: Learn about Android Apps and Games — GitHub Explorer with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Android Apps and Games — GitHub Explorer
 - Top queries: No page-query rows
 
 ### /2025/11/youtube-video-analytics.html — SEO score 70/100
@@ -2775,16 +2785,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 20 Best Free AI Tools Websites for Content & Productivity in 2025
 - Top queries: No page-query rows
 
-### /github/android/ — SEO score 70/100
-- Issues: H1 count 0, Thin content (6 words)
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Android Apps and Games — GitHub Explorer
-- Recommended title: Android Apps and Games — GitHub Explorer | Laxman Nepal
-- Current description: Explore Android applications and Android/mobile games from public GitHub repositories.
-- Recommended description: Learn about Android Apps and Games — GitHub Explorer with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Android Apps and Games — GitHub Explorer
-- Top queries: No page-query rows
-
 ### /2025/12/strong-password-generator.html — SEO score 70/100
 - Issues: Description length 63, Noindex
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2793,6 +2793,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Action Successful       FortressKey   Secure Password Generator
 - Recommended description: Learn about FortressKey with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: FortressKey
+- Top queries: No page-query rows
+
+### /github/hiddenapps/ — SEO score 70/100
+- Issues: H1 count 0, Thin content (7 words)
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Hidden Open-Source Android Apps — GitHub Explorer
+- Recommended title: Hidden Open-Source Android Apps — GitHub Explorer | Laxman…
+- Current description: Discover lesser-known, openly licensed Android apps, privacy tools and FOSS projects from GitHub.
+- Recommended description: Learn about Hidden Open-Source Android Apps — GitHub Explorer with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Hidden Open-Source Android Apps — GitHub Explorer
 - Top queries: No page-query rows
 
 ### /2025/11/youtube-channel-id-finder-analytics.html — SEO score 70/100
@@ -2853,16 +2863,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Discover open-source mobile games and Android game projects from GitHub.
 - Recommended description: Learn about Mobile Games — GitHub Explorer with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Mobile Games — GitHub Explorer
-- Top queries: No page-query rows
-
-### /github/hiddenapps/ — SEO score 70/100
-- Issues: H1 count 0, Thin content (7 words)
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Hidden Open-Source Android Apps — GitHub Explorer
-- Recommended title: Hidden Open-Source Android Apps — GitHub Explorer | Laxman…
-- Current description: Discover lesser-known, openly licensed Android apps, privacy tools and FOSS projects from GitHub.
-- Recommended description: Learn about Hidden Open-Source Android Apps — GitHub Explorer with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Hidden Open-Source Android Apps — GitHub Explorer
 - Top queries: No page-query rows
 
 ### /youtube-tools/archive/youtube-analytics-dec-2025.html — SEO score 70/100
@@ -4253,6 +4253,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Compare Motorola Moto G06 Power price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images
 - Recommended description: Learn about Motorola Moto G06 Power Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Motorola Moto G06 Power Price in Nepal
+- Top queries: No page-query rows
+
+### /mobile-price-in-nepal/phones/motorola-moto-g57-power/ — SEO score 85/100
+- Issues: Title length 65
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Motorola Moto G57 Power Price in Nepal, Specs & Store Offers | La
+- Recommended title: Motorola Moto G57 Power Price in Nepal | Laxman Nepal
+- Current description: Compare Motorola Moto G57 Power price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images
+- Recommended description: Learn about Motorola Moto G57 Power Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Motorola Moto G57 Power Price in Nepal
 - Top queries: No page-query rows
 
 ### /mobile-price-in-nepal/phones/motorola-moto-g96-5g/ — SEO score 85/100
