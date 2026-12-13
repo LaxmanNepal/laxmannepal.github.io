@@ -1,6 +1,6 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-12T09:45:00.453514+00:00.
+Generated from the latest analytics snapshot: 2026-12-13T04:37:38.435876+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
@@ -13,6 +13,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about Drumkit with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Drumkit
+- Top queries: No page-query rows
+
+### /mobile-price-in-nepal/phones/motorola-moto-g57-power/ — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: mobile price in nepal/phones/motorola moto g57 power | Laxm…
+- Current description: Missing
+- Recommended description: Learn about mobile price in nepal/phones/motorola moto g57 power with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: mobile price in nepal/phones/motorola moto g57 power
 - Top queries: No page-query rows
 
 ### /story.html — SEO score 0/100
@@ -75,16 +85,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2024/09/convert anything to anything free.html
 - Top queries: No page-query rows
 
-### /p/cookies-policy.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/cookies policy.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/cookies policy.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/cookies policy.html
-- Top queries: No page-query rows
-
 ### /p/disclaimer.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -135,16 +135,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: p/about.html
 - Top queries: No page-query rows
 
-### /p/privacy-policy.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/privacy policy.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/privacy policy.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/privacy policy.html
-- Top queries: No page-query rows
-
 ### /p/terms-and-conditions.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -173,6 +163,26 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2024/09/svg download free.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2024/09/svg download free.html
+- Top queries: No page-query rows
+
+### /p/cookies-policy.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/cookies policy.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/cookies policy.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/cookies policy.html
+- Top queries: No page-query rows
+
+### /p/privacy-policy.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/privacy policy.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/privacy policy.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/privacy policy.html
 - Top queries: No page-query rows
 
 ### /tool.html — SEO score 0/100
@@ -225,16 +235,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2023/07/qr code generator by laxman nepal.html
 - Top queries: No page-query rows
 
-### /2023/11/download-computer-softwares-by-laxman.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2023/11/download computer softwares by laxman.html | Laxman…
-- Current description: Missing
-- Recommended description: Learn about 2023/11/download computer softwares by laxman.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2023/11/download computer softwares by laxman.html
-- Top queries: No page-query rows
-
 ### /2024/09/free-pdf-to-image-converter-tools.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -273,16 +273,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2025/05/how to make free website with euorg.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2025/05/how to make free website with euorg.html
-- Top queries: No page-query rows
-
-### /2025/06/top-10-free-online-tools-will-save-you.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2025/06/top 10 free online tools will save you.html | Laxma…
-- Current description: Missing
-- Recommended description: Learn about 2025/06/top 10 free online tools will save you.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2025/06/top 10 free online tools will save you.html
 - Top queries: No page-query rows
 
 ### /channel.html — SEO score 0/100
@@ -395,6 +385,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2023/10/notepad by laxman nepal.html
 - Top queries: No page-query rows
 
+### /2023/11/download-computer-softwares-by-laxman.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2023/11/download computer softwares by laxman.html | Laxman…
+- Current description: Missing
+- Recommended description: Learn about 2023/11/download computer softwares by laxman.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2023/11/download computer softwares by laxman.html
+- Top queries: No page-query rows
+
 ### /2025/05/12-best-ai-bots-on-whatsapp-for-chatgpt.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -443,6 +443,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2024/09/top advanced ai websites everyone.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2024/09/top advanced ai websites everyone.html
+- Top queries: No page-query rows
+
+### /2025/06/top-10-free-online-tools-will-save-you.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2025/06/top 10 free online tools will save you.html | Laxma…
+- Current description: Missing
+- Recommended description: Learn about 2025/06/top 10 free online tools will save you.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2025/06/top 10 free online tools will save you.html
 - Top queries: No page-query rows
 
 ### /2025/07/qr-code-generator.html — SEO score 0/100
@@ -4245,16 +4255,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Motorola Moto G06 Power Price in Nepal
 - Top queries: No page-query rows
 
-### /mobile-price-in-nepal/phones/motorola-moto-g57-power/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Motorola Moto G57 Power Price in Nepal, Specs & Store Offers | La
-- Recommended title: Motorola Moto G57 Power Price in Nepal | Laxman Nepal
-- Current description: Compare Motorola Moto G57 Power price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images
-- Recommended description: Learn about Motorola Moto G57 Power Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Motorola Moto G57 Power Price in Nepal
-- Top queries: No page-query rows
-
 ### /mobile-price-in-nepal/phones/motorola-moto-g96-5g/ — SEO score 85/100
 - Issues: Title length 65
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -6313,6 +6313,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Laxman Nepal practical tutorials about YouTube, AI, Windows, command-line tools and useful digital workflows.
 - Recommended description: Learn about Blogs & Tutorials with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Blogs & Tutorials
+- Top queries: No page-query rows
+
+### /tech-news/how-to-take-screenshot-windows-11/index.html — SEO score 85/100
+- Issues: Title length 65
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: How to Take a Screenshot in Windows 11: Every Easy Method | Laxma
+- Recommended title: How to Take a Screenshot in Windows 11: Every Easy Method |…
+- Current description: Learn the fastest Windows 11 screenshot methods for the full screen, a single window and a selected area.
+- Recommended description: Learn about How to Take a Screenshot in Windows 11: Every Easy Method with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: How to Take a Screenshot in Windows 11: Every Easy Method
 - Top queries: No page-query rows
 
 ### /tools/index.html — SEO score 85/100
