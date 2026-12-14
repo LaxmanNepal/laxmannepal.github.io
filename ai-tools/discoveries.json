@@ -1,223 +1,223 @@
 {
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "source": "GitHub public repository search",
   "count": 24,
   "tools": [
     {
-      "name": "booley",
-      "url": "https://github.com/boldaxolotl/booley",
-      "description": "Open-source Agentic Development Environment (ADE) for RTL design and verification",
+      "name": "claude-mem",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode",
+      "language": "TypeScript",
+      "stars": 122896,
+      "updatedAt": "2026-12-14T17:20:35Z",
+      "fullName": "thedotmack/claude-mem"
+    },
+    {
+      "name": "unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars": 33,
-      "updatedAt": "2026-12-13T15:55:50Z",
-      "fullName": "boldaxolotl/booley"
+      "stars": 83988,
+      "updatedAt": "2026-12-14T17:20:18Z",
+      "fullName": "unslothai/unsloth"
     },
     {
-      "name": "mcp-gsc",
-      "url": "https://github.com/AKzar1el/mcp-gsc",
-      "description": "Google Search Console MCP server for Claude, Cursor, ChatGPT, and any MCP client. Query clicks, impressions, average position, URL inspection, sitemaps, and eligible indexing workflows. Run locally with npm or self-host on Cloudflare Workers. Google OAuth, no ",
-      "language": "TypeScript",
-      "stars": 9,
-      "updatedAt": "2026-12-13T15:55:49Z",
-      "fullName": "AKzar1el/mcp-gsc"
-    },
-    {
-      "name": "awesome-ai-tools",
-      "url": "https://github.com/QAInsights/awesome-ai-tools",
-      "description": "A curated, categorized reference of AI-powered coding tools. Covers full IDEs, editor extensions, terminal agents, autonomous agents, browser-based builders, and code review platforms.",
-      "language": "TypeScript",
-      "stars": 38,
-      "updatedAt": "2026-12-13T15:55:34Z",
-      "fullName": "QAInsights/awesome-ai-tools"
-    },
-    {
-      "name": "JAiRouter",
-      "url": "https://github.com/Lincoln-cn/JAiRouter",
-      "description": "Self-hosted LLM gateway for Java and Spring Boot teams: one OpenAI-compatible endpoint in front of Ollama, vLLM, GPUStack and cloud models, with RBAC, rate limiting, circuit breaking, audit and a visual console.",
-      "language": "Java",
+      "name": "repopilot",
+      "url": "https://github.com/MykytaStel/repopilot",
+      "description": "Local, deterministic review of Git changes: weakened tests and CI gates, security boundaries, blast radius. CLI, GitHub Action, MCP server, and coding-agent plugins.",
+      "language": "Rust",
       "stars": 29,
-      "updatedAt": "2026-12-13T15:55:29Z",
-      "fullName": "Lincoln-cn/JAiRouter"
+      "updatedAt": "2026-12-14T17:20:04Z",
+      "fullName": "MykytaStel/repopilot"
     },
     {
-      "name": "gentle-shell-gpui",
-      "url": "https://github.com/Gentleman-Programming/gentle-shell-gpui",
-      "description": "Gentle Shell desktop app: a native Rust + GPUI workspace for AI coding agents, with tiling panes, terminals, Git, generative UI and an in-app browser. macOS, Windows and Linux. Powered by Gentle AI and Organic Driven Development (ODD).",
-      "language": "Rust",
-      "stars": 684,
-      "updatedAt": "2026-12-13T15:55:25Z",
-      "fullName": "Gentleman-Programming/gentle-shell-gpui"
+      "name": "prose-minion-vscode",
+      "url": "https://github.com/okeylanders/prose-minion-vscode",
+      "description": "VS Code extension for creative writers combining AI-powered assistance with professional prose analysis. Track metrics, analyze word frequency, find patterns across manuscripts, and get context-aware suggestions—all in your sidebar. Offline tools for metrics a",
+      "language": "TypeScript",
+      "stars": 6,
+      "updatedAt": "2026-12-14T17:19:55Z",
+      "fullName": "okeylanders/prose-minion-vscode"
     },
     {
-      "name": "KiroCrew",
-      "url": "https://github.com/kirodotdev/KiroCrew",
-      "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
+      "name": "AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
       "language": "Python",
-      "stars": 5336,
-      "updatedAt": "2026-12-13T15:55:07Z",
-      "fullName": "kirodotdev/KiroCrew"
+      "stars": 188514,
+      "updatedAt": "2026-12-14T17:19:53Z",
+      "fullName": "Significant-Gravitas/AutoGPT"
     },
     {
-      "name": "vpn-tizi-fanqiang",
-      "url": "https://github.com/zhaoyang51/vpn-tizi-fanqiang",
-      "description": "2026 免费VPN梯子翻墙 科研翻墙 科学上网翻墙 高性价比机场翻墙 代理魔法 推荐 | 纯净防风控、家宽（Gemini/Claude Code/Antigravity/Codex GPT、跨境电商、运营） & 全网最便宜",
-      "language": "Open source",
-      "stars": 536,
-      "updatedAt": "2026-12-13T15:54:58Z",
-      "fullName": "zhaoyang51/vpn-tizi-fanqiang"
-    },
-    {
-      "name": "kujo",
-      "url": "https://github.com/kujolang/kujo",
-      "description": "Kujo is the programming language for AI-native software",
-      "language": "Rust",
-      "stars": 8,
-      "updatedAt": "2026-12-13T15:54:49Z",
-      "fullName": "kujolang/kujo"
-    },
-    {
-      "name": "cad-ai-agent",
-      "url": "https://github.com/jeremylongshore/cad-ai-agent",
-      "description": "Drawing intelligence for AEC: analyze and safely edit DXF or vector PDF; DWG requires the optional ODA File Converter. Model-agnostic, typed, deterministic.",
-      "language": "Python",
-      "stars": 63,
-      "updatedAt": "2026-12-13T15:54:33Z",
-      "fullName": "jeremylongshore/cad-ai-agent"
-    },
-    {
-      "name": "hive",
-      "url": "https://github.com/hivecommons/hive",
-      "description": "AI agent orchestration for open and closed source — a fully customizable fleet of AI agents covering every level of project maintenance, from brainstorming to full autonomy",
-      "language": "Go",
-      "stars": 102,
-      "updatedAt": "2026-12-13T15:54:12Z",
-      "fullName": "hivecommons/hive"
+      "name": "pi-smart-compact",
+      "url": "https://github.com/alpertarhan/pi-smart-compact",
+      "description": "Smart Compact — recoverable context cleanup, block-based compaction, session navigation and project memory for Pi Coding Agent.",
+      "language": "TypeScript",
+      "stars": 40,
+      "updatedAt": "2026-12-14T17:19:36Z",
+      "fullName": "alpertarhan/pi-smart-compact"
     },
     {
       "name": "dsh-Go",
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
-      "stars": 51261,
-      "updatedAt": "2026-12-13T15:54:10Z",
+      "stars": 53806,
+      "updatedAt": "2026-12-14T17:19:35Z",
       "fullName": "ccch1mneyyy/dsh-Go"
     },
     {
-      "name": "Artemis",
-      "url": "https://github.com/ls1intum/Artemis",
-      "description": "Artemis - Interactive Learning with Automated Feedback",
-      "language": "Java",
-      "stars": 844,
-      "updatedAt": "2026-12-13T15:54:03Z",
-      "fullName": "ls1intum/Artemis"
-    },
-    {
-      "name": "ai-engineering-from-scratch",
-      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "name": "litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
       "language": "Python",
-      "stars": 83162,
-      "updatedAt": "2026-12-13T15:53:35Z",
-      "fullName": "rohitg00/ai-engineering-from-scratch"
-    },
-    {
-      "name": "trending-ai-repos",
-      "url": "https://github.com/arielshakaramiro/trending-ai-repos",
-      "description": "Daily tracker of AI repositories trending on GitHub, with weekly analysis of rising topics and dominant languages, charts and CSV data, auto-committed by GitHub Actions.",
-      "language": "Python",
-      "stars": 21,
-      "updatedAt": "2026-12-13T15:52:53Z",
-      "fullName": "arielshakaramiro/trending-ai-repos"
+      "stars": 65103,
+      "updatedAt": "2026-12-14T17:19:28Z",
+      "fullName": "BerriAI/litellm"
     },
     {
       "name": "Tavotto",
       "url": "https://github.com/Tavotto/Tavotto",
       "description": "AI drew your research figure. Tavotto makes it publication-ready: edit matplotlib and AI-generated figures on a canvas, lay out multi-panel pages in mm, check journal rules before export. Scripts stay untouched.",
       "language": "Python",
-      "stars": 811,
-      "updatedAt": "2026-12-13T15:52:44Z",
+      "stars": 815,
+      "updatedAt": "2026-12-14T17:19:26Z",
       "fullName": "Tavotto/Tavotto"
     },
     {
-      "name": "Skills",
-      "url": "https://github.com/AceDataCloud/Skills",
-      "description": "Agent Skills for AceDataCloud AI services — music, image, video generation, web search, and more. Compatible with Claude Code, GitHub Copilot, Gemini CLI, and all agentskills.io-compatible agents.",
+      "name": "hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 18,
-      "updatedAt": "2026-12-13T15:52:39Z",
-      "fullName": "AceDataCloud/Skills"
+      "stars": 272128,
+      "updatedAt": "2026-12-14T17:19:12Z",
+      "fullName": "NousResearch/hermes-agent"
+    },
+    {
+      "name": "KiroCrew",
+      "url": "https://github.com/kirodotdev/KiroCrew",
+      "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
+      "language": "Python",
+      "stars": 5349,
+      "updatedAt": "2026-12-14T17:19:11Z",
+      "fullName": "kirodotdev/KiroCrew"
+    },
+    {
+      "name": "baicodex",
+      "url": "https://github.com/mubai0122/baicodex",
+      "description": "全能 Android Agent 工具调用 执行命令 Linux 沙箱；本地 Llama 推理；原生/Shizuku/Root 权限，UI自动化；消息分支、记忆、角色卡、技能、MCP、定时任务；米家、网易云、局域网、多设备协作等",
+      "language": "Kotlin",
+      "stars": 30,
+      "updatedAt": "2026-12-14T17:18:58Z",
+      "fullName": "mubai0122/baicodex"
+    },
+    {
+      "name": "open-webui",
+      "url": "https://github.com/open-webui/open-webui",
+      "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+      "language": "Svelte",
+      "stars": 161064,
+      "updatedAt": "2026-12-14T17:18:45Z",
+      "fullName": "open-webui/open-webui"
+    },
+    {
+      "name": "booley",
+      "url": "https://github.com/boldaxolotl/booley",
+      "description": "Open-source Agentic Development Environment (ADE) for RTL design and verification",
+      "language": "Python",
+      "stars": 33,
+      "updatedAt": "2026-12-14T17:18:08Z",
+      "fullName": "boldaxolotl/booley"
+    },
+    {
+      "name": "kvcached",
+      "url": "https://github.com/ovg-project/kvcached",
+      "description": "Virtualized Elastic KV Cache for Dynamic GPU Sharing and Beyond",
+      "language": "Python",
+      "stars": 2067,
+      "updatedAt": "2026-12-14T17:18:06Z",
+      "fullName": "ovg-project/kvcached"
+    },
+    {
+      "name": "hackerai",
+      "url": "https://github.com/hackerai-tech/hackerai",
+      "description": "Find and fix vulnerabilities by chatting with AI",
+      "language": "TypeScript",
+      "stars": 888,
+      "updatedAt": "2026-12-14T17:17:43Z",
+      "fullName": "hackerai-tech/hackerai"
     },
     {
       "name": "LangBot",
       "url": "https://github.com/langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Co",
       "language": "Python",
-      "stars": 24357,
-      "updatedAt": "2026-12-13T15:52:31Z",
+      "stars": 24716,
+      "updatedAt": "2026-12-14T17:17:12Z",
       "fullName": "langbot-app/LangBot"
     },
     {
-      "name": "opengeni",
-      "url": "https://github.com/Cloudgeni-ai/opengeni",
-      "description": "Open, self-hostable agentic service for organizations — durable, replayable agent sessions, human approvals, governed credentials and memory, running in managed sandboxes or on your own hardware. Apache-2.0.",
+      "name": "ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "stars": 213015,
+      "updatedAt": "2026-12-14T17:16:32Z",
+      "fullName": "DietrichGebert/ponytail"
+    },
+    {
+      "name": "langfuse",
+      "url": "https://github.com/langfuse/langfuse",
+      "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
       "language": "TypeScript",
-      "stars": 231,
-      "updatedAt": "2026-12-13T15:52:24Z",
-      "fullName": "Cloudgeni-ai/opengeni"
+      "stars": 38595,
+      "updatedAt": "2026-12-14T17:16:18Z",
+      "fullName": "langfuse/langfuse"
     },
     {
-      "name": "TensorFold",
-      "url": "https://github.com/ashhart/TensorFold",
-      "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
-      "language": "Zig",
-      "stars": 2742,
-      "updatedAt": "2026-12-13T15:51:41Z",
-      "fullName": "ashhart/TensorFold"
-    },
-    {
-      "name": "open-source-ai-radar",
-      "url": "https://github.com/ErBharatMalhotra/open-source-ai-radar",
-      "description": "Scores 11,200+ open-source AI repos on Impact / Velocity / Health - refreshed 6x daily.",
+      "name": "marimo",
+      "url": "https://github.com/marimo-team/marimo",
+      "description": "A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor.",
       "language": "Python",
-      "stars": 22,
-      "updatedAt": "2026-12-13T15:51:36Z",
-      "fullName": "ErBharatMalhotra/open-source-ai-radar"
+      "stars": 24042,
+      "updatedAt": "2026-12-14T17:16:05Z",
+      "fullName": "marimo-team/marimo"
     },
     {
-      "name": "ttyj",
-      "url": "https://github.com/zxwk1998/ttyj",
-      "description": "天天养基是全网最好用的基金实时估值股票量化系统,盘中基金估值，实时估值，基金净值,养基宝,小倍养基,Open-source fund valuation & quant trading platform — real-time QDII NAV, MACD/RSI signals, AI tools. 开源基金估值与量化模拟平台",
-      "language": "Vue",
-      "stars": 7,
-      "updatedAt": "2026-12-13T15:51:33Z",
-      "fullName": "zxwk1998/ttyj"
+      "name": "Onhand",
+      "url": "https://github.com/Phineas1500/Onhand",
+      "description": "Free, open-source AI reading assistant for Chrome. Ask about any webpage, PDF or research paper and Onhand highlights the answer right on the page.",
+      "language": "JavaScript",
+      "stars": 38,
+      "updatedAt": "2026-12-14T17:15:58Z",
+      "fullName": "Phineas1500/Onhand"
     },
     {
-      "name": "trusty-tools",
-      "url": "https://github.com/bobmatnyc/trusty-tools",
-      "description": "Unified Rust workspace for the trusty-* AI developer-tooling ecosystem: hybrid code search, memory palace, code analysis, PR review, and the MPM multi-agent platform — MCP servers, daemons & CLIs.",
+      "name": "NexQ",
+      "url": "https://github.com/naxhq/NexQ",
+      "description": "Open-source AI meeting assistant for Windows, with macOS and Linux betas. Transcribes both sides of a call live and answers from your own notes, with local models or the AI you already use. https://getnexq.com",
       "language": "Rust",
-      "stars": 25,
-      "updatedAt": "2026-12-13T15:51:06Z",
-      "fullName": "bobmatnyc/trusty-tools"
+      "stars": 215,
+      "updatedAt": "2026-12-14T17:15:55Z",
+      "fullName": "naxhq/NexQ"
     },
     {
-      "name": "dot-agent-deck",
-      "url": "https://github.com/vfarcic/dot-agent-deck",
-      "description": "DOT Deck (dot-agent-deck): run Claude Code, Codex, OpenCode and other AI coding agents in parallel, in a desktop app or your terminal, and orchestrate and dispatch their work. A software factory with people in the loop.",
-      "language": "Rust",
-      "stars": 143,
-      "updatedAt": "2026-12-13T15:50:26Z",
-      "fullName": "vfarcic/dot-agent-deck"
-    },
-    {
-      "name": "contrastive-rl",
-      "url": "https://github.com/lucidrains/contrastive-rl",
-      "description": "Contrastive Reinforcement Learning",
+      "name": "basic-memory",
+      "url": "https://github.com/basicmachines-co/basic-memory",
+      "description": "AI conversations that actually remember. Never re-explain your project to your AI again. Join our Discord: https://discord.gg/tyvKNccgqN",
       "language": "Python",
-      "stars": 74,
-      "updatedAt": "2026-12-13T15:49:24Z",
-      "fullName": "lucidrains/contrastive-rl"
+      "stars": 4943,
+      "updatedAt": "2026-12-14T17:15:48Z",
+      "fullName": "basicmachines-co/basic-memory"
+    },
+    {
+      "name": "token-monitor",
+      "url": "https://github.com/Javis603/token-monitor",
+      "description": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 56+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
+      "language": "JavaScript",
+      "stars": 4356,
+      "updatedAt": "2026-12-14T17:15:15Z",
+      "fullName": "Javis603/token-monitor"
     }
   ]
 }
