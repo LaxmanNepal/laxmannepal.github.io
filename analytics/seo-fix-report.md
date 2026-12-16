@@ -1,6 +1,6 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-15T14:06:28.827222+00:00.
+Generated from the latest analytics snapshot: 2026-12-16T08:41:27.894716+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
@@ -65,16 +65,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2023/12/download nepali and english cursive font.html
 - Top queries: No page-query rows
 
-### /2024/09/convert-anything-to-anything-free.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2024/09/convert anything to anything free.html | Laxman Nep…
-- Current description: Missing
-- Recommended description: Learn about 2024/09/convert anything to anything free.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2024/09/convert anything to anything free.html
-- Top queries: No page-query rows
-
 ### /p/link-shortner-generator.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -83,6 +73,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about p/link shortner generator.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: p/link shortner generator.html
+- Top queries: No page-query rows
+
+### /2024/09/convert-anything-to-anything-free.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2024/09/convert anything to anything free.html | Laxman Nep…
+- Current description: Missing
+- Recommended description: Learn about 2024/09/convert anything to anything free.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2024/09/convert anything to anything free.html
 - Top queries: No page-query rows
 
 ### /2024/02/m3um3u8-player-tool-by-laxman-nepal.html — SEO score 0/100
@@ -165,16 +165,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: p/privacy policy.html
 - Top queries: No page-query rows
 
-### /p/sitemap.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/sitemap.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/sitemap.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/sitemap.html
-- Top queries: No page-query rows
-
 ### /p/terms-and-conditions.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -255,16 +245,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2024/10/top 20 websites for modded apks your.html
 - Top queries: No page-query rows
 
-### /2025/05/how-to-make-free-website-with-euorg.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2025/05/how to make free website with euorg.html | Laxman N…
-- Current description: Missing
-- Recommended description: Learn about 2025/05/how to make free website with euorg.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2025/05/how to make free website with euorg.html
-- Top queries: No page-query rows
-
 ### /2025/06/facebook-video-downloader-save-hd.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -295,6 +275,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: p/google drive download link generator.html
 - Top queries: No page-query rows
 
+### /p/sitemap.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/sitemap.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/sitemap.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/sitemap.html
+- Top queries: No page-query rows
+
 ### /2020/11/Ekadashi.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -303,6 +293,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2020/11/Ekadashi.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2020/11/Ekadashi.html
+- Top queries: No page-query rows
+
+### /2021/07/youtube-video-downloader-online-tool.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2021/07/youtube video downloader online tool.html | Laxman…
+- Current description: Missing
+- Recommended description: Learn about 2021/07/youtube video downloader online tool.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2021/07/youtube video downloader online tool.html
 - Top queries: No page-query rows
 
 ### /2023/07/increase-website-view-by-laxman-nepal.html — SEO score 0/100
@@ -435,6 +435,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2023/11/download computer softwares by laxman.html
 - Top queries: No page-query rows
 
+### /2025/05/how-to-make-free-website-with-euorg.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2025/05/how to make free website with euorg.html | Laxman N…
+- Current description: Missing
+- Recommended description: Learn about 2025/05/how to make free website with euorg.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2025/05/how to make free website with euorg.html
+- Top queries: No page-query rows
+
 ### /2025/07/qr-code-generator.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -463,16 +473,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2020/11/Ananta prasad nepal poem.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2020/11/Ananta prasad nepal poem.html
-- Top queries: No page-query rows
-
-### /2021/07/youtube-video-downloader-online-tool.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2021/07/youtube video downloader online tool.html | Laxman…
-- Current description: Missing
-- Recommended description: Learn about 2021/07/youtube video downloader online tool.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2021/07/youtube video downloader online tool.html
 - Top queries: No page-query rows
 
 ### /2023/07/google-drive-direct-download-link.html — SEO score 0/100
@@ -795,6 +795,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2020/11/use mobile data in aeroplane mode.html
 - Top queries: No page-query rows
 
+### /2020/12/business-studies-xii-unit-2-notes-in.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2020/12/business studies xii unit 2 notes in.html | Laxman…
+- Current description: Missing
+- Recommended description: Learn about 2020/12/business studies xii unit 2 notes in.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2020/12/business studies xii unit 2 notes in.html
+- Top queries: No page-query rows
+
 ### /2022/09/kalimati-format — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -833,16 +843,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2024/10/view source online.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2024/10/view source online.html
-- Top queries: No page-query rows
-
-### /2024/10/voter-list-nepal.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2024/10/voter list nepal.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about 2024/10/voter list nepal.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2024/10/voter list nepal.html
 - Top queries: No page-query rows
 
 ### /2025/03/top-8-free-alternatives-to-paid-software.html — SEO score 0/100
@@ -1013,6 +1013,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about feeds/4611610320811848667/comments/default with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: feeds/4611610320811848667/comments/default
+- Top queries: No page-query rows
+
+### /feeds/5320517865115013744/comments/default — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: feeds/5320517865115013744/comments/default | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about feeds/5320517865115013744/comments/default with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: feeds/5320517865115013744/comments/default
 - Top queries: No page-query rows
 
 ### /feeds/5475824140797223146/comments/default — SEO score 0/100
@@ -1775,16 +1785,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: news/khabardhara premium.html
 - Top queries: No page-query rows
 
-### /p/image.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/image.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/image.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/image.html
-- Top queries: No page-query rows
-
 ### /p/laxman-nepal-website.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -1803,16 +1803,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about p/photos.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: p/photos.html
-- Top queries: No page-query rows
-
-### /p/youtube-tools.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/youtube tools.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/youtube tools.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/youtube tools.html
 - Top queries: No page-query rows
 
 ### /submit-tool — SEO score 0/100
@@ -2243,16 +2233,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: This page has moved to  YouTube Analytics .
 - Recommended description: Learn about YouTube Analytics | Laxman Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: YouTube Analytics | Laxman Nepal
-- Top queries: No page-query rows
-
-### /2025/07/usefull-links.html — SEO score 55/100
-- Issues: Title length 20, Description length 14, Noindex
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: नेपालका पुस्तकालयहरु
-- Recommended title: नेपालका पुस्तकालयहरु | Laxman Nepal
-- Current description: कर्णाली प्रदेश
-- Recommended description: Learn about नेपालका पुस्तकालयहरु with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: नेपालका पुस्तकालयहरु
 - Top queries: No page-query rows
 
 ### /2025/11/ai-powered-youtube-seo-deep-analyzer.html — SEO score 55/100
