@@ -1,6 +1,6 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-17T06:02:57.878613+00:00.
+Generated from the latest analytics snapshot: 2026-12-17T13:23:09.050338+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
@@ -13,6 +13,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about Drumkit with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Drumkit
+- Top queries: No page-query rows
+
+### /mobile-price-in-nepal/phones/realme-p4-power-5g-12gb-256gb/ — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: mobile price in nepal/phones/realme p4 power 5g 12gb 256gb…
+- Current description: Missing
+- Recommended description: Learn about mobile price in nepal/phones/realme p4 power 5g 12gb 256gb with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: mobile price in nepal/phones/realme p4 power 5g 12gb 256gb
 - Top queries: No page-query rows
 
 ### /story.html — SEO score 0/100
@@ -1683,16 +1693,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about mobile price in nepal/phones/apple iphone 16e 128gb with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: mobile price in nepal/phones/apple iphone 16e 128gb
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/apple-iphone-17-5g-xdr-oled-256gb/ — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: mobile price in nepal/phones/apple iphone 17 5g xdr oled 25…
-- Current description: Missing
-- Recommended description: Learn about mobile price in nepal/phones/apple iphone 17 5g xdr oled 256gb with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: mobile price in nepal/phones/apple iphone 17 5g xdr oled 256gb
 - Top queries: No page-query rows
 
 ### /mobile-price-in-nepal/phones/honor-x9d-8gb-256gb/ — SEO score 0/100
@@ -3505,6 +3505,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Ai+ Pulse 2 Price in Nepal
 - Top queries: No page-query rows
 
+### /mobile-price-in-nepal/phones/apple-iphone-15-6-1-128gb/ — SEO score 85/100
+- Issues: Title length 64
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Apple iPhone 15 6.1 128GB Price in Nepal, Specs & Store Offers |
+- Recommended title: Apple iPhone 15 6.1 128GB Price in Nepal | Laxman Nepal
+- Current description: Compare Apple iPhone 15 6.1 128GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product imag
+- Recommended description: Learn about Apple iPhone 15 6.1 128GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Apple iPhone 15 6.1 128GB Price in Nepal
+- Top queries: No page-query rows
+
 ### /mobile-price-in-nepal/phones/apple-iphone-15/ — SEO score 85/100
 - Issues: Title length 65
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -3515,6 +3525,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Apple iPhone 15 Price in Nepal
 - Top queries: No page-query rows
 
+### /mobile-price-in-nepal/phones/apple-iphone-16-128gb/ — SEO score 85/100
+- Issues: Title length 65
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Apple iPhone 16 128GB Price in Nepal, Specs & Store Offers | Laxm
+- Recommended title: Apple iPhone 16 128GB Price in Nepal | Laxman Nepal
+- Current description: Compare Apple iPhone 16 128GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
+- Recommended description: Learn about Apple iPhone 16 128GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Apple iPhone 16 128GB Price in Nepal
+- Top queries: No page-query rows
+
 ### /mobile-price-in-nepal/phones/apple-iphone-16/ — SEO score 85/100
 - Issues: Title length 65
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -3523,6 +3543,46 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Compare Apple iPhone 16 price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
 - Recommended description: Learn about Apple iPhone 16 Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Apple iPhone 16 Price in Nepal
+- Top queries: No page-query rows
+
+### /mobile-price-in-nepal/phones/apple-iphone-17-5g-xdr-oled-256gb/ — SEO score 85/100
+- Issues: Title length 65
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Apple iPhone 17 5G XDR OLED 256GB Price in Nepal, Specs & Store O
+- Recommended title: Apple iPhone 17 5G XDR OLED 256GB Price in Nepal | Laxman N…
+- Current description: Compare Apple iPhone 17 5G XDR OLED 256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and prod
+- Recommended description: Learn about Apple iPhone 17 5G XDR OLED 256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Apple iPhone 17 5G XDR OLED 256GB Price in Nepal
+- Top queries: No page-query rows
+
+### /mobile-price-in-nepal/phones/apple-iphone-17-pro-5g-a19-pro-chip-triple-256gb/ — SEO score 85/100
+- Issues: Title length 64
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Apple iPhone 17 Pro 5G A19 Pro Chip Triple 256GB Price in Nepal,
+- Recommended title: Apple iPhone 17 Pro 5G A19 Pro Chip Triple 256GB Price in N…
+- Current description: Compare Apple iPhone 17 Pro 5G A19 Pro Chip Triple 256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specific
+- Recommended description: Learn about Apple iPhone 17 Pro 5G A19 Pro Chip Triple 256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Apple iPhone 17 Pro 5G A19 Pro Chip Triple 256GB Price in Nepal
+- Top queries: No page-query rows
+
+### /mobile-price-in-nepal/phones/apple-iphone-17-pro-5g-a19-pro-chip-triple-512gb/ — SEO score 85/100
+- Issues: Title length 64
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Apple iPhone 17 Pro 5G A19 Pro Chip Triple 512GB Price in Nepal,
+- Recommended title: Apple iPhone 17 Pro 5G A19 Pro Chip Triple 512GB Price in N…
+- Current description: Compare Apple iPhone 17 Pro 5G A19 Pro Chip Triple 512GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specific
+- Recommended description: Learn about Apple iPhone 17 Pro 5G A19 Pro Chip Triple 512GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Apple iPhone 17 Pro 5G A19 Pro Chip Triple 512GB Price in Nepal
+- Top queries: No page-query rows
+
+### /mobile-price-in-nepal/phones/apple-iphone-17-pro-5g-a19-pro-chip-triple/ — SEO score 85/100
+- Issues: Title length 64
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Apple iPhone 17 Pro 5G A19 Pro Chip Triple Price in Nepal, Specs
+- Recommended title: Apple iPhone 17 Pro 5G A19 Pro Chip Triple Price in Nepal |…
+- Current description: Compare Apple iPhone 17 Pro 5G A19 Pro Chip Triple price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications
+- Recommended description: Learn about Apple iPhone 17 Pro 5G A19 Pro Chip Triple Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Apple iPhone 17 Pro 5G A19 Pro Chip Triple Price in Nepal
 - Top queries: No page-query rows
 
 ### /mobile-price-in-nepal/phones/apple-iphone-17-pro-max-5g-a19-chip-blue-1tb/ — SEO score 85/100
@@ -4803,16 +4863,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Compare Realme P3 price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
 - Recommended description: Learn about Realme P3 Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Realme P3 Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/realme-p4-power-5g-12gb-256gb/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Realme P4 Power 5G 12GB/256GB Price in Nepal, Specs & Store Offer
-- Recommended title: Realme P4 Power 5G 12GB/256GB Price in Nepal | Laxman Nepal
-- Current description: Compare Realme P4 Power 5G 12GB/256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product
-- Recommended description: Learn about Realme P4 Power 5G 12GB/256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Realme P4 Power 5G 12GB/256GB Price in Nepal
 - Top queries: No page-query rows
 
 ### /mobile-price-in-nepal/phones/realme-p4-power/ — SEO score 85/100
