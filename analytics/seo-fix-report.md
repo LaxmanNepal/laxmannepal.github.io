@@ -1,10 +1,20 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-17T13:23:09.050338+00:00.
+Generated from the latest analytics snapshot: 2026-12-17T22:14:29.097730+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
 ## Priority pages
+### /2026/01/blogger-post-extractor.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2026/01/blogger post extractor.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about 2026/01/blogger post extractor.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2026/01/blogger post extractor.html
+- Top queries: No page-query rows
+
 ### /Drumkit/ — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -13,16 +23,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about Drumkit with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Drumkit
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/realme-p4-power-5g-12gb-256gb/ — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: mobile price in nepal/phones/realme p4 power 5g 12gb 256gb…
-- Current description: Missing
-- Recommended description: Learn about mobile price in nepal/phones/realme p4 power 5g 12gb 256gb with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: mobile price in nepal/phones/realme p4 power 5g 12gb 256gb
 - Top queries: No page-query rows
 
 ### /story.html — SEO score 0/100
@@ -95,16 +95,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2024/09/convert anything to anything free.html
 - Top queries: No page-query rows
 
-### /2024/02/m3um3u8-player-tool-by-laxman-nepal.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2024/02/m3um3u8 player tool by laxman nepal.html | Laxman N…
-- Current description: Missing
-- Recommended description: Learn about 2024/02/m3um3u8 player tool by laxman nepal.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2024/02/m3um3u8 player tool by laxman nepal.html
-- Top queries: No page-query rows
-
 ### /2025/01/25-trusted-sites-that-pay-in-usd-for.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -143,6 +133,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2023/09/bs to ad nepali date converter ad to bs.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2023/09/bs to ad nepali date converter ad to bs.html
+- Top queries: No page-query rows
+
+### /2024/02/m3um3u8-player-tool-by-laxman-nepal.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2024/02/m3um3u8 player tool by laxman nepal.html | Laxman N…
+- Current description: Missing
+- Recommended description: Learn about 2024/02/m3um3u8 player tool by laxman nepal.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2024/02/m3um3u8 player tool by laxman nepal.html
 - Top queries: No page-query rows
 
 ### /2024/09/svg-download-free.html — SEO score 0/100
@@ -505,16 +505,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2023/09/all in one image converter online.html
 - Top queries: No page-query rows
 
-### /2023/11/download-computer-softwares-by-laxman.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2023/11/download computer softwares by laxman.html | Laxman…
-- Current description: Missing
-- Recommended description: Learn about 2023/11/download computer softwares by laxman.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2023/11/download computer softwares by laxman.html
-- Top queries: No page-query rows
-
 ### /2024/09/netflix-free-website-watch-movies.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -563,16 +553,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2024/11/how to upload your music to spotify.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2024/11/how to upload your music to spotify.html
-- Top queries: No page-query rows
-
-### /2025/05/how-to-make-free-website-with-euorg.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2025/05/how to make free website with euorg.html | Laxman N…
-- Current description: Missing
-- Recommended description: Learn about 2025/05/how to make free website with euorg.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2025/05/how to make free website with euorg.html
 - Top queries: No page-query rows
 
 ### /2025/06/ebook-finder.html — SEO score 0/100
@@ -823,6 +803,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2022/09/kalimati format with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2022/09/kalimati format
+- Top queries: No page-query rows
+
+### /2023/11/download-computer-softwares-by-laxman.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2023/11/download computer softwares by laxman.html | Laxman…
+- Current description: Missing
+- Recommended description: Learn about 2023/11/download computer softwares by laxman.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2023/11/download computer softwares by laxman.html
 - Top queries: No page-query rows
 
 ### /2024/10/background-remover-free-tool.html — SEO score 0/100
@@ -2005,16 +1995,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: youtube tools/youtube thumbnail downloader.html
 - Top queries: No page-query rows
 
-### /2026/01/blogger-post-extractor.html — SEO score 40/100
-- Issues: Title length 22, Description length 62, H1 count 0, Thin content (105 words)
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Blogger Post Extractor
-- Recommended title: Blogger Post Extractor | Laxman Nepal
-- Current description: Error extracting the post. Please check the URL and try again.
-- Recommended description: Learn about Blogger Post Extractor with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Blogger Post Extractor
-- Top queries: No page-query rows
-
 ### /jobs/ — SEO score 40/100
 - Issues: Title length 10, Description length 21, Noindex, Thin content (93 words)
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2695,16 +2675,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Advanced YouTube Video SEO Analyzer
 - Top queries: No page-query rows
 
-### /github/ — SEO score 70/100
-- Issues: H1 count 0, Thin content (6 words)
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: GitHub Explorer — Discover Open-Source Projects
-- Recommended title: GitHub Explorer — Discover Open-Source Projects | Laxman Ne…
-- Current description: Discover useful GitHub repositories across AI, developer tools, apps, libraries, games and more.
-- Recommended description: Learn about GitHub Explorer — Discover Open-Source Projects with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: GitHub Explorer — Discover Open-Source Projects
-- Top queries: No page-query rows
-
 ### /github/githubnepal/ — SEO score 70/100
 - Issues: H1 count 0, Thin content (4 words)
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2713,6 +2683,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Discover Nepal-related open-source projects and projects from verified Nepali creators.
 - Recommended description: Learn about Nepal Projects — GitHub Explorer with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Nepal Projects — GitHub Explorer
+- Top queries: No page-query rows
+
+### /github/ — SEO score 70/100
+- Issues: H1 count 0, Thin content (6 words)
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: GitHub Explorer — Discover Open-Source Projects
+- Recommended title: GitHub Explorer — Discover Open-Source Projects | Laxman Ne…
+- Current description: Discover useful GitHub repositories across AI, developer tools, apps, libraries, games and more.
+- Recommended description: Learn about GitHub Explorer — Discover Open-Source Projects with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: GitHub Explorer — Discover Open-Source Projects
 - Top queries: No page-query rows
 
 ### /2025/11/youtube-video-seo-analyzer.html — SEO score 70/100
@@ -2735,16 +2715,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Android Apps and Games — GitHub Explorer
 - Top queries: No page-query rows
 
-### /2025/11/youtube-video-analytics.html — SEO score 70/100
-- Issues: Description length 59, Noindex
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: YouTube Video Analytics | Blog Analytics
-- Recommended title: YouTube Video Analytics | Laxman Nepal
-- Current description: Get detailed insights about any YouTube video for your blog
-- Recommended description: Learn about YouTube Video Analytics with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: YouTube Video Analytics
-- Top queries: No page-query rows
-
 ### /2025/08/20-free-ai-tools-to-skyrocket-your.html — SEO score 70/100
 - Issues: Title length 62, Noindex
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2753,6 +2723,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Discover the 20 best free AI tools websites for content creation, productivity, and design in 2025. Boost your workflow with these AI-powered platforms.
 - Recommended description: Learn about 20 Best Free AI Tools Websites for Content & Productivity in 2025 with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 20 Best Free AI Tools Websites for Content & Productivity in 2025
+- Top queries: No page-query rows
+
+### /2025/11/youtube-video-analytics.html — SEO score 70/100
+- Issues: Description length 59, Noindex
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: YouTube Video Analytics | Blog Analytics
+- Recommended title: YouTube Video Analytics | Laxman Nepal
+- Current description: Get detailed insights about any YouTube video for your blog
+- Recommended description: Learn about YouTube Video Analytics with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: YouTube Video Analytics
 - Top queries: No page-query rows
 
 ### /2025/12/strong-password-generator.html — SEO score 70/100
@@ -4863,6 +4843,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Compare Realme P3 price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
 - Recommended description: Learn about Realme P3 Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Realme P3 Price in Nepal
+- Top queries: No page-query rows
+
+### /mobile-price-in-nepal/phones/realme-p4-power-5g-12gb-256gb/ — SEO score 85/100
+- Issues: Title length 65
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Realme P4 Power 5G 12GB/256GB Price in Nepal, Specs & Store Offer
+- Recommended title: Realme P4 Power 5G 12GB/256GB Price in Nepal | Laxman Nepal
+- Current description: Compare Realme P4 Power 5G 12GB/256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product
+- Recommended description: Learn about Realme P4 Power 5G 12GB/256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Realme P4 Power 5G 12GB/256GB Price in Nepal
 - Top queries: No page-query rows
 
 ### /mobile-price-in-nepal/phones/realme-p4-power/ — SEO score 85/100
