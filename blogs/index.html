@@ -12,7 +12,7 @@
 </head><body>
 <header class="shared-header"><a class="shared-brand" href="/" aria-label="Laxman Nepal home"><span class="shared-logo">LN</span><span><strong>Laxman Nepal</strong></span></a><nav class="shared-desktop-nav"><a href="/">Home</a><a href="/tools/">Tools</a><a href="/ai-tools/">AI Tools</a><a href="/blogs/" aria-current="page">Blogs</a></nav></header>
 <main><section class="hero"><div class="wrap"><span class="eyebrow">PRACTICAL GUIDES</span><h1>Blogs & Tutorials</h1><p>Useful, step-by-step guides for YouTube, AI, Windows, command-line tools and practical digital workflows.</p></div></section>
-<section class="wrap"><div class="grid" id="blogGrid"><p class="empty">Loading blogs…</p></div><nav class="pagination" id="pagination" aria-label="Blog pages"></nav></section>
+<section class="wrap"><div class="grid" id="blogGrid"><a class="card" href="/blogs/claude-faceless-video-master-prompt/"><img class="thumb" src="/blogs/claude-faceless-video-master-prompt/thumbnail.jpg" alt="How to Make a Complete Faceless YouTube Video With Claude AI" loading="lazy" decoding="async"><div class="card-body"><span class="tag">AI</span><h2>How to Make a Complete Faceless YouTube Video With Claude AI</h2><p>A copy-paste Claude master prompt that interviews you about language, country, audience, channel, topic, voice, visuals, tools and editing before building a complete faceless video production plan.</p><span class="read">Read guide →</span></div></a><a class="card" href="/blogs/download-entire-youtube-channel-using-cmd/"><img class="thumb" src="/blogs/download-entire-youtube-channel-using-cmd/thumbnail.jpg" alt="How to Download an Entire YouTube Channel Using CMD" loading="lazy" decoding="async"><div class="card-body"><span class="tag">YOUTUBE</span><h2>How to Download an Entire YouTube Channel Using CMD</h2><p>Learn how to download all accessible videos from a YouTube channel using Windows CMD with yt-dlp and FFmpeg.</p><span class="read">Read guide →</span></div></a></div><nav class="pagination" id="pagination" aria-label="Blog pages"></nav></section>
 <script>
 (async()=>{
  const grid=document.getElementById("blogGrid"),pagination=document.getElementById("pagination"),PER_PAGE=9;
@@ -22,7 +22,7 @@
    const totalPages=Math.max(1,Math.ceil(blogs.length/PER_PAGE));
    let page=Math.min(pageFromUrl(),totalPages);
    const start=(page-1)*PER_PAGE,items=blogs.slice(start,start+PER_PAGE);
-   grid.innerHTML=items.length?items.map(x=>'<a class="card" href="'+esc(x.url)+'">'+(x.image?'<img class="thumb" src="'+esc(x.image)+'" alt="'+esc(x.title)+'" loading="lazy" decoding="async">':'')+'<div class="card-body"><span class="tag">'+esc(x.category||"ARTICLE")+'</span><h2>'+esc(x.title)+'</h2><p>'+esc(x.description||"")+'</p><span class="read">Read guide →</span></div></a>').join(""):"<p class="empty">No blogs published yet.</p>";
+   grid.innerHTML=items.length?items.map(x=>'<a class="card" href="'+esc(x.url)+'">'+(x.image?'<img class="thumb" src="'+esc(x.image)+'" alt="'+esc(x.title)+'" loading="lazy" decoding="async">':'')+'<div class="card-body"><span class="tag">'+esc(x.category||"ARTICLE")+'</span><h2>'+esc(x.title)+'</h2><p>'+esc(x.description||"")+'</p><span class="read">Read guide →</span></div></a>').join(""):'<p class="empty">No blogs published yet.</p>';
    if(totalPages<=1){pagination.innerHTML="";return}
    const link=(label,target,disabled=false,active=false)=>disabled?'<span class="page-btn disabled" aria-disabled="true">'+label+'</span>':'<a class="page-btn'+(active?' active':'')+'" href="'+(target===1?"/blogs/":"/blogs/?page="+target)+'" aria-label="'+(active?'Current page, ':'')+'page '+target+'">'+label+'</a>';
    let html=link("← Previous",Math.max(1,page-1),page===1);
@@ -38,9 +38,9 @@
    const res=await fetch("/search-index.json",{cache:"no-store"});
    if(!res.ok)throw new Error("search index unavailable");
    const items=await res.json();
-   const blogs=items.filter(x=>x.type==="article"&&x.url.startsWith("/blogs/")&&x.url!=="/blogs/").sort((a,b)=>String(b.date||b.updated||"").localeCompare(String(a.date||a.updated||"")));
-   render(blogs);
- }catch(e){grid.innerHTML="<p class="+"\"empty\"+">Blogs are temporarily unavailable. Please refresh.</p>";pagination.innerHTML=""}
+   const blogs=items.filter(x=>x.url&&x.url.startsWith("/blogs/")&&x.url.endsWith("/index.html")&&x.url!=="/blogs/index.html").map(x=>({...x,url:x.url.replace(/index\.html$/,"")})).sort((a,b)=>String(b.date||b.updated||"").localeCompare(String(a.date||a.updated||"")));
+   if(blogs.length)render(blogs);
+ }catch(e){/* Keep the static cards already in the HTML. */}
 })();
 </script></main>
 </body></html>
