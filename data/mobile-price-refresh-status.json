@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T07:23:52.326240+00:00",
-  "date": "2026-12-17",
+  "updated_at": "2026-12-18T06:44:19.311192+00:00",
+  "date": "2026-12-18",
   "schedule": "daily",
   "model_variants": 231,
   "fresh_offers": 135,
@@ -9,8 +9,8 @@
     "Brother Mart": {
       "candidates": 270,
       "priced_offers_found": 111,
-      "previous_offers": 105,
-      "minimum_expected_offers": 37,
+      "previous_offers": 111,
+      "minimum_expected_offers": 39,
       "status": "complete",
       "errors": []
     },
