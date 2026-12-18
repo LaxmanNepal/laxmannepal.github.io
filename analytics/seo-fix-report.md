@@ -1,6 +1,6 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-18T05:33:44.913983+00:00.
+Generated from the latest analytics snapshot: 2026-12-18T12:58:12.216471+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
@@ -13,36 +13,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about Drumkit with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Drumkit
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/infinix-smart-20/ — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: mobile price in nepal/phones/infinix smart 20 | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about mobile price in nepal/phones/infinix smart 20 with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: mobile price in nepal/phones/infinix smart 20
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/oppo-a6-pro-4g/ — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: mobile price in nepal/phones/oppo a6 pro 4g | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about mobile price in nepal/phones/oppo a6 pro 4g with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: mobile price in nepal/phones/oppo a6 pro 4g
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/samsung-galaxy-a37-5g-8gb-128gb/ — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: mobile price in nepal/phones/samsung galaxy a37 5g 8gb 128g…
-- Current description: Missing
-- Recommended description: Learn about mobile price in nepal/phones/samsung galaxy a37 5g 8gb 128gb with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: mobile price in nepal/phones/samsung galaxy a37 5g 8gb 128gb
 - Top queries: No page-query rows
 
 ### /story.html — SEO score 0/100
@@ -4115,6 +4085,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Infinix Note Edge Price in Nepal
 - Top queries: No page-query rows
 
+### /mobile-price-in-nepal/phones/infinix-smart-20/ — SEO score 85/100
+- Issues: Title length 65
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Infinix Smart 20 Price in Nepal, Specs & Store Offers | Laxman Ne
+- Recommended title: Infinix Smart 20 Price in Nepal | Laxman Nepal
+- Current description: Compare Infinix Smart 20 price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
+- Recommended description: Learn about Infinix Smart 20 Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Infinix Smart 20 Price in Nepal
+- Top queries: No page-query rows
+
 ### /mobile-price-in-nepal/phones/iphone-15/ — SEO score 85/100
 - Issues: Title length 61
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -4533,6 +4513,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Compare OnePlus Nord CE5 5G 8GB/256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product
 - Recommended description: Learn about OnePlus Nord CE5 5G 8GB/256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: OnePlus Nord CE5 5G 8GB/256GB Price in Nepal
+- Top queries: No page-query rows
+
+### /mobile-price-in-nepal/phones/oppo-a6-pro-4g/ — SEO score 85/100
+- Issues: Title length 65
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: OPPO A6 Pro 4G Price in Nepal, Specs & Store Offers | Laxman Nepa
+- Recommended title: OPPO A6 Pro 4G Price in Nepal | Laxman Nepal
+- Current description: Compare OPPO A6 Pro 4G price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
+- Recommended description: Learn about OPPO A6 Pro 4G Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: OPPO A6 Pro 4G Price in Nepal
 - Top queries: No page-query rows
 
 ### /mobile-price-in-nepal/phones/oppo-a6s-pro/ — SEO score 85/100
@@ -5243,6 +5233,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Compare Samsung Galaxy A37 5G 12GB/256GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and produ
 - Recommended description: Learn about Samsung Galaxy A37 5G 12GB/256GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Samsung Galaxy A37 5G 12GB/256GB Price in Nepal
+- Top queries: No page-query rows
+
+### /mobile-price-in-nepal/phones/samsung-galaxy-a37-5g-8gb-128gb/ — SEO score 85/100
+- Issues: Title length 65
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Samsung Galaxy A37 5G 8GB/128GB Price in Nepal, Specs & Store Off
+- Recommended title: Samsung Galaxy A37 5G 8GB/128GB Price in Nepal | Laxman Nep…
+- Current description: Compare Samsung Galaxy A37 5G 8GB/128GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and produc
+- Recommended description: Learn about Samsung Galaxy A37 5G 8GB/128GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Samsung Galaxy A37 5G 8GB/128GB Price in Nepal
 - Top queries: No page-query rows
 
 ### /mobile-price-in-nepal/phones/samsung-galaxy-a37-5g-8gb-256gb/ — SEO score 85/100
