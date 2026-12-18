@@ -1,6 +1,6 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-18T12:58:12.216471+00:00.
+Generated from the latest analytics snapshot: 2026-12-18T22:09:15.326675+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
@@ -35,16 +35,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: repo.html
 - Top queries: No page-query rows
 
-### /2024/01/kalimati-formati-by-laxman-nepal.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2024/01/kalimati formati by laxman nepal.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about 2024/01/kalimati formati by laxman nepal.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2024/01/kalimati formati by laxman nepal.html
-- Top queries: No page-query rows
-
 ### /2023/01/how-to-extract-youtube-video-title.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -53,6 +43,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2023/01/how to extract youtube video title.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2023/01/how to extract youtube video title.html
+- Top queries: No page-query rows
+
+### /2024/01/kalimati-formati-by-laxman-nepal.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2024/01/kalimati formati by laxman nepal.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about 2024/01/kalimati formati by laxman nepal.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2024/01/kalimati formati by laxman nepal.html
 - Top queries: No page-query rows
 
 ### /2023/12/download-nepali-and-english-cursive-font.html — SEO score 0/100
@@ -65,16 +65,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2023/12/download nepali and english cursive font.html
 - Top queries: No page-query rows
 
-### /p/link-shortner-generator.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/link shortner generator.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/link shortner generator.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/link shortner generator.html
-- Top queries: No page-query rows
-
 ### /2024/09/convert-anything-to-anything-free.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -83,6 +73,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2024/09/convert anything to anything free.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2024/09/convert anything to anything free.html
+- Top queries: No page-query rows
+
+### /p/link-shortner-generator.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/link shortner generator.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/link shortner generator.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/link shortner generator.html
 - Top queries: No page-query rows
 
 ### /2025/01/25-trusted-sites-that-pay-in-usd-for.html — SEO score 0/100
@@ -95,6 +95,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2025/01/25 trusted sites that pay in usd for.html
 - Top queries: No page-query rows
 
+### /p/about.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/about.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/about.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/about.html
+- Top queries: No page-query rows
+
 ### /p/disclaimer.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -103,16 +113,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about p/disclaimer.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: p/disclaimer.html
-- Top queries: No page-query rows
-
-### /p/privacy-policy.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/privacy policy.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/privacy policy.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/privacy policy.html
 - Top queries: No page-query rows
 
 ### /2023/09/bs-to-ad-nepali-date-converter-ad-to-bs.html — SEO score 0/100
@@ -145,24 +145,14 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2024/09/svg download free.html
 - Top queries: No page-query rows
 
-### /p/about.html — SEO score 0/100
+### /p/privacy-policy.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
 - Current title: Missing
-- Recommended title: p/about.html | Laxman Nepal
+- Recommended title: p/privacy policy.html | Laxman Nepal
 - Current description: Missing
-- Recommended description: Learn about p/about.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/about.html
-- Top queries: No page-query rows
-
-### /p/cookies-policy.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/cookies policy.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/cookies policy.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/cookies policy.html
+- Recommended description: Learn about p/privacy policy.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/privacy policy.html
 - Top queries: No page-query rows
 
 ### /p/terms-and-conditions.html — SEO score 0/100
@@ -263,6 +253,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about channel.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: channel.html
+- Top queries: No page-query rows
+
+### /p/cookies-policy.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/cookies policy.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/cookies policy.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/cookies policy.html
 - Top queries: No page-query rows
 
 ### /p/google-drive-download-link-generator.html — SEO score 0/100
@@ -425,16 +425,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2023/07/free keyword generator by laxman nepal.html
 - Top queries: No page-query rows
 
-### /2025/07/qr-code-generator.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2025/07/qr code generator.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about 2025/07/qr code generator.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2025/07/qr code generator.html
-- Top queries: No page-query rows
-
 ### /mobile-price-in-nepal/phones/samsung-galaxy-a53-5g-blue-128gb-8gb-128gb/ — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -573,6 +563,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2025/07/image prompt.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2025/07/image prompt.html
+- Top queries: No page-query rows
+
+### /2025/07/qr-code-generator.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2025/07/qr code generator.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about 2025/07/qr code generator.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2025/07/qr code generator.html
 - Top queries: No page-query rows
 
 ### /2025/11/${snippet.thumbnails.medium.url} — SEO score 0/100
@@ -745,6 +745,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: p/laxman nepal contacts.html
 - Top queries: No page-query rows
 
+### /p/laxman-nepal-website.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/laxman nepal website.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/laxman nepal website.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/laxman nepal website.html
+- Top queries: No page-query rows
+
 ### /tools/nepali-tools/type-nepai/ — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -825,16 +835,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2024/10/view source online.html
 - Top queries: No page-query rows
 
-### /2025/03/top-8-free-alternatives-to-paid-software.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2025/03/top 8 free alternatives to paid software.html | Lax…
-- Current description: Missing
-- Recommended description: Learn about 2025/03/top 8 free alternatives to paid software.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2025/03/top 8 free alternatives to paid software.html
-- Top queries: No page-query rows
-
 ### /about.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -873,16 +873,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about english.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: english.html
-- Top queries: No page-query rows
-
-### /feeds — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: feeds | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about feeds with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: feeds
 - Top queries: No page-query rows
 
 ### /feeds/1046144900129430837/comments/default — SEO score 0/100
@@ -1755,14 +1745,14 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: news/khabardhara premium.html
 - Top queries: No page-query rows
 
-### /p/laxman-nepal-website.html — SEO score 0/100
+### /p/laxman-nepal-personal.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
 - Current title: Missing
-- Recommended title: p/laxman nepal website.html | Laxman Nepal
+- Recommended title: p/laxman nepal personal.html | Laxman Nepal
 - Current description: Missing
-- Recommended description: Learn about p/laxman nepal website.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/laxman nepal website.html
+- Recommended description: Learn about p/laxman nepal personal.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/laxman nepal personal.html
 - Top queries: No page-query rows
 
 ### /p/photos.html — SEO score 0/100
@@ -2005,6 +1995,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Nepal Jobs
 - Top queries: No page-query rows
 
+### /apps/details/ — SEO score 40/100
+- Issues: Title length 26, Description length 59, Noindex, Thin content (48 words)
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: App details — Laxman Nepal
+- Recommended title: App details | Laxman Nepal
+- Current description: App details, features and official links from Laxman Nepal.
+- Recommended description: Learn about App details with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: App details
+- Top queries: No page-query rows
+
 ### /2025/11/youtube-nepal-trend-explorer.html — SEO score 40/100
 - Issues: Title length 22, Description length 51, Noindex, Thin content (140 words)
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2045,16 +2045,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: YouTube Title Generator
 - Top queries: No page-query rows
 
-### /feed — SEO score 40/100
-- Issues: Title length 1217, Missing meta description, Missing canonical, H1 count 0
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Laxman NepalFree Online HEIC to JPG Converter & Instant ViewerHow To Create Google Play Store Developer Account 2026How to remove gemini logo in one click | Free ToolHidden Android Features Most Users Don’t Know (Complete Guide)NEPSEBlogger SEO CheckupBlogger Post Extracter Free ToolGraphic Design ToolOpen Source Music AppsBulk Image resizerPoster Design StudioPinterest Image and Video DownloaderBlogger Post ExtractorFile Converter ToolAI Content DetectorIBAN CHECKER FREE50+ AI Tools That Are Actually FreeYou Should see thisYouTube Video DownloadDirect Download AnythingFile Converter OnlineYouTube Thumbnail Downloader7 Genuine Ways to Earn Free USDT Without Investing Money (2025 Guide)Best Online Typing Jobs in 2025: Work From Anywhere and Earn Real MoneyHow to Make a Free NewsPortal Website: Complete Beginner's GuideAI trend Image Prompt For BoysRemittance TrackerHow to Restore Snapchat Streak Without Paying [2025 Guide]Nepali Date ConverterNepali to English Date ConverterFree Image DownloadWord Counter Free ToolGenerate a Full Web App Using Just an AI Prompt — Step-by-Step GuideYouTube Thumnail DownloaderUsefull linkNepali usefull linkKalimati Font Download | Nepali Unicode Font & Keyboard Layout
-- Recommended title: Laxman NepalFree Online HEIC to JPG Converter & Instant Vie…
-- Current description: Missing
-- Recommended description: Learn about Laxman NepalFree Online HEIC to JPG Converter & Instant ViewerHow To Create Google Play Store Developer Account 2026How to remove gemini logo…
-- Recommended H1: Laxman NepalFree Online HEIC to JPG Converter & Instant ViewerHow To…
-- Top queries: No page-query rows
-
 ### /privacy-policy/ — SEO score 40/100
 - Issues: Title length 29, Description length 37, Noindex, Thin content (93 words)
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2083,16 +2073,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Explore Laxman Nepal
 - Recommended description: Learn about Apps & Tools with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Apps & Tools
-- Top queries: No page-query rows
-
-### /apps/details/ — SEO score 55/100
-- Issues: Title length 26, Description length 59, Thin content (29 words)
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: App details — Laxman Nepal
-- Recommended title: Explore more apps | Laxman Nepal
-- Current description: App details, features and official links from Laxman Nepal.
-- Recommended description: Learn about Explore more apps with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Explore more apps
 - Top queries: No page-query rows
 
 ### /laptop-price-in-nepal/laptops/ — SEO score 55/100
@@ -3176,7 +3156,7 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Top queries: No page-query rows
 
 ### /blogs/ — SEO score 85/100
-- Issues: Thin content (34 words)
+- Issues: Thin content (101 words)
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
 - Current title: Blogs & Tutorials | Laxman Nepal
 - Recommended title: Blogs & Tutorials | Laxman Nepal
@@ -3366,73 +3346,73 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Top queries: No page-query rows
 
 ### /laptop-price-in-nepal/laptops/acer-aspire-5-i5-1235u-rtx2050/ — SEO score 85/100
-- Issues: Thin content (93 words)
+- Issues: Title length 65
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Laptop Price in Nepal | Laxman Nepal
-- Recommended title: Laptop Price in Nepal | Laxman Nepal | Laxman Nepal
-- Current description: Laptop price, specifications, store comparison and buying links in Nepal.
-- Recommended description: Learn about Laptop Price in Nepal | Laxman Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Laptop Price in Nepal | Laxman Nepal
+- Current title: Acer Aspire 5 A515-57G Core i5-1235U / RTX 2050 / 8GB / 512GB SSD
+- Recommended title: Acer Aspire 5 A515-57G | Laxman Nepal
+- Current description: Acer Aspire 5 A515-57G (Core i5-1235U / RTX 2050 / 8GB / 512GB SSD) price in Nepal from NPR 88,800. Specifications, store comparison and buying links.
+- Recommended description: Learn about Acer Aspire 5 A515-57G with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Acer Aspire 5 A515-57G
 - Top queries: No page-query rows
 
 ### /laptop-price-in-nepal/laptops/acer-nitro-v15-rtx4050/ — SEO score 85/100
-- Issues: Thin content (93 words)
+- Issues: Title length 65
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Laptop Price in Nepal | Laxman Nepal
-- Recommended title: Laptop Price in Nepal | Laxman Nepal | Laxman Nepal
-- Current description: Laptop price, specifications, store comparison and buying links in Nepal.
-- Recommended description: Learn about Laptop Price in Nepal | Laxman Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Laptop Price in Nepal | Laxman Nepal
+- Current title: Acer Nitro V15 ANV15-52 Core 7 240H / RTX 4050 / 16GB / 512GB SSD
+- Recommended title: Acer Nitro V15 ANV15-52 | Laxman Nepal
+- Current description: Acer Nitro V15 ANV15-52 (Core 7 240H / RTX 4050 / 16GB / 512GB SSD) price in Nepal from NPR 170,000. Specifications, store comparison and buying links.
+- Recommended description: Learn about Acer Nitro V15 ANV15-52 with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Acer Nitro V15 ANV15-52
 - Top queries: No page-query rows
 
 ### /laptop-price-in-nepal/laptops/asus-vivobook-14-i5-1335u-8-512/ — SEO score 85/100
-- Issues: Thin content (93 words)
+- Issues: Title length 65
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Laptop Price in Nepal | Laxman Nepal
-- Recommended title: Laptop Price in Nepal | Laxman Nepal | Laxman Nepal
-- Current description: Laptop price, specifications, store comparison and buying links in Nepal.
-- Recommended description: Learn about Laptop Price in Nepal | Laxman Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Laptop Price in Nepal | Laxman Nepal
+- Current title: ASUS Vivobook 14 (2024) Intel Core i5-1335U / 8GB / 512GB SSD Pri
+- Recommended title: ASUS Vivobook 14 (2024) | Laxman Nepal
+- Current description: ASUS Vivobook 14 (2024) (Intel Core i5-1335U / 8GB / 512GB SSD) price in Nepal from NPR 87,000. Specifications, store comparison and buying links.
+- Recommended description: Learn about ASUS Vivobook 14 (2024) with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: ASUS Vivobook 14 (2024)
 - Top queries: No page-query rows
 
 ### /laptop-price-in-nepal/laptops/dell-dc15250-i5-13th-8-512/ — SEO score 85/100
-- Issues: Thin content (93 words)
+- Issues: Title length 65
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Laptop Price in Nepal | Laxman Nepal
-- Recommended title: Laptop Price in Nepal | Laxman Nepal | Laxman Nepal
-- Current description: Laptop price, specifications, store comparison and buying links in Nepal.
-- Recommended description: Learn about Laptop Price in Nepal | Laxman Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Laptop Price in Nepal | Laxman Nepal
+- Current title: Dell Laptop 15 DC15250 Intel Core i5 13th Gen / 8GB / 512GB SSD P
+- Recommended title: Dell Laptop 15 DC15250 | Laxman Nepal
+- Current description: Dell Laptop 15 DC15250 (Intel Core i5 13th Gen / 8GB / 512GB SSD) price in Nepal from NPR 92,000. Specifications, store comparison and buying links.
+- Recommended description: Learn about Dell Laptop 15 DC15250 with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Dell Laptop 15 DC15250
 - Top queries: No page-query rows
 
 ### /laptop-price-in-nepal/laptops/dell-inspiron-3535-ryzen7-16-512/ — SEO score 85/100
-- Issues: Thin content (93 words)
+- Issues: Title length 65
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Laptop Price in Nepal | Laxman Nepal
-- Recommended title: Laptop Price in Nepal | Laxman Nepal | Laxman Nepal
-- Current description: Laptop price, specifications, store comparison and buying links in Nepal.
-- Recommended description: Learn about Laptop Price in Nepal | Laxman Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Laptop Price in Nepal | Laxman Nepal
+- Current title: Dell Inspiron 3535 Ryzen 7 7520U / 16GB / 512GB SSD / Touch Price
+- Recommended title: Dell Inspiron 3535 | Laxman Nepal
+- Current description: Dell Inspiron 3535 (Ryzen 7 7520U / 16GB / 512GB SSD / Touch) price in Nepal from NPR 90,200. Specifications, store comparison and buying links.
+- Recommended description: Learn about Dell Inspiron 3535 with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Dell Inspiron 3535
 - Top queries: No page-query rows
 
 ### /laptop-price-in-nepal/laptops/hp-pavilion-15-i5-1335u-16-512/ — SEO score 85/100
-- Issues: Thin content (93 words)
+- Issues: Title length 65
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Laptop Price in Nepal | Laxman Nepal
-- Recommended title: Laptop Price in Nepal | Laxman Nepal | Laxman Nepal
-- Current description: Laptop price, specifications, store comparison and buying links in Nepal.
-- Recommended description: Learn about Laptop Price in Nepal | Laxman Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Laptop Price in Nepal | Laxman Nepal
+- Current title: HP Pavilion 15 (2024) Intel Core i5-1335U / 16GB / 512GB SSD Pric
+- Recommended title: HP Pavilion 15 (2024) | Laxman Nepal
+- Current description: HP Pavilion 15 (2024) (Intel Core i5-1335U / 16GB / 512GB SSD) price in Nepal from NPR 98,000. Specifications, store comparison and buying links.
+- Recommended description: Learn about HP Pavilion 15 (2024) with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: HP Pavilion 15 (2024)
 - Top queries: No page-query rows
 
 ### /laptop-price-in-nepal/laptops/lenovo-ideapad-slim-3-i5-12450h-16-512/ — SEO score 85/100
-- Issues: Thin content (93 words)
+- Issues: Title length 64
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Laptop Price in Nepal | Laxman Nepal
-- Recommended title: Laptop Price in Nepal | Laxman Nepal | Laxman Nepal
-- Current description: Laptop price, specifications, store comparison and buying links in Nepal.
-- Recommended description: Learn about Laptop Price in Nepal | Laxman Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Laptop Price in Nepal | Laxman Nepal
+- Current title: Lenovo IdeaPad Slim 3 15 Intel Core i5-12450H / 16GB / 512GB SSD
+- Recommended title: Lenovo IdeaPad Slim 3 15 | Laxman Nepal
+- Current description: Lenovo IdeaPad Slim 3 15 (Intel Core i5-12450H / 16GB / 512GB SSD) price in Nepal from NPR 72,000. Specifications, store comparison and buying links.
+- Recommended description: Learn about Lenovo IdeaPad Slim 3 15 with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Lenovo IdeaPad Slim 3 15
 - Top queries: No page-query rows
 
 ### /laptop-price-in-nepal/stores/ — SEO score 85/100
@@ -6306,7 +6286,7 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Top queries: No page-query rows
 
 ### /blogs/index.html — SEO score 85/100
-- Issues: Thin content (34 words)
+- Issues: Thin content (101 words)
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
 - Current title: Blogs & Tutorials | Laxman Nepal
 - Recommended title: Blogs & Tutorials | Laxman Nepal
