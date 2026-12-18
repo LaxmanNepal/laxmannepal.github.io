@@ -1,223 +1,223 @@
 {
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-18",
   "source": "GitHub public repository search",
   "count": 24,
   "tools": [
     {
-      "name": "hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
+      "name": "bisheng",
+      "url": "https://github.com/dataelement/bisheng",
+      "description": "BISHENG is an open-source enterprise Agent platform for building, deploying, and managing AI applications. It combines AI agents, workflows, RAG and knowledge management, desktop agent integration, and vibecoding app hosting with unified model management, eval",
       "language": "Python",
-      "stars": 272946,
-      "updatedAt": "2026-12-15T21:37:20Z",
-      "fullName": "NousResearch/hermes-agent"
+      "stars": 12650,
+      "updatedAt": "2026-12-18T08:10:27Z",
+      "fullName": "dataelement/bisheng"
     },
     {
-      "name": "AutoGPT",
-      "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "name": "dify",
+      "url": "https://github.com/langgenius/dify",
+      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "language": "Python",
-      "stars": 188529,
-      "updatedAt": "2026-12-15T21:37:20Z",
-      "fullName": "Significant-Gravitas/AutoGPT"
-    },
-    {
-      "name": "litellm",
-      "url": "https://github.com/BerriAI/litellm",
-      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-      "language": "Python",
-      "stars": 65089,
-      "updatedAt": "2026-12-15T21:37:17Z",
-      "fullName": "BerriAI/litellm"
-    },
-    {
-      "name": "smg",
-      "url": "https://github.com/smg-project/smg",
-      "description": "Engine-agnostic LLM gateway in Rust. Full OpenAI & Anthropic API compatibility across vLLM, TRT-LLM, TokenSpeed, SGLang, OpenAI, Gemini & more. Industry-first gRPC pipeline, KV cache-aware routing, chat history, tokenization caching, Responses API, embeddings,",
-      "language": "Rust",
-      "stars": 778,
-      "updatedAt": "2026-12-15T21:37:17Z",
-      "fullName": "smg-project/smg"
-    },
-    {
-      "name": "lampOS",
-      "url": "https://github.com/autonomous-ai/lampOS",
-      "description": "What is it like to be alive?",
-      "language": "Rust",
-      "stars": 613,
-      "updatedAt": "2026-12-15T21:37:12Z",
-      "fullName": "autonomous-ai/lampOS"
+      "stars": 163265,
+      "updatedAt": "2026-12-18T08:10:18Z",
+      "fullName": "langgenius/dify"
     },
     {
       "name": "openbrowser-ai",
       "url": "https://github.com/billy-enrizky/openbrowser-ai",
       "description": "OpenBrowser is a SOTA harness for intelligent browser automation. It combines direct CDP communication with a CodeAgent architecture, where the LLM writes Python code executed in a persistent namespace, to navigate, interact with, and extract information from ",
       "language": "Python",
-      "stars": 453,
-      "updatedAt": "2026-12-15T21:37:11Z",
+      "stars": 455,
+      "updatedAt": "2026-12-18T08:10:12Z",
       "fullName": "billy-enrizky/openbrowser-ai"
     },
     {
-      "name": "taskdesk",
-      "url": "https://github.com/taskdeskdev/taskdesk",
-      "description": "Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps.",
-      "language": "TypeScript",
-      "stars": 166,
-      "updatedAt": "2026-12-15T21:37:09Z",
-      "fullName": "taskdeskdev/taskdesk"
-    },
-    {
-      "name": "firecrawl",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "language": "TypeScript",
-      "stars": 220718,
-      "updatedAt": "2026-12-15T21:37:05Z",
-      "fullName": "firecrawl/firecrawl"
-    },
-    {
-      "name": "manina",
-      "url": "https://github.com/Manina-AI/manina",
-      "description": "AI phone use that just works. Control real iPhones and Android phones with Manina's own phone-use model (Manina-4B-Lite) — one phone or many, for you or your AI agents.",
-      "language": "TypeScript",
-      "stars": 79,
-      "updatedAt": "2026-12-15T21:36:50Z",
-      "fullName": "Manina-AI/manina"
-    },
-    {
-      "name": "flutter_agent_harness",
-      "url": "https://github.com/IstiN/flutter_agent_harness",
-      "description": "Fa - Factory Agent. Cross-platform AI agent harness for Dart and Flutter — streaming providers, agent loop with tools, session persistence, compaction; backend agent mode: fa behind product Go backends",
-      "language": "Dart",
-      "stars": 94,
-      "updatedAt": "2026-12-15T21:36:47Z",
-      "fullName": "IstiN/flutter_agent_harness"
-    },
-    {
-      "name": "pydantic-ai",
-      "url": "https://github.com/pydantic/pydantic-ai",
-      "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
+      "name": "hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 21717,
-      "updatedAt": "2026-12-15T21:36:37Z",
-      "fullName": "pydantic/pydantic-ai"
+      "stars": 274035,
+      "updatedAt": "2026-12-18T08:10:08Z",
+      "fullName": "NousResearch/hermes-agent"
     },
     {
-      "name": "Skills",
-      "url": "https://github.com/AceDataCloud/Skills",
-      "description": "Agent Skills for AceDataCloud AI services — music, image, video generation, web search, and more. Compatible with Claude Code, GitHub Copilot, Gemini CLI, and all agentskills.io-compatible agents.",
-      "language": "Python",
-      "stars": 18,
-      "updatedAt": "2026-12-15T21:36:34Z",
-      "fullName": "AceDataCloud/Skills"
-    },
-    {
-      "name": "wirken",
-      "url": "https://github.com/gebruder/wirken",
-      "description": "The enterprise gateway for autonomous agents. Identity management, per-channel isolation, credential vault, per-session tamper-evident audit log.",
-      "language": "Rust",
-      "stars": 226,
-      "updatedAt": "2026-12-15T21:36:26Z",
-      "fullName": "gebruder/wirken"
+      "name": "smithers",
+      "url": "https://github.com/smithersai/smithers",
+      "description": "Durable TypeScript workflows with a build system's cache. Edit a coding-agent flow and keep every completed step whose inputs didn't change.",
+      "language": "TypeScript",
+      "stars": 470,
+      "updatedAt": "2026-12-18T08:10:08Z",
+      "fullName": "smithersai/smithers"
     },
     {
       "name": "sim",
       "url": "https://github.com/simstudioai/sim",
       "description": "Translate company workflows into background agents. 280+ integrations, durable execution, and observability.",
       "language": "TypeScript",
-      "stars": 30318,
-      "updatedAt": "2026-12-15T21:36:21Z",
+      "stars": 30328,
+      "updatedAt": "2026-12-18T08:10:04Z",
       "fullName": "simstudioai/sim"
     },
     {
-      "name": "1Panel-Appstore",
-      "url": "https://github.com/arch3rPro/1Panel-Appstore",
-      "description": "1Panel-第三方应用商店(运维监控、免费大模型API、Nas工具、容器管理)",
-      "language": "CSS",
-      "stars": 242,
-      "updatedAt": "2026-12-15T21:36:18Z",
-      "fullName": "arch3rPro/1Panel-Appstore"
+      "name": "vpn-tizi-fanqiang",
+      "url": "https://github.com/zhaoyang51/vpn-tizi-fanqiang",
+      "description": "2026 免费VPN梯子翻墙 科研翻墙 科学上网翻墙 高性价比机场翻墙 代理魔法 推荐 | 纯净防风控、家宽（Gemini/Claude Code/Antigravity/Codex GPT、跨境电商、运营） & 全网最便宜",
+      "language": "Open source",
+      "stars": 554,
+      "updatedAt": "2026-12-18T08:10:01Z",
+      "fullName": "zhaoyang51/vpn-tizi-fanqiang"
     },
     {
-      "name": "publisher",
-      "url": "https://github.com/malloydata/publisher",
-      "description": "Publisher is the open-source analytics engine for Malloy. It lets you define data models once — and use them everywhere.",
+      "name": "cherry-studio",
+      "url": "https://github.com/CherryHQ/cherry-studio",
+      "description": "Your AI workspace for models, agents, and productivity.",
       "language": "TypeScript",
-      "stars": 138,
-      "updatedAt": "2026-12-15T21:36:13Z",
-      "fullName": "malloydata/publisher"
+      "stars": 54526,
+      "updatedAt": "2026-12-18T08:10:00Z",
+      "fullName": "CherryHQ/cherry-studio"
     },
     {
-      "name": "paperclip",
-      "url": "https://github.com/paperclipai/paperclip",
-      "description": "The open-source app everyone uses to manage agents at work",
-      "language": "TypeScript",
-      "stars": 122164,
-      "updatedAt": "2026-12-15T21:36:08Z",
-      "fullName": "paperclipai/paperclip"
-    },
-    {
-      "name": "daimon",
-      "url": "https://github.com/pymc-labs/daimon",
-      "description": "The open source data science agent for Discord and Slack",
+      "name": "unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars": 27,
-      "updatedAt": "2026-12-15T21:35:53Z",
-      "fullName": "pymc-labs/daimon"
+      "stars": 84543,
+      "updatedAt": "2026-12-18T08:09:46Z",
+      "fullName": "unslothai/unsloth"
     },
     {
-      "name": "onyx",
-      "url": "https://github.com/onyx-dot-app/onyx",
-      "description": "Open Source AI Platform - AI Chat with advanced features that works with every LLM",
-      "language": "Python",
-      "stars": 33802,
-      "updatedAt": "2026-12-15T21:35:51Z",
-      "fullName": "onyx-dot-app/onyx"
-    },
-    {
-      "name": "universal-gpu-unlock",
-      "url": "https://github.com/BrightRaider/universal-gpu-unlock",
-      "description": "Universal UEFI pre-boot tensor-rate unlocker for NVIDIA GeForce RTX 40, 30 & 20 (Ada, Ampere & Turing) across Windows, PyTorch, CUDA & WSL2. Features ACPI S3 sleep persistence (Ada/Ampere), stickless ESP auto-boot, Secure Boot, Multi-GPU & Rust CLI (RAM-only, ",
-      "language": "C",
-      "stars": 115,
-      "updatedAt": "2026-12-15T21:35:27Z",
-      "fullName": "BrightRaider/universal-gpu-unlock"
-    },
-    {
-      "name": "squirrelscan",
-      "url": "https://github.com/squirrelscan/squirrelscan",
-      "description": "The website QA tool for your coding agent. 350+ audit rules across SEO, performance, security, accessibility and agent experience.",
+      "name": "bv-mcp",
+      "url": "https://github.com/MadaBurns/bv-mcp",
+      "description": "DNS, email-authentication, TLS and exposure scanning for AI agents, as an MCP server. Source-available (BUSL-1.1).",
       "language": "TypeScript",
-      "stars": 349,
-      "updatedAt": "2026-12-15T21:35:21Z",
-      "fullName": "squirrelscan/squirrelscan"
+      "stars": 9,
+      "updatedAt": "2026-12-18T08:09:37Z",
+      "fullName": "MadaBurns/bv-mcp"
+    },
+    {
+      "name": "claude-code-plugins",
+      "url": "https://github.com/melodic-software/claude-code-plugins",
+      "description": "Claude Code plugin marketplace: repo-agnostic skills, hooks, agents, and MCP servers.",
+      "language": "Shell",
+      "stars": 36,
+      "updatedAt": "2026-12-18T08:09:14Z",
+      "fullName": "melodic-software/claude-code-plugins"
+    },
+    {
+      "name": "claude-overlay",
+      "url": "https://github.com/shengyanlin/claude-overlay",
+      "description": "A floating, screen-aware Claude Code chat for Windows - it reads your screen to answer, and runs on your own Claude (And Codex btw) subscription (no API key).",
+      "language": "Python",
+      "stars": 108,
+      "updatedAt": "2026-12-18T08:09:02Z",
+      "fullName": "shengyanlin/claude-overlay"
+    },
+    {
+      "name": "awesome-data-quality",
+      "url": "https://github.com/MigoXLab/awesome-data-quality",
+      "description": "A comprehensive collection of data quality resources, tools, papers, and projects across various data types including traditional data, LLM pretraining/fine-tuning data, multimodal data, and more. Essential reference for researchers and practitioners in data-c",
+      "language": "Open source",
+      "stars": 32,
+      "updatedAt": "2026-12-18T08:08:53Z",
+      "fullName": "MigoXLab/awesome-data-quality"
+    },
+    {
+      "name": "spiceai",
+      "url": "https://github.com/spiceai/spiceai",
+      "description": "Add a real-time analytics node to your operational database. Spice is a portable, accelerated SQL query, search, and LLM-inference engine in Rust for data-grounded AI apps and agents.",
+      "language": "Rust",
+      "stars": 3145,
+      "updatedAt": "2026-12-18T08:08:40Z",
+      "fullName": "spiceai/spiceai"
+    },
+    {
+      "name": "xyne-spaces",
+      "url": "https://github.com/juspay/xyne-spaces",
+      "description": "The AI Org-OS — a collaborative platform for humans and agents. Explore: https://spaces.xyne.ai",
+      "language": "TypeScript",
+      "stars": 897,
+      "updatedAt": "2026-12-18T08:08:31Z",
+      "fullName": "juspay/xyne-spaces"
+    },
+    {
+      "name": "KiroCrew",
+      "url": "https://github.com/kirodotdev/KiroCrew",
+      "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
+      "language": "Python",
+      "stars": 5411,
+      "updatedAt": "2026-12-18T08:07:44Z",
+      "fullName": "kirodotdev/KiroCrew"
+    },
+    {
+      "name": "abacusai-bot",
+      "url": "https://github.com/abacusai/abacusai-bot",
+      "description": "100% free, open-source personal agents for your messaging apps, tools, and services",
+      "language": "TypeScript",
+      "stars": 690,
+      "updatedAt": "2026-12-18T08:07:42Z",
+      "fullName": "abacusai/abacusai-bot"
+    },
+    {
+      "name": "koko-core",
+      "url": "https://github.com/ivanUri/koko-core",
+      "description": "AI-first headless browser runtime for automation, agents, and programmable web execution.",
+      "language": "Zig",
+      "stars": 7,
+      "updatedAt": "2026-12-18T08:07:41Z",
+      "fullName": "ivanUri/koko-core"
+    },
+    {
+      "name": "mirabase",
+      "url": "https://github.com/mirabase/mirabase",
+      "description": "An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited context for its task.",
+      "language": "TypeScript",
+      "stars": 531,
+      "updatedAt": "2026-12-18T08:06:56Z",
+      "fullName": "mirabase/mirabase"
     },
     {
       "name": "TensorFold",
       "url": "https://github.com/ashhart/TensorFold",
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
-      "stars": 2759,
-      "updatedAt": "2026-12-15T21:35:20Z",
+      "stars": 2780,
+      "updatedAt": "2026-12-18T08:06:36Z",
       "fullName": "ashhart/TensorFold"
     },
     {
-      "name": "srai",
-      "url": "https://github.com/kraina-ai/srai",
-      "description": "Spatial Representations for Artificial Intelligence - a Python library toolkit for geospatial machine learning focused on creating embeddings for downstream tasks",
-      "language": "Python",
-      "stars": 396,
-      "updatedAt": "2026-12-15T21:35:20Z",
-      "fullName": "kraina-ai/srai"
+      "name": "nocobase",
+      "url": "https://github.com/nocobase/nocobase",
+      "description": "NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and governance, and people make the decisions.",
+      "language": "TypeScript",
+      "stars": 25308,
+      "updatedAt": "2026-12-18T08:06:01Z",
+      "fullName": "nocobase/nocobase"
     },
     {
-      "name": "blowhorn-site",
-      "url": "https://github.com/blowhorn-ai/blowhorn-site",
-      "description": "Blowhorn - AI Native Social Media Manager",
-      "language": "HTML",
-      "stars": 44,
-      "updatedAt": "2026-12-15T21:34:39Z",
-      "fullName": "blowhorn-ai/blowhorn-site"
+      "name": "OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "description": "Open Source Agentic Security Scanner",
+      "language": "TypeScript",
+      "stars": 503,
+      "updatedAt": "2026-12-18T08:05:30Z",
+      "fullName": "openhackai/OpenHack"
+    },
+    {
+      "name": "LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langfl",
+      "language": "Python",
+      "stars": 25686,
+      "updatedAt": "2026-12-18T08:05:10Z",
+      "fullName": "langbot-app/LangBot"
+    },
+    {
+      "name": "CompanyOS",
+      "url": "https://github.com/kortix-ai/CompanyOS",
+      "description": "Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours.",
+      "language": "TypeScript",
+      "stars": 20931,
+      "updatedAt": "2026-12-18T08:04:58Z",
+      "fullName": "kortix-ai/CompanyOS"
     }
   ]
 }
