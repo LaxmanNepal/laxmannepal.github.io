@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-18T06:44:19.311192+00:00",
-  "date": "2026-12-18",
+  "updated_at": "2026-12-19T06:26:59.280413+00:00",
+  "date": "2026-12-19",
   "schedule": "daily",
-  "model_variants": 231,
-  "fresh_offers": 135,
+  "model_variants": 232,
+  "fresh_offers": 138,
   "stale_offers": 103,
   "stores": {
     "Brother Mart": {
@@ -48,7 +48,7 @@
       "errors": []
     },
     "Neo Store": {
-      "candidates": 9,
+      "candidates": 8,
       "priced_offers_found": 3,
       "previous_offers": 3,
       "minimum_expected_offers": 3,
@@ -56,8 +56,8 @@
       "errors": []
     },
     "Oliz Store": {
-      "candidates": 13,
-      "priced_offers_found": 12,
+      "candidates": 16,
+      "priced_offers_found": 15,
       "previous_offers": 12,
       "minimum_expected_offers": 5,
       "status": "complete",
