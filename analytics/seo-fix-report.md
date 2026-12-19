@@ -1,6 +1,6 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-19T05:25:34.876151+00:00.
+Generated from the latest analytics snapshot: 2026-12-19T12:27:27.774416+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
@@ -1723,6 +1723,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about mobile price in nepal/phones/vivo v60 lite 5g 8gb 256gb with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: mobile price in nepal/phones/vivo v60 lite 5g 8gb 256gb
+- Top queries: No page-query rows
+
+### /mobile-price-in-nepal/phones/xiaomi-redmi-note-14-pro-5g/ — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: mobile price in nepal/phones/xiaomi redmi note 14 pro 5g |…
+- Current description: Missing
+- Recommended description: Learn about mobile price in nepal/phones/xiaomi redmi note 14 pro 5g with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: mobile price in nepal/phones/xiaomi redmi note 14 pro 5g
 - Top queries: No page-query rows
 
 ### /nepse.html — SEO score 0/100
@@ -5295,6 +5305,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Samsung Galaxy S23 FE Price in Nepal
 - Top queries: No page-query rows
 
+### /mobile-price-in-nepal/phones/samsung-galaxy-s24/ — SEO score 85/100
+- Issues: Title length 65
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Samsung Galaxy S24+ Price in Nepal, Specs & Store Offers | Laxman
+- Recommended title: Samsung Galaxy S24+ Price in Nepal | Laxman Nepal
+- Current description: Compare Samsung Galaxy S24+ price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
+- Recommended description: Learn about Samsung Galaxy S24+ Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Samsung Galaxy S24+ Price in Nepal
+- Top queries: No page-query rows
+
 ### /mobile-price-in-nepal/phones/samsung-galaxy-s25-fe-5g-8gb-256gb/ — SEO score 85/100
 - Issues: Title length 64
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -5545,6 +5565,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Vivo Y500 Price in Nepal
 - Top queries: No page-query rows
 
+### /mobile-price-in-nepal/phones/xiaomi-14t/ — SEO score 85/100
+- Issues: Title length 62
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Xiaomi 14T Price in Nepal, Specs & Store Offers | Laxman Nepal
+- Recommended title: Xiaomi 14T Price in Nepal | Laxman Nepal
+- Current description: Compare Xiaomi 14T price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
+- Recommended description: Learn about Xiaomi 14T Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Xiaomi 14T Price in Nepal
+- Top queries: No page-query rows
+
 ### /mobile-price-in-nepal/phones/xiaomi-15-ultra/ — SEO score 85/100
 - Issues: Title length 65
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -5623,16 +5653,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Compare Xiaomi Redmi A7 3GB/64GB price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product image
 - Recommended description: Learn about Xiaomi Redmi A7 3GB/64GB Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Xiaomi Redmi A7 3GB/64GB Price in Nepal
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/xiaomi-redmi-note-14-pro-5g/ — SEO score 85/100
-- Issues: Title length 65
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Xiaomi Redmi Note 14 Pro+ 5G Price in Nepal, Specs & Store Offers
-- Recommended title: Xiaomi Redmi Note 14 Pro+ 5G Price in Nepal | Laxman Nepal
-- Current description: Compare Xiaomi Redmi Note 14 Pro+ 5G price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product i
-- Recommended description: Learn about Xiaomi Redmi Note 14 Pro+ 5G Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Xiaomi Redmi Note 14 Pro+ 5G Price in Nepal
 - Top queries: No page-query rows
 
 ### /mobile-price-in-nepal/phones/zte-nubia-a36/ — SEO score 85/100
