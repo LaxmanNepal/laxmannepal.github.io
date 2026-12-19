@@ -1,6 +1,6 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-19T12:27:27.774416+00:00.
+Generated from the latest analytics snapshot: 2026-12-19T21:28:13.882922+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
@@ -13,6 +13,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about Drumkit with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Drumkit
+- Top queries: No page-query rows
+
+### /mobile-price-in-nepal/brands/samsung/ — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: mobile price in nepal/brands/samsung | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about mobile price in nepal/brands/samsung with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: mobile price in nepal/brands/samsung
 - Top queries: No page-query rows
 
 ### /story.html — SEO score 0/100
@@ -115,6 +125,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: p/disclaimer.html
 - Top queries: No page-query rows
 
+### /p/terms-and-conditions.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/terms and conditions.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/terms and conditions.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/terms and conditions.html
+- Top queries: No page-query rows
+
 ### /2023/09/bs-to-ad-nepali-date-converter-ad-to-bs.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -153,16 +173,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about p/privacy policy.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: p/privacy policy.html
-- Top queries: No page-query rows
-
-### /p/terms-and-conditions.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/terms and conditions.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/terms and conditions.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/terms and conditions.html
 - Top queries: No page-query rows
 
 ### /tool.html — SEO score 0/100
@@ -253,6 +263,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about channel.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: channel.html
+- Top queries: No page-query rows
+
+### /p/contact-us.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/contact us.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/contact us.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/contact us.html
 - Top queries: No page-query rows
 
 ### /p/cookies-policy.html — SEO score 0/100
@@ -383,16 +403,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2026/02/prompt for making ai story.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2026/02/prompt for making ai story.html
-- Top queries: No page-query rows
-
-### /p/contact-us.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/contact us.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/contact us.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/contact us.html
 - Top queries: No page-query rows
 
 ### /p/laxman-nepal.html — SEO score 0/100
@@ -2695,16 +2705,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Advanced YouTube Video SEO Analyzer
 - Top queries: No page-query rows
 
-### /github/android/ — SEO score 70/100
-- Issues: H1 count 0, Thin content (6 words)
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Android Apps and Games — GitHub Explorer
-- Recommended title: Android Apps and Games — GitHub Explorer | Laxman Nepal
-- Current description: Explore Android applications and Android/mobile games from public GitHub repositories.
-- Recommended description: Learn about Android Apps and Games — GitHub Explorer with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Android Apps and Games — GitHub Explorer
-- Top queries: No page-query rows
-
 ### /2025/08/20-free-ai-tools-to-skyrocket-your.html — SEO score 70/100
 - Issues: Title length 62, Noindex
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2713,6 +2713,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Discover the 20 best free AI tools websites for content creation, productivity, and design in 2025. Boost your workflow with these AI-powered platforms.
 - Recommended description: Learn about 20 Best Free AI Tools Websites for Content & Productivity in 2025 with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 20 Best Free AI Tools Websites for Content & Productivity in 2025
+- Top queries: No page-query rows
+
+### /github/android/ — SEO score 70/100
+- Issues: H1 count 0, Thin content (6 words)
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Android Apps and Games — GitHub Explorer
+- Recommended title: Android Apps and Games — GitHub Explorer | Laxman Nepal
+- Current description: Explore Android applications and Android/mobile games from public GitHub repositories.
+- Recommended description: Learn about Android Apps and Games — GitHub Explorer with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Android Apps and Games — GitHub Explorer
 - Top queries: No page-query rows
 
 ### /2025/11/youtube-video-analytics.html — SEO score 70/100
