@@ -1,223 +1,223 @@
 {
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "source": "GitHub public repository search",
   "count": 24,
   "tools": [
     {
-      "name": "bisheng",
-      "url": "https://github.com/dataelement/bisheng",
-      "description": "BISHENG is an open-source enterprise Agent platform for building, deploying, and managing AI applications. It combines AI agents, workflows, RAG and knowledge management, desktop agent integration, and vibecoding app hosting with unified model management, eval",
-      "language": "Python",
-      "stars": 12650,
-      "updatedAt": "2026-12-18T08:10:27Z",
-      "fullName": "dataelement/bisheng"
-    },
-    {
-      "name": "dify",
-      "url": "https://github.com/langgenius/dify",
-      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "language": "Python",
-      "stars": 163265,
-      "updatedAt": "2026-12-18T08:10:18Z",
-      "fullName": "langgenius/dify"
-    },
-    {
-      "name": "openbrowser-ai",
-      "url": "https://github.com/billy-enrizky/openbrowser-ai",
-      "description": "OpenBrowser is a SOTA harness for intelligent browser automation. It combines direct CDP communication with a CodeAgent architecture, where the LLM writes Python code executed in a persistent namespace, to navigate, interact with, and extract information from ",
-      "language": "Python",
-      "stars": 455,
-      "updatedAt": "2026-12-18T08:10:12Z",
-      "fullName": "billy-enrizky/openbrowser-ai"
+      "name": "TensorFold",
+      "url": "https://github.com/ashhart/TensorFold",
+      "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
+      "language": "Zig",
+      "stars": 2791,
+      "updatedAt": "2026-12-19T07:51:00Z",
+      "fullName": "ashhart/TensorFold"
     },
     {
       "name": "hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 274035,
-      "updatedAt": "2026-12-18T08:10:08Z",
+      "stars": 274356,
+      "updatedAt": "2026-12-19T07:50:54Z",
       "fullName": "NousResearch/hermes-agent"
-    },
-    {
-      "name": "smithers",
-      "url": "https://github.com/smithersai/smithers",
-      "description": "Durable TypeScript workflows with a build system's cache. Edit a coding-agent flow and keep every completed step whose inputs didn't change.",
-      "language": "TypeScript",
-      "stars": 470,
-      "updatedAt": "2026-12-18T08:10:08Z",
-      "fullName": "smithersai/smithers"
-    },
-    {
-      "name": "sim",
-      "url": "https://github.com/simstudioai/sim",
-      "description": "Translate company workflows into background agents. 280+ integrations, durable execution, and observability.",
-      "language": "TypeScript",
-      "stars": 30328,
-      "updatedAt": "2026-12-18T08:10:04Z",
-      "fullName": "simstudioai/sim"
-    },
-    {
-      "name": "vpn-tizi-fanqiang",
-      "url": "https://github.com/zhaoyang51/vpn-tizi-fanqiang",
-      "description": "2026 免费VPN梯子翻墙 科研翻墙 科学上网翻墙 高性价比机场翻墙 代理魔法 推荐 | 纯净防风控、家宽（Gemini/Claude Code/Antigravity/Codex GPT、跨境电商、运营） & 全网最便宜",
-      "language": "Open source",
-      "stars": 554,
-      "updatedAt": "2026-12-18T08:10:01Z",
-      "fullName": "zhaoyang51/vpn-tizi-fanqiang"
-    },
-    {
-      "name": "cherry-studio",
-      "url": "https://github.com/CherryHQ/cherry-studio",
-      "description": "Your AI workspace for models, agents, and productivity.",
-      "language": "TypeScript",
-      "stars": 54526,
-      "updatedAt": "2026-12-18T08:10:00Z",
-      "fullName": "CherryHQ/cherry-studio"
     },
     {
       "name": "unsloth",
       "url": "https://github.com/unslothai/unsloth",
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars": 84543,
-      "updatedAt": "2026-12-18T08:09:46Z",
+      "stars": 84658,
+      "updatedAt": "2026-12-19T07:50:48Z",
       "fullName": "unslothai/unsloth"
     },
     {
-      "name": "bv-mcp",
-      "url": "https://github.com/MadaBurns/bv-mcp",
-      "description": "DNS, email-authentication, TLS and exposure scanning for AI agents, as an MCP server. Source-available (BUSL-1.1).",
+      "name": "paperclip",
+      "url": "https://github.com/paperclipai/paperclip",
+      "description": "The open-source app everyone uses to manage agents at work",
       "language": "TypeScript",
-      "stars": 9,
-      "updatedAt": "2026-12-18T08:09:37Z",
-      "fullName": "MadaBurns/bv-mcp"
+      "stars": 122986,
+      "updatedAt": "2026-12-19T07:50:28Z",
+      "fullName": "paperclipai/paperclip"
     },
     {
-      "name": "claude-code-plugins",
-      "url": "https://github.com/melodic-software/claude-code-plugins",
-      "description": "Claude Code plugin marketplace: repo-agnostic skills, hooks, agents, and MCP servers.",
-      "language": "Shell",
-      "stars": 36,
-      "updatedAt": "2026-12-18T08:09:14Z",
-      "fullName": "melodic-software/claude-code-plugins"
+      "name": "tingly-box",
+      "url": "https://github.com/tingly-dev/tingly-box",
+      "description": "Your Intelligence, Orchestrated. Any Model, Any Agent, Any One.",
+      "language": "Go",
+      "stars": 392,
+      "updatedAt": "2026-12-19T07:50:25Z",
+      "fullName": "tingly-dev/tingly-box"
     },
     {
-      "name": "claude-overlay",
-      "url": "https://github.com/shengyanlin/claude-overlay",
-      "description": "A floating, screen-aware Claude Code chat for Windows - it reads your screen to answer, and runs on your own Claude (And Codex btw) subscription (no API key).",
+      "name": "reaper-mcp",
+      "url": "https://github.com/mthines/reaper-mcp",
+      "description": "Type what you hear. It measures, decides and makes the change live in your REAPER session. An MCP server for AI mixing, routing and mastering. Discord: https://discord.gg/Eg8tznuXp4",
+      "language": "TypeScript",
+      "stars": 53,
+      "updatedAt": "2026-12-19T07:50:20Z",
+      "fullName": "mthines/reaper-mcp"
+    },
+    {
+      "name": "ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "language": "JavaScript",
+      "stars": 324811,
+      "updatedAt": "2026-12-19T07:50:19Z",
+      "fullName": "affaan-m/ECC"
+    },
+    {
+      "name": "pfsense-mcp-server",
+      "url": "https://github.com/alokemajumder/pfsense-mcp-server",
+      "description": "Model Context Protocol (MCP) server for pfSense firewall management. Control firewall rules, VPNs, DNS, DHCP and diagnostics in natural language from Claude Desktop, Claude Code or any MCP client — 333 wire-format-verified tools for the pfSense REST API, with ",
       "language": "Python",
-      "stars": 108,
-      "updatedAt": "2026-12-18T08:09:02Z",
-      "fullName": "shengyanlin/claude-overlay"
+      "stars": 130,
+      "updatedAt": "2026-12-19T07:50:09Z",
+      "fullName": "alokemajumder/pfsense-mcp-server"
     },
     {
-      "name": "awesome-data-quality",
-      "url": "https://github.com/MigoXLab/awesome-data-quality",
-      "description": "A comprehensive collection of data quality resources, tools, papers, and projects across various data types including traditional data, LLM pretraining/fine-tuning data, multimodal data, and more. Essential reference for researchers and practitioners in data-c",
+      "name": "MusePi",
+      "url": "https://github.com/MuseLinn/MusePi",
+      "description": "MusePi — desktop-first AI coding assistant: Electron GUI + TUI/CLI + daemon + desktop companion. Native video understanding, MCP, advisor, memory, multi-domain skills; own update channel.",
+      "language": "TypeScript",
+      "stars": 22,
+      "updatedAt": "2026-12-19T07:50:06Z",
+      "fullName": "MuseLinn/MusePi"
+    },
+    {
+      "name": "vpn-tizi-fanqiang",
+      "url": "https://github.com/zhaoyang51/vpn-tizi-fanqiang",
+      "description": "2026 免费VPN梯子翻墙 科研翻墙 科学上网翻墙 高性价比机场翻墙 代理魔法 推荐 | 纯净防风控、家宽（Gemini/Claude Code/Antigravity/Codex GPT、跨境电商、运营） & 全网最便宜",
       "language": "Open source",
-      "stars": 32,
-      "updatedAt": "2026-12-18T08:08:53Z",
-      "fullName": "MigoXLab/awesome-data-quality"
+      "stars": 549,
+      "updatedAt": "2026-12-19T07:50:03Z",
+      "fullName": "zhaoyang51/vpn-tizi-fanqiang"
     },
     {
-      "name": "spiceai",
-      "url": "https://github.com/spiceai/spiceai",
-      "description": "Add a real-time analytics node to your operational database. Spice is a portable, accelerated SQL query, search, and LLM-inference engine in Rust for data-grounded AI apps and agents.",
+      "name": "argus",
+      "url": "https://github.com/MunifTanjim/argus",
+      "description": "Watch and control all your AI agents.",
+      "language": "Go",
+      "stars": 19,
+      "updatedAt": "2026-12-19T07:49:58Z",
+      "fullName": "MunifTanjim/argus"
+    },
+    {
+      "name": "reddit2text",
+      "url": "https://github.com/NFeruch/reddit2text",
+      "description": "The Python toolkit for converting Reddit threads into organized text data. Extract and process Reddit content with ease!",
+      "language": "Python",
+      "stars": 128,
+      "updatedAt": "2026-12-19T07:49:30Z",
+      "fullName": "NFeruch/reddit2text"
+    },
+    {
+      "name": "weather-mcp",
+      "url": "https://github.com/weather-mcp/weather-mcp",
+      "description": "Free, open-source MCP server giving AI assistants 21 weather tools with no API keys and no signup: global forecasts, official alerts, radar, air quality, marine, lightning, rivers, wildfires, aviation, space and farm weather, climate trends, and history back t",
+      "language": "TypeScript",
+      "stars": 66,
+      "updatedAt": "2026-12-19T07:49:30Z",
+      "fullName": "weather-mcp/weather-mcp"
+    },
+    {
+      "name": "RustXNG",
+      "url": "https://github.com/RustXNG/RustXNG",
+      "description": "Self-hosted metasearch and grounding engine for AI agents, based on SearXNG. Rust, JSON API, optional page text.",
       "language": "Rust",
-      "stars": 3145,
-      "updatedAt": "2026-12-18T08:08:40Z",
-      "fullName": "spiceai/spiceai"
+      "stars": 1031,
+      "updatedAt": "2026-12-19T07:49:29Z",
+      "fullName": "RustXNG/RustXNG"
     },
     {
-      "name": "xyne-spaces",
-      "url": "https://github.com/juspay/xyne-spaces",
-      "description": "The AI Org-OS — a collaborative platform for humans and agents. Explore: https://spaces.xyne.ai",
-      "language": "TypeScript",
-      "stars": 897,
-      "updatedAt": "2026-12-18T08:08:31Z",
-      "fullName": "juspay/xyne-spaces"
+      "name": "vibetags",
+      "url": "https://github.com/PIsberg/vibetags",
+      "description": "VibeTags is a Java annotation processor that acts as AI guardrails for code generation tools like Cursor, Claude, Gemini, and Codex CLI. It allows developers to control AI behavior through simple annotations, protecting critical code and guiding AI implementat",
+      "language": "Java",
+      "stars": 26,
+      "updatedAt": "2026-12-19T07:48:53Z",
+      "fullName": "PIsberg/vibetags"
     },
     {
-      "name": "KiroCrew",
-      "url": "https://github.com/kirodotdev/KiroCrew",
-      "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
+      "name": "openbrowser-ai",
+      "url": "https://github.com/billy-enrizky/openbrowser-ai",
+      "description": "OpenBrowser is a SOTA harness for intelligent browser automation. It combines direct CDP communication with a CodeAgent architecture, where the LLM writes Python code executed in a persistent namespace, to navigate, interact with, and extract information from ",
       "language": "Python",
-      "stars": 5411,
-      "updatedAt": "2026-12-18T08:07:44Z",
-      "fullName": "kirodotdev/KiroCrew"
+      "stars": 456,
+      "updatedAt": "2026-12-19T07:47:59Z",
+      "fullName": "billy-enrizky/openbrowser-ai"
     },
     {
-      "name": "abacusai-bot",
-      "url": "https://github.com/abacusai/abacusai-bot",
-      "description": "100% free, open-source personal agents for your messaging apps, tools, and services",
+      "name": "neokapi",
+      "url": "https://github.com/neokapi/neokapi",
+      "description": "Content and language intelligence framework in Go — parse documents, data, and markup into one content model, edit and check the content, and write it back byte-for-byte.",
+      "language": "Go",
+      "stars": 6,
+      "updatedAt": "2026-12-19T07:47:59Z",
+      "fullName": "neokapi/neokapi"
+    },
+    {
+      "name": "sim",
+      "url": "https://github.com/simstudioai/sim",
+      "description": "Translate company workflows into background agents. 280+ integrations, durable execution, and observability.",
       "language": "TypeScript",
-      "stars": 690,
-      "updatedAt": "2026-12-18T08:07:42Z",
-      "fullName": "abacusai/abacusai-bot"
+      "stars": 30329,
+      "updatedAt": "2026-12-19T07:47:49Z",
+      "fullName": "simstudioai/sim"
     },
     {
-      "name": "koko-core",
-      "url": "https://github.com/ivanUri/koko-core",
-      "description": "AI-first headless browser runtime for automation, agents, and programmable web execution.",
-      "language": "Zig",
-      "stars": 7,
-      "updatedAt": "2026-12-18T08:07:41Z",
-      "fullName": "ivanUri/koko-core"
-    },
-    {
-      "name": "mirabase",
-      "url": "https://github.com/mirabase/mirabase",
-      "description": "An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited context for its task.",
-      "language": "TypeScript",
-      "stars": 531,
-      "updatedAt": "2026-12-18T08:06:56Z",
-      "fullName": "mirabase/mirabase"
-    },
-    {
-      "name": "TensorFold",
-      "url": "https://github.com/ashhart/TensorFold",
-      "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
-      "language": "Zig",
-      "stars": 2780,
-      "updatedAt": "2026-12-18T08:06:36Z",
-      "fullName": "ashhart/TensorFold"
-    },
-    {
-      "name": "nocobase",
-      "url": "https://github.com/nocobase/nocobase",
-      "description": "NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and governance, and people make the decisions.",
-      "language": "TypeScript",
-      "stars": 25308,
-      "updatedAt": "2026-12-18T08:06:01Z",
-      "fullName": "nocobase/nocobase"
-    },
-    {
-      "name": "OpenHack",
-      "url": "https://github.com/openhackai/OpenHack",
-      "description": "Open Source Agentic Security Scanner",
-      "language": "TypeScript",
-      "stars": 503,
-      "updatedAt": "2026-12-18T08:05:30Z",
-      "fullName": "openhackai/OpenHack"
-    },
-    {
-      "name": "LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langfl",
+      "name": "Yo",
+      "url": "https://github.com/shd101wyy/Yo",
+      "description": "Yo (柚) - A programming language that's LLM-friendly to write and human-friendly to read",
       "language": "Python",
-      "stars": 25686,
-      "updatedAt": "2026-12-18T08:05:10Z",
-      "fullName": "langbot-app/LangBot"
+      "stars": 44,
+      "updatedAt": "2026-12-19T07:47:27Z",
+      "fullName": "shd101wyy/Yo"
     },
     {
-      "name": "CompanyOS",
-      "url": "https://github.com/kortix-ai/CompanyOS",
-      "description": "Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours.",
+      "name": "litellm-rs",
+      "url": "https://github.com/majiayu000/litellm-rs",
+      "description": "Self-hosted Rust LLM gateway with OpenAI-compatible APIs, load balancing, failover, and a reusable Rust kernel.",
+      "language": "Rust",
+      "stars": 130,
+      "updatedAt": "2026-12-19T07:47:19Z",
+      "fullName": "majiayu000/litellm-rs"
+    },
+    {
+      "name": "mcp-ai-wpoos",
+      "url": "https://github.com/nvdigitalsolutions/mcp-ai-wpoos",
+      "description": "NV Digital Open Operator System (NV oOS) — AI assistant & MCP server framework for WordPress (GPL-3.0-or-later) and Laravel (proprietary runtime). OpenAI, Gemini, Anthropic, DeepSeek, Hugging Face, Cloudflare, OpenRouter & Ollama; assistants, tools and agentic",
+      "language": "PHP",
+      "stars": 10,
+      "updatedAt": "2026-12-19T07:47:17Z",
+      "fullName": "nvdigitalsolutions/mcp-ai-wpoos"
+    },
+    {
+      "name": "AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "language": "Python",
+      "stars": 188609,
+      "updatedAt": "2026-12-19T07:47:13Z",
+      "fullName": "Significant-Gravitas/AutoGPT"
+    },
+    {
+      "name": "claude-mem",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode",
       "language": "TypeScript",
-      "stars": 20931,
-      "updatedAt": "2026-12-18T08:04:58Z",
-      "fullName": "kortix-ai/CompanyOS"
+      "stars": 123382,
+      "updatedAt": "2026-12-19T07:47:10Z",
+      "fullName": "thedotmack/claude-mem"
+    },
+    {
+      "name": "magpie",
+      "url": "https://github.com/yetone/magpie",
+      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "language": "Go",
+      "stars": 50316,
+      "updatedAt": "2026-12-19T07:47:05Z",
+      "fullName": "yetone/magpie"
     }
   ]
 }
