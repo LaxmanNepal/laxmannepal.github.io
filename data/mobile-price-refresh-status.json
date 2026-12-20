@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-19T06:26:59.280413+00:00",
-  "date": "2026-12-19",
+  "updated_at": "2026-12-20T06:34:20.043177+00:00",
+  "date": "2026-12-20",
   "schedule": "daily",
   "model_variants": 232,
   "fresh_offers": 138,
   "stale_offers": 103,
   "stores": {
     "Brother Mart": {
-      "candidates": 270,
+      "candidates": 269,
       "priced_offers_found": 111,
       "previous_offers": 111,
       "minimum_expected_offers": 39,
@@ -58,8 +58,8 @@
     "Oliz Store": {
       "candidates": 16,
       "priced_offers_found": 15,
-      "previous_offers": 12,
-      "minimum_expected_offers": 5,
+      "previous_offers": 15,
+      "minimum_expected_offers": 6,
       "status": "complete",
       "errors": []
     },
