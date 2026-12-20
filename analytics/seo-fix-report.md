@@ -1,6 +1,6 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-20T05:15:42.859007+00:00.
+Generated from the latest analytics snapshot: 2026-12-20T12:33:09.676193+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
@@ -393,6 +393,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2026/02/prompt for making ai story.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2026/02/prompt for making ai story.html
+- Top queries: No page-query rows
+
+### /github/hiddenapps/ — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: github/hiddenapps | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about github/hiddenapps with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: github/hiddenapps
 - Top queries: No page-query rows
 
 ### /p/laxman-nepal.html — SEO score 0/100
@@ -2743,16 +2753,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Practical technology, AI, apps and productivity articles by Laxman Nepal.
 - Recommended description: Learn about Useful ideas. Explained simply. with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Useful ideas. Explained simply.
-- Top queries: No page-query rows
-
-### /github/hiddenapps/ — SEO score 70/100
-- Issues: H1 count 0, Thin content (7 words)
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Hidden Open-Source Android Apps — GitHub Explorer
-- Recommended title: Hidden Open-Source Android Apps — GitHub Explorer | Laxman…
-- Current description: Discover lesser-known, openly licensed Android apps, privacy tools and FOSS projects from GitHub.
-- Recommended description: Learn about Hidden Open-Source Android Apps — GitHub Explorer with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Hidden Open-Source Android Apps — GitHub Explorer
 - Top queries: No page-query rows
 
 ### /2025/11/youtube-channel-id-finder-analytics.html — SEO score 70/100
