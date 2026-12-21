@@ -4,7 +4,7 @@ Daily AI technology research for two channels:
 - Nepali: @laxmannepalofficial — Nepal-focused AI and technology explainers.
 - English: @laxmannepalenglish — US-focused AI and technology explainers.
 
-Each dated Markdown report includes topic selection, source links, verification notes, title, hook, voice-over script, description, hashtags, and a simple production plan.
+Each dated Markdown report includes ranked trend shortlists for Nepal and the US, comparative trend scores, velocity, competition, evidence, source links, verification notes, and ready-to-produce video packages (titles, hooks, scripts, descriptions, hashtags, and simple production plans).
 
 ## Daily archive
 
