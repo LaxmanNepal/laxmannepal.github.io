@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T06:34:20.043177+00:00",
+  "updated_at": "2026-12-21T07:22:41.386119+00:00",
   "status": "Daily retailer refresh; last-known offers are marked stale when a source refresh is incomplete",
   "source_status": {
     "Brother Mart": {
@@ -340,7 +340,7 @@
           "store": "Quality Computer",
           "price": 145999,
           "url": "https://qualitycomputer.com.np/shop/apple-iphone-15-48358?category=833&order=create_date+desc",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -383,7 +383,7 @@
         "chipset": "A16 Bionic chip with 5-core GPU and all-day battery lif",
         "camera": "48MP, 26 mm, ƒ/1.6, sensor-shift OIS; 2x telephoto option"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "b": "T",
       "bank": "Choose a Bank Machhchhapuchhre Bank Nabil Bank",
       "term (in month)": "Choose a term",
@@ -641,6 +641,10 @@
         {
           "date": "2026-12-20",
           "price": 145999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 145999
         }
       ]
     },
@@ -655,7 +659,7 @@
           "store": "Brother Mart",
           "price": 145993,
           "url": "https://brother-mart.com/products/apple-iphone-15-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -673,7 +677,7 @@
         "chipset": "A16 Bionic 48MP Dual Rear Camera Black / 128GB Apple iP",
         "camera": "48MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 145993,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/apple-iphone-15-price-in-nepal",
@@ -833,6 +837,10 @@
         {
           "date": "2026-12-20",
           "price": 145993
+        },
+        {
+          "date": "2026-12-21",
+          "price": 145993
         }
       ]
     },
@@ -847,7 +855,7 @@
           "store": "Quality Computer",
           "price": 165099,
           "url": "https://qualitycomputer.com.np/shop/apple-iphone-16-51326?category=833&order=create_date+desc",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -891,7 +899,7 @@
         "ram": "128GB or 256GB or 512GB",
         "camera": "48MP Fusion, 26 mm, ƒ/1.6, sensor-shift OIS; 2x telephoto option"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "b": "T",
       "bank": "Choose a Bank Machhchhapuchhre Bank Nabil Bank",
       "term (in month)": "Choose a term",
@@ -1151,6 +1159,10 @@
         {
           "date": "2026-12-20",
           "price": 165099
+        },
+        {
+          "date": "2026-12-21",
+          "price": 165099
         }
       ]
     },
@@ -1165,7 +1177,7 @@
           "store": "Brother Mart",
           "price": 165093,
           "url": "https://brother-mart.com/products/iphone-16-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -1184,7 +1196,7 @@
         "chipset": "A18 Bionic Chip iOS 18 Apple Intelligence Black / 128GB",
         "camera": "48MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 165093,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/iphone-16-price-in-nepal",
@@ -1344,6 +1356,10 @@
         {
           "date": "2026-12-20",
           "price": 165093
+        },
+        {
+          "date": "2026-12-21",
+          "price": 165093
         }
       ]
     },
@@ -1358,7 +1374,7 @@
           "store": "Quality Computer",
           "price": 185599,
           "url": "https://qualitycomputer.com.np/shop/apple-iphone-17-1-year-warranty-52079?category=833&order=create_date+desc",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -1398,7 +1414,7 @@
         "ram": "256GB or 512GB",
         "camera": "48MP Fusion, 26 mm, ƒ/1.6, sensor-shift OIS; 2x optical-quality zoom"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "b": "T",
       "bank": "Choose a Bank Machhchhapuchhre Bank Nabil Bank",
       "term (in month)": "Choose a term",
@@ -1654,6 +1670,10 @@
         {
           "date": "2026-12-20",
           "price": 185599
+        },
+        {
+          "date": "2026-12-21",
+          "price": 185599
         }
       ]
     },
@@ -1668,7 +1688,7 @@
           "store": "Brother Mart",
           "price": 185597,
           "url": "https://brother-mart.com/products/apple-iphone-17-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -1687,7 +1707,7 @@
         "chipset": "A19 Bionic Chip (3nm)",
         "camera": "48MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 185597,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/apple-iphone-17-price-in-nepal",
@@ -1847,6 +1867,10 @@
         {
           "date": "2026-12-20",
           "price": 185597
+        },
+        {
+          "date": "2026-12-21",
+          "price": 185597
         }
       ]
     },
@@ -1861,7 +1885,7 @@
           "store": "Quality Computer",
           "price": 214999,
           "url": "https://qualitycomputer.com.np/shop/apple-iphone-17-pro-52081?category=833&order=create_date+desc",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -1902,7 +1926,7 @@
         "ram": "256GB or 512GB or 1TB",
         "camera": "48MP Fusion Main, 48MP Fusion Ultra Wide, 48MP Telephoto 4x (100 mm)"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "b": "T",
       "bank": "Choose a Bank Machhchhapuchhre Bank Nabil Bank",
       "term (in month)": "Choose a term",
@@ -2159,6 +2183,10 @@
         {
           "date": "2026-12-20",
           "price": 214999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 214999
         }
       ]
     },
@@ -2173,7 +2201,7 @@
           "store": "Brother Mart",
           "price": 296693,
           "url": "https://brother-mart.com/products/apple-iphone-17-pro-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -2191,7 +2219,7 @@
         "battery": "3988mAh",
         "camera": "48MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 296693,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/apple-iphone-17-pro-price-in-nepal",
@@ -2351,6 +2379,10 @@
         {
           "date": "2026-12-20",
           "price": 296693
+        },
+        {
+          "date": "2026-12-21",
+          "price": 296693
         }
       ]
     },
@@ -2365,7 +2397,7 @@
           "store": "Brother Mart",
           "price": 214993,
           "url": "https://brother-mart.com/products/apple-iphone-17-pro-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -2383,7 +2415,7 @@
         "battery": "3988mAh",
         "camera": "48MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 214993,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/apple-iphone-17-pro-price-in-nepal",
@@ -2543,6 +2575,10 @@
         {
           "date": "2026-12-20",
           "price": 214993
+        },
+        {
+          "date": "2026-12-21",
+          "price": 214993
         }
       ]
     },
@@ -2557,7 +2593,7 @@
           "store": "Brother Mart",
           "price": 255893,
           "url": "https://brother-mart.com/products/apple-iphone-17-pro-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -2575,7 +2611,7 @@
         "battery": "3988mAh",
         "camera": "48MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 255893,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/apple-iphone-17-pro-price-in-nepal",
@@ -2735,6 +2771,10 @@
         {
           "date": "2026-12-20",
           "price": 255893
+        },
+        {
+          "date": "2026-12-21",
+          "price": 255893
         }
       ]
     },
@@ -2749,7 +2789,7 @@
           "store": "Quality Computer",
           "price": 235399,
           "url": "https://qualitycomputer.com.np/shop/apple-iphone-17-pro-max-52082?category=833&order=create_date+desc",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -2792,7 +2832,7 @@
         "ram": "256GB or 512GB or 1TB or 2TB",
         "camera": "48MP Fusion, 24 mm, ƒ/1.78"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "b": "T",
       "bank": "Choose a Bank Machhchhapuchhre Bank Nabil Bank",
       "term (in month)": "Choose a term",
@@ -3051,6 +3091,10 @@
         {
           "date": "2026-12-20",
           "price": 235399
+        },
+        {
+          "date": "2026-12-21",
+          "price": 235399
         }
       ]
     },
@@ -3065,7 +3109,7 @@
           "store": "Brother Mart",
           "price": 317599,
           "url": "https://brother-mart.com/products/apple-iphone-17-pro-max-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -3083,7 +3127,7 @@
         "battery": "4832mAh",
         "camera": "48MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 317599,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/apple-iphone-17-pro-max-5g-price-in-nepal",
@@ -3275,6 +3319,10 @@
         {
           "date": "2026-12-20",
           "price": 317599
+        },
+        {
+          "date": "2026-12-21",
+          "price": 317599
         }
       ]
     },
@@ -3289,7 +3337,7 @@
           "store": "Brother Mart",
           "price": 276399,
           "url": "https://brother-mart.com/products/apple-iphone-17-pro-max-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -3307,7 +3355,7 @@
         "battery": "4832mAh",
         "camera": "48MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 276399,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/apple-iphone-17-pro-max-5g-price-in-nepal",
@@ -3499,6 +3547,10 @@
         {
           "date": "2026-12-20",
           "price": 276399
+        },
+        {
+          "date": "2026-12-21",
+          "price": 276399
         }
       ]
     },
@@ -3513,7 +3565,7 @@
           "store": "Brother Mart",
           "price": 411399,
           "url": "https://brother-mart.com/products/apple-iphone-17-pro-max-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -3531,7 +3583,7 @@
         "battery": "4832mAh",
         "camera": "48MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 411399,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/apple-iphone-17-pro-max-5g-price-in-nepal",
@@ -3723,6 +3775,10 @@
         {
           "date": "2026-12-20",
           "price": 411399
+        },
+        {
+          "date": "2026-12-21",
+          "price": 411399
         }
       ]
     },
@@ -3737,7 +3793,7 @@
           "store": "Brother Mart",
           "price": 284599,
           "url": "https://brother-mart.com/products/apple-iphone-17-pro-max-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -3755,7 +3811,7 @@
         "battery": "4832mAh",
         "camera": "48MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 284599,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/apple-iphone-17-pro-max-5g-price-in-nepal",
@@ -3947,6 +4003,10 @@
         {
           "date": "2026-12-20",
           "price": 284599
+        },
+        {
+          "date": "2026-12-21",
+          "price": 284599
         }
       ]
     },
@@ -3961,7 +4021,7 @@
           "store": "Brother Mart",
           "price": 242499,
           "url": "https://brother-mart.com/products/apple-iphone-17-pro-max-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -3979,7 +4039,7 @@
         "battery": "4832mAh",
         "camera": "48MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 242499,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/apple-iphone-17-pro-max-5g-price-in-nepal",
@@ -4171,6 +4231,10 @@
         {
           "date": "2026-12-20",
           "price": 242499
+        },
+        {
+          "date": "2026-12-21",
+          "price": 242499
         }
       ]
     },
@@ -4185,7 +4249,7 @@
           "store": "Brother Mart",
           "price": 284599,
           "url": "https://brother-mart.com/products/apple-iphone-17-pro-max-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -4203,7 +4267,7 @@
         "battery": "4832mAh",
         "camera": "48MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 284599,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/apple-iphone-17-pro-max-5g-price-in-nepal",
@@ -4395,6 +4459,10 @@
         {
           "date": "2026-12-20",
           "price": 284599
+        },
+        {
+          "date": "2026-12-21",
+          "price": 284599
         }
       ]
     },
@@ -4409,7 +4477,7 @@
           "store": "Brother Mart",
           "price": 132499,
           "url": "https://brother-mart.com/products/apple-iphone-17e-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -4426,7 +4494,7 @@
         "chipset": "A18 Bionic Chip – Faster",
         "camera": "48MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 132499,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/apple-iphone-17e-price-in-nepal",
@@ -4618,6 +4686,10 @@
         {
           "date": "2026-12-20",
           "price": 132499
+        },
+        {
+          "date": "2026-12-21",
+          "price": 132499
         }
       ]
     },
@@ -4632,7 +4704,7 @@
           "store": "Brother Mart",
           "price": 175099,
           "url": "https://brother-mart.com/products/apple-iphone-17e-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -4649,7 +4721,7 @@
         "chipset": "A18 Bionic Chip – Faster",
         "camera": "48MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 175099,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/apple-iphone-17e-price-in-nepal",
@@ -4841,6 +4913,10 @@
         {
           "date": "2026-12-20",
           "price": 175099
+        },
+        {
+          "date": "2026-12-21",
+          "price": 175099
         }
       ]
     },
@@ -4855,7 +4931,7 @@
           "store": "Quality Computer",
           "price": 252500,
           "url": "https://qualitycomputer.com.np/shop/apple-iphone-18-pro-53385?category=833&order=create_date+desc",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -4901,7 +4977,7 @@
         "ram": "256GB or 512GB or 1TB or 2TB",
         "camera": "48MP Fusion, variable aperture (ƒ/1.48, ƒ/1.8, ƒ/2.8, ƒ/4.0)"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "b": "T",
       "bank": "Choose a Bank Machhchhapuchhre Bank Nabil Bank",
       "term (in month)": "Choose a term",
@@ -5131,6 +5207,10 @@
         {
           "date": "2026-12-20",
           "price": 252500
+        },
+        {
+          "date": "2026-12-21",
+          "price": 252500
         }
       ]
     },
@@ -5145,7 +5225,7 @@
           "store": "Quality Computer",
           "price": 272900,
           "url": "https://qualitycomputer.com.np/shop/apple-iphone-18-pro-max-53386?category=833&order=create_date+desc",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -5191,7 +5271,7 @@
         "ram": "256GB or 512GB or 1TB or 2TB",
         "camera": "48MP Fusion, 24 mm, variable aperture (ƒ/1.48, ƒ/1.8, ƒ/2.8, ƒ/4.0)"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "b": "T",
       "bank": "Choose a Bank Machhchhapuchhre Bank Nabil Bank",
       "term (in month)": "Choose a term",
@@ -5453,6 +5533,10 @@
         {
           "date": "2026-12-20",
           "price": 272900
+        },
+        {
+          "date": "2026-12-21",
+          "price": 272900
         }
       ]
     },
@@ -5467,7 +5551,7 @@
           "store": "Quality Computer",
           "price": 190699,
           "url": "https://qualitycomputer.com.np/shop/apple-iphone-air-52080?category=833&order=create_date+desc",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -5507,7 +5591,7 @@
         "ram": "256GB or 512GB or 1TB",
         "camera": "18MP Center Stage, f/1.9"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "b": "T",
       "bank": "Choose a Bank Machhchhapuchhre Bank Nabil Bank",
       "term (in month)": "Choose a term",
@@ -5764,6 +5848,10 @@
         {
           "date": "2026-12-20",
           "price": 190699
+        },
+        {
+          "date": "2026-12-21",
+          "price": 190699
         }
       ]
     },
@@ -5778,7 +5866,7 @@
           "store": "Brother Mart",
           "price": 190699,
           "url": "https://brother-mart.com/products/apple-iphone-air-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -5796,7 +5884,7 @@
         "battery": "3149mAh",
         "camera": "48MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 190699,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/apple-iphone-air-price-in-nepal",
@@ -5988,6 +6076,10 @@
         {
           "date": "2026-12-20",
           "price": 190699
+        },
+        {
+          "date": "2026-12-21",
+          "price": 190699
         }
       ]
     },
@@ -6002,7 +6094,7 @@
           "store": "Quality Computer",
           "price": 419500,
           "url": "https://qualitycomputer.com.np/shop/apple-iphone-duo-fold-53487?category=833&order=create_date+desc",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -6038,7 +6130,7 @@
         "display": "4 inch",
         "camera": "48MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "b": "T",
       "bank": "Choose a Bank Machhchhapuchhre Bank Nabil Bank",
       "term (in month)": "Choose a term",
@@ -6159,6 +6251,10 @@
         {
           "date": "2026-12-20",
           "price": 419500
+        },
+        {
+          "date": "2026-12-21",
+          "price": 419500
         }
       ]
     },
@@ -6173,7 +6269,7 @@
           "store": "Oliz Store",
           "price": 145999,
           "url": "https://cdn.olizstore.com/product/iphone-15",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         },
         {
@@ -6219,7 +6315,7 @@
         "chipset": "Apple A16 Bionic chip with 6-core CPU, 5-core GPU, 16-core Neural Engine",
         "camera": "12 MP TrueDepth, Night mode, 4K Dolby Vision HDR recording"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "feature": "Details",
       "product type": "Smartphone",
       "processor": "Apple A16 Bionic chip with 6-core CPU, 5-core GPU, 16-core Neural Engine",
@@ -6236,9 +6332,9 @@
       "weight": "171 g",
       "color options": "Blue, Pink, Yellow, Green, Silver, Product(RED)",
       "warranty": "1-year manufacturer warranty",
-      "price": 127499,
-      "best_store": "GBN Store",
-      "best_url": "https://gbnstore.com/product/iphone-15",
+      "price": 145999,
+      "best_store": "Oliz Store",
+      "best_url": "https://cdn.olizstore.com/product/iphone-15",
       "price_count": 2,
       "price_is_stale": false,
       "fresh_offer_count": 1,
@@ -6455,6 +6551,10 @@
         {
           "date": "2026-12-20",
           "price": 145999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 145999
         }
       ]
     },
@@ -6469,7 +6569,7 @@
           "store": "Oliz Store",
           "price": 165099,
           "url": "https://cdn.olizstore.com/product/iphone-16",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         },
         {
@@ -6515,7 +6615,7 @@
         "chipset": "Apple A18 chip with 6-core CPU, 5-core GPU, 16-core Neural Engine",
         "camera": "12 MP TrueDepth, Night mode, 4K Dolby Vision HDR recording"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "feature": "Details",
       "product type": "Smartphone",
       "processor": "Apple A18 chip with 6-core CPU, 5-core GPU, 16-core Neural Engine",
@@ -6532,9 +6632,9 @@
       "weight": "170 grams",
       "color options": "Black, White, Blue, Pink, Green",
       "warranty": "1-year manufacturer warranty",
-      "price": 146599,
-      "best_store": "GBN Store",
-      "best_url": "https://gbnstore.com/product/iphone-16",
+      "price": 165099,
+      "best_store": "Oliz Store",
+      "best_url": "https://cdn.olizstore.com/product/iphone-16",
       "price_count": 2,
       "price_is_stale": false,
       "fresh_offer_count": 1,
@@ -6715,6 +6815,10 @@
         {
           "date": "2026-12-20",
           "price": 165099
+        },
+        {
+          "date": "2026-12-21",
+          "price": 165099
         }
       ]
     },
@@ -6729,7 +6833,7 @@
           "store": "Oliz Store",
           "price": 185599,
           "url": "https://cdn.olizstore.com/product/iphone-17-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         },
         {
@@ -6767,7 +6871,7 @@
         "battery": "All-day battery; USB-C wired; MagSafe/Qi2 wireless charging",
         "camera": "48MP Main + Ultra Wide; Night mode; Smart HDR; 2× optical-quality crop"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "feature": "Details",
       "chip": "A19 for fast performance and efficiency",
       "rear cameras": "48MP Main + Ultra Wide; Night mode; Smart HDR; 2× optical-quality crop",
@@ -6779,9 +6883,9 @@
       "durability": "Ceramic Shield front; water and dust resistance",
       "storage options": "256GB & 512GB",
       "os": "iOS 26 with Apple Intelligence features",
-      "price": 173499,
-      "best_store": "GBN Store",
-      "best_url": "https://gbnstore.com/product/iphone-17",
+      "price": 185599,
+      "best_store": "Oliz Store",
+      "best_url": "https://cdn.olizstore.com/product/iphone-17-price-in-nepal",
       "price_count": 2,
       "price_is_stale": false,
       "fresh_offer_count": 1,
@@ -6998,6 +7102,10 @@
         {
           "date": "2026-12-20",
           "price": 185599
+        },
+        {
+          "date": "2026-12-21",
+          "price": 185599
         }
       ]
     },
@@ -7012,7 +7120,7 @@
           "store": "Oliz Store",
           "price": 214999,
           "url": "https://cdn.olizstore.com/product/apple-iphone-17-pro-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         },
         {
@@ -7049,7 +7157,7 @@
         "os": "iOS 26 with Apple Intelligence features",
         "camera": "48MP Main + 48MP Ultra Wide + new 48MP Telephoto; up to 8× optical-quality zoom"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "feature": "Details",
       "resolution / ppi": "2622 × 1206 at 460 ppi",
       "chip": "A19 Pro with vapor-chamber cooling",
@@ -7196,6 +7304,10 @@
         {
           "date": "2026-12-20",
           "price": 214999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 214999
         }
       ]
     },
@@ -7210,7 +7322,7 @@
           "store": "Oliz Store",
           "price": 235399,
           "url": "https://cdn.olizstore.com/product/iphone-17-pro-max-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         },
         {
@@ -7249,7 +7361,7 @@
         "battery": "All-day battery; USB-C wired & MagSafe/Qi2 wireless charging",
         "camera": "48 MP Main + 48 MP Ultra-Wide + 48 MP Telephoto"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "feature": "Details",
       "chip": "A19 Pro",
       "rear cameras": "48 MP Main + 48 MP Ultra-Wide + 48 MP Telephoto",
@@ -7481,6 +7593,10 @@
         {
           "date": "2026-12-20",
           "price": 235399
+        },
+        {
+          "date": "2026-12-21",
+          "price": 235399
         }
       ]
     },
@@ -7624,7 +7740,7 @@
           "store": "Oliz Store",
           "price": 252500,
           "url": "https://cdn.olizstore.com/product/iphone-18-pro-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         },
         {
@@ -7692,7 +7808,7 @@
         "chipset": "6-core CPU",
         "camera": "48MP Fusion Main with variable aperture"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "specification": "Details",
       "product": "Apple iPhone 18 Pro",
       "chip": "Apple A20 Pro",
@@ -7952,6 +8068,10 @@
         {
           "date": "2026-12-20",
           "price": 252500
+        },
+        {
+          "date": "2026-12-21",
+          "price": 252500
         }
       ]
     },
@@ -7966,7 +8086,7 @@
           "store": "Oliz Store",
           "price": 272900,
           "url": "https://cdn.olizstore.com/product/phone-18-pro-max-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         },
         {
@@ -8034,7 +8154,7 @@
         "chipset": "6-core CPU",
         "camera": "48MP Fusion Main with variable aperture"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "specification": "Details",
       "product": "Apple iPhone 18 Pro Max",
       "chip": "Apple A20 Pro",
@@ -8293,6 +8413,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 272900
+        },
+        {
+          "date": "2026-12-21",
           "price": 272900
         }
       ]
@@ -8953,7 +9077,7 @@
           "store": "Brother Mart",
           "price": 129999,
           "url": "https://brother-mart.com/products/honor-600-pro-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -8973,7 +9097,7 @@
         "chipset": "Snapdragon® 8 Elite (3nm) Orange / 12GB+256GB Flagship",
         "camera": "200MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 129999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/honor-600-pro-price-in-nepal",
@@ -9165,6 +9289,10 @@
         {
           "date": "2026-12-20",
           "price": 129999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 129999
         }
       ]
     },
@@ -9179,7 +9307,7 @@
           "store": "Brother Mart",
           "price": 149999,
           "url": "https://brother-mart.com/products/honor-600-pro-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -9199,7 +9327,7 @@
         "chipset": "Snapdragon® 8 Elite (3nm) Orange / 12GB+512GB Flagship",
         "camera": "200MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 149999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/honor-600-pro-price-in-nepal",
@@ -9391,6 +9519,10 @@
         {
           "date": "2026-12-20",
           "price": 149999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 149999
         }
       ]
     },
@@ -9405,7 +9537,7 @@
           "store": "Brother Mart",
           "price": 28999,
           "url": "https://brother-mart.com/products/honor-x5d-plus-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -9425,7 +9557,7 @@
         "chipset": "Helio G81 Octa-Core Processor | 50MP AI Ultra-Clea",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 28999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/honor-x5d-plus-smartphone-price-in-nepal",
@@ -9617,6 +9749,10 @@
         {
           "date": "2026-12-20",
           "price": 28999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 28999
         }
       ]
     },
@@ -9631,7 +9767,7 @@
           "store": "Brother Mart",
           "price": 39999,
           "url": "https://brother-mart.com/products/honor-x7e-4g-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -9650,7 +9786,7 @@
         "chipset": "Helio G81 Ultra | 50MP AI Camera (PDAF) | Dedicate",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 39999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/honor-x7e-4g-smartphone-price-in-nepal",
@@ -9842,6 +9978,10 @@
         {
           "date": "2026-12-20",
           "price": 39999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 39999
         }
       ]
     },
@@ -9856,7 +9996,7 @@
           "store": "Brother Mart",
           "price": 50999,
           "url": "https://brother-mart.com/products/honor-x7e-plus-4g-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -9876,7 +10016,7 @@
         "chipset": "Snapdragon 685 (6nm) Octa-Core Processor | MagicOS 10 (",
         "camera": "108MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 50999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/honor-x7e-plus-4g-smartphone-price-in-nepal",
@@ -9931,6 +10071,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 50999
+        },
+        {
+          "date": "2026-12-21",
           "price": 50999
         }
       ]
@@ -10204,7 +10348,7 @@
           "store": "Brother Mart",
           "price": 59999,
           "url": "https://brother-mart.com/products/honor-600-lite-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -10221,7 +10365,7 @@
         "battery": "6520mAh",
         "camera": "108MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 59999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/honor-600-lite-5g-price-in-nepal",
@@ -10412,6 +10556,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 59999
+        },
+        {
+          "date": "2026-12-21",
           "price": 59999
         }
       ]
@@ -10814,7 +10962,7 @@
           "store": "Brother Mart",
           "price": 267000,
           "url": "https://brother-mart.com/products/honor-magic-v-fold-elite-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -10833,7 +10981,7 @@
         "chipset": "Snapdragon 8 Elite White / 16GB + 256GB Honor Magic V F",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 267000,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/honor-magic-v-fold-elite-5g-price-in-nepal",
@@ -11024,6 +11172,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 267000
+        },
+        {
+          "date": "2026-12-21",
           "price": 267000
         }
       ]
@@ -11555,7 +11707,7 @@
           "store": "Brother Mart",
           "price": 69999,
           "url": "https://brother-mart.com/products/infinix-gt-30-pro-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -11573,7 +11725,7 @@
         "chipset": "Dimensity 8350 Ultimate (4nm) chipset and stunning 144",
         "camera": "108MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 69999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/infinix-gt-30-pro-smartphone-price-in-nepal",
@@ -11765,6 +11917,10 @@
         {
           "date": "2026-12-20",
           "price": 69999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 69999
         }
       ]
     },
@@ -11779,7 +11935,7 @@
           "store": "Brother Mart",
           "price": 65999,
           "url": "https://brother-mart.com/products/infinix-gt-30-pro-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -11797,7 +11953,7 @@
         "chipset": "Dimensity 8350 Ultimate (4nm) chipset and stunning 144",
         "camera": "108MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 65999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/infinix-gt-30-pro-smartphone-price-in-nepal",
@@ -11988,6 +12144,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 65999
+        },
+        {
+          "date": "2026-12-21",
           "price": 65999
         }
       ]
@@ -12261,7 +12421,7 @@
           "store": "Brother Mart",
           "price": 31999,
           "url": "https://brother-mart.com/products/infinix-hot-70-4g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -12276,7 +12436,7 @@
       "specifications": {
         "battery": "6000mAh"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 31999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/infinix-hot-70-4g-price-in-nepal",
@@ -12468,6 +12628,10 @@
         {
           "date": "2026-12-20",
           "price": 31999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 31999
         }
       ]
     },
@@ -12482,7 +12646,7 @@
           "store": "Brother Mart",
           "price": 32999,
           "url": "https://brother-mart.com/products/infinix-hot-70-4g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -12497,7 +12661,7 @@
       "specifications": {
         "battery": "6000mAh"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 32999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/infinix-hot-70-4g-price-in-nepal",
@@ -12689,6 +12853,10 @@
         {
           "date": "2026-12-20",
           "price": 32999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 32999
         }
       ]
     },
@@ -12832,7 +13000,7 @@
           "store": "Brother Mart",
           "price": 52999,
           "url": "https://brother-mart.com/products/infinix-hot-70-pro-5g-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -12850,7 +13018,7 @@
         "chipset": "Dimensity 7100 5G (6nm Octa-Core) | 50MP Sony IMX882 M",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 52999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/infinix-hot-70-pro-5g-smartphone-price-in-nepal",
@@ -13042,6 +13210,10 @@
         {
           "date": "2026-12-20",
           "price": 52999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 52999
         }
       ]
     },
@@ -13056,7 +13228,7 @@
           "store": "Brother Mart",
           "price": 56999,
           "url": "https://brother-mart.com/products/infinix-hot-70-pro-5g-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -13074,7 +13246,7 @@
         "chipset": "Dimensity 7100 5G (6nm Octa-Core) | 50MP Sony IMX882 M",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 56999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/infinix-hot-70-pro-5g-smartphone-price-in-nepal",
@@ -13266,6 +13438,10 @@
         {
           "date": "2026-12-20",
           "price": 56999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 56999
         }
       ]
     },
@@ -13409,7 +13585,7 @@
           "store": "Brother Mart",
           "price": 54999,
           "url": "https://brother-mart.com/products/infinix-note-60-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -13428,7 +13604,7 @@
         "battery": "5700mAh",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 54999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/infinix-note-60-price-in-nepal",
@@ -13620,6 +13796,10 @@
         {
           "date": "2026-12-20",
           "price": 54999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 54999
         }
       ]
     },
@@ -13634,7 +13814,7 @@
           "store": "Brother Mart",
           "price": 59999,
           "url": "https://brother-mart.com/products/infinix-note-60-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -13653,7 +13833,7 @@
         "battery": "5700mAh",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 59999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/infinix-note-60-price-in-nepal",
@@ -13844,6 +14024,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 59999
+        },
+        {
+          "date": "2026-12-21",
           "price": 59999
         }
       ]
@@ -14117,7 +14301,7 @@
           "store": "Brother Mart",
           "price": 43999,
           "url": "https://brother-mart.com/products/infinix-note-edge-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -14136,7 +14320,7 @@
         "chipset": "Dimensity 7100",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 43999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/infinix-note-edge-price-in-nepal",
@@ -14328,6 +14512,10 @@
         {
           "date": "2026-12-20",
           "price": 43999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 43999
         }
       ]
     },
@@ -14342,7 +14530,7 @@
           "store": "Brother Mart",
           "price": 47999,
           "url": "https://brother-mart.com/products/infinix-note-edge-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -14361,7 +14549,7 @@
         "chipset": "Dimensity 7100",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 47999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/infinix-note-edge-price-in-nepal",
@@ -14552,6 +14740,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 47999
+        },
+        {
+          "date": "2026-12-21",
           "price": 47999
         }
       ]
@@ -14825,7 +15017,7 @@
           "store": "Brother Mart",
           "price": 79999,
           "url": "https://brother-mart.com/products/motorola-edge-70-fusion-5g-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -14845,7 +15037,7 @@
         "chipset": "Snapdragon 7s Gen 4 Performance",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 79999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/motorola-edge-70-fusion-5g-smartphone-price-in-nepal",
@@ -15037,6 +15229,10 @@
         {
           "date": "2026-12-20",
           "price": 79999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 79999
         }
       ]
     },
@@ -15051,7 +15247,7 @@
           "store": "Brother Mart",
           "price": 89999,
           "url": "https://brother-mart.com/products/motorola-edge-70-fusion-5g-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -15071,7 +15267,7 @@
         "chipset": "Snapdragon 7s Gen 4 Performance",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 89999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/motorola-edge-70-fusion-5g-smartphone-price-in-nepal",
@@ -15263,6 +15459,10 @@
         {
           "date": "2026-12-20",
           "price": 89999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 89999
         }
       ]
     },
@@ -15406,12 +15606,12 @@
           "store": "Brother Mart",
           "price": 31999,
           "url": "https://brother-mart.com/products/motorola-moto-g06-power-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/motorola-moto-g06-power-price-in-nepal_webp.png?v=1778223160",
-      "description": "Power That Never Quits: 62 Hours of Battery Life, a Smooth 120Hz Visual Experience, and the Simplicity of Pure Android 15 The Motorola Moto G06 Power is a budget-focused best-selling model launched in Nepal in 2026. It stands out in the 2026 market for its massive 7,000mAh battery, which Motorola claims can last up to 62 hours on a single charge. Motorola Moto G06 Power Description The Motorola Moto G06 Power is made for those who hate carrying chargers. Housing a class-leading 7,000mAh battery, it is designed to keep you connected for nearly three days of typical use. Whether you are navigating long commutes or binge-watching your favorite series, this phone is built to retain over 80% battery health even after 1,000 charge cycles, making it a reliable long-term investment. Immerse yourself in a massive 6.88-inch HD+ display. With a fluid 120Hz refresh rate, every scroll through social media or game of Ludo feels incredibly smooth. The display is protected by Corning Gorilla Glass 3 and features “Water Touch” technology, allowing you to use the screen even when your fingers are wet, making it perfect for the unpredictable Nepali monsoon. With the Moto G06, battery stress is a problem of the past. The handset has a huge 5,200mAh battery that can provide users with up to 48 hours of battery life from a single charge. The audio is also impressive thanks to stereo speakers powered by Dolby Atmos® technology. The Moto G06 can perform well whether the music is played through speakers or headphones. It also has a side-mounted fingerprint sensor to improve security and convenience. PRODUCT HIGHLIGHTS: 6.88”120Hz Display: A large measurement and a quick refresh rate with durable Corning® Gorilla® Glass 3. Eco-Leather Cover: The design of eco-leather with Pantone certification ensuring a soft-touch feel and slip-proof grip. 50MP AI Rear Camera: 50 megapixels of the primary sensor for even sharper images and videos because of f/1.8 aperture and PDAF. 5,200mAh Long-lasting Battery: Sustains energy for up to two days’ work without any charging. Stereo Speakers and Dolby Atmos®: High-quality sound experience with a traditional 3.5mm jack option. TECHNICAL SPECIFICATIONS Feature Details Processor Platform MediaTek Helio G81 Ultra (12nm) Octa-Core (2x2.0 GHz & 6x1.7 GHz) Graphics Processing Mali-G52 MC2 GPU Display Panel 6.88-inch HD+ IPS LCD, 120Hz Refresh Rate Resolution / PPI $1640 \\times 720 \\text{ pixels}$ | ~260 PPI Density Protection Glass Corning® Gorilla® Glass 3 RAM Options 4GB or 8GB RAM Internal Storage 64GB, 128GB, or 256GB (Dedicated MicroSD card slot up to 1TB) Rear Camera 50MP Main (f/1.8, PDAF, LED Flash, HDR) | 1080p@30fps Video Front Camera 8MP Selfie Lens (f/2.1) | 1080p@30fps Video Battery & Charging 5,200 mAh | 10W USB Type-C Charging Durability Rating IP64 Dust & Water Splash Resistant Operating System Android 15 Audio & Security Dolby Atmos® Stereo Speakers, 3.5mm Headphone Jack, Side Fingerprint Dimensions / Weight $171.4 \\times 77.5 \\times 8.3 \\text{ mm}$ | 194 grams Specification Comparison Feature Motorola Moto G05 Motorola Moto G06 Display Size 6.67 inches 6.88 inches Refresh Rate 90 Hz 120 Hz Processor MediaTek Helio G81 Extreme MediaTek Helio G81 Ultra/Extreme Rear Camera 50 MP 50 MP Battery Capacity 5200 mAh 5200 mAh Charging Speed 18W 10W OS Android 15 Android 15 WHAT’S IN THE BOX? Motorola Moto G06 Smartphone USB Type-C Data & Charging Cable SIM Card Tray Ejector Pin Quick Start Setup Leaflet & Official Store Warranty Card FREQUENTLY ASKED QUESTIONS Q: What is the retail price of Motorola Moto G06 in Nepal? A: Based on estimates, the retail price of the Motorola Moto G06 in Nepal is around NPR 24,999 for the model with 4GB RAM and 64GB storage at shops like Brother Mart. Q: Can a MicroSD card be used with this phone? A: Certainly! You can use a MicroSD card with the Moto G06 even if you are using two nano SIM cards in the phone. Q: Are there stereo speakers in the Moto G06 phone? Is it equipped with a headphone jack? A: Yes! The Moto G06 has stereo speakers that are powered with Dolby Atmos technology and it has a conventional 3.5mm headphone jack as well for listening music.",
+      "description": "Power That Never Quits: 62 Hours of Battery Life, a Smooth 120Hz Visual Experience, and the Simplicity of Pure Android 15 The Motorola Moto G06 Power is a budget-focused best-selling model launched in Nepal in 2026. It stands out in the 2027 market for its massive 7,000mAh battery, which Motorola claims can last up to 62 hours on a single charge. Motorola Moto G06 Power Description The Motorola Moto G06 Power is made for those who hate carrying chargers. Housing a class-leading 7,000mAh battery, it is designed to keep you connected for nearly three days of typical use. Whether you are navigating long commutes or binge-watching your favorite series, this phone is built to retain over 80% battery health even after 1,000 charge cycles, making it a reliable long-term investment. Immerse yourself in a massive 6.88-inch HD+ display. With a fluid 120Hz refresh rate, every scroll through social media or game of Ludo feels incredibly smooth. The display is protected by Corning Gorilla Glass 3 and features “Water Touch” technology, allowing you to use the screen even when your fingers are wet, making it perfect for the unpredictable Nepali monsoon. With the Moto G06, battery stress is a problem of the past. The handset has a huge 5,200mAh battery that can provide users with up to 48 hours of battery life from a single charge. The audio is also impressive thanks to stereo speakers powered by Dolby Atmos® technology. The Moto G06 can perform well whether the music is played through speakers or headphones. It also has a side-mounted fingerprint sensor to improve security and convenience. PRODUCT HIGHLIGHTS: 6.88”120Hz Display: A large measurement and a quick refresh rate with durable Corning® Gorilla® Glass 3. Eco-Leather Cover: The design of eco-leather with Pantone certification ensuring a soft-touch feel and slip-proof grip. 50MP AI Rear Camera: 50 megapixels of the primary sensor for even sharper images and videos because of f/1.8 aperture and PDAF. 5,200mAh Long-lasting Battery: Sustains energy for up to two days’ work without any charging. Stereo Speakers and Dolby Atmos®: High-quality sound experience with a traditional 3.5mm jack option. TECHNICAL SPECIFICATIONS Feature Details Processor Platform MediaTek Helio G81 Ultra (12nm) Octa-Core (2x2.0 GHz & 6x1.7 GHz) Graphics Processing Mali-G52 MC2 GPU Display Panel 6.88-inch HD+ IPS LCD, 120Hz Refresh Rate Resolution / PPI $1640 \\times 720 \\text{ pixels}$ | ~260 PPI Density Protection Glass Corning® Gorilla® Glass 3 RAM Options 4GB or 8GB RAM Internal Storage 64GB, 128GB, or 256GB (Dedicated MicroSD card slot up to 1TB) Rear Camera 50MP Main (f/1.8, PDAF, LED Flash, HDR) | 1080p@30fps Video Front Camera 8MP Selfie Lens (f/2.1) | 1080p@30fps Video Battery & Charging 5,200 mAh | 10W USB Type-C Charging Durability Rating IP64 Dust & Water Splash Resistant Operating System Android 15 Audio & Security Dolby Atmos® Stereo Speakers, 3.5mm Headphone Jack, Side Fingerprint Dimensions / Weight $171.4 \\times 77.5 \\times 8.3 \\text{ mm}$ | 194 grams Specification Comparison Feature Motorola Moto G05 Motorola Moto G06 Display Size 6.67 inches 6.88 inches Refresh Rate 90 Hz 120 Hz Processor MediaTek Helio G81 Extreme MediaTek Helio G81 Ultra/Extreme Rear Camera 50 MP 50 MP Battery Capacity 5200 mAh 5200 mAh Charging Speed 18W 10W OS Android 15 Android 15 WHAT’S IN THE BOX? Motorola Moto G06 Smartphone USB Type-C Data & Charging Cable SIM Card Tray Ejector Pin Quick Start Setup Leaflet & Official Store Warranty Card FREQUENTLY ASKED QUESTIONS Q: What is the retail price of Motorola Moto G06 in Nepal? A: Based on estimates, the retail price of the Motorola Moto G06 in Nepal is around NPR 24,999 for the model with 4GB RAM and 64GB storage at shops like Brother Mart. Q: Can a MicroSD card be used with this phone? A: Certainly! You can use a MicroSD card with the Moto G06 even if you are using two nano SIM cards in the phone. Q: Are there stereo speakers in the Moto G06 phone? Is it equipped with a headphone jack? A: Yes! The Moto G06 has stereo speakers that are powered with Dolby Atmos technology and it has a conventional 3.5mm headphone jack as well for listening music.",
       "ram": "8GB",
       "storage": "64GB",
       "display": "6.88 inch",
@@ -15426,7 +15626,7 @@
         "chipset": "Helio G81 Ultra (12nm) Octa-Core (2x2",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 31999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/motorola-moto-g06-power-price-in-nepal",
@@ -15617,6 +15817,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 31999
+        },
+        {
+          "date": "2026-12-21",
           "price": 31999
         }
       ]
@@ -15632,12 +15836,12 @@
           "store": "Brother Mart",
           "price": 31999,
           "url": "https://brother-mart.com/products/motorola-moto-g06-power-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/motorola-moto-g06-power-price-in-nepal_webp.png?v=1778223160",
-      "description": "Power That Never Quits: 62 Hours of Battery Life, a Smooth 120Hz Visual Experience, and the Simplicity of Pure Android 15 The Motorola Moto G06 Power is a budget-focused best-selling model launched in Nepal in 2026. It stands out in the 2026 market for its massive 7,000mAh battery, which Motorola claims can last up to 62 hours on a single charge. Motorola Moto G06 Power Description The Motorola Moto G06 Power is made for those who hate carrying chargers. Housing a class-leading 7,000mAh battery, it is designed to keep you connected for nearly three days of typical use. Whether you are navigating long commutes or binge-watching your favorite series, this phone is built to retain over 80% battery health even after 1,000 charge cycles, making it a reliable long-term investment. Immerse yourself in a massive 6.88-inch HD+ display. With a fluid 120Hz refresh rate, every scroll through social media or game of Ludo feels incredibly smooth. The display is protected by Corning Gorilla Glass 3 and features “Water Touch” technology, allowing you to use the screen even when your fingers are wet, making it perfect for the unpredictable Nepali monsoon. With the Moto G06, battery stress is a problem of the past. The handset has a huge 5,200mAh battery that can provide users with up to 48 hours of battery life from a single charge. The audio is also impressive thanks to stereo speakers powered by Dolby Atmos® technology. The Moto G06 can perform well whether the music is played through speakers or headphones. It also has a side-mounted fingerprint sensor to improve security and convenience. PRODUCT HIGHLIGHTS: 6.88”120Hz Display: A large measurement and a quick refresh rate with durable Corning® Gorilla® Glass 3. Eco-Leather Cover: The design of eco-leather with Pantone certification ensuring a soft-touch feel and slip-proof grip. 50MP AI Rear Camera: 50 megapixels of the primary sensor for even sharper images and videos because of f/1.8 aperture and PDAF. 5,200mAh Long-lasting Battery: Sustains energy for up to two days’ work without any charging. Stereo Speakers and Dolby Atmos®: High-quality sound experience with a traditional 3.5mm jack option. TECHNICAL SPECIFICATIONS Feature Details Processor Platform MediaTek Helio G81 Ultra (12nm) Octa-Core (2x2.0 GHz & 6x1.7 GHz) Graphics Processing Mali-G52 MC2 GPU Display Panel 6.88-inch HD+ IPS LCD, 120Hz Refresh Rate Resolution / PPI $1640 \\times 720 \\text{ pixels}$ | ~260 PPI Density Protection Glass Corning® Gorilla® Glass 3 RAM Options 4GB or 8GB RAM Internal Storage 64GB, 128GB, or 256GB (Dedicated MicroSD card slot up to 1TB) Rear Camera 50MP Main (f/1.8, PDAF, LED Flash, HDR) | 1080p@30fps Video Front Camera 8MP Selfie Lens (f/2.1) | 1080p@30fps Video Battery & Charging 5,200 mAh | 10W USB Type-C Charging Durability Rating IP64 Dust & Water Splash Resistant Operating System Android 15 Audio & Security Dolby Atmos® Stereo Speakers, 3.5mm Headphone Jack, Side Fingerprint Dimensions / Weight $171.4 \\times 77.5 \\times 8.3 \\text{ mm}$ | 194 grams Specification Comparison Feature Motorola Moto G05 Motorola Moto G06 Display Size 6.67 inches 6.88 inches Refresh Rate 90 Hz 120 Hz Processor MediaTek Helio G81 Extreme MediaTek Helio G81 Ultra/Extreme Rear Camera 50 MP 50 MP Battery Capacity 5200 mAh 5200 mAh Charging Speed 18W 10W OS Android 15 Android 15 WHAT’S IN THE BOX? Motorola Moto G06 Smartphone USB Type-C Data & Charging Cable SIM Card Tray Ejector Pin Quick Start Setup Leaflet & Official Store Warranty Card FREQUENTLY ASKED QUESTIONS Q: What is the retail price of Motorola Moto G06 in Nepal? A: Based on estimates, the retail price of the Motorola Moto G06 in Nepal is around NPR 24,999 for the model with 4GB RAM and 64GB storage at shops like Brother Mart. Q: Can a MicroSD card be used with this phone? A: Certainly! You can use a MicroSD card with the Moto G06 even if you are using two nano SIM cards in the phone. Q: Are there stereo speakers in the Moto G06 phone? Is it equipped with a headphone jack? A: Yes! The Moto G06 has stereo speakers that are powered with Dolby Atmos technology and it has a conventional 3.5mm headphone jack as well for listening music.",
+      "description": "Power That Never Quits: 62 Hours of Battery Life, a Smooth 120Hz Visual Experience, and the Simplicity of Pure Android 15 The Motorola Moto G06 Power is a budget-focused best-selling model launched in Nepal in 2026. It stands out in the 2027 market for its massive 7,000mAh battery, which Motorola claims can last up to 62 hours on a single charge. Motorola Moto G06 Power Description The Motorola Moto G06 Power is made for those who hate carrying chargers. Housing a class-leading 7,000mAh battery, it is designed to keep you connected for nearly three days of typical use. Whether you are navigating long commutes or binge-watching your favorite series, this phone is built to retain over 80% battery health even after 1,000 charge cycles, making it a reliable long-term investment. Immerse yourself in a massive 6.88-inch HD+ display. With a fluid 120Hz refresh rate, every scroll through social media or game of Ludo feels incredibly smooth. The display is protected by Corning Gorilla Glass 3 and features “Water Touch” technology, allowing you to use the screen even when your fingers are wet, making it perfect for the unpredictable Nepali monsoon. With the Moto G06, battery stress is a problem of the past. The handset has a huge 5,200mAh battery that can provide users with up to 48 hours of battery life from a single charge. The audio is also impressive thanks to stereo speakers powered by Dolby Atmos® technology. The Moto G06 can perform well whether the music is played through speakers or headphones. It also has a side-mounted fingerprint sensor to improve security and convenience. PRODUCT HIGHLIGHTS: 6.88”120Hz Display: A large measurement and a quick refresh rate with durable Corning® Gorilla® Glass 3. Eco-Leather Cover: The design of eco-leather with Pantone certification ensuring a soft-touch feel and slip-proof grip. 50MP AI Rear Camera: 50 megapixels of the primary sensor for even sharper images and videos because of f/1.8 aperture and PDAF. 5,200mAh Long-lasting Battery: Sustains energy for up to two days’ work without any charging. Stereo Speakers and Dolby Atmos®: High-quality sound experience with a traditional 3.5mm jack option. TECHNICAL SPECIFICATIONS Feature Details Processor Platform MediaTek Helio G81 Ultra (12nm) Octa-Core (2x2.0 GHz & 6x1.7 GHz) Graphics Processing Mali-G52 MC2 GPU Display Panel 6.88-inch HD+ IPS LCD, 120Hz Refresh Rate Resolution / PPI $1640 \\times 720 \\text{ pixels}$ | ~260 PPI Density Protection Glass Corning® Gorilla® Glass 3 RAM Options 4GB or 8GB RAM Internal Storage 64GB, 128GB, or 256GB (Dedicated MicroSD card slot up to 1TB) Rear Camera 50MP Main (f/1.8, PDAF, LED Flash, HDR) | 1080p@30fps Video Front Camera 8MP Selfie Lens (f/2.1) | 1080p@30fps Video Battery & Charging 5,200 mAh | 10W USB Type-C Charging Durability Rating IP64 Dust & Water Splash Resistant Operating System Android 15 Audio & Security Dolby Atmos® Stereo Speakers, 3.5mm Headphone Jack, Side Fingerprint Dimensions / Weight $171.4 \\times 77.5 \\times 8.3 \\text{ mm}$ | 194 grams Specification Comparison Feature Motorola Moto G05 Motorola Moto G06 Display Size 6.67 inches 6.88 inches Refresh Rate 90 Hz 120 Hz Processor MediaTek Helio G81 Extreme MediaTek Helio G81 Ultra/Extreme Rear Camera 50 MP 50 MP Battery Capacity 5200 mAh 5200 mAh Charging Speed 18W 10W OS Android 15 Android 15 WHAT’S IN THE BOX? Motorola Moto G06 Smartphone USB Type-C Data & Charging Cable SIM Card Tray Ejector Pin Quick Start Setup Leaflet & Official Store Warranty Card FREQUENTLY ASKED QUESTIONS Q: What is the retail price of Motorola Moto G06 in Nepal? A: Based on estimates, the retail price of the Motorola Moto G06 in Nepal is around NPR 24,999 for the model with 4GB RAM and 64GB storage at shops like Brother Mart. Q: Can a MicroSD card be used with this phone? A: Certainly! You can use a MicroSD card with the Moto G06 even if you are using two nano SIM cards in the phone. Q: Are there stereo speakers in the Moto G06 phone? Is it equipped with a headphone jack? A: Yes! The Moto G06 has stereo speakers that are powered with Dolby Atmos technology and it has a conventional 3.5mm headphone jack as well for listening music.",
       "ram": "8GB",
       "storage": "64GB",
       "display": "6.88 inch",
@@ -15652,7 +15856,7 @@
         "chipset": "Helio G81 Ultra (12nm) Octa-Core (2x2",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 31999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/motorola-moto-g06-power-price-in-nepal",
@@ -15843,6 +16047,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 31999
+        },
+        {
+          "date": "2026-12-21",
           "price": 31999
         }
       ]
@@ -15858,12 +16066,12 @@
           "store": "Brother Mart",
           "price": 31999,
           "url": "https://brother-mart.com/products/motorola-moto-g06-power-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/motorola-moto-g06-power-price-in-nepal_webp.png?v=1778223160",
-      "description": "Power That Never Quits: 62 Hours of Battery Life, a Smooth 120Hz Visual Experience, and the Simplicity of Pure Android 15 The Motorola Moto G06 Power is a budget-focused best-selling model launched in Nepal in 2026. It stands out in the 2026 market for its massive 7,000mAh battery, which Motorola claims can last up to 62 hours on a single charge. Motorola Moto G06 Power Description The Motorola Moto G06 Power is made for those who hate carrying chargers. Housing a class-leading 7,000mAh battery, it is designed to keep you connected for nearly three days of typical use. Whether you are navigating long commutes or binge-watching your favorite series, this phone is built to retain over 80% battery health even after 1,000 charge cycles, making it a reliable long-term investment. Immerse yourself in a massive 6.88-inch HD+ display. With a fluid 120Hz refresh rate, every scroll through social media or game of Ludo feels incredibly smooth. The display is protected by Corning Gorilla Glass 3 and features “Water Touch” technology, allowing you to use the screen even when your fingers are wet, making it perfect for the unpredictable Nepali monsoon. With the Moto G06, battery stress is a problem of the past. The handset has a huge 5,200mAh battery that can provide users with up to 48 hours of battery life from a single charge. The audio is also impressive thanks to stereo speakers powered by Dolby Atmos® technology. The Moto G06 can perform well whether the music is played through speakers or headphones. It also has a side-mounted fingerprint sensor to improve security and convenience. PRODUCT HIGHLIGHTS: 6.88”120Hz Display: A large measurement and a quick refresh rate with durable Corning® Gorilla® Glass 3. Eco-Leather Cover: The design of eco-leather with Pantone certification ensuring a soft-touch feel and slip-proof grip. 50MP AI Rear Camera: 50 megapixels of the primary sensor for even sharper images and videos because of f/1.8 aperture and PDAF. 5,200mAh Long-lasting Battery: Sustains energy for up to two days’ work without any charging. Stereo Speakers and Dolby Atmos®: High-quality sound experience with a traditional 3.5mm jack option. TECHNICAL SPECIFICATIONS Feature Details Processor Platform MediaTek Helio G81 Ultra (12nm) Octa-Core (2x2.0 GHz & 6x1.7 GHz) Graphics Processing Mali-G52 MC2 GPU Display Panel 6.88-inch HD+ IPS LCD, 120Hz Refresh Rate Resolution / PPI $1640 \\times 720 \\text{ pixels}$ | ~260 PPI Density Protection Glass Corning® Gorilla® Glass 3 RAM Options 4GB or 8GB RAM Internal Storage 64GB, 128GB, or 256GB (Dedicated MicroSD card slot up to 1TB) Rear Camera 50MP Main (f/1.8, PDAF, LED Flash, HDR) | 1080p@30fps Video Front Camera 8MP Selfie Lens (f/2.1) | 1080p@30fps Video Battery & Charging 5,200 mAh | 10W USB Type-C Charging Durability Rating IP64 Dust & Water Splash Resistant Operating System Android 15 Audio & Security Dolby Atmos® Stereo Speakers, 3.5mm Headphone Jack, Side Fingerprint Dimensions / Weight $171.4 \\times 77.5 \\times 8.3 \\text{ mm}$ | 194 grams Specification Comparison Feature Motorola Moto G05 Motorola Moto G06 Display Size 6.67 inches 6.88 inches Refresh Rate 90 Hz 120 Hz Processor MediaTek Helio G81 Extreme MediaTek Helio G81 Ultra/Extreme Rear Camera 50 MP 50 MP Battery Capacity 5200 mAh 5200 mAh Charging Speed 18W 10W OS Android 15 Android 15 WHAT’S IN THE BOX? Motorola Moto G06 Smartphone USB Type-C Data & Charging Cable SIM Card Tray Ejector Pin Quick Start Setup Leaflet & Official Store Warranty Card FREQUENTLY ASKED QUESTIONS Q: What is the retail price of Motorola Moto G06 in Nepal? A: Based on estimates, the retail price of the Motorola Moto G06 in Nepal is around NPR 24,999 for the model with 4GB RAM and 64GB storage at shops like Brother Mart. Q: Can a MicroSD card be used with this phone? A: Certainly! You can use a MicroSD card with the Moto G06 even if you are using two nano SIM cards in the phone. Q: Are there stereo speakers in the Moto G06 phone? Is it equipped with a headphone jack? A: Yes! The Moto G06 has stereo speakers that are powered with Dolby Atmos technology and it has a conventional 3.5mm headphone jack as well for listening music.",
+      "description": "Power That Never Quits: 62 Hours of Battery Life, a Smooth 120Hz Visual Experience, and the Simplicity of Pure Android 15 The Motorola Moto G06 Power is a budget-focused best-selling model launched in Nepal in 2026. It stands out in the 2027 market for its massive 7,000mAh battery, which Motorola claims can last up to 62 hours on a single charge. Motorola Moto G06 Power Description The Motorola Moto G06 Power is made for those who hate carrying chargers. Housing a class-leading 7,000mAh battery, it is designed to keep you connected for nearly three days of typical use. Whether you are navigating long commutes or binge-watching your favorite series, this phone is built to retain over 80% battery health even after 1,000 charge cycles, making it a reliable long-term investment. Immerse yourself in a massive 6.88-inch HD+ display. With a fluid 120Hz refresh rate, every scroll through social media or game of Ludo feels incredibly smooth. The display is protected by Corning Gorilla Glass 3 and features “Water Touch” technology, allowing you to use the screen even when your fingers are wet, making it perfect for the unpredictable Nepali monsoon. With the Moto G06, battery stress is a problem of the past. The handset has a huge 5,200mAh battery that can provide users with up to 48 hours of battery life from a single charge. The audio is also impressive thanks to stereo speakers powered by Dolby Atmos® technology. The Moto G06 can perform well whether the music is played through speakers or headphones. It also has a side-mounted fingerprint sensor to improve security and convenience. PRODUCT HIGHLIGHTS: 6.88”120Hz Display: A large measurement and a quick refresh rate with durable Corning® Gorilla® Glass 3. Eco-Leather Cover: The design of eco-leather with Pantone certification ensuring a soft-touch feel and slip-proof grip. 50MP AI Rear Camera: 50 megapixels of the primary sensor for even sharper images and videos because of f/1.8 aperture and PDAF. 5,200mAh Long-lasting Battery: Sustains energy for up to two days’ work without any charging. Stereo Speakers and Dolby Atmos®: High-quality sound experience with a traditional 3.5mm jack option. TECHNICAL SPECIFICATIONS Feature Details Processor Platform MediaTek Helio G81 Ultra (12nm) Octa-Core (2x2.0 GHz & 6x1.7 GHz) Graphics Processing Mali-G52 MC2 GPU Display Panel 6.88-inch HD+ IPS LCD, 120Hz Refresh Rate Resolution / PPI $1640 \\times 720 \\text{ pixels}$ | ~260 PPI Density Protection Glass Corning® Gorilla® Glass 3 RAM Options 4GB or 8GB RAM Internal Storage 64GB, 128GB, or 256GB (Dedicated MicroSD card slot up to 1TB) Rear Camera 50MP Main (f/1.8, PDAF, LED Flash, HDR) | 1080p@30fps Video Front Camera 8MP Selfie Lens (f/2.1) | 1080p@30fps Video Battery & Charging 5,200 mAh | 10W USB Type-C Charging Durability Rating IP64 Dust & Water Splash Resistant Operating System Android 15 Audio & Security Dolby Atmos® Stereo Speakers, 3.5mm Headphone Jack, Side Fingerprint Dimensions / Weight $171.4 \\times 77.5 \\times 8.3 \\text{ mm}$ | 194 grams Specification Comparison Feature Motorola Moto G05 Motorola Moto G06 Display Size 6.67 inches 6.88 inches Refresh Rate 90 Hz 120 Hz Processor MediaTek Helio G81 Extreme MediaTek Helio G81 Ultra/Extreme Rear Camera 50 MP 50 MP Battery Capacity 5200 mAh 5200 mAh Charging Speed 18W 10W OS Android 15 Android 15 WHAT’S IN THE BOX? Motorola Moto G06 Smartphone USB Type-C Data & Charging Cable SIM Card Tray Ejector Pin Quick Start Setup Leaflet & Official Store Warranty Card FREQUENTLY ASKED QUESTIONS Q: What is the retail price of Motorola Moto G06 in Nepal? A: Based on estimates, the retail price of the Motorola Moto G06 in Nepal is around NPR 24,999 for the model with 4GB RAM and 64GB storage at shops like Brother Mart. Q: Can a MicroSD card be used with this phone? A: Certainly! You can use a MicroSD card with the Moto G06 even if you are using two nano SIM cards in the phone. Q: Are there stereo speakers in the Moto G06 phone? Is it equipped with a headphone jack? A: Yes! The Moto G06 has stereo speakers that are powered with Dolby Atmos technology and it has a conventional 3.5mm headphone jack as well for listening music.",
       "ram": "8GB",
       "storage": "64GB",
       "display": "6.88 inch",
@@ -15878,7 +16086,7 @@
         "chipset": "Helio G81 Ultra (12nm) Octa-Core (2x2",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 31999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/motorola-moto-g06-power-price-in-nepal",
@@ -16069,6 +16277,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 31999
+        },
+        {
+          "date": "2026-12-21",
           "price": 31999
         }
       ]
@@ -16084,12 +16296,12 @@
           "store": "Brother Mart",
           "price": 31999,
           "url": "https://brother-mart.com/products/motorola-moto-g06-power-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/motorola-moto-g06-power-price-in-nepal_webp.png?v=1778223160",
-      "description": "Power That Never Quits: 62 Hours of Battery Life, a Smooth 120Hz Visual Experience, and the Simplicity of Pure Android 15 The Motorola Moto G06 Power is a budget-focused best-selling model launched in Nepal in 2026. It stands out in the 2026 market for its massive 7,000mAh battery, which Motorola claims can last up to 62 hours on a single charge. Motorola Moto G06 Power Description The Motorola Moto G06 Power is made for those who hate carrying chargers. Housing a class-leading 7,000mAh battery, it is designed to keep you connected for nearly three days of typical use. Whether you are navigating long commutes or binge-watching your favorite series, this phone is built to retain over 80% battery health even after 1,000 charge cycles, making it a reliable long-term investment. Immerse yourself in a massive 6.88-inch HD+ display. With a fluid 120Hz refresh rate, every scroll through social media or game of Ludo feels incredibly smooth. The display is protected by Corning Gorilla Glass 3 and features “Water Touch” technology, allowing you to use the screen even when your fingers are wet, making it perfect for the unpredictable Nepali monsoon. With the Moto G06, battery stress is a problem of the past. The handset has a huge 5,200mAh battery that can provide users with up to 48 hours of battery life from a single charge. The audio is also impressive thanks to stereo speakers powered by Dolby Atmos® technology. The Moto G06 can perform well whether the music is played through speakers or headphones. It also has a side-mounted fingerprint sensor to improve security and convenience. PRODUCT HIGHLIGHTS: 6.88”120Hz Display: A large measurement and a quick refresh rate with durable Corning® Gorilla® Glass 3. Eco-Leather Cover: The design of eco-leather with Pantone certification ensuring a soft-touch feel and slip-proof grip. 50MP AI Rear Camera: 50 megapixels of the primary sensor for even sharper images and videos because of f/1.8 aperture and PDAF. 5,200mAh Long-lasting Battery: Sustains energy for up to two days’ work without any charging. Stereo Speakers and Dolby Atmos®: High-quality sound experience with a traditional 3.5mm jack option. TECHNICAL SPECIFICATIONS Feature Details Processor Platform MediaTek Helio G81 Ultra (12nm) Octa-Core (2x2.0 GHz & 6x1.7 GHz) Graphics Processing Mali-G52 MC2 GPU Display Panel 6.88-inch HD+ IPS LCD, 120Hz Refresh Rate Resolution / PPI $1640 \\times 720 \\text{ pixels}$ | ~260 PPI Density Protection Glass Corning® Gorilla® Glass 3 RAM Options 4GB or 8GB RAM Internal Storage 64GB, 128GB, or 256GB (Dedicated MicroSD card slot up to 1TB) Rear Camera 50MP Main (f/1.8, PDAF, LED Flash, HDR) | 1080p@30fps Video Front Camera 8MP Selfie Lens (f/2.1) | 1080p@30fps Video Battery & Charging 5,200 mAh | 10W USB Type-C Charging Durability Rating IP64 Dust & Water Splash Resistant Operating System Android 15 Audio & Security Dolby Atmos® Stereo Speakers, 3.5mm Headphone Jack, Side Fingerprint Dimensions / Weight $171.4 \\times 77.5 \\times 8.3 \\text{ mm}$ | 194 grams Specification Comparison Feature Motorola Moto G05 Motorola Moto G06 Display Size 6.67 inches 6.88 inches Refresh Rate 90 Hz 120 Hz Processor MediaTek Helio G81 Extreme MediaTek Helio G81 Ultra/Extreme Rear Camera 50 MP 50 MP Battery Capacity 5200 mAh 5200 mAh Charging Speed 18W 10W OS Android 15 Android 15 WHAT’S IN THE BOX? Motorola Moto G06 Smartphone USB Type-C Data & Charging Cable SIM Card Tray Ejector Pin Quick Start Setup Leaflet & Official Store Warranty Card FREQUENTLY ASKED QUESTIONS Q: What is the retail price of Motorola Moto G06 in Nepal? A: Based on estimates, the retail price of the Motorola Moto G06 in Nepal is around NPR 24,999 for the model with 4GB RAM and 64GB storage at shops like Brother Mart. Q: Can a MicroSD card be used with this phone? A: Certainly! You can use a MicroSD card with the Moto G06 even if you are using two nano SIM cards in the phone. Q: Are there stereo speakers in the Moto G06 phone? Is it equipped with a headphone jack? A: Yes! The Moto G06 has stereo speakers that are powered with Dolby Atmos technology and it has a conventional 3.5mm headphone jack as well for listening music.",
+      "description": "Power That Never Quits: 62 Hours of Battery Life, a Smooth 120Hz Visual Experience, and the Simplicity of Pure Android 15 The Motorola Moto G06 Power is a budget-focused best-selling model launched in Nepal in 2026. It stands out in the 2027 market for its massive 7,000mAh battery, which Motorola claims can last up to 62 hours on a single charge. Motorola Moto G06 Power Description The Motorola Moto G06 Power is made for those who hate carrying chargers. Housing a class-leading 7,000mAh battery, it is designed to keep you connected for nearly three days of typical use. Whether you are navigating long commutes or binge-watching your favorite series, this phone is built to retain over 80% battery health even after 1,000 charge cycles, making it a reliable long-term investment. Immerse yourself in a massive 6.88-inch HD+ display. With a fluid 120Hz refresh rate, every scroll through social media or game of Ludo feels incredibly smooth. The display is protected by Corning Gorilla Glass 3 and features “Water Touch” technology, allowing you to use the screen even when your fingers are wet, making it perfect for the unpredictable Nepali monsoon. With the Moto G06, battery stress is a problem of the past. The handset has a huge 5,200mAh battery that can provide users with up to 48 hours of battery life from a single charge. The audio is also impressive thanks to stereo speakers powered by Dolby Atmos® technology. The Moto G06 can perform well whether the music is played through speakers or headphones. It also has a side-mounted fingerprint sensor to improve security and convenience. PRODUCT HIGHLIGHTS: 6.88”120Hz Display: A large measurement and a quick refresh rate with durable Corning® Gorilla® Glass 3. Eco-Leather Cover: The design of eco-leather with Pantone certification ensuring a soft-touch feel and slip-proof grip. 50MP AI Rear Camera: 50 megapixels of the primary sensor for even sharper images and videos because of f/1.8 aperture and PDAF. 5,200mAh Long-lasting Battery: Sustains energy for up to two days’ work without any charging. Stereo Speakers and Dolby Atmos®: High-quality sound experience with a traditional 3.5mm jack option. TECHNICAL SPECIFICATIONS Feature Details Processor Platform MediaTek Helio G81 Ultra (12nm) Octa-Core (2x2.0 GHz & 6x1.7 GHz) Graphics Processing Mali-G52 MC2 GPU Display Panel 6.88-inch HD+ IPS LCD, 120Hz Refresh Rate Resolution / PPI $1640 \\times 720 \\text{ pixels}$ | ~260 PPI Density Protection Glass Corning® Gorilla® Glass 3 RAM Options 4GB or 8GB RAM Internal Storage 64GB, 128GB, or 256GB (Dedicated MicroSD card slot up to 1TB) Rear Camera 50MP Main (f/1.8, PDAF, LED Flash, HDR) | 1080p@30fps Video Front Camera 8MP Selfie Lens (f/2.1) | 1080p@30fps Video Battery & Charging 5,200 mAh | 10W USB Type-C Charging Durability Rating IP64 Dust & Water Splash Resistant Operating System Android 15 Audio & Security Dolby Atmos® Stereo Speakers, 3.5mm Headphone Jack, Side Fingerprint Dimensions / Weight $171.4 \\times 77.5 \\times 8.3 \\text{ mm}$ | 194 grams Specification Comparison Feature Motorola Moto G05 Motorola Moto G06 Display Size 6.67 inches 6.88 inches Refresh Rate 90 Hz 120 Hz Processor MediaTek Helio G81 Extreme MediaTek Helio G81 Ultra/Extreme Rear Camera 50 MP 50 MP Battery Capacity 5200 mAh 5200 mAh Charging Speed 18W 10W OS Android 15 Android 15 WHAT’S IN THE BOX? Motorola Moto G06 Smartphone USB Type-C Data & Charging Cable SIM Card Tray Ejector Pin Quick Start Setup Leaflet & Official Store Warranty Card FREQUENTLY ASKED QUESTIONS Q: What is the retail price of Motorola Moto G06 in Nepal? A: Based on estimates, the retail price of the Motorola Moto G06 in Nepal is around NPR 24,999 for the model with 4GB RAM and 64GB storage at shops like Brother Mart. Q: Can a MicroSD card be used with this phone? A: Certainly! You can use a MicroSD card with the Moto G06 even if you are using two nano SIM cards in the phone. Q: Are there stereo speakers in the Moto G06 phone? Is it equipped with a headphone jack? A: Yes! The Moto G06 has stereo speakers that are powered with Dolby Atmos technology and it has a conventional 3.5mm headphone jack as well for listening music.",
       "ram": "8GB",
       "storage": "64GB",
       "display": "6.88 inch",
@@ -16104,7 +16316,7 @@
         "chipset": "Helio G81 Ultra (12nm) Octa-Core (2x2",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 31999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/motorola-moto-g06-power-price-in-nepal",
@@ -16295,6 +16507,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 31999
+        },
+        {
+          "date": "2026-12-21",
           "price": 31999
         }
       ]
@@ -16758,7 +16974,7 @@
           "store": "Brother Mart",
           "price": 96999,
           "url": "https://brother-mart.com/products/nothing-phone-4a-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -16778,7 +16994,7 @@
         "chipset": "Snapdragon 7s Gen 4 (4nm) | Transparent Design with 63",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 96999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/nothing-phone-4a-price-in-nepal",
@@ -16970,6 +17186,10 @@
         {
           "date": "2026-12-20",
           "price": 96999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 96999
         }
       ]
     },
@@ -16984,7 +17204,7 @@
           "store": "Brother Mart",
           "price": 70999,
           "url": "https://brother-mart.com/products/nothing-phone-4b-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -17003,7 +17223,7 @@
         "chipset": "Snapdragon 6 Gen 4 (4nm) | Transparent Industrial Desig",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 70999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/nothing-phone-4b-5g-price-in-nepal",
@@ -17195,6 +17415,10 @@
         {
           "date": "2026-12-20",
           "price": 70999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 70999
         }
       ]
     },
@@ -17209,7 +17433,7 @@
           "store": "Oliz Store",
           "price": 75699,
           "url": "https://cdn.olizstore.com/product/nothing-phone-2",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -17248,7 +17472,7 @@
         "chipset": "Qualcomm Snapdragon 8+ Gen 1",
         "camera": "50 MP main (f/1.8, OIS), 50 MP ultra-wide (f/2.0, 114° FoV)"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "feature": "Details",
       "processor": "Qualcomm Snapdragon 8+ Gen 1",
       "gpu": "Adreno 730",
@@ -17393,6 +17617,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 75699
+        },
+        {
+          "date": "2026-12-21",
           "price": 75699
         }
       ]
@@ -17743,7 +17971,7 @@
           "store": "Brother Mart",
           "price": 109999,
           "url": "https://brother-mart.com/products/nothing-phone-4a-pro-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -17761,7 +17989,7 @@
         "chipset": "Snapdragon 7 Gen 4 (4nm) | Interactive Glyph Matrix (13",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 109999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/nothing-phone-4a-pro-5g-price-in-nepal",
@@ -17948,6 +18176,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 109999
+        },
+        {
+          "date": "2026-12-21",
           "price": 109999
         }
       ]
@@ -17963,7 +18195,7 @@
           "store": "Brother Mart",
           "price": 109999,
           "url": "https://brother-mart.com/products/nothing-phone-4a-pro-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -17981,7 +18213,7 @@
         "chipset": "Snapdragon 7 Gen 4 (4nm) | Interactive Glyph Matrix (13",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 109999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/nothing-phone-4a-pro-5g-price-in-nepal",
@@ -18172,6 +18404,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 109999
+        },
+        {
+          "date": "2026-12-21",
           "price": 109999
         }
       ]
@@ -18187,7 +18423,7 @@
           "store": "Brother Mart",
           "price": 109999,
           "url": "https://brother-mart.com/products/nothing-phone-4a-pro-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -18205,7 +18441,7 @@
         "chipset": "Snapdragon 7 Gen 4 (4nm) | Interactive Glyph Matrix (13",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 109999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/nothing-phone-4a-pro-5g-price-in-nepal",
@@ -18396,6 +18632,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 109999
+        },
+        {
+          "date": "2026-12-21",
           "price": 109999
         }
       ]
@@ -19443,7 +19683,7 @@
           "store": "Brother Mart",
           "price": 139999,
           "url": "https://brother-mart.com/products/oneplus-12-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -19463,7 +19703,7 @@
         "chipset": "Snapdragon 8+ Gen 3 CPU: Octa-core Processor GPU: Adren",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 139999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/oneplus-12-5g-price-in-nepal",
@@ -19655,6 +19895,10 @@
         {
           "date": "2026-12-20",
           "price": 139999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 139999
         }
       ]
     },
@@ -19669,7 +19913,7 @@
           "store": "Brother Mart",
           "price": 141999,
           "url": "https://brother-mart.com/products/oneplus-13-mobile-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -19689,7 +19933,7 @@
         "chipset": "Snapdragon 8 Elite Smartphone Black Eclipse / 16/512GB",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 141999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/oneplus-13-mobile-price-in-nepal",
@@ -19881,6 +20125,10 @@
         {
           "date": "2026-12-20",
           "price": 141999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 141999
         }
       ]
     },
@@ -19895,7 +20143,7 @@
           "store": "Brother Mart",
           "price": 83999,
           "url": "https://brother-mart.com/products/oneplus-13r-discount-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -19914,7 +20162,7 @@
         "chipset": "Snapdragon 8 Gen 3 flagship Processor",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 83999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/oneplus-13r-discount-price-in-nepal",
@@ -20106,6 +20354,10 @@
         {
           "date": "2026-12-20",
           "price": 83999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 83999
         }
       ]
     },
@@ -20120,7 +20372,7 @@
           "store": "Brother Mart",
           "price": 119999,
           "url": "https://brother-mart.com/products/oneplus-13s-5g-flagship-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -20140,7 +20392,7 @@
         "chipset": "Snapdragon 8 Elite (3nm",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 119999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/oneplus-13s-5g-flagship-smartphone-price-in-nepal",
@@ -20332,6 +20584,10 @@
         {
           "date": "2026-12-20",
           "price": 119999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 119999
         }
       ]
     },
@@ -20346,7 +20602,7 @@
           "store": "Brother Mart",
           "price": 189999,
           "url": "https://brother-mart.com/products/oneplus-15-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -20364,7 +20620,7 @@
         "chipset": "Snapdragon®8 Elite Gen 5 7300mAh 50MP Mist Purple / 16G",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 189999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/oneplus-15-smartphone-price-in-nepal",
@@ -20556,6 +20812,10 @@
         {
           "date": "2026-12-20",
           "price": 189999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 189999
         }
       ]
     },
@@ -20699,7 +20959,7 @@
           "store": "Oliz Store",
           "price": 64999,
           "url": "https://cdn.olizstore.com/product/oneplus-nord-2t-5g",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -20738,7 +20998,7 @@
         "chipset": "MediaTek Dimensity 1300 (6 nm)",
         "camera": "Triple: 50 MP main (f/1.9, OIS) + 8 MP ultra-wide (f/2.2) + 2 MP mono (f/2.4)"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "feature": "Details",
       "processor": "MediaTek Dimensity 1300 (6 nm)",
       "gpu": "Mali-G77 MC9",
@@ -20884,6 +21144,10 @@
         {
           "date": "2026-12-20",
           "price": 64999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 64999
         }
       ]
     },
@@ -20987,7 +21251,7 @@
           "store": "Brother Mart",
           "price": 79999,
           "url": "https://brother-mart.com/products/oneplus-nord-5-phone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -21005,7 +21269,7 @@
         "chipset": "Snapdragon® 8s Gen 3",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 79999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/oneplus-nord-5-phone-price-in-nepal",
@@ -21197,6 +21461,10 @@
         {
           "date": "2026-12-20",
           "price": 79999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 79999
         }
       ]
     },
@@ -21211,7 +21479,7 @@
           "store": "Brother Mart",
           "price": 73999,
           "url": "https://brother-mart.com/products/oneplus-nord-5-phone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -21229,7 +21497,7 @@
         "chipset": "Snapdragon® 8s Gen 3",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 73999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/oneplus-nord-5-phone-price-in-nepal",
@@ -21421,6 +21689,10 @@
         {
           "date": "2026-12-20",
           "price": 73999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 73999
         }
       ]
     },
@@ -21564,7 +21836,7 @@
           "store": "Brother Mart",
           "price": 64999,
           "url": "https://brother-mart.com/products/oneplus-nord-ce5-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -21584,7 +21856,7 @@
         "chipset": "Dimensity 8350 Apex Octa-Core Processor (Up to 3",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 64999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/oneplus-nord-ce5-5g-price-in-nepal",
@@ -21776,6 +22048,10 @@
         {
           "date": "2026-12-20",
           "price": 64999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 64999
         }
       ]
     },
@@ -21786,13 +22062,6 @@
       "title": "POCO F8 Pro",
       "variant": "",
       "prices": [
-        {
-          "store": "Brother Mart",
-          "price": 104999,
-          "url": "https://brother-mart.com/products/poco-f8-pro-price-in-nepal",
-          "checked_at": "2026-12-20",
-          "warranty": null
-        },
         {
           "store": "GBN Store",
           "price": 104999,
@@ -21819,11 +22088,11 @@
       },
       "updated_at": "2026-12-20",
       "price": 104999,
-      "best_store": "Brother Mart",
-      "best_url": "https://brother-mart.com/products/poco-f8-pro-price-in-nepal",
-      "price_count": 2,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
+      "best_store": "GBN Store",
+      "best_url": "https://gbnstore.com/product/poco-f8-pro",
+      "price_count": 1,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
       "stale_offer_count": 1,
       "history": [
         {
@@ -22053,6 +22322,50 @@
       ]
     },
     {
+      "slug": "poco-f8-pro-5g-nbsp",
+      "brand": "Poco",
+      "model": "POCO F8 Pro 5G&nbsp;",
+      "title": "POCO F8 Pro 5G&nbsp;",
+      "variant": "",
+      "prices": [
+        {
+          "store": "Brother Mart",
+          "price": 104999,
+          "url": "https://brother-mart.com/products/poco-f8-pro-price-in-nepal",
+          "checked_at": "2026-12-21",
+          "warranty": null
+        }
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/poco-f8-pro-price-in-nepal_jpg.png?v=1771822218",
+      "description": "POCO F8 Pro 5G | Flagship 3nm Qualcomm Snapdragon® 8 Elite Octa-Core Processor | 6.59-Inch 1.5K (2510 × 1156) 120Hz HyperRGB AMOLED Display | Versatile Triple Camera: 50MP Light Fusion 800 OIS Main + 50MP Telephoto | Massive 6,210mAh Battery with 100W Wired HyperCharge & 22.5W Reverse Wired Charging | Symmetrical Stereo Speakers Tuned with Sound by Bose | IP68 Dust & Water Resistance, Ultrasonic In-Display Fingerprint Sensor, Wi-Fi 7, Bluetooth 5.4, NFC, IR Blaster & Dual SIM + eSIM | Xiaomi HyperOS 3 (Android 16) POCO F8 Pro has officially arrived at Brother-mart, marking the ultimate comeback for the iconic F-series in Nepal. Built for those who refuse to settle, the F8 Pro combines the revolutionary Snapdragon 8 Elite Processor with a first-in-class telephoto camera and a massive 6210mAh battery. Whether you’re a hardcore gamer dominating Genshin Impact or a professional multitasking on the go, the POCO F8 Pro delivers a true flagship experience without the ultra-premium price tag Unleash the Beast: Full Product Description Revolutionary Snapdragon 8 Elite Power Under the hood, the POCO F8 Pro is powered by the Snapdragon 8 Elite (3nm), featuring the next-gen Oryon CPU. This isn’t just a small upgrade; it’s a 45% leap in multi-core performance. Paired with a 3D Triple-layer Ice Loop System, this phone stays ice-cold even during the most intense gaming sessions. The Visual Revolution: POCO HyperRGB AMOLED Experience every detail on the 6.59-inch 120Hz AMOLED display. With a staggering 3500 nits peak brightness, the screen remains crystal clear under the midday Sun in Kathmandu—the ultra-slim 1.68mm bottom bezel offers a near quad-equal border design for a truly immersive cinematic experience. Pro-Grade Triple Camera with Telephoto For the first ever, a POCO Pro device features a dedicated 50MP Telephoto lens with 2.5x optical Zoom, perfect for stunning portraits. The 50MP Light Fusion 800 main sensor with OIS ensures your 8K Videos and night shots are professional, stable, and sharp Battery That Outlasts the Day Say goodbye to battery anxiety. The massive 6210mAh Silicon-Carbon battery is engineered for endurance. When you do need to charge, the 100W Hyper Charge gets you from 0 to 100% in approximately 37 minutes. Plus, with 22.5W reverse wired charging, your POCO can even power up your friends’ devices or your earbuds in approximately 37 minutes. Plus, with 22.5W reverse wired charging, your POCO can even power up your friends’ devices or your earbuds POCO F8 Pro Key Features Snapdragon 8 Elite (3nm): The World’s most powerful mobile processor for 2026 6.59” 120Hz HyperRGB AMOLED: 3500 nits peak brightness and 68 billion colors First-Ever Telephoto Lens: 50MP main (OIS) + 50MP Telephoto + 8MP Ultra-wide. Massive 6210mAh Battery: Ultra-long battery life for gaming and heavy use 100W HyperCharge: Full Charge in under 40 minutes IP68 Protection: Dust and water resistance for peace of mind in any weather Sound by Bose: Symmetrical Stereo Speakers for a premium audio experience. Xiaomi HyperOS 3: The latest AI-integrated software based on Android 16 POCO F8 Pro Technical Specifications Feature Details Processor Qualcomm Snapdragon 8 Elite (3nm) RAM & Storage 12GB LPDDR5X | 512GB UFS 4.1 Display 6.59” POCO HyperRGB AMOLED, 120Hz, 3500 NITS Rear Camera 50MP (OIS) + 50MP (Telephoto) + 8MP (Ultra-wide) Front Camera 20MP Selfie Camera Battery 6210mAh Silicon-Carbon(typ) Charging 100W HyperCharge | 22.5W Reverse Wired Protection IP68 Dust & Water Resistant | Gorilla Glass 7i Connectivity 5G, WiFi 7, Bluetooth 5.4, NFC, IR Blaster Operating System Xiaomi HyperOS 3 (Android 16) Audio Stereo Speakers (Sound by Bose), Dolby Atmos Weight 199 grams Why Buy from Brother-mart? 100% Genuine Product: We only sell original, sealed-box global/official variants Official Warranty in Nepal: Get a full 1-year brand warranty for absolute peace of mind. Fast Delivery: Same-day delivery inside Kathmandu Valley, 2-3 days nationwide Secure Payment: Cash on Delivery(COD) and Secure online payment options Established Trust: Brother-mart is a trusted name for tech in Nepal since 2016 What’s Inside the Box POCO F8 Pro Smartphone USB Type-C to Type-C Cable Protective Cover Quick Start Guide Warranty Card SIM ejector tool Frequently Asked Questions (FAQs) Q1. What is the POCO F8 Pro Price in Nepal? The Official POCO F8 Pro Price in Nepal at Brother-mart is Rs 99,999 for the 12GB/512GB variant Q2. Does it support 5G networks in Nepal? Yes, the POCO F8 Pro is fully compatible with 5G bands in Nepal, ensuring you are future-ready for high-speed connectivity. Q3: Is the 100W charger included in the Box? No, in the Asia Variant, you will get only a Type-C cable inside the box Q4: Is the POCO F8 Pro good for heavy gaming? Absolutely. With the Snapdragon 8 Elite and 3D Triple-layer Ice Loop cooling, it is currently the best gaming phone in its segment, handling games like PUBG and Genshin Impact at max settings Q5: Is the phone waterproof? The POCO F8 Pro features an IP68 rating, meaning it can withstand submersion in fresh water up to 1.5 meters for 30 minutes Q6: Does it support reverse charging? Yes, it supports 22.5W reverse wired charging, allowing you to charge other phones or accessories using a Type-C to Type-C cable Buy POCO F8 Pro in Nepal today at the best price from Brother-mart and redefine your flagship experience",
+      "ram": null,
+      "storage": null,
+      "display": "6.59 inch",
+      "battery": "210mAh",
+      "chipset": "Snapdragon® 8 Elite Black POCO F8 Pro 5G | Flagship 3nm",
+      "camera": "50MP",
+      "specifications": {
+        "display": "6.59 inch",
+        "battery": "210mAh",
+        "chipset": "Snapdragon® 8 Elite Black POCO F8 Pro 5G | Flagship 3nm",
+        "camera": "50MP"
+      },
+      "updated_at": "2026-12-21",
+      "price": 104999,
+      "best_store": "Brother Mart",
+      "best_url": "https://brother-mart.com/products/poco-f8-pro-price-in-nepal",
+      "price_count": 1,
+      "price_is_stale": false,
+      "fresh_offer_count": 1,
+      "stale_offer_count": 0,
+      "history": [
+        {
+          "date": "2026-12-21",
+          "price": 104999
+        }
+      ]
+    },
+    {
       "slug": "poco-m8-pro",
       "brand": "Poco",
       "model": "POCO M8 Pro",
@@ -22192,7 +22505,7 @@
           "store": "Brother Mart",
           "price": 58999,
           "url": "https://brother-mart.com/products/poco-m8-pro-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -22210,7 +22523,7 @@
         "chipset": "Snapdragon Processor Black / 8GB+256GB An Experience an",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 58999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/poco-m8-pro-5g-price-in-nepal",
@@ -22402,6 +22715,10 @@
         {
           "date": "2026-12-20",
           "price": 58999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 58999
         }
       ]
     },
@@ -22416,7 +22733,7 @@
           "store": "Brother Mart",
           "price": 39999,
           "url": "https://brother-mart.com/products/poco-m8s-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -22435,7 +22752,7 @@
         "chipset": "Snapdragon® 6s Gen 3 (6nm) octa-core processor",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 39999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/poco-m8s-5g-price-in-nepal",
@@ -22627,6 +22944,10 @@
         {
           "date": "2026-12-20",
           "price": 39999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 39999
         }
       ]
     },
@@ -22641,7 +22962,7 @@
           "store": "Brother Mart",
           "price": 46999,
           "url": "https://brother-mart.com/products/poco-m8s-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -22660,7 +22981,7 @@
         "chipset": "Snapdragon® 6s Gen 3 (6nm) octa-core processor",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 46999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/poco-m8s-5g-price-in-nepal",
@@ -22852,6 +23173,10 @@
         {
           "date": "2026-12-20",
           "price": 46999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 46999
         }
       ]
     },
@@ -22866,7 +23191,7 @@
           "store": "Brother Mart",
           "price": 59999,
           "url": "https://brother-mart.com/products/poco-x7-pro-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -22884,7 +23209,7 @@
         "chipset": "Dimensity 8400-Ultra: Best Gaming Phone 12GB+512GB / B",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 59999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/poco-x7-pro-5g-price-in-nepal",
@@ -23076,6 +23401,10 @@
         {
           "date": "2026-12-20",
           "price": 59999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 59999
         }
       ]
     },
@@ -23090,7 +23419,7 @@
           "store": "Brother Mart",
           "price": 76999,
           "url": "https://brother-mart.com/products/poco-x8-pro-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -23108,7 +23437,7 @@
         "chipset": "Dimensity 8500Ultra & 6500mAh White / 12GB+512GB Exper",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 76999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/poco-x8-pro-price-in-nepal",
@@ -23300,6 +23629,10 @@
         {
           "date": "2026-12-20",
           "price": 76999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 76999
         }
       ]
     },
@@ -23314,7 +23647,7 @@
           "store": "Brother Mart",
           "price": 69999,
           "url": "https://brother-mart.com/products/poco-x8-pro-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -23332,7 +23665,7 @@
         "chipset": "Dimensity 8500Ultra & 6500mAh White / 8GB+256GB Experi",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 69999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/poco-x8-pro-price-in-nepal",
@@ -23524,6 +23857,10 @@
         {
           "date": "2026-12-20",
           "price": 69999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 69999
         }
       ]
     },
@@ -23538,7 +23875,7 @@
           "store": "Brother Mart",
           "price": 94999,
           "url": "https://brother-mart.com/products/poco-x8-max-price-in-nepa",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -23556,7 +23893,7 @@
         "chipset": "Dimensity 9500s chipset",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 94999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/poco-x8-max-price-in-nepa",
@@ -23748,6 +24085,10 @@
         {
           "date": "2026-12-20",
           "price": 94999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 94999
         }
       ]
     },
@@ -23762,7 +24103,7 @@
           "store": "Brother Mart",
           "price": 104999,
           "url": "https://brother-mart.com/products/poco-x8-max-price-in-nepa",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -23780,7 +24121,7 @@
         "chipset": "Dimensity 9500s chipset",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 104999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/poco-x8-max-price-in-nepa",
@@ -23971,6 +24312,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 104999
+        },
+        {
+          "date": "2026-12-21",
           "price": 104999
         }
       ]
@@ -24373,7 +24718,7 @@
           "store": "Brother Mart",
           "price": 28999,
           "url": "https://brother-mart.com/products/realme-c100i-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -24393,7 +24738,7 @@
         "chipset": "Helio G91-Ultra (12nm) RAM Options 4GB LPDDR4X 4GB",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 28999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/realme-c100i-smartphone-price-in-nepal",
@@ -24584,6 +24929,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 28999
+        },
+        {
+          "date": "2026-12-21",
           "price": 28999
         }
       ]
@@ -24857,7 +25206,7 @@
           "store": "Brother Mart",
           "price": 39999,
           "url": "https://brother-mart.com/products/realme-c85-5g-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -24876,7 +25225,7 @@
         "chipset": "Dimensity 6300 (6nm",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 39999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/realme-c85-5g-smartphone-price-in-nepal",
@@ -25068,6 +25417,10 @@
         {
           "date": "2026-12-20",
           "price": 39999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 39999
         }
       ]
     },
@@ -25082,7 +25435,7 @@
           "store": "Brother Mart",
           "price": 44999,
           "url": "https://brother-mart.com/products/realme-c85-5g-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -25101,7 +25454,7 @@
         "chipset": "Dimensity 6300 (6nm",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 44999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/realme-c85-5g-smartphone-price-in-nepal",
@@ -25292,6 +25645,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 44999
+        },
+        {
+          "date": "2026-12-21",
           "price": 44999
         }
       ]
@@ -25565,7 +25922,7 @@
           "store": "Brother Mart",
           "price": 149999,
           "url": "https://brother-mart.com/products/realme-gt-8-pro-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -25583,7 +25940,7 @@
         "chipset": "Snapdragon 8 Elite Gen 5 Phone Aston Martin Green / 16G",
         "camera": "200MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 149999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/realme-gt-8-pro-5g-price-in-nepal",
@@ -25774,6 +26131,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 149999
+        },
+        {
+          "date": "2026-12-21",
           "price": 149999
         }
       ]
@@ -26176,7 +26537,7 @@
           "store": "Brother Mart",
           "price": 23999,
           "url": "https://brother-mart.com/products/realme-note-80-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -26194,7 +26555,7 @@
         "chipset": "Helio G81 (12nm) RAM / Storage 4GB / 64GB 4GB / 64",
         "camera": "13MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 23999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/realme-note-80-smartphone-price-in-nepal",
@@ -26385,6 +26746,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 23999
+        },
+        {
+          "date": "2026-12-21",
           "price": 23999
         }
       ]
@@ -26787,7 +27152,7 @@
           "store": "Brother Mart",
           "price": 76999,
           "url": "https://brother-mart.com/products/realme-p4-power-5g-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -26807,7 +27172,7 @@
         "chipset": "Dimensity 7400 Ultra (4nm) + HyperVision+ AI Chip | Ma",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 76999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/realme-p4-power-5g-smartphone-price-in-nepal",
@@ -26999,6 +27364,10 @@
         {
           "date": "2026-12-20",
           "price": 76999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 76999
         }
       ]
     },
@@ -27013,7 +27382,7 @@
           "store": "Brother Mart",
           "price": 32499,
           "url": "https://brother-mart.com/products/xiaomi-redmi-17-4g-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -27032,7 +27401,7 @@
         "chipset": "Helio G91-Ultra Power The Xiaomi REDMI 17 4G sets",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 32499,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/xiaomi-redmi-17-4g-smartphone-price-in-nepal",
@@ -27224,6 +27593,10 @@
         {
           "date": "2026-12-20",
           "price": 32499
+        },
+        {
+          "date": "2026-12-21",
+          "price": 32499
         }
       ]
     },
@@ -27238,7 +27611,7 @@
           "store": "Brother Mart",
           "price": 37999,
           "url": "https://brother-mart.com/products/xiaomi-redmi-17-4g-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -27257,7 +27630,7 @@
         "chipset": "Helio G91-Ultra Power The Xiaomi REDMI 17 4G sets",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 37999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/xiaomi-redmi-17-4g-smartphone-price-in-nepal",
@@ -27449,6 +27822,10 @@
         {
           "date": "2026-12-20",
           "price": 37999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 37999
         }
       ]
     },
@@ -27463,7 +27840,7 @@
           "store": "Brother Mart",
           "price": 37999,
           "url": "https://brother-mart.com/products/xiaomi-redmi-17-5g-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -27481,7 +27858,7 @@
         "chipset": "Snapdragon 4 Gen 5 Silicon The Xiaomi REDMI 17 5G has s",
         "camera": "50 MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 37999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/xiaomi-redmi-17-5g-smartphone-price-in-nepal",
@@ -27673,6 +28050,10 @@
         {
           "date": "2026-12-20",
           "price": 37999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 37999
         }
       ]
     },
@@ -27687,7 +28068,7 @@
           "store": "Brother Mart",
           "price": 41999,
           "url": "https://brother-mart.com/products/xiaomi-redmi-17-5g-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -27705,7 +28086,7 @@
         "chipset": "Snapdragon 4 Gen 5 Silicon The Xiaomi REDMI 17 5G has s",
         "camera": "50 MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 41999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/xiaomi-redmi-17-5g-smartphone-price-in-nepal",
@@ -27897,6 +28278,10 @@
         {
           "date": "2026-12-20",
           "price": 41999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 41999
         }
       ]
     },
@@ -27911,7 +28296,7 @@
           "store": "Brother Mart",
           "price": 45999,
           "url": "https://brother-mart.com/products/xiaomi-redmi-17-5g-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -27929,7 +28314,7 @@
         "chipset": "Snapdragon 4 Gen 5 Silicon The Xiaomi REDMI 17 5G has s",
         "camera": "50 MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 45999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/xiaomi-redmi-17-5g-smartphone-price-in-nepal",
@@ -28120,6 +28505,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 45999
+        },
+        {
+          "date": "2026-12-21",
           "price": 45999
         }
       ]
@@ -28651,7 +29040,7 @@
           "store": "Brother Mart",
           "price": 23999,
           "url": "https://brother-mart.com/products/redmi-a7-pro-4g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -28668,7 +29057,7 @@
         "battery": "6300mAh",
         "camera": "13MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 23999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/redmi-a7-pro-4g-price-in-nepal",
@@ -28859,6 +29248,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 23999
+        },
+        {
+          "date": "2026-12-21",
           "price": 23999
         }
       ]
@@ -28874,7 +29267,7 @@
           "store": "Brother Mart",
           "price": 21499,
           "url": "https://brother-mart.com/products/redmi-a7-pro-4g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -28891,7 +29284,7 @@
         "battery": "6300mAh",
         "camera": "13MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 21499,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/redmi-a7-pro-4g-price-in-nepal",
@@ -29083,6 +29476,10 @@
         {
           "date": "2026-12-20",
           "price": 21499
+        },
+        {
+          "date": "2026-12-21",
+          "price": 21499
         }
       ]
     },
@@ -29097,7 +29494,7 @@
           "store": "Brother Mart",
           "price": 23999,
           "url": "https://brother-mart.com/products/redmi-a7-pro-4g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -29114,7 +29511,7 @@
         "battery": "6300mAh",
         "camera": "13MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 23999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/redmi-a7-pro-4g-price-in-nepal",
@@ -29306,6 +29703,10 @@
         {
           "date": "2026-12-20",
           "price": 23999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 23999
         }
       ]
     },
@@ -29320,7 +29721,7 @@
           "store": "Brother Mart",
           "price": 21499,
           "url": "https://brother-mart.com/products/redmi-a7-pro-4g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -29337,7 +29738,7 @@
         "battery": "6300mAh",
         "camera": "13MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 21499,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/redmi-a7-pro-4g-price-in-nepal",
@@ -29529,6 +29930,10 @@
         {
           "date": "2026-12-20",
           "price": 21499
+        },
+        {
+          "date": "2026-12-21",
+          "price": 21499
         }
       ]
     },
@@ -29543,7 +29948,7 @@
           "store": "Brother Mart",
           "price": 69999,
           "url": "https://brother-mart.com/products/xiaomi-redmi-note-15-pro-plus-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -29562,7 +29967,7 @@
         "chipset": "Snapdragon 7s Gen 4 & 200MP OIS Camera The Xiaomi Redmi",
         "camera": "200MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 69999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/xiaomi-redmi-note-15-pro-plus-5g-price-in-nepal",
@@ -29754,6 +30159,10 @@
         {
           "date": "2026-12-20",
           "price": 69999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 69999
         }
       ]
     },
@@ -29897,7 +30306,7 @@
           "store": "Brother Mart",
           "price": 42999,
           "url": "https://brother-mart.com/products/redmi-note-17-4g-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -29915,7 +30324,7 @@
         "chipset": "Snapdragon 6s 4G Gen 2 (6nm Octa-Core up to 2",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 42999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/redmi-note-17-4g-smartphone-price-in-nepal",
@@ -30107,6 +30516,10 @@
         {
           "date": "2026-12-20",
           "price": 42999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 42999
         }
       ]
     },
@@ -30121,7 +30534,7 @@
           "store": "Brother Mart",
           "price": 47999,
           "url": "https://brother-mart.com/products/redmi-note-17-4g-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -30139,7 +30552,7 @@
         "chipset": "Snapdragon 6s 4G Gen 2 (6nm Octa-Core up to 2",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 47999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/redmi-note-17-4g-smartphone-price-in-nepal",
@@ -30330,6 +30743,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 47999
+        },
+        {
+          "date": "2026-12-21",
           "price": 47999
         }
       ]
@@ -30474,7 +30891,7 @@
           "store": "Brother Mart",
           "price": 47999,
           "url": "https://brother-mart.com/products/xiaomi-redmi-note-17-5g-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -30494,7 +30911,7 @@
         "chipset": "Snapdragon 4 Gen 4 (4nm",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 47999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/xiaomi-redmi-note-17-5g-smartphone-price-in-nepal",
@@ -30686,6 +31103,10 @@
         {
           "date": "2026-12-20",
           "price": 47999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 47999
         }
       ]
     },
@@ -30700,7 +31121,7 @@
           "store": "Brother Mart",
           "price": 52999,
           "url": "https://brother-mart.com/products/xiaomi-redmi-note-17-5g-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -30720,7 +31141,7 @@
         "chipset": "Snapdragon 4 Gen 4 (4nm",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 52999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/xiaomi-redmi-note-17-5g-smartphone-price-in-nepal",
@@ -30912,6 +31333,10 @@
         {
           "date": "2026-12-20",
           "price": 52999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 52999
         }
       ]
     },
@@ -31055,7 +31480,7 @@
           "store": "Brother Mart",
           "price": 64999,
           "url": "https://brother-mart.com/products/xiaomi-redmi-note-17-pro-5g-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -31073,7 +31498,7 @@
         "chipset": "Snapdragon 6s Gen 4 (4nm",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 64999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/xiaomi-redmi-note-17-pro-5g-smartphone-price-in-nepal",
@@ -31265,6 +31690,10 @@
         {
           "date": "2026-12-20",
           "price": 64999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 64999
         }
       ]
     },
@@ -31279,7 +31708,7 @@
           "store": "Brother Mart",
           "price": 57999,
           "url": "https://brother-mart.com/products/xiaomi-redmi-note-17-pro-5g-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -31297,7 +31726,7 @@
         "chipset": "Snapdragon 6s Gen 4 (4nm",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 57999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/xiaomi-redmi-note-17-pro-5g-smartphone-price-in-nepal",
@@ -31489,6 +31918,10 @@
         {
           "date": "2026-12-20",
           "price": 57999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 57999
         }
       ]
     },
@@ -31632,7 +32065,7 @@
           "store": "Brother Mart",
           "price": 79999,
           "url": "https://brother-mart.com/products/xiaomi-redmi-note-17-pro-max-5g-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -31650,7 +32083,7 @@
         "chipset": "Snapdragon 6 Gen 5 (4nm",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 79999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/xiaomi-redmi-note-17-pro-max-5g-smartphone-price-in-nepal",
@@ -31842,6 +32275,10 @@
         {
           "date": "2026-12-20",
           "price": 79999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 79999
         }
       ]
     },
@@ -31856,7 +32293,7 @@
           "store": "Brother Mart",
           "price": 69999,
           "url": "https://brother-mart.com/products/xiaomi-redmi-note-17-pro-max-5g-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -31874,7 +32311,7 @@
         "chipset": "Snapdragon 6 Gen 5 (4nm",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 69999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/xiaomi-redmi-note-17-pro-max-5g-smartphone-price-in-nepal",
@@ -32065,6 +32502,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 69999
+        },
+        {
+          "date": "2026-12-21",
           "price": 69999
         }
       ]
@@ -32268,7 +32709,7 @@
           "store": "Brother Mart",
           "price": 29499,
           "url": "https://brother-mart.com/products/samsung-galaxy-a07-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -32288,7 +32729,7 @@
         "chipset": "Helio G99 processor (6nm)",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 29499,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-a07-smartphone-price-in-nepal",
@@ -32480,6 +32921,10 @@
         {
           "date": "2026-12-20",
           "price": 29499
+        },
+        {
+          "date": "2026-12-21",
+          "price": 29499
         }
       ]
     },
@@ -32494,7 +32939,7 @@
           "store": "Brother Mart",
           "price": 33499,
           "url": "https://brother-mart.com/products/samsung-galaxy-a07-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -32514,7 +32959,7 @@
         "chipset": "Helio G99 processor (6nm)",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 33499,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-a07-smartphone-price-in-nepal",
@@ -32706,6 +33151,10 @@
         {
           "date": "2026-12-20",
           "price": 33499
+        },
+        {
+          "date": "2026-12-21",
+          "price": 33499
         }
       ]
     },
@@ -32809,7 +33258,7 @@
           "store": "Oliz Store",
           "price": 44999,
           "url": "https://cdn.olizstore.com/product/samsung-galaxy-a17-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         },
         {
@@ -32846,7 +33295,7 @@
         "chipset": "Octa-core platform (Exynos class)",
         "camera": "50MP main (OIS) + 5MP ultra-wide + 2MP macro"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "feature": "Details",
       "processor": "Octa-core platform (Exynos class)",
       "memory / storage": "6GB / 8GB RAM; 128GB / 256GB storage; microSD support",
@@ -33074,6 +33523,10 @@
         {
           "date": "2026-12-20",
           "price": 44999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 44999
         }
       ]
     },
@@ -33088,7 +33541,7 @@
           "store": "Brother Mart",
           "price": 44999,
           "url": "https://brother-mart.com/products/samsung-galaxy-a17-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -33107,7 +33560,7 @@
         "battery": "5000mAh",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 44999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-a17-5g-price-in-nepal",
@@ -33299,6 +33752,10 @@
         {
           "date": "2026-12-20",
           "price": 44999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 44999
         }
       ]
     },
@@ -33313,7 +33770,7 @@
           "store": "Brother Mart",
           "price": 48999,
           "url": "https://brother-mart.com/products/samsung-galaxy-a17-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -33332,7 +33789,7 @@
         "battery": "5000mAh",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 48999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-a17-5g-price-in-nepal",
@@ -33524,6 +33981,10 @@
         {
           "date": "2026-12-20",
           "price": 48999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 48999
         }
       ]
     },
@@ -33538,7 +33999,7 @@
           "store": "Brother Mart",
           "price": 56999,
           "url": "https://brother-mart.com/products/samsung-galaxy-a17-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -33557,7 +34018,7 @@
         "battery": "5000mAh",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 56999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-a17-5g-price-in-nepal",
@@ -33749,6 +34210,10 @@
         {
           "date": "2026-12-20",
           "price": 56999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 56999
         }
       ]
     },
@@ -33763,7 +34228,7 @@
           "store": "Oliz Store",
           "price": 42999,
           "url": "https://cdn.olizstore.com/product/samsung-galaxy-a25-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -33795,7 +34260,7 @@
         "chipset": "MediaTek Dimensity 6080 (Octa-core)",
         "camera": "Triple: 50 MP (wide) + 2 MP (macro) + 2 MP (depth)"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "feature": "Details",
       "type": "Smartphone",
       "processor": "MediaTek Dimensity 6080 (Octa-core)",
@@ -33933,6 +34398,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 42999
+        },
+        {
+          "date": "2026-12-21",
           "price": 42999
         }
       ]
@@ -34273,7 +34742,7 @@
           "store": "Brother Mart",
           "price": 96999,
           "url": "https://brother-mart.com/products/samsung-galaxy-a37-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -34291,7 +34760,7 @@
         "chipset": "Exynos 1480 chipset and Galaxy AI",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 96999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-a37-5g-price-in-nepal",
@@ -34483,6 +34952,10 @@
         {
           "date": "2026-12-20",
           "price": 96999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 96999
         }
       ]
     },
@@ -34497,7 +34970,7 @@
           "store": "Brother Mart",
           "price": 74999,
           "url": "https://brother-mart.com/products/samsung-galaxy-a37-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -34515,7 +34988,7 @@
         "chipset": "Exynos 1480 chipset and Galaxy AI",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 74999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-a37-5g-price-in-nepal",
@@ -34707,6 +35180,10 @@
         {
           "date": "2026-12-20",
           "price": 74999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 74999
         }
       ]
     },
@@ -34721,7 +35198,7 @@
           "store": "Brother Mart",
           "price": 86999,
           "url": "https://brother-mart.com/products/samsung-galaxy-a37-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -34739,7 +35216,7 @@
         "chipset": "Exynos 1480 chipset and Galaxy AI",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 86999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-a37-5g-price-in-nepal",
@@ -34931,6 +35408,10 @@
         {
           "date": "2026-12-20",
           "price": 86999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 86999
         }
       ]
     },
@@ -35074,7 +35555,7 @@
           "store": "Brother Mart",
           "price": 107999,
           "url": "https://brother-mart.com/products/samsung-galaxy-a57-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -35091,7 +35572,7 @@
         "chipset": "Exynos 1680 chipset",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 107999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-a57-5g-price-in-nepal",
@@ -35283,6 +35764,10 @@
         {
           "date": "2026-12-20",
           "price": 107999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 107999
         }
       ]
     },
@@ -35297,7 +35782,7 @@
           "store": "Brother Mart",
           "price": 96999,
           "url": "https://brother-mart.com/products/samsung-galaxy-a57-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -35314,7 +35799,7 @@
         "chipset": "Exynos 1680 chipset",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 96999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-a57-5g-price-in-nepal",
@@ -35506,6 +35991,10 @@
         {
           "date": "2026-12-20",
           "price": 96999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 96999
         }
       ]
     },
@@ -35649,7 +36138,7 @@
           "store": "Oliz Store",
           "price": 85999,
           "url": "https://cdn.olizstore.com/product/samsung-galaxy-s23-fe-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -35681,7 +36170,7 @@
         "chipset": "Qualcomm Snapdragon 8 Gen 1 / Exynos 2200 (region-dependent)",
         "camera": "10 MP (f/2.4)"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "feature": "Details",
       "processor": "Qualcomm Snapdragon 8 Gen 1 / Exynos 2200 (region-dependent)",
       "rear cameras": "Triple: 50 MP (OIS, f/1.8) + 12 MP Ultra Wide (f/2.2) + 8 MP Telephoto (3x Optical Zoom, f/2.4)",
@@ -35820,6 +36309,10 @@
         {
           "date": "2026-12-20",
           "price": 85999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 85999
         }
       ]
     },
@@ -35834,7 +36327,7 @@
           "store": "Oliz Store",
           "price": 142999,
           "url": "https://cdn.olizstore.com/product/samsung-galaxy-s24",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -35868,7 +36361,7 @@
         "chipset": "Qualcomm Snapdragon 8 Gen 3 for Galaxy (Octa-core, 4nm)",
         "camera": "12 MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "feature": "Details",
       "type": "Smartphone",
       "processor": "Qualcomm Snapdragon 8 Gen 3 for Galaxy (Octa-core, 4nm)",
@@ -35897,6 +36390,10 @@
         {
           "date": "2026-12-20",
           "price": 142999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 142999
         }
       ]
     },
@@ -35911,7 +36408,7 @@
           "store": "Brother Mart",
           "price": 107999,
           "url": "https://brother-mart.com/products/samsung-galaxy-s25-fe-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -35931,7 +36428,7 @@
         "chipset": "Exynos 2400 chipset with ray-tracing GPU 12MP AI-po",
         "camera": "12MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 107999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-s25-fe-5g-price-in-nepal",
@@ -36123,6 +36620,10 @@
         {
           "date": "2026-12-20",
           "price": 107999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 107999
         }
       ]
     },
@@ -36137,7 +36638,7 @@
           "store": "Neo Store",
           "price": 139999,
           "url": "https://www.neostore.com.np/product/samsung-galaxy-s26-",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         },
         {
@@ -36192,7 +36693,7 @@
         "storage": "256GB 12GB RAM,",
         "camera": "50 MP, f/1.8, 24mm (wide), 1/1.56\", 1.0µm, dual pixel PDAF, OIS"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "network": "GSM / CDMA / HSPA / EVDO / LTE / 5G",
       "body": "149.6 x 71.7 x 7.2 mm (5.89 x 2.82 x 0.28 in)",
       "weight": "167 g (5.89 oz)",
@@ -36454,6 +36955,10 @@
         {
           "date": "2026-12-20",
           "price": 139999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 139999
         }
       ]
     },
@@ -36468,7 +36973,7 @@
           "store": "Brother Mart",
           "price": 139999,
           "url": "https://brother-mart.com/products/samsung-galaxy-s26-smartphone-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -36488,7 +36993,7 @@
         "chipset": "Snapdragon / Exynos flagship chipset CPU Speed Up to 3",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 139999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-s26-smartphone-price-in-nepal",
@@ -36680,6 +37185,10 @@
         {
           "date": "2026-12-20",
           "price": 139999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 139999
         }
       ]
     },
@@ -36823,7 +37332,7 @@
           "store": "Neo Store",
           "price": 182999,
           "url": "https://www.neostore.com.np/product/samsung-galaxy-s26-plus",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -36870,7 +37379,7 @@
         "storage": "256GB 12GB RAM,",
         "camera": "50 MP, f/1.8, 24mm (wide), 1/1.56\", 1.0µm, dual pixel PDAF, OIS"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "network": "GSM / CDMA / HSPA / EVDO / LTE / 5G",
       "launch": "2026, February 25",
       "body": "158.4 x 75.8 x 7.3 mm (6.24 x 2.98 x 0.29 in)",
@@ -37133,6 +37642,10 @@
         {
           "date": "2026-12-20",
           "price": 182999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 182999
         }
       ]
     },
@@ -37147,7 +37660,7 @@
           "store": "Brother Mart",
           "price": 159999,
           "url": "https://brother-mart.com/products/samsung-galaxy-s26-plus-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -37160,7 +37673,7 @@
       "chipset": null,
       "camera": null,
       "specifications": {},
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 159999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-s26-plus-price-in-nepal",
@@ -37352,6 +37865,10 @@
         {
           "date": "2026-12-20",
           "price": 159999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 159999
         }
       ]
     },
@@ -37366,7 +37883,7 @@
           "store": "Brother Mart",
           "price": 182999,
           "url": "https://brother-mart.com/products/samsung-galaxy-s26-plus-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -37385,7 +37902,7 @@
         "chipset": "Snapdragon 8 Elite Gen 5 Black / 12GB + 256GB Next Gen",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 182999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-s26-plus-5g-price-in-nepal",
@@ -37576,6 +38093,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 182999
+        },
+        {
+          "date": "2026-12-21",
           "price": 182999
         }
       ]
@@ -37783,7 +38304,7 @@
           "store": "Brother Mart",
           "price": 323999,
           "url": "https://brother-mart.com/products/samsung-galaxy-s26-ultra-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -37801,7 +38322,7 @@
         "chipset": "Snapdragon 8 Elite Gen 5 | Galaxy AI Experience Experie",
         "camera": "200MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 323999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-s26-ultra-5g-price-in-nepal",
@@ -37993,6 +38514,10 @@
         {
           "date": "2026-12-20",
           "price": 323999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 323999
         }
       ]
     },
@@ -38007,7 +38532,7 @@
           "store": "Brother Mart",
           "price": 254999,
           "url": "https://brother-mart.com/products/samsung-galaxy-s26-ultra-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -38025,7 +38550,7 @@
         "chipset": "Snapdragon 8 Elite Gen 5 | Galaxy AI Experience Experie",
         "camera": "200MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 254999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-s26-ultra-5g-price-in-nepal",
@@ -38217,6 +38742,10 @@
         {
           "date": "2026-12-20",
           "price": 254999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 254999
         }
       ]
     },
@@ -38231,7 +38760,7 @@
           "store": "Brother Mart",
           "price": 289999,
           "url": "https://brother-mart.com/products/samsung-galaxy-s26-ultra-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -38249,7 +38778,7 @@
         "chipset": "Snapdragon 8 Elite Gen 5 | Galaxy AI Experience Experie",
         "camera": "200MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 289999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-s26-ultra-5g-price-in-nepal",
@@ -38440,6 +38969,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 289999
+        },
+        {
+          "date": "2026-12-21",
           "price": 289999
         }
       ]
@@ -38842,7 +39375,7 @@
           "store": "Brother Mart",
           "price": 299999,
           "url": "https://brother-mart.com/products/samsung-galaxy-z-fold8-ultra-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -38860,7 +39393,7 @@
         "chipset": "Snapdragon 8 Elite Gen 5 Power",
         "camera": "200MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 299999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-z-fold8-ultra-5g-price-in-nepal",
@@ -39052,6 +39585,10 @@
         {
           "date": "2026-12-20",
           "price": 299999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 299999
         }
       ]
     },
@@ -39066,7 +39603,7 @@
           "store": "Brother Mart",
           "price": 339999,
           "url": "https://brother-mart.com/products/samsung-galaxy-z-fold8-ultra-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -39084,7 +39621,7 @@
         "chipset": "Snapdragon 8 Elite Gen 5 Power",
         "camera": "200MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 339999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-z-fold8-ultra-5g-price-in-nepal",
@@ -39275,6 +39812,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 339999
+        },
+        {
+          "date": "2026-12-21",
           "price": 339999
         }
       ]
@@ -39548,7 +40089,7 @@
           "store": "Brother Mart",
           "price": 62999,
           "url": "https://brother-mart.com/products/vivo-v70-fe-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -39564,7 +40105,7 @@
         "battery": "7000mAh",
         "camera": "200MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 62999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/vivo-v70-fe-price-in-nepal",
@@ -39756,6 +40297,10 @@
         {
           "date": "2026-12-20",
           "price": 62999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 62999
         }
       ]
     },
@@ -39770,7 +40315,7 @@
           "store": "Brother Mart",
           "price": 72999,
           "url": "https://brother-mart.com/products/vivo-v70-fe-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -39786,7 +40331,7 @@
         "battery": "7000mAh",
         "camera": "200MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 72999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/vivo-v70-fe-price-in-nepal",
@@ -39977,6 +40522,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 72999
+        },
+        {
+          "date": "2026-12-21",
           "price": 72999
         }
       ]
@@ -40174,7 +40723,7 @@
           "store": "Brother Mart",
           "price": 184999,
           "url": "https://brother-mart.com/products/vivo-x200-pro-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -40191,7 +40740,7 @@
         "chipset": "Dimensity 9400 Power Experience innovation redefined w",
         "camera": "200MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 184999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/vivo-x200-pro-price-in-nepal",
@@ -40383,6 +40932,10 @@
         {
           "date": "2026-12-20",
           "price": 184999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 184999
         }
       ]
     },
@@ -40526,7 +41079,7 @@
           "store": "Brother Mart",
           "price": 179999,
           "url": "https://brother-mart.com/products/vivo-x300-pro-5g-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -40545,7 +41098,7 @@
         "chipset": "Dimensity 9500 performance",
         "camera": "200MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 179999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/vivo-x300-pro-5g-price-in-nepal",
@@ -40736,6 +41289,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 179999
+        },
+        {
+          "date": "2026-12-21",
           "price": 179999
         }
       ]
@@ -41138,7 +41695,7 @@
           "store": "Oliz Store",
           "price": 64999,
           "url": "https://cdn.olizstore.com/product/xiaomi-14t-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -41172,7 +41729,7 @@
         "chipset": "MediaTek Dimensity 8300 Ultra",
         "camera": "50MP Sony IMX906 sensor, Leica Summilux lens"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "feature": "Details",
       "type": "Flagship smartphone",
       "processor": "MediaTek Dimensity 8300 Ultra",
@@ -41202,6 +41759,10 @@
         {
           "date": "2026-12-20",
           "price": 64999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 64999
         }
       ]
     },
@@ -41216,7 +41777,7 @@
           "store": "Oliz Store",
           "price": 149999,
           "url": "https://cdn.olizstore.com/product/xiaomi-15-ultra-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -41250,7 +41811,7 @@
         "chipset": "Snapdragon 8 Elite processor",
         "camera": "50MP Sony LYT-900 sensor, Leica Summilux 23mm f/1.63 lens"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "feature": "Details",
       "type": "Flagship smartphone",
       "processor": "Qualcomm Snapdragon 8 Elite Mobile Platform (3nm), Prime core up to 4.32GHz, Adreno GPU",
@@ -41391,6 +41952,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 149999
+        },
+        {
+          "date": "2026-12-21",
           "price": 149999
         }
       ]
@@ -41535,7 +42100,7 @@
           "store": "Brother Mart",
           "price": 199999,
           "url": "https://brother-mart.com/products/xiaomi-17-ultra-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -41553,7 +42118,7 @@
         "chipset": "Snapdragon Power",
         "camera": "200MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 199999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/xiaomi-17-ultra-price-in-nepal",
@@ -41745,6 +42310,10 @@
         {
           "date": "2026-12-20",
           "price": 199999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 199999
         }
       ]
     },
@@ -41888,7 +42457,7 @@
           "store": "Brother Mart",
           "price": 92999,
           "url": "https://brother-mart.com/products/xiaomi-17t-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -41908,7 +42477,7 @@
         "chipset": "Dimensity 8500-Ultra (4nm) chipset",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 92999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/xiaomi-17t-price-in-nepal",
@@ -42100,6 +42669,10 @@
         {
           "date": "2026-12-20",
           "price": 92999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 92999
         }
       ]
     },
@@ -42114,7 +42687,7 @@
           "store": "Brother Mart",
           "price": 99999,
           "url": "https://brother-mart.com/products/xiaomi-17t-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -42134,7 +42707,7 @@
         "chipset": "Dimensity 8500-Ultra (4nm) chipset",
         "camera": "50MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 99999,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/xiaomi-17t-price-in-nepal",
@@ -42326,6 +42899,10 @@
         {
           "date": "2026-12-20",
           "price": 99999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 99999
         }
       ]
     },
@@ -42340,7 +42917,7 @@
           "store": "Neo Store",
           "price": 34999,
           "url": "https://www.neostore.com.np/product/xiaomi-mi-11-lite-6gb-128gb-",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -42375,7 +42952,7 @@
         "battery": "4250mAh battery",
         "camera": "64MP primary camera f/1.79, 6P lens"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "product": "Mi 11 Lite",
       "category": "Mobile",
       "color": "Blue, Pink, Black",
@@ -42625,6 +43202,10 @@
         {
           "date": "2026-12-20",
           "price": 34999
+        },
+        {
+          "date": "2026-12-21",
+          "price": 34999
         }
       ]
     },
@@ -42639,7 +43220,7 @@
           "store": "Brother Mart",
           "price": 20499,
           "url": "https://brother-mart.com/products/redmi-a7-price-in-nepal",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "warranty": null
         }
       ],
@@ -42657,7 +43238,7 @@
         "battery": "5200mAh",
         "camera": "13MP"
       },
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "price": 20499,
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/redmi-a7-price-in-nepal",
@@ -42848,6 +43429,10 @@
         },
         {
           "date": "2026-12-20",
+          "price": 20499
+        },
+        {
+          "date": "2026-12-21",
           "price": 20499
         }
       ]
@@ -43887,5 +44472,5 @@
   ],
   "store_count": 5,
   "price_count": 241,
-  "variant_count": 232
+  "variant_count": 233
 }
