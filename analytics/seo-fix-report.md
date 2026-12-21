@@ -1,6 +1,6 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-21T05:51:49.015371+00:00.
+Generated from the latest analytics snapshot: 2026-12-21T15:42:56.048434+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
@@ -13,6 +13,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about Drumkit with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Drumkit
+- Top queries: No page-query rows
+
+### /mobile-price-in-nepal/phones/oppo-reno-15/ — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: mobile price in nepal/phones/oppo reno 15 | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about mobile price in nepal/phones/oppo reno 15 with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: mobile price in nepal/phones/oppo reno 15
 - Top queries: No page-query rows
 
 ### /story.html — SEO score 0/100
@@ -4505,16 +4515,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: OPPO A6s Pro Price in Nepal
 - Top queries: No page-query rows
 
-### /mobile-price-in-nepal/phones/oppo-reno-15/ — SEO score 85/100
-- Issues: Title length 64
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: OPPO Reno 15 Price in Nepal, Specs & Store Offers | Laxman Nepal
-- Recommended title: OPPO Reno 15 Price in Nepal | Laxman Nepal
-- Current description: Compare OPPO Reno 15 price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
-- Recommended description: Learn about OPPO Reno 15 Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: OPPO Reno 15 Price in Nepal
-- Top queries: No page-query rows
-
 ### /mobile-price-in-nepal/phones/oppo-reno-15f/ — SEO score 85/100
 - Issues: Title length 65
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -4543,6 +4543,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Compare OPPO Reno 16F price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
 - Recommended description: Learn about OPPO Reno 16F Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: OPPO Reno 16F Price in Nepal
+- Top queries: No page-query rows
+
+### /mobile-price-in-nepal/phones/poco-f8-pro-5g-nbsp/ — SEO score 85/100
+- Issues: Title length 65
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: POCO F8 Pro 5G&nbsp; Price in Nepal, Specs & Store Offers | Laxma
+- Recommended title: POCO F8 Pro 5G&nbsp; Price in Nepal | Laxman Nepal
+- Current description: Compare POCO F8 Pro 5G&nbsp; price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
+- Recommended description: Learn about POCO F8 Pro 5G&nbsp; Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: POCO F8 Pro 5G&nbsp; Price in Nepal
 - Top queries: No page-query rows
 
 ### /mobile-price-in-nepal/phones/poco-f8-pro/ — SEO score 85/100
