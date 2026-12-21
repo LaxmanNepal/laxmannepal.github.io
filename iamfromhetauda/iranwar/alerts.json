@@ -1,37 +1,277 @@
 {
-  "updated": "2026-12-21T02:41:08.444648+00:00",
+  "updated": "2026-12-21T09:41:37.631191+00:00",
   "items": [
     {
-      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MLURscGoxQ1pMamI4UXEzZmxmX1BGR0ZYZnFVUkhmM0VTYjZucHFUZWQtemhCcWgtekl4bEZwN19Bd0lTSmdzclNBMF9ReGdoMnc?oc=5",
-      "title": "Ships hit in Strait of Hormuz, Iran seeks new oil export routes amid US blockade - Iran International",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MLURscGoxQ1pMamI4UXEzZmxmX1BGR0ZYZnFVUkhmM0VTYjZucHFUZWQtemhCcWgtekl4bEZwN19Bd0lTSmdzclNBMF9ReGdoMnc?oc=5",
-      "source": "Iran International",
-      "published": "2026-12-21T02:30:02+00:00",
-      "description": "Ships hit in Strait of Hormuz, Iran seeks new oil export routes amid US blockade &nbsp;&nbsp; Iran International"
+      "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWExjWGxodU5IaWxrNjlCNzlnRVFES2tIdlAyRGsyanJUV2hGdWVGZDVzSElTTWNsb0hOTEdpbk8yZ3g1aWlWOW14djB6MjZBMUZkZ2V1eHhWRlFvOTMxTEV6WEpsQ29wRFMxSnFFdFVqbmc5LWNUUndKT0pGd2t6aHRvdkNoWDNDNWxTMlZaVDRFRnVOYldEUzRfN1E3aUxfRkU4RDFJU0JCeVU1ZFRJYw?oc=5",
+      "title": "Iran Says Advanced Weapons Put US Interests Beyond Middle East Within Reach - The Media Line",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWExjWGxodU5IaWxrNjlCNzlnRVFES2tIdlAyRGsyanJUV2hGdWVGZDVzSElTTWNsb0hOTEdpbk8yZ3g1aWlWOW14djB6MjZBMUZkZ2V1eHhWRlFvOTMxTEV6WEpsQ29wRFMxSnFFdFVqbmc5LWNUUndKT0pGd2t6aHRvdkNoWDNDNWxTMlZaVDRFRnVOYldEUzRfN1E3aUxfRkU4RDFJU0JCeVU1ZFRJYw?oc=5",
+      "source": "The Media Line",
+      "published": "2026-12-21T09:38:14+00:00",
+      "description": "Iran Says Advanced Weapons Put US Interests Beyond Middle East Within Reach &nbsp;&nbsp; The Media Line"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mOG9INnUxR3prN29QWFFxTVo4TG5jNmlQa1pEVG1iaG9XeWl5NUp5Rk92UjFmQU5zZDZhenBYT0hyU0R2OTVERjNndzR4SUMyZzhEc29ITzVMT1JaZEZCS1RiSnRxUWlocnVEUzdsQ1R2Z3lr?oc=5",
+      "title": "UPDATES: US War on Iran, Day 297 — Houthis Kill 1, Injure 2 in Attack on Saudi Port - EA WorldView",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mOG9INnUxR3prN29QWFFxTVo4TG5jNmlQa1pEVG1iaG9XeWl5NUp5Rk92UjFmQU5zZDZhenBYT0hyU0R2OTVERjNndzR4SUMyZzhEc29ITzVMT1JaZEZCS1RiSnRxUWlocnVEUzdsQ1R2Z3lr?oc=5",
+      "source": "EA WorldView",
+      "published": "2026-12-21T09:30:53+00:00",
+      "description": "UPDATES: US War on Iran, Day 297 — Houthis Kill 1, Injure 2 in Attack on Saudi Port &nbsp;&nbsp; EA WorldView"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON2I1MDlCaHBzY3I2VEl2SXp5ZnBsaklhX2RoTmxYTXdWdnlzM25pSGIyWVBubEZHbTNnVFNrWDV4bkd5STkyZlpGSDVwZVNhYW5BSktDNjduUUNhX0ZTX2ZReXc1TVY4OENSaFJHQnRqT3BIRGVIVmZNdUdkd25Id245Wk55QQ?oc=5",
+      "title": "Iranian army says it can strike US assets beyond West Asia - Latest news from Azerbaijan",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON2I1MDlCaHBzY3I2VEl2SXp5ZnBsaklhX2RoTmxYTXdWdnlzM25pSGIyWVBubEZHbTNnVFNrWDV4bkd5STkyZlpGSDVwZVNhYW5BSktDNjduUUNhX0ZTX2ZReXc1TVY4OENSaFJHQnRqT3BIRGVIVmZNdUdkd25Id245Wk55QQ?oc=5",
+      "source": "Latest news from Azerbaijan",
+      "published": "2026-12-21T09:25:16+00:00",
+      "description": "Iranian army says it can strike US assets beyond West Asia &nbsp;&nbsp; Latest news from Azerbaijan"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYURCZjJGS2haNDBPZGVmM1N0OHFrQmJuUFVfMFdONXNrODFDTzZzcmdVY3BTal9Lc0g0M1F5ZW8zMThNV2tHZ1JKcklvem9IRlpULWRiSk56LTFydkJEWXRZTVA5RHNNNkVUckoyNXdXV3RMRXVRaVBaU3VXS2pvaFZKalZycjlDZllGY1U2bEpPRTl2WTJZaVh0eVRUeHdzNmh2LQ?oc=5",
+      "title": "Gulf Shipping Attacks Intensify as Security Risks Spread Across Region - Global Trade Magazine",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYURCZjJGS2haNDBPZGVmM1N0OHFrQmJuUFVfMFdONXNrODFDTzZzcmdVY3BTal9Lc0g0M1F5ZW8zMThNV2tHZ1JKcklvem9IRlpULWRiSk56LTFydkJEWXRZTVA5RHNNNkVUckoyNXdXV3RMRXVRaVBaU3VXS2pvaFZKalZycjlDZllGY1U2bEpPRTl2WTJZaVh0eVRUeHdzNmh2LQ?oc=5",
+      "source": "Global Trade Magazine",
+      "published": "2026-12-21T09:20:42+00:00",
+      "description": "Gulf Shipping Attacks Intensify as Security Risks Spread Across Region &nbsp;&nbsp; Global Trade Magazine"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN3Y3WGt6RXhMc2RsUlQ4dkVhaWcyenNFRVJ0Z1BQR3RCSGFnV3hTbzJnSEFNdFR3TXg3VXpUdUtGZ1hJNjdRal9HYWZoTmZrckJpNTJybGRYNnFsLUN4VHZvckdzZXdfb0RfV09XZTEtaF9tMjVPLXNOeWptei1vWGo3dnoycFhfSFhqMjFDbGl5R2FhbVN4VE5aYlBMWlBRNlFpNQ?oc=5",
+      "title": "Dire Straits: Unpacking a Year of the Iran Energy Crisis - Energy Digital",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN3Y3WGt6RXhMc2RsUlQ4dkVhaWcyenNFRVJ0Z1BQR3RCSGFnV3hTbzJnSEFNdFR3TXg3VXpUdUtGZ1hJNjdRal9HYWZoTmZrckJpNTJybGRYNnFsLUN4VHZvckdzZXdfb0RfV09XZTEtaF9tMjVPLXNOeWptei1vWGo3dnoycFhfSFhqMjFDbGl5R2FhbVN4VE5aYlBMWlBRNlFpNQ?oc=5",
+      "source": "Energy Digital",
+      "published": "2026-12-21T09:00:00+00:00",
+      "description": "Dire Straits: Unpacking a Year of the Iran Energy Crisis &nbsp;&nbsp; Energy Digital"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZjZkXzR2WjVvNTBrSkFQVHFkX3VEX2hOV2w1clQ5aUxJOGJ5UHFIQ3dRRGx2Tk02R2YzbGQxUHh4dUpSWjl1THdraDFOTS1Qc2dRTmxwakRjSmJpdENzMkVfR2xnWWNCbHVYYTh1VmNtUThGSUUweWtYUE43RHEzZg?oc=5",
+      "title": "Shafaq News..Projectile strikes tanker in Strait of Hormuz - شفق نيوز",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZjZkXzR2WjVvNTBrSkFQVHFkX3VEX2hOV2w1clQ5aUxJOGJ5UHFIQ3dRRGx2Tk02R2YzbGQxUHh4dUpSWjl1THdraDFOTS1Qc2dRTmxwakRjSmJpdENzMkVfR2xnWWNCbHVYYTh1VmNtUThGSUUweWtYUE43RHEzZg?oc=5",
+      "source": "شفق نيوز",
+      "published": "2026-12-21T08:48:46+00:00",
+      "description": "Shafaq News..Projectile strikes tanker in Strait of Hormuz &nbsp;&nbsp; شفق نيوز"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXBZVVBXRWxPd0NyeFlDOVdXTXlOUlgyTlhHM2dtSUFRb0hqbTdjcE4yZmNQeDRyQ0tfcXUybmRkc2FGaTI0Z29nbmhNaGgxbVJVdlc0UkFpMVo2MGhEekpvSEZERGFwNS1PczdpT2NBOGtpWGZlbktwWWF2ZzRJZ2htcEwtRDVaRldoQmlRZUh6RkJRODhodXRjWFZtOFpT0gGmAUFVX3lxTFBnbE51WG9WY3Y1MmJucUJLU2VhZWtXc0FOUUFFVHFQTDZwd2V5bl9WdFJxWFdsTkVWMlI0NnZEYmFMSW1rUnM2cGtqaEVaRTF2NzRTWnlwb1BMMm1pcHp0U2pXQnlfaV9FMWtaVmJPY0psdlZfUUJrYmhUeU1ZSUlBUlNWR0NYT3hsOHUtclpLa1o2dlRfbXlmT0ZRYU1VQ1dnQWJ0d2c?oc=5",
+      "title": "Two more ships attacked in Hormuz as Iran remains defiant - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXBZVVBXRWxPd0NyeFlDOVdXTXlOUlgyTlhHM2dtSUFRb0hqbTdjcE4yZmNQeDRyQ0tfcXUybmRkc2FGaTI0Z29nbmhNaGgxbVJVdlc0UkFpMVo2MGhEekpvSEZERGFwNS1PczdpT2NBOGtpWGZlbktwWWF2ZzRJZ2htcEwtRDVaRldoQmlRZUh6RkJRODhodXRjWFZtOFpT0gGmAUFVX3lxTFBnbE51WG9WY3Y1MmJucUJLU2VhZWtXc0FOUUFFVHFQTDZwd2V5bl9WdFJxWFdsTkVWMlI0NnZEYmFMSW1rUnM2cGtqaEVaRTF2NzRTWnlwb1BMMm1pcHp0U2pXQnlfaV9FMWtaVmJPY0psdlZfUUJrYmhUeU1ZSUlBUlNWR0NYT3hsOHUtclpLa1o2dlRfbXlmT0ZRYU1VQ1dnQWJ0d2c?oc=5",
+      "source": "Al Jazeera",
+      "published": "2026-12-21T08:48:45+00:00",
+      "description": "Two more ships attacked in Hormuz as Iran remains defiant &nbsp;&nbsp; Al Jazeera"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbkI4UlpQODVoaHhoZHBiclI1YmEtV2k2RDRoVktmVVpQRDFJQUxsMV92Mm5ad1IxRE1rSGI4eEhDa3FoYlRwY2UyY3dTb2dVUmZsazJ6RXRmcDNWajBmRXc2WUVUREplU2psVGF4Zkc0RTlLUmVyN19yQ0FHR3pzVjlUcDk0d2t0WFVNWE9aNXZ2SloxeHRzRTZjVHpLWFN2RE5YbjJlYTZpcW1kbzFF?oc=5",
+      "title": "Shipowners turn to Indian ports as attacks escalate in Strait of Hormuz - Daily Sun",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbkI4UlpQODVoaHhoZHBiclI1YmEtV2k2RDRoVktmVVpQRDFJQUxsMV92Mm5ad1IxRE1rSGI4eEhDa3FoYlRwY2UyY3dTb2dVUmZsazJ6RXRmcDNWajBmRXc2WUVUREplU2psVGF4Zkc0RTlLUmVyN19yQ0FHR3pzVjlUcDk0d2t0WFVNWE9aNXZ2SloxeHRzRTZjVHpLWFN2RE5YbjJlYTZpcW1kbzFF?oc=5",
+      "source": "Daily Sun",
+      "published": "2026-12-21T08:32:06+00:00",
+      "description": "Shipowners turn to Indian ports as attacks escalate in Strait of Hormuz &nbsp;&nbsp; Daily Sun"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUkNjdXg4VGxtZDRoaGRIY1BVVkdpcnJQMUM0a2JRZTE5Y2N5RmtuSTFfbmFFX0tkUkt5Ymx4eUZwcTJIaUtrN0F5ZEFwWVI4VG5WVVpvMmVmeTZqWjJ1NVR5eTJ4SHhMcEVjMUlKN1ZwN2FtdjRuRmVob1Zod1I3V2JKaTBWa21uTUl2cTNla1hNaGRuTGJWNFpHY002QnpZcTBmTWhkS2c4T1FpdmNqR0lFOA?oc=5",
+      "title": "Iran live updates: Bulk carrier hit by projectile in Strait of Hormuz, UKMTO says - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUkNjdXg4VGxtZDRoaGRIY1BVVkdpcnJQMUM0a2JRZTE5Y2N5RmtuSTFfbmFFX0tkUkt5Ymx4eUZwcTJIaUtrN0F5ZEFwWVI4VG5WVVpvMmVmeTZqWjJ1NVR5eTJ4SHhMcEVjMUlKN1ZwN2FtdjRuRmVob1Zod1I3V2JKaTBWa21uTUl2cTNla1hNaGRuTGJWNFpHY002QnpZcTBmTWhkS2c4T1FpdmNqR0lFOA?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-21T08:19:00+00:00",
+      "description": "Iran live updates: Bulk carrier hit by projectile in Strait of Hormuz, UKMTO says &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue &nbsp;&nbsp; CNBC Iran ramps up tanker attacks in Strait of Hormuz as 8 vessels hit in 24 hours &nbsp;&nbsp; Fox News"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVTlTb0xTbzV5VWhSYTc3bUZaU3FHdmt2d1pvNTN4enZDMVkzelJKVUFaUEplRUhuUFpxMUNleEVGbEpkRW5PdmMtLWhMczFLdzRhXzZVOEEtS3o1M3F0LXZxOGkxMHA5d01LT3J6S0N0SmhYbFhUdi1SOUYtcHhsR2RpSXNnY3M?oc=5",
+      "title": "Rubio: US No Closer to Ending Conflict with Iran - ASHARQ AL-AWSAT English",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVTlTb0xTbzV5VWhSYTc3bUZaU3FHdmt2d1pvNTN4enZDMVkzelJKVUFaUEplRUhuUFpxMUNleEVGbEpkRW5PdmMtLWhMczFLdzRhXzZVOEEtS3o1M3F0LXZxOGkxMHA5d01LT3J6S0N0SmhYbFhUdi1SOUYtcHhsR2RpSXNnY3M?oc=5",
+      "source": "ASHARQ AL-AWSAT English",
+      "published": "2026-12-21T08:11:17+00:00",
+      "description": "Rubio: US No Closer to Ending Conflict with Iran &nbsp;&nbsp; ASHARQ AL-AWSAT English"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbG40bEc2MTFzX1lMUGJCZmMtaFZDWXdhdzZtdk83Ym9NUGVrb245RTRMN19RZURlbGJ0QjRFZ2E4NWVRSWRiS0dXcWtxX2dxZW9MZlhzcHlyMHhTaGh0dXBkZ2h2b3o0Yy1hTy1YdGViQVprdlB2eFh4TV9KOUsxRnl6Q0tJSTFTcVhHelc4eFJCQWtBNWVXOG5NbFpiS3U4Wm1EVzFISWE1bEhiUWw0dUZRMmtKWmJ1WWJqOFZ1R1HSAcYBQVVfeXFMUEFmOXkxV0FneVpRMXhIUEowczhyZFdTLUplVU55NFdFRC0zVER2U25IekZKUENNZXl0QU8xbVJiMUx6d015UkxFdTg2ZXhSQ0J1STFueWNxcHl1elN0d0NSc0NfRHhibEZFZHNUeTdMdmZlTUVVRktoSThRbnI5YTdJOG9HcXVRNUVPZzM0NDZDeDBEMVAwS2NfVUlNMFJvR0hfZ1ExTDZvTUFKY3BHaEhSbEEzTm1lWDNGUE00dWJ2TW5yNGNB?oc=5",
-      "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions - Al Jazeera",
+      "title": "Iran war live: IRGC threatens to break US blockade ‘whenever we decide’ - Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbG40bEc2MTFzX1lMUGJCZmMtaFZDWXdhdzZtdk83Ym9NUGVrb245RTRMN19RZURlbGJ0QjRFZ2E4NWVRSWRiS0dXcWtxX2dxZW9MZlhzcHlyMHhTaGh0dXBkZ2h2b3o0Yy1hTy1YdGViQVprdlB2eFh4TV9KOUsxRnl6Q0tJSTFTcVhHelc4eFJCQWtBNWVXOG5NbFpiS3U4Wm1EVzFISWE1bEhiUWw0dUZRMmtKWmJ1WWJqOFZ1R1HSAcYBQVVfeXFMUEFmOXkxV0FneVpRMXhIUEowczhyZFdTLUplVU55NFdFRC0zVER2U25IekZKUENNZXl0QU8xbVJiMUx6d015UkxFdTg2ZXhSQ0J1STFueWNxcHl1elN0d0NSc0NfRHhibEZFZHNUeTdMdmZlTUVVRktoSThRbnI5YTdJOG9HcXVRNUVPZzM0NDZDeDBEMVAwS2NfVUlNMFJvR0hfZ1ExTDZvTUFKY3BHaEhSbEEzTm1lWDNGUE00dWJ2TW5yNGNB?oc=5",
       "source": "Al Jazeera",
-      "published": "2026-12-21T02:27:20+00:00",
-      "description": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions &nbsp;&nbsp; Al Jazeera"
+      "published": "2026-12-21T08:10:18+00:00",
+      "description": "Iran war live: IRGC threatens to break US blockade ‘whenever we decide’ &nbsp;&nbsp; Al Jazeera"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYkU3NGoyTEQ2eGVGVE91VEhlTXo4d2ktVzc3OVdvSjNjNzFNZS1fdGdqcXNvMWFzUHFKX1FiU2x6ZWd0aHMxcVBvX0Rpak5pNFYzTWtBOUZjakItQjhkSlRxSEJTTmVrV0dqWVlVMjRzemN0T1pYZDFXbTNxTTVkUFcyOFRPd3hHYkJZMk1yVW1SeGlHUVJ2eUlzd25kX3A2RFVzLTJTamdtREVabGpHaVpsV3JsY1HSAbwBQVVfeXFMTTdtdGdhRmpuZGtSWHdnU1h0QVZUM3pHVm1nX2FSSUI5UlpQWDZEczlKVUdhM05NNXBPdWZmWjYxbUJxWThfeGdRVkZIX282ZHdZeTRjZkhvZTM2N0VZWVlWa3ZVb1hoR2Z0Z0tBQkJQaTV0cFpOMFNWa2podFVieExUUW1MT1ZQVEdTS0tUVVdFT3oydlhyOHFZSmRvbXUwNlZPbjVjMWp6LXdMWlpENjUwSExHU1JJdkNpVnU?oc=5",
+      "title": "Iran’s security establishment is taking over rationing and losing cover - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYkU3NGoyTEQ2eGVGVE91VEhlTXo4d2ktVzc3OVdvSjNjNzFNZS1fdGdqcXNvMWFzUHFKX1FiU2x6ZWd0aHMxcVBvX0Rpak5pNFYzTWtBOUZjakItQjhkSlRxSEJTTmVrV0dqWVlVMjRzemN0T1pYZDFXbTNxTTVkUFcyOFRPd3hHYkJZMk1yVW1SeGlHUVJ2eUlzd25kX3A2RFVzLTJTamdtREVabGpHaVpsV3JsY1HSAbwBQVVfeXFMTTdtdGdhRmpuZGtSWHdnU1h0QVZUM3pHVm1nX2FSSUI5UlpQWDZEczlKVUdhM05NNXBPdWZmWjYxbUJxWThfeGdRVkZIX282ZHdZeTRjZkhvZTM2N0VZWVlWa3ZVb1hoR2Z0Z0tBQkJQaTV0cFpOMFNWa2podFVieExUUW1MT1ZQVEdTS0tUVVdFT3oydlhyOHFZSmRvbXUwNlZPbjVjMWp6LXdMWlpENjUwSExHU1JJdkNpVnU?oc=5",
+      "source": "Al Jazeera",
+      "published": "2026-12-21T08:05:53+00:00",
+      "description": "Iran’s security establishment is taking over rationing and losing cover &nbsp;&nbsp; Al Jazeera"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFI1WWpPRFdlck92bE1ZUktoMEZjY2s4ckNEMmZsR1JLRFBVbVpRVlNGTFlsYm44ZGhoVTFLSTZzcWI4NVg2Q0swdTdVb2xKNWNZZzhscldPbXRNTllJcEFuaG5IRTVMN3puaWNzbGZVcjM0djdTYmRMTEpUMG5iZXU2Q1BlS2s0YXMtT0tscGNQNG81SlBLWkNXNXNEdw?oc=5",
       "title": "Oil Extends Advance as Iran Steps Up Tanker Attacks in Mideast - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFI1WWpPRFdlck92bE1ZUktoMEZjY2s4ckNEMmZsR1JLRFBVbVpRVlNGTFlsYm44ZGhoVTFLSTZzcWI4NVg2Q0swdTdVb2xKNWNZZzhscldPbXRNTllJcEFuaG5IRTVMN3puaWNzbGZVcjM0djdTYmRMTEpUMG5iZXU2Q1BlS2s0YXMtT0tscGNQNG81SlBLWkNXNXNEdw?oc=5",
       "source": "Bloomberg.com",
-      "published": "2026-12-21T02:17:00+00:00",
+      "published": "2026-12-21T07:54:00+00:00",
       "description": "Oil Extends Advance as Iran Steps Up Tanker Attacks in Mideast &nbsp;&nbsp; Bloomberg.com"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFNaGowWHpqTXVyYWhFWmVZZ3Fra0pDSDU1NTg4aWZWeFpac3ozanBLM2VkWlo0OWs3MkNQb2dYVnBPUXN4RURrVXRqNjg4emdfTFFJRWlma1ZqUWJTZnd3VW1QMVJxSFNFV0QyQlJPc3VHN1VFcl80WVV2Q2poSWs1MjhDckZIOVJscXZFcHh1YUEyZVYyRlVNSTV4ZjJta09WYzhCQWstQdIBrwFBVV95cUxPNndON3RaR2lYdmhMdXhuUjdtb3oxcXdHZVM3VFJtZXdUc3VHamJXSUk5Y0lGS1hKbFdHTm5GM3h2eUN6SnpfM1Y5akdtWUhhZjVUZ3NQaWRqcWZhZHhYalVGa1ZYekRHaWNJUmlqcnUwS2lNQkhZcnlmdVA0QVJxQ3RkTFA4aHlZNUx2VTRFRGg0cGVnQXE1MFRJclE5ejcwSTlLVW5CSHEyU0w5TWV3?oc=5",
-      "title": "US lets 122 humanitarian ships into Iran, undercutting Tehran's aid-blockade claims - Fox News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFNaGowWHpqTXVyYWhFWmVZZ3Fra0pDSDU1NTg4aWZWeFpac3ozanBLM2VkWlo0OWs3MkNQb2dYVnBPUXN4RURrVXRqNjg4emdfTFFJRWlma1ZqUWJTZnd3VW1QMVJxSFNFV0QyQlJPc3VHN1VFcl80WVV2Q2poSWs1MjhDckZIOVJscXZFcHh1YUEyZVYyRlVNSTV4ZjJta09WYzhCQWstQdIBrwFBVV95cUxPNndON3RaR2lYdmhMdXhuUjdtb3oxcXdHZVM3VFJtZXdUc3VHamJXSUk5Y0lGS1hKbFdHTm5GM3h2eUN6SnpfM1Y5akdtWUhhZjVUZ3NQaWRqcWZhZHhYalVGa1ZYekRHaWNJUmlqcnUwS2lNQkhZcnlmdVA0QVJxQ3RkTFA4aHlZNUx2VTRFRGg0cGVnQXE1MFRJclE5ejcwSTlLVW5CSHEyU0w5TWV3?oc=5",
-      "source": "Fox News",
-      "published": "2026-12-21T01:51:23+00:00",
-      "description": "US lets 122 humanitarian ships into Iran, undercutting Tehran's aid-blockade claims &nbsp;&nbsp; Fox News"
+      "id": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd3FoT01mSXZvaHk1d3lfYlo3SEJpWE9RREZKdlZVSU00bXhJSzdkUWROVmJsVVNyM2Njay1NQ1ZENE4tVVgtYXhseUdHcWZ4eDFPYVBXTUh5LWJ4c2hyaFJPN3BqaUtfS1lnN09qVlhEejMxcTZCQzVlNkxSMExUSTFDdHhLNUV0aWFiVG1QenY3WWkwZW5fbXpiTkJwUTBQS0hKbG4yTlF5ODZUdzdxWnBiLWZDN0pHeFlCbk9nWTFpal93UElhM3pKWm9mOGZyMXhzQw?oc=5",
+      "title": "Iran Releases First Footage of Emirati Fighter Jet Interception during US-Israeli War - Tasnim",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd3FoT01mSXZvaHk1d3lfYlo3SEJpWE9RREZKdlZVSU00bXhJSzdkUWROVmJsVVNyM2Njay1NQ1ZENE4tVVgtYXhseUdHcWZ4eDFPYVBXTUh5LWJ4c2hyaFJPN3BqaUtfS1lnN09qVlhEejMxcTZCQzVlNkxSMExUSTFDdHhLNUV0aWFiVG1QenY3WWkwZW5fbXpiTkJwUTBQS0hKbG4yTlF5ODZUdzdxWnBiLWZDN0pHeFlCbk9nWTFpal93UElhM3pKWm9mOGZyMXhzQw?oc=5",
+      "source": "Tasnim",
+      "published": "2026-12-21T07:42:35+00:00",
+      "description": "Iran Releases First Footage of Emirati Fighter Jet Interception during US-Israeli War &nbsp;&nbsp; Tasnim"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95aVI3UVJHMkg4U3ZwZ0pFbmhrVHEzNDZ1bkxpRk8tTmY4dlBPRG1HUDJ2TC1aQjlWdHBJVDZqdmRKc0hDRTBwLWtxN0x3NUJPUGpZZmdybHNSZkN2MFFlbkxUWkxocGNwRnd0SDhFcWR5NjTSAXhBVV95cUxOT2luMmcxWF9pX2d0Zkh0YTA0bm13RXVkOXhqTzBWYjZFRnBMQlE0dkF0RnNkMzJsd3BRSXg4UGlnSGVqaGJ0UU91M2pmcE1ydGdpbElkYnFSMEJOeVlrZTdKbTZpR1h3eXNYdVMzZzlYOG1BUjBTcFU?oc=5",
+      "title": "War, upsets and upheaval: Defining geopolitical moments of 2026 - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95aVI3UVJHMkg4U3ZwZ0pFbmhrVHEzNDZ1bkxpRk8tTmY4dlBPRG1HUDJ2TC1aQjlWdHBJVDZqdmRKc0hDRTBwLWtxN0x3NUJPUGpZZmdybHNSZkN2MFFlbkxUWkxocGNwRnd0SDhFcWR5NjTSAXhBVV95cUxOT2luMmcxWF9pX2d0Zkh0YTA0bm13RXVkOXhqTzBWYjZFRnBMQlE0dkF0RnNkMzJsd3BRSXg4UGlnSGVqaGJ0UU91M2pmcE1ydGdpbElkYnFSMEJOeVlrZTdKbTZpR1h3eXNYdVMzZzlYOG1BUjBTcFU?oc=5",
+      "source": "CNBC",
+      "published": "2026-12-21T07:22:50+00:00",
+      "description": "War, upsets and upheaval: Defining geopolitical moments of 2026 &nbsp;&nbsp; CNBC"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSS13Wkk1SWlVdmxnOFlRRU1mN1AxXzNWU19VbWg4TGU3TGx0UTdoQjRVSGN3S1ItSEo1SmgxZGhCbEVkVU9Gd21JT0xTb3haMl9ROWR5dzY1bE1KYTFiLUNRcEVMc0ZfNXhTLTNUcmh2UjZpeWd4ZWthdXNGNmxIWC12V2Q2N1I5WjEwSW5rcmFKMFRoZEl6RTN0WGZGaDh6cDQ4ckplQWQ4UQ?oc=5",
+      "title": "Two ships catch fire after projectile strikes in Strait of Hormuz - Philippine Canadian Inquirer",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSS13Wkk1SWlVdmxnOFlRRU1mN1AxXzNWU19VbWg4TGU3TGx0UTdoQjRVSGN3S1ItSEo1SmgxZGhCbEVkVU9Gd21JT0xTb3haMl9ROWR5dzY1bE1KYTFiLUNRcEVMc0ZfNXhTLTNUcmh2UjZpeWd4ZWthdXNGNmxIWC12V2Q2N1I5WjEwSW5rcmFKMFRoZEl6RTN0WGZGaDh6cDQ4ckplQWQ4UQ?oc=5",
+      "source": "Philippine Canadian Inquirer",
+      "published": "2026-12-21T07:13:14+00:00",
+      "description": "Two ships catch fire after projectile strikes in Strait of Hormuz &nbsp;&nbsp; Philippine Canadian Inquirer"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1X3RqcDR4M3BUUmxJZ0taV0p0RmUyZDMyTnVfdk9wVnlsR2FROW13ZkYtWHVsTHlVNTROTnd5RS02bXk1a3pVWmxRS1dBQ29mMGpleHk2UENsQ2Jh?oc=5",
+      "title": "Two ships struck by unknown projectiles in Strait of Hormuz, fires reported - The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1X3RqcDR4M3BUUmxJZ0taV0p0RmUyZDMyTnVfdk9wVnlsR2FROW13ZkYtWHVsTHlVNTROTnd5RS02bXk1a3pVWmxRS1dBQ29mMGpleHk2UENsQ2Jh?oc=5",
+      "source": "The Jerusalem Post",
+      "published": "2026-12-21T06:34:14+00:00",
+      "description": "Two ships struck by unknown projectiles in Strait of Hormuz, fires reported &nbsp;&nbsp; The Jerusalem Post"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNenhwdmJMOVQ5RWlPTVNYdGV6UVRQNUNwTG9wdUVnUGw5cnhCcV9PdWdMUXM3dGpmN1Z2QlJOMHNyTUNDNTJKNGdwcFVndGxWMUUwYVlsRHFlRWtiLVVYWkwwX0FBelNTY1JPYnFsdzBTT3NYNVEyM1RYODBWVWRvdTJZdjVSdVl3LUJMdFliNGtBRVdPMjF1QzFR?oc=5",
+      "title": "Four Iranian Military Operations to Break the Blockade Over the Past Month - WANA News Agency",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNenhwdmJMOVQ5RWlPTVNYdGV6UVRQNUNwTG9wdUVnUGw5cnhCcV9PdWdMUXM3dGpmN1Z2QlJOMHNyTUNDNTJKNGdwcFVndGxWMUUwYVlsRHFlRWtiLVVYWkwwX0FBelNTY1JPYnFsdzBTT3NYNVEyM1RYODBWVWRvdTJZdjVSdVl3LUJMdFliNGtBRVdPMjF1QzFR?oc=5",
+      "source": "WANA News Agency",
+      "published": "2026-12-21T06:19:23+00:00",
+      "description": "Four Iranian Military Operations to Break the Blockade Over the Past Month &nbsp;&nbsp; WANA News Agency"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWLUNHTnBKY0cyZW51WThrTHU5U25SY3liQUJpSFhEYkNXNTlKZTNNSnByQi1CNTNHcUVCaHNPS19haGlpZ0xQX3ZWQQ?oc=5",
+      "title": "US military says redirected 170 ships, disabled seven in naval blockade on Iran - The New Region",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWLUNHTnBKY0cyZW51WThrTHU5U25SY3liQUJpSFhEYkNXNTlKZTNNSnByQi1CNTNHcUVCaHNPS19haGlpZ0xQX3ZWQQ?oc=5",
+      "source": "The New Region",
+      "published": "2026-12-21T06:08:42+00:00",
+      "description": "US military says redirected 170 ships, disabled seven in naval blockade on Iran &nbsp;&nbsp; The New Region"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYOC13U05wZThibS05MV9qcm1nM0x1VWFYb1JRbVpJaDFrc0RCaUFsc2NhUWpEV0t2MGVqejhybEQyeE5vYmZYUlVjaUVhZ09VMGpDY2t3WHFxQVZWa1hpaUotSVRia0xCNHVwZG9n?oc=5",
+      "title": "Mapping every ship to cross the Strait of Hormuz since the Iran war began - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYOC13U05wZThibS05MV9qcm1nM0x1VWFYb1JRbVpJaDFrc0RCaUFsc2NhUWpEV0t2MGVqejhybEQyeE5vYmZYUlVjaUVhZ09VMGpDY2t3WHFxQVZWa1hpaUotSVRia0xCNHVwZG9n?oc=5",
+      "source": "Al Jazeera",
+      "published": "2026-12-21T05:44:20+00:00",
+      "description": "Mapping every ship to cross the Strait of Hormuz since the Iran war began &nbsp;&nbsp; Al Jazeera"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdnVxOVVvVG82SEZvSDdkX0k4WUstQmhVVmFqWE1DUUxvckxtQklWeDYxMjJiTk1NRU1UVFRZUE9INTZTQkpHcnZvRnl1TjVfN1VvekJSRUJ4NkhDbkRnX1pnX2hGZVVsa2ZmZE5XdUdiUDJ1djdJbDVTeTk3OWpna3BnUzNTekpORUdtMlprSlVnQQ?oc=5",
+      "title": "Strait of Hormuz: Iran targets a new link in the oil flow. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdnVxOVVvVG82SEZvSDdkX0k4WUstQmhVVmFqWE1DUUxvckxtQklWeDYxMjJiTk1NRU1UVFRZUE9INTZTQkpHcnZvRnl1TjVfN1VvekJSRUJ4NkhDbkRnX1pnX2hGZVVsa2ZmZE5XdUdiUDJ1djdJbDVTeTk3OWpna3BnUzNTekpORUdtMlprSlVnQQ?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-21T05:40:03+00:00",
+      "description": "Strait of Hormuz: Iran targets a new link in the oil flow. &nbsp;&nbsp; Vietnam.vn"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcUllMG5LcFd4cXl1SVN3X2lSVXNPeHlRbjFmZE51eFZ5SkdEekdNbnRqZ0tabjBCOXVPU3J4VHZ1WXB4WnkxeHJiUnZTSnNrMXp3R2ptUDcyZXBwbWVxTkgzeHZ3QmpQMGFsTXZYSkdvSFJseTVWOWsyYXc0NDhEMVVvZ2ZQWGctTVNYY1h30gGTAUFVX3lxTE5rR0o0VElHM0lVOHg1RVlaSlR3ME9tUVBBcWR2UTFyRkU4aFB6dkFXUU16RXVKS1JCWmNWcGdUOXFHLXlnZlJOSEtfcm1QWlc1RDNNRHJUU3hNRUtobGt2ck5pUVZWQktLMjhpVWp2dmJzUHNnUzQtTG41SmJ3dlFIV0g2M05ZMXFaeVVaOHk3N0x5QQ?oc=5",
+      "title": "Ex-Trump aide John McEntee blasts Iran war as ‘mistake’ - NewsNation",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcUllMG5LcFd4cXl1SVN3X2lSVXNPeHlRbjFmZE51eFZ5SkdEekdNbnRqZ0tabjBCOXVPU3J4VHZ1WXB4WnkxeHJiUnZTSnNrMXp3R2ptUDcyZXBwbWVxTkgzeHZ3QmpQMGFsTXZYSkdvSFJseTVWOWsyYXc0NDhEMVVvZ2ZQWGctTVNYY1h30gGTAUFVX3lxTE5rR0o0VElHM0lVOHg1RVlaSlR3ME9tUVBBcWR2UTFyRkU4aFB6dkFXUU16RXVKS1JCWmNWcGdUOXFHLXlnZlJOSEtfcm1QWlc1RDNNRHJUU3hNRUtobGt2ck5pUVZWQktLMjhpVWp2dmJzUHNnUzQtTG41SmJ3dlFIV0g2M05ZMXFaeVVaOHk3N0x5QQ?oc=5",
+      "source": "NewsNation",
+      "published": "2026-12-21T05:15:27+00:00",
+      "description": "Ex-Trump aide John McEntee blasts Iran war as ‘mistake’ &nbsp;&nbsp; NewsNation"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORmNydmhWVE9BTkp2UWVaTGoxcGVTbFF5elY3S0ItRmtsMGhsbEN3eUJySVBPcEd6WFR0ZEJaRFVxcE5SZWp0bWg0VS1jNjMwbEtjaklaTm9DcGlkZjBrblIwRjU1c0lrWVI3MjJmUm1JSnVIbTYxX1U0RG15NDVCeWE2UmxXWm9xcHJFaUhZb3NRaGkx?oc=5",
+      "title": "New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump - Newsday",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORmNydmhWVE9BTkp2UWVaTGoxcGVTbFF5elY3S0ItRmtsMGhsbEN3eUJySVBPcEd6WFR0ZEJaRFVxcE5SZWp0bWg0VS1jNjMwbEtjaklaTm9DcGlkZjBrblIwRjU1c0lrWVI3MjJmUm1JSnVIbTYxX1U0RG15NDVCeWE2UmxXWm9xcHJFaUhZb3NRaGkx?oc=5",
+      "source": "Newsday",
+      "published": "2026-12-21T05:00:39+00:00",
+      "description": "New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump &nbsp;&nbsp; Newsday"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1eHFHZWRnUE1IWXZVQTl0UnBQNi1NazN1WVVqU1RmMjVOWUtzVDNkTGxVbHJrMDlUenZ0UzNQMjYzeXFVT05kd2JmTVU0LVUxdVE?oc=5",
+      "title": "Oil prices rise as attacks by Iran and Houthis fuel supply concerns - Iran International",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1eHFHZWRnUE1IWXZVQTl0UnBQNi1NazN1WVVqU1RmMjVOWUtzVDNkTGxVbHJrMDlUenZ0UzNQMjYzeXFVT05kd2JmTVU0LVUxdVE?oc=5",
+      "source": "Iran International",
+      "published": "2026-12-21T04:32:24+00:00",
+      "description": "Oil prices rise as attacks by Iran and Houthis fuel supply concerns &nbsp;&nbsp; Iran International"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLTM2Ym9Pajcxbmh0VlZXV0wwUjVkV2hzN1c3ZGZqWlRtUjU0Y3dfdWNfRlhJTW0zU3k4NkR3OXI5U3QtbjVEOFYwblMwc00takNlNW1PZ3pRMFdjalRCaVpGNEFCWVVwdEpObHFYWnpaRVZqWGozbFE2U0lIc3l2SFVKckthX2ktdWhtR3pfWURXUDQxUUY3T3hLNjlIYVVySVR5OGo4bmF1dUU?oc=5",
+      "title": "UAE ex-commander draws ire in Iran amid signs of escalating shadow war - Amwaj.media",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLTM2Ym9Pajcxbmh0VlZXV0wwUjVkV2hzN1c3ZGZqWlRtUjU0Y3dfdWNfRlhJTW0zU3k4NkR3OXI5U3QtbjVEOFYwblMwc00takNlNW1PZ3pRMFdjalRCaVpGNEFCWVVwdEpObHFYWnpaRVZqWGozbFE2U0lIc3l2SFVKckthX2ktdWhtR3pfWURXUDQxUUY3T3hLNjlIYVVySVR5OGo4bmF1dUU?oc=5",
+      "source": "Amwaj.media",
+      "published": "2026-12-21T04:24:08+00:00",
+      "description": "UAE ex-commander draws ire in Iran amid signs of escalating shadow war &nbsp;&nbsp; Amwaj.media"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jeHBlOVRFdS16b2NxNl94SmtkajliMFM2N0F1NHM5VlZQUmlmazl1S0dDb1VrejBfelYtblp0WWpJVnJhT2swU2NEYVA2TXJFb2VUSXNnV1IxMkNfZGJjellmWF9wQ3lOTEdPR3F3cUhHc2Fzcmpr?oc=5",
+      "title": "Bulk Carrier Hit by Projectile in Strait of Hormuz, UK Maritime Agency Says - Khaama Press",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jeHBlOVRFdS16b2NxNl94SmtkajliMFM2N0F1NHM5VlZQUmlmazl1S0dDb1VrejBfelYtblp0WWpJVnJhT2swU2NEYVA2TXJFb2VUSXNnV1IxMkNfZGJjellmWF9wQ3lOTEdPR3F3cUhHc2Fzcmpr?oc=5",
+      "source": "Khaama Press",
+      "published": "2026-12-21T04:07:14+00:00",
+      "description": "Bulk Carrier Hit by Projectile in Strait of Hormuz, UK Maritime Agency Says &nbsp;&nbsp; Khaama Press"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMUJzZ2lpVTh3Y1BOMU9NbDdGUWNSOVJiUm10TF9feEhCelJ5ZGJ4elJKUXNzSHh2VDhESUE2VTB1emVtOWtxNmRJOFZtR1J2OUpqNFBrYjZBX2dFbWlSNml0UFZleF8ybURBTkRxTFNrMnU4a0cwYnNfSmdUSFNZOWlkeVZkZmZNRUxleXE4VXZKS1RwZDJIN0I4cUlWY1RUM2RaSA?oc=5",
+      "title": "What happened in the Strait of Hormuz? Two ships hit by projectiles, fires reported - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMUJzZ2lpVTh3Y1BOMU9NbDdGUWNSOVJiUm10TF9feEhCelJ5ZGJ4elJKUXNzSHh2VDhESUE2VTB1emVtOWtxNmRJOFZtR1J2OUpqNFBrYjZBX2dFbWlSNml0UFZleF8ybURBTkRxTFNrMnU4a0cwYnNfSmdUSFNZOWlkeVZkZmZNRUxleXE4VXZKS1RwZDJIN0I4cUlWY1RUM2RaSA?oc=5",
+      "source": "Nacionale",
+      "published": "2026-12-21T03:52:00+00:00",
+      "description": "What happened in the Strait of Hormuz? Two ships hit by projectiles, fires reported &nbsp;&nbsp; Nacionale"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa0NPZThsVXhHS2g3OEdxM253TU1Qc2ZwdFMyLW9BdHlXcDJFZzRKeXVZRTBOcXVyWVBHZUgzdmZFSlNuekhVXy1QUzRtU25CZkN0cmpRU2xoMlhtLXhLRUNZQ3pqcFVVUFY1ZlVRZFJGc2hOUmMwbVZNc0RIeE94NGcxLVFYR0QwN2xDRTZHSXpibnhTa2xOX2FBdlVtYlJj?oc=5",
+      "title": "Fidan warns of global security risks if Iran war reignites - Hürriyet Daily News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa0NPZThsVXhHS2g3OEdxM253TU1Qc2ZwdFMyLW9BdHlXcDJFZzRKeXVZRTBOcXVyWVBHZUgzdmZFSlNuekhVXy1QUzRtU25CZkN0cmpRU2xoMlhtLXhLRUNZQ3pqcFVVUFY1ZlVRZFJGc2hOUmMwbVZNc0RIeE94NGcxLVFYR0QwN2xDRTZHSXpibnhTa2xOX2FBdlVtYlJj?oc=5",
+      "source": "Hürriyet Daily News",
+      "published": "2026-12-21T03:26:40+00:00",
+      "description": "Fidan warns of global security risks if Iran war reignites &nbsp;&nbsp; Hürriyet Daily News"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZeXZYQzVsQjBldVhvSWZwMjl6enFTYmdpZ2dFSlpFU0Rsc0RPQlhTMVBfZjA4eVJ4am1fallWZ1NMS2NEWkFBLUNuNWw0bDVMRVdyVzNoLWtTdw?oc=5",
+      "title": "U.S.-Israeli strikes on Iran picked as Kyodo News' top international story of 2026 - Japan Wire by Kyodo News",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZeXZYQzVsQjBldVhvSWZwMjl6enFTYmdpZ2dFSlpFU0Rsc0RPQlhTMVBfZjA4eVJ4am1fallWZ1NMS2NEWkFBLUNuNWw0bDVMRVdyVzNoLWtTdw?oc=5",
+      "source": "Japan Wire by Kyodo News",
+      "published": "2026-12-21T03:10:00+00:00",
+      "description": "U.S.-Israeli strikes on Iran picked as Kyodo News' top international story of 2026 &nbsp;&nbsp; Japan Wire by Kyodo News"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQmVDbHFpVE11V1V1bG9BS0hLOEJRMzYzdTVvUTY4eDRtS09NZVpOSjk0RU9vZDAyeTlvYTVTNGpwcVgxMlVXNjBWZE5mbnZmcGdQVzJzYmdwS2dpaGdIaVNEcGJOMGo0UnF5YlpTTHZ4Z3Nyc3U0cDlMVzVFVGE5TzFMellhLXhVMHZ1UXc0UVVoZjRuZ3ZsYWhiVVlfQnhBQmpvZDA5ZXhSUExtYlpOVF9QUzkxby0tRkdfYXkycTd5X0dPX0Uwa0RWQ1A4d9IB4AFBVV95cUxPQTdPSFNjRlBkYXZoTi1rN21PeGczWVJDaHJCTk4ybERpMEhWRGNGZ3BUWF84Z0JLdERGMjVoOVB5WFYtTFJCS1JiSW95MFhJczN5MDJCYk03anN5VzRJUzNXNnZfRFoxc0MzZkxXM1UybjBXemZLWmd2am9HLWVLS1ZLTGQ5S1BfVlZrelRfbDROUXFDSG5wVVJDZ1RZWGhjQklPOGVzREt2OUZPaEZ1NXh6WWY2bHg5ck9TVDFhS3JUTXpvOVAyVDByTFhGY1hMdzJjWkt6RzEzd3pCMmZqeg?oc=5",
+      "title": "174 ships turned back: US tightens naval blockade on Iran as USS Levin patrols Arabian Sea - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQmVDbHFpVE11V1V1bG9BS0hLOEJRMzYzdTVvUTY4eDRtS09NZVpOSjk0RU9vZDAyeTlvYTVTNGpwcVgxMlVXNjBWZE5mbnZmcGdQVzJzYmdwS2dpaGdIaVNEcGJOMGo0UnF5YlpTTHZ4Z3Nyc3U0cDlMVzVFVGE5TzFMellhLXhVMHZ1UXc0UVVoZjRuZ3ZsYWhiVVlfQnhBQmpvZDA5ZXhSUExtYlpOVF9QUzkxby0tRkdfYXkycTd5X0dPX0Uwa0RWQ1A4d9IB4AFBVV95cUxPQTdPSFNjRlBkYXZoTi1rN21PeGczWVJDaHJCTk4ybERpMEhWRGNGZ3BUWF84Z0JLdERGMjVoOVB5WFYtTFJCS1JiSW95MFhJczN5MDJCYk03anN5VzRJUzNXNnZfRFoxc0MzZkxXM1UybjBXemZLWmd2am9HLWVLS1ZLTGQ5S1BfVlZrelRfbDROUXFDSG5wVVJDZ1RZWGhjQklPOGVzREt2OUZPaEZ1NXh6WWY2bHg5ck9TVDFhS3JUTXpvOVAyVDByTFhGY1hMdzJjWkt6RzEzd3pCMmZqeg?oc=5",
+      "source": "Gulf News",
+      "published": "2026-12-21T03:05:29+00:00",
+      "description": "174 ships turned back: US tightens naval blockade on Iran as USS Levin patrols Arabian Sea &nbsp;&nbsp; Gulf News"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVVQ4WGRCMWVIUlJBc0VGS3VYbzBPQk5uSy1NOTBMRnY5bHBZWlpzYlZ5ZzR1WFNLMm9fTDc2ekFZUjVzblFHd3JIdjFlN1VGODM0azF2SjdPSkdJOEdUXzlwY0Fac2E3VTdWMWFUeTdRMzhuM0tVWnZFWVVXZWFEZw?oc=5",
+      "title": "Two Vessels Struck By Projectiles In Strait Of Hormuz - gCaptain",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVVQ4WGRCMWVIUlJBc0VGS3VYbzBPQk5uSy1NOTBMRnY5bHBZWlpzYlZ5ZzR1WFNLMm9fTDc2ekFZUjVzblFHd3JIdjFlN1VGODM0azF2SjdPSkdJOEdUXzlwY0Fac2E3VTdWMWFUeTdRMzhuM0tVWnZFWVVXZWFEZw?oc=5",
+      "source": "gCaptain",
+      "published": "2026-12-21T03:03:56+00:00",
+      "description": "Two Vessels Struck By Projectiles In Strait Of Hormuz &nbsp;&nbsp; gCaptain"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MLURscGoxQ1pMamI4UXEzZmxmX1BGR0ZYZnFVUkhmM0VTYjZucHFUZWQtemhCcWgtekl4bEZwN19Bd0lTSmdzclNBMF9ReGdoMnc?oc=5",
+      "title": "More ships hit in Hormuz as Iran seeks new routes to evade US blockade - Iran International",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MLURscGoxQ1pMamI4UXEzZmxmX1BGR0ZYZnFVUkhmM0VTYjZucHFUZWQtemhCcWgtekl4bEZwN19Bd0lTSmdzclNBMF9ReGdoMnc?oc=5",
+      "source": "Iran International",
+      "published": "2026-12-21T02:30:02+00:00",
+      "description": "More ships hit in Hormuz as Iran seeks new routes to evade US blockade &nbsp;&nbsp; Iran International"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PUlVDa3hSek9BUENqWmp0T1k5eVBRX29yM3J2SWY0alJWS0NrWFI3VkpjSVZUcl9ib01PN2JxYWVhaC1RTUdtbl90ZXFudDVqblVFUWJudXVvQ2tHNDJsOA?oc=5",
+      "title": "Iran Expands Maritime Attacks Beyond Strait of Hormuz - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PUlVDa3hSek9BUENqWmp0T1k5eVBRX29yM3J2SWY0alJWS0NrWFI3VkpjSVZUcl9ib01PN2JxYWVhaC1RTUdtbl90ZXFudDVqblVFUWJudXVvQ2tHNDJsOA?oc=5",
+      "source": "cwibc.co.id",
+      "published": "2026-12-21T02:18:28+00:00",
+      "description": "Iran Expands Maritime Attacks Beyond Strait of Hormuz &nbsp;&nbsp; cwibc.co.id"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XQVFLa3ptaHhCQTRXek1Vb1RGRGlNMDFZUGJXSUMzWDlXVTdrcTdvSTQ3NC1VMmZ3aU5tdC1WLW9VMDFSMjdsVEhVcHR4cVNRUnc?oc=5",
+      "title": "Lebanon PM floats referendum on Hezbollah arms ban after fatal Beirut shooting - Iran International",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XQVFLa3ptaHhCQTRXek1Vb1RGRGlNMDFZUGJXSUMzWDlXVTdrcTdvSTQ3NC1VMmZ3aU5tdC1WLW9VMDFSMjdsVEhVcHR4cVNRUnc?oc=5",
+      "source": "Iran International",
+      "published": "2026-12-21T01:24:21+00:00",
+      "description": "Lebanon PM floats referendum on Hezbollah arms ban after fatal Beirut shooting &nbsp;&nbsp; Iran International"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVl9SSDM4Znptc0NTb0p1MExJXzJoNXR4a29rQ1plZzZyMFhRWW5TX3hvdGtzRG5yQ1VYUldYSE11cjNKOHFDUE5oRExwaS03Q2RXWVNIbE5zTUhLUFRLbzVLaVAzek5QREJZcUh6UFh1c3BTLTdiR0RBZWN3WkJLN0U5ZGJtQ1ZnS2RSdUxvaGVoTTktenFUcXQ1bXg3RG0tMHFBUTlaUUhqNFYxQTBlY0lEMNIBuAFBVV95cUxPcC1vcVJGMTJYQmRVYzBpbFBERlBZSGR1SlI3dS1uUm9OVFpZMklwWU8wQ1hBdjNFMGVZV3E2bWJBMTlHd0NOVkxiOW9hUGtGWC1WX0lBaTNiOEw3bkpUdmU5ZmJlZmRJeWt2UFVjbm1BUk1Nelg4aXI1Sm5WejVEbGVuX2dFdkFCeVdBU001S0FOelFjNVBYQTVVRmp6d19CTlRId1VHMWpfUGZtQ1VqckFPdG0wNFlO?oc=5",
@@ -42,20 +282,28 @@
       "description": "Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops &nbsp;&nbsp; Fox News"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xZVZkSjB6ZW5IbE11Z3FHQ0YwSkc1cUFPRkIwZnZnZXBONUFCUGNtdjlkUGNoaHVpM3NrbVhyd01rUWRJdzY1bWhJbUpLQzRPdnZMckZuUEhZd09JVmp2MUhYWmZZN29EeWItc2FuVU5ELW9H?oc=5",
-      "title": "Iran closes offices nationwide for third time over gas shortage - Ticker News",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xZVZkSjB6ZW5IbE11Z3FHQ0YwSkc1cUFPRkIwZnZnZXBONUFCUGNtdjlkUGNoaHVpM3NrbVhyd01rUWRJdzY1bWhJbUpLQzRPdnZMckZuUEhZd09JVmp2MUhYWmZZN29EeWItc2FuVU5ELW9H?oc=5",
-      "source": "Ticker News",
-      "published": "2026-12-21T00:18:45+00:00",
-      "description": "Iran closes offices nationwide for third time over gas shortage &nbsp;&nbsp; Ticker News"
+      "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYzFOZVlTSnNNMG9kYV9oWHEzakhyczNLdzhIbjhFZnRGVDFrTmcwRkhFU3NCUUlpdHMyd1EzVE1yUjZ0N2VwUEhyRFhTZzFLRnc1NWNJYWhZVW81RkR4aGJTdFpWTWJoa3Q0cHp1UUtSSGtvdFdpWUpkdnRibUoydllRS01OZEpPVWxJdnRYMG1HWUNGZGhYaWNJeWMxRldmc2lGNUhSblZQbFNYTVRpd3BIVlRvRUJTUTVOem9xbE0xYV82ZXfSAdgBQVVfeXFMUHhqa0hGUExjOTREdTF3VXROME5uaVdxVjV2UndpbzBxSDFrMmNkYkdlclpmOS15Z2k1dThTUVROa2w4bGxaMXZWcWNQN25Pa3F6ZFpyYVdpNGw0bFJ4a3g2aVhXeXhnV2tUMDEwd0dPZVZyWVM2YW9CcHh1VkxIVlZ5cGs1UUtkMHBqNnpyMmpwV25NVkhlWHA1SjZ2WFRnM0ZIQWZKczJwdERXV240OS1nMTRDRkUwTmtnRFNYRTNpX3JGZ005R19zN0gtcXFlNnV5WGxSX1Z4?oc=5",
+      "title": "UKMTO reports projectile strike on bulk carrier in Strait of Hormuz, fire breaks out - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYzFOZVlTSnNNMG9kYV9oWHEzakhyczNLdzhIbjhFZnRGVDFrTmcwRkhFU3NCUUlpdHMyd1EzVE1yUjZ0N2VwUEhyRFhTZzFLRnc1NWNJYWhZVW81RkR4aGJTdFpWTWJoa3Q0cHp1UUtSSGtvdFdpWUpkdnRibUoydllRS01OZEpPVWxJdnRYMG1HWUNGZGhYaWNJeWMxRldmc2lGNUhSblZQbFNYTVRpd3BIVlRvRUJTUTVOem9xbE0xYV82ZXfSAdgBQVVfeXFMUHhqa0hGUExjOTREdTF3VXROME5uaVdxVjV2UndpbzBxSDFrMmNkYkdlclpmOS15Z2k1dThTUVROa2w4bGxaMXZWcWNQN25Pa3F6ZFpyYVdpNGw0bFJ4a3g2aVhXeXhnV2tUMDEwd0dPZVZyWVM2YW9CcHh1VkxIVlZ5cGs1UUtkMHBqNnpyMmpwV25NVkhlWHA1SjZ2WFRnM0ZIQWZKczJwdERXV240OS1nMTRDRkUwTmtnRFNYRTNpX3JGZ005R19zN0gtcXFlNnV5WGxSX1Z4?oc=5",
+      "source": "Gulf News",
+      "published": "2026-12-20T23:46:20+00:00",
+      "description": "UKMTO reports projectile strike on bulk carrier in Strait of Hormuz, fire breaks out &nbsp;&nbsp; Gulf News"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY21SdHVhTDI0bkZSVW45THFQYS1peWF0OGtzVDlvdVlUMjFISGlEVlQ5QUZpY2RfbnRFTkV1LUJqMURQTFlnMllUUlFtTlMtR0c2VmFURjhnRmlpS203SU95bzBkRjlRajlLSFk1enpzaGZHWElOWmV4YlowX3pkOWFDZ2RwZEw0TVE0aGRtQU5CcWdhZFdxcTVzdFRUa3Vr?oc=5",
-      "title": "Iran Local Media Label Explosion Near Tehran as Assassination - ASHARQ AL-AWSAT English",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY21SdHVhTDI0bkZSVW45THFQYS1peWF0OGtzVDlvdVlUMjFISGlEVlQ5QUZpY2RfbnRFTkV1LUJqMURQTFlnMllUUlFtTlMtR0c2VmFURjhnRmlpS203SU95bzBkRjlRajlLSFk1enpzaGZHWElOWmV4YlowX3pkOWFDZ2RwZEw0TVE0aGRtQU5CcWdhZFdxcTVzdFRUa3Vr?oc=5",
-      "source": "ASHARQ AL-AWSAT English",
-      "published": "2026-12-20T21:45:00+00:00",
-      "description": "Iran Local Media Label Explosion Near Tehran as Assassination &nbsp;&nbsp; ASHARQ AL-AWSAT English"
+      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONGRidW1ISm54X1JndGNFc2t5NlpObGFPeWdLTHpIYjlnamhMd1M5a2c2dXp6N3Z5cmRQeWZCUUlCZmFiWjRYWjZFUl9CLUFLNXBnczlNZzNkX1VIU1pNRWFQUWNiNWdUNncwc3FjVHhLUmdicnpnSnBBNGl0eV9OMm92a1lUUl82OXFVbUE4RWhtamh1bFdlVnNZLTFJNGNFRkNjSzNjcm01dmM3WW5vUVBkRdIBxgFBVV95cUxOZTZ5UVBEUUtLT241ZU1aVmdLeDBjUklWVjM3Z0tiNE1RMTFPZmd6MmFsRGRLVUF2Wmd6akhqbnpUdDRZVFNWajlDdDgyLTNPYlcwNkxnZXNaZHRfX0tISlFoeTE1ZHFSQUhBVUV4UXlULVZTcWtEaW82Z3JBcDA2dm5DY3ZRMTlFOFZSTjhDSG5vcWhsY09jSlJyRmN4MV9sZ1RwZDFpdnpSVUhjMmdjMC1KSzdkQ21FM2todFNFNm5rb2NiaEE?oc=5",
+      "title": "Rubio says Strait of Hormuz '80% restored', credits Trump and US military - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONGRidW1ISm54X1JndGNFc2t5NlpObGFPeWdLTHpIYjlnamhMd1M5a2c2dXp6N3Z5cmRQeWZCUUlCZmFiWjRYWjZFUl9CLUFLNXBnczlNZzNkX1VIU1pNRWFQUWNiNWdUNncwc3FjVHhLUmdicnpnSnBBNGl0eV9OMm92a1lUUl82OXFVbUE4RWhtamh1bFdlVnNZLTFJNGNFRkNjSzNjcm01dmM3WW5vUVBkRdIBxgFBVV95cUxOZTZ5UVBEUUtLT241ZU1aVmdLeDBjUklWVjM3Z0tiNE1RMTFPZmd6MmFsRGRLVUF2Wmd6akhqbnpUdDRZVFNWajlDdDgyLTNPYlcwNkxnZXNaZHRfX0tISlFoeTE1ZHFSQUhBVUV4UXlULVZTcWtEaW82Z3JBcDA2dm5DY3ZRMTlFOFZSTjhDSG5vcWhsY09jSlJyRmN4MV9sZ1RwZDFpdnpSVUhjMmdjMC1KSzdkQ21FM2todFNFNm5rb2NiaEE?oc=5",
+      "source": "Gulf News",
+      "published": "2026-12-20T22:09:00+00:00",
+      "description": "Rubio says Strait of Hormuz '80% restored', credits Trump and US military &nbsp;&nbsp; Gulf News"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZaFJ3ZkQwUVZHWks5dmhhcTJJVC02LVJ5N1dfV2dDcjVIcGdCLWpGTWlqbWs1cE1Ha05IRGdmaFNKVzNTMGRTaVpmZUNTWGRGVGc?oc=5",
+      "title": "Israel’s former defense minister backs further strikes on Iran but not now - Iran International",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZaFJ3ZkQwUVZHWks5dmhhcTJJVC02LVJ5N1dfV2dDcjVIcGdCLWpGTWlqbWs1cE1Ha05IRGdmaFNKVzNTMGRTaVpmZUNTWGRGVGc?oc=5",
+      "source": "Iran International",
+      "published": "2026-12-20T21:48:59+00:00",
+      "description": "Israel’s former defense minister backs further strikes on Iran but not now &nbsp;&nbsp; Iran International"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pcDFjMkhNRGl3eHZyUEJVQzFMNGJwb0hyWjRRTlprS3pxcTdrSEpEMWs2WDNVbmxMcFA0Q1IxMEJHQ2Ffd0cyYmFXU2FwSjV1ZFJDNzZxNFc3NHFlTzluQ3U1c2dISnUwMFlfQg?oc=5",
@@ -82,20 +330,20 @@
       "description": "Eisenkot reportedly seeking to build joint Iran strategy with Trump, hopes to visit US again in coming weeks &nbsp;&nbsp; The Times of Israel"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNWhkLUVZTUxGWHhUbFM1QU04WXVCQUtXRXNpWE9sQ0JQeHhkYmwwYThKU2NiZEUtdW83c08tTGdiUHpKUG5uc3JMdlpCcDkxbTA2OEVma2FxMDZHb01tOFlneU1kWS1Dd2RSUjVLVEFNLXJyWGZKcmxmeHU1TmdTbVVKdUhVbTZobkJMX2Nab1RRc0h2UDNDSWxzQno4WkZ0cTlLRkJ1d21yRExFOXhNYmg1c1cxYTluVDRqUUFnTEk0Z3FTdTBlMUhMRmxYeHNFdlptNE1LWmNnV3d20gHiAUFVX3lxTE1yVlQ4RlRSZ3o4eE1TU092dUFLcUFVTHlWTHprYVNVUURfZlptU0pKQzdaNGhxOEU0Mmd3cjVoMWVFVTByb1FiQi1GZ216LXUyYmtjS2kyNUZoa1lXSVJwa2YyU2dLU1phOXdWakFyckR6clpXOGt3S0NTZ2FiaXhpdmpPTFdOcURPNVNaWmdTQ280M0lWN3JkNDBwWTh2aU1iZGFfV2Yzc0tLZFZCZzVvUVBVa2Z1ZVVMZHp1MnEzdUdwQVJZbUVGVFlFeGk5dDk2bWN3VzVMQVgtVE9XNVRsQlE?oc=5",
-      "title": "Iran-US war: Tehran face new threat, arrests over 25, warns US of 'civilisational war' - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNWhkLUVZTUxGWHhUbFM1QU04WXVCQUtXRXNpWE9sQ0JQeHhkYmwwYThKU2NiZEUtdW83c08tTGdiUHpKUG5uc3JMdlpCcDkxbTA2OEVma2FxMDZHb01tOFlneU1kWS1Dd2RSUjVLVEFNLXJyWGZKcmxmeHU1TmdTbVVKdUhVbTZobkJMX2Nab1RRc0h2UDNDSWxzQno4WkZ0cTlLRkJ1d21yRExFOXhNYmg1c1cxYTluVDRqUUFnTEk0Z3FTdTBlMUhMRmxYeHNFdlptNE1LWmNnV3d20gHiAUFVX3lxTE1yVlQ4RlRSZ3o4eE1TU092dUFLcUFVTHlWTHprYVNVUURfZlptU0pKQzdaNGhxOEU0Mmd3cjVoMWVFVTByb1FiQi1GZ216LXUyYmtjS2kyNUZoa1lXSVJwa2YyU2dLU1phOXdWakFyckR6clpXOGt3S0NTZ2FiaXhpdmpPTFdOcURPNVNaWmdTQ280M0lWN3JkNDBwWTh2aU1iZGFfV2Yzc0tLZFZCZzVvUVBVa2Z1ZVVMZHp1MnEzdUdwQVJZbUVGVFlFeGk5dDk2bWN3VzVMQVgtVE9XNVRsQlE?oc=5",
-      "source": "The Economic Times",
-      "published": "2026-12-20T19:21:55+00:00",
-      "description": "Iran-US war: Tehran face new threat, arrests over 25, warns US of 'civilisational war' &nbsp;&nbsp; The Economic Times"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMVJRbTNTOG1jQmI4RjlfUmtpUmV4ZnRjUE5QZjd1MDYybFdkSnY3YzJQZmdZd2RWY1FKdE1OUTYwVEJzUlpkRnZDZVlMWVhURmNlbVc1UjUwWW1iMFBLSmFXTTZFdGpzWUNVQkdJeDJoc3FKZGptdGs2eU9PVEdqclJabEp1c1I5bmxXeVB2djg1bjZ5?oc=5",
       "title": "Deadly car explosion in Iran labelled 'targeted assassination' - ABC News & Headlines – Australian Broadcasting Corporation",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMVJRbTNTOG1jQmI4RjlfUmtpUmV4ZnRjUE5QZjd1MDYybFdkSnY3YzJQZmdZd2RWY1FKdE1OUTYwVEJzUlpkRnZDZVlMWVhURmNlbVc1UjUwWW1iMFBLSmFXTTZFdGpzWUNVQkdJeDJoc3FKZGptdGs2eU9PVEdqclJabEp1c1I5bmxXeVB2djg1bjZ5?oc=5",
       "source": "ABC News & Headlines – Australian Broadcasting Corporation",
       "published": "2026-12-20T19:02:13+00:00",
       "description": "Deadly car explosion in Iran labelled 'targeted assassination' &nbsp;&nbsp; ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yOWc4aHdkVXJEeEZVQWU0aGN5T0d6WkFrTTFzcGh4ZVo4YW56YlpFbkhjczNEVjZTcERlcHhIUFl1QmhRa1lJZ1BfVVpLRTVaVWFScVpsYWVvNDZLYllNRUdYZTFsaVhQbWJyUVFKWQ?oc=5",
+      "title": "Hormuz shipping risks test India’s oil supply routes - https://www.newsage.in/",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yOWc4aHdkVXJEeEZVQWU0aGN5T0d6WkFrTTFzcGh4ZVo4YW56YlpFbkhjczNEVjZTcERlcHhIUFl1QmhRa1lJZ1BfVVpLRTVaVWFScVpsYWVvNDZLYllNRUdYZTFsaVhQbWJyUVFKWQ?oc=5",
+      "source": "https://www.newsage.in/",
+      "published": "2026-12-20T18:18:39+00:00",
+      "description": "Hormuz shipping risks test India’s oil supply routes &nbsp;&nbsp; https://www.newsage.in/"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMXBOSGpqM2k4bEQ3UnM1QzI0NXBIbVZnTk5sdmJibFR1TFFxMTR5aU8tSkE0SGtsREI5eWxYZ0NsZmstUG14WGFNUnFseURPMHJvYUhuVWJ6NGs3b0l4bkV0SVFfZW5aSjFkSldaSXJWR1JoRGJwMGNCYW1jZTlHazVtUnREVWNNYXhBVlh0aXBHSnk50gGXAUFVX3lxTE1Sbjkzc0IwOEx3V2FPbXE2UlJjaWk3MjVUMWV0REp3TFJEbE1OLUtINUNVcEg3U3NXNV9YcldkTTEtYXRzYWhLUkYyX3VNWlc4ZTR5Y3JwTTQxUjlIVF85cjZDVF9MMlZRZTdnMXREdE9IM0RfOTFRNi1TRVlpRGxCTzlvMjNTTEgyTXlTbVBSZW9mY0otNVU?oc=5",
@@ -106,6 +354,22 @@
       "description": "Explosions In Village West Of Tehran Kill Senior Technology Expert, Iranian Media Report &nbsp;&nbsp; Radio Free Europe/Radio Liberty"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY3NMTXFlT0JoUDNoa01CcWRpYVF1QWtDVjRFTEdmM0swa21CY1FzeE1oQ0RqU0E5V05xV3MwTlRwc0NNVWZpMFBRcjRGb01ycS1lRFBXT3FYSFMydVo4cVF3MjM2bmFJcGFwbVAzWlFuYXZRRHRyUHpDc2ZQdFMzWnlDR0ZodXNkTWpUSVByX0lmYjNuWmhkTHpMOEJqWVZpeC1ZS3JIRG05Nm14dWVnNWRZMjd6dzZybDQzci1pVGJ0bDdt?oc=5",
+      "title": "Drone strike disrupts oil pumping in southern Iraq - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY3NMTXFlT0JoUDNoa01CcWRpYVF1QWtDVjRFTEdmM0swa21CY1FzeE1oQ0RqU0E5V05xV3MwTlRwc0NNVWZpMFBRcjRGb01ycS1lRFBXT3FYSFMydVo4cVF3MjM2bmFJcGFwbVAzWlFuYXZRRHRyUHpDc2ZQdFMzWnlDR0ZodXNkTWpUSVByX0lmYjNuWmhkTHpMOEJqWVZpeC1ZS3JIRG05Nm14dWVnNWRZMjd6dzZybDQzci1pVGJ0bDdt?oc=5",
+      "source": "Euronews.com",
+      "published": "2026-12-20T18:04:32+00:00",
+      "description": "Drone strike disrupts oil pumping in southern Iraq &nbsp;&nbsp; Euronews.com"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5aU1KazN2YWxTNUZKanVJd3FPQW84dDRtdlV4bW9qLWM0UUg1UHJLeWd2VHFsal91czhmQ0FtT3ZwbmhBMEsxVHhtT1BWY0d2cHZhMThQSQ?oc=5",
+      "title": "Europe and Iran are engaged in a shadow war, and Tehran is winning – opinion - The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5aU1KazN2YWxTNUZKanVJd3FPQW84dDRtdlV4bW9qLWM0UUg1UHJLeWd2VHFsal91czhmQ0FtT3ZwbmhBMEsxVHhtT1BWY0d2cHZhMThQSQ?oc=5",
+      "source": "The Jerusalem Post",
+      "published": "2026-12-20T17:49:28+00:00",
+      "description": "Europe and Iran are engaged in a shadow war, and Tehran is winning – opinion &nbsp;&nbsp; The Jerusalem Post"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BaHViQkI1RHQwOTlQTXZad3g0MG9lSUdqZ3d2bExBNlJQNDNJX2hRMlZ1ZmpOc3ZXZ255ci1Sa0I3Z01vcmRKOWlVNEJJamYwN21ENkhpU296Unl4ckphWjFDeWVmbC1Fak8wQ3Bn?oc=5",
       "title": "Israel needs help of EU to defeat Iranian ballistic missile threat long-term - The Jerusalem Post",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BaHViQkI1RHQwOTlQTXZad3g0MG9lSUdqZ3d2bExBNlJQNDNJX2hRMlZ1ZmpOc3ZXZ255ci1Sa0I3Z01vcmRKOWlVNEJJamYwN21ENkhpU296Unl4ckphWjFDeWVmbC1Fak8wQ3Bn?oc=5",
@@ -114,20 +378,20 @@
       "description": "Israel needs help of EU to defeat Iranian ballistic missile threat long-term &nbsp;&nbsp; The Jerusalem Post"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xN3BWSGNxempYNjFyZzBZeGQ5TUZieHJwZEZ4dXlHdHFUcVpuZFBWX1RFbk9nNHJTNXVhUk9qQUw2QkJic3RRY2xLNmpzbldyVFZXczRB?oc=5",
-      "title": "Iran ramps up tanker attacks in Strait of Hormuz as 8 vessels hit in 24 hours - Fox News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xN3BWSGNxempYNjFyZzBZeGQ5TUZieHJwZEZ4dXlHdHFUcVpuZFBWX1RFbk9nNHJTNXVhUk9qQUw2QkJic3RRY2xLNmpzbldyVFZXczRB?oc=5",
-      "source": "Fox News",
-      "published": "2026-12-20T15:52:46+00:00",
-      "description": "Iran ramps up tanker attacks in Strait of Hormuz as 8 vessels hit in 24 hours &nbsp;&nbsp; Fox News"
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzTDVOWW1YTzUwVUFEZFg4cXBWQWlqVmZreFllemtNVnNxMlVEal9SNTVmQS0xTFpsR1c1cDQwS1prSVlGcGxNeEdhQm9Pd3huNnc?oc=5",
+      "title": "Netanyahu postpones planned statement on Iran – Israeli media - Iran International",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzTDVOWW1YTzUwVUFEZFg4cXBWQWlqVmZreFllemtNVnNxMlVEal9SNTVmQS0xTFpsR1c1cDQwS1prSVlGcGxNeEdhQm9Pd3huNnc?oc=5",
+      "source": "Iran International",
+      "published": "2026-12-20T16:08:09+00:00",
+      "description": "Netanyahu postpones planned statement on Iran – Israeli media &nbsp;&nbsp; Iran International"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTMG1FdTZJSVpqem41UGRSXzhCUVk5UHdIem5xSTlEVnJON3VzbkpjRl9EazNXWG41SDVLeXlsRHdqQ09FakJRb1hORjl1TWNVVVE?oc=5",
-      "title": "Iran arrests investigative journalist known for exposing corruption - Iran International",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTMG1FdTZJSVpqem41UGRSXzhCUVk5UHdIem5xSTlEVnJON3VzbkpjRl9EazNXWG41SDVLeXlsRHdqQ09FakJRb1hORjl1TWNVVVE?oc=5",
-      "source": "Iran International",
-      "published": "2026-12-20T15:18:43+00:00",
-      "description": "Iran arrests investigative journalist known for exposing corruption &nbsp;&nbsp; Iran International"
+      "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONC1nS2txS0dOX24tazhUanFNcXZZcnFBVzNGOWxHQ0dxNXFpTnBBT1RCOGxnMzdhWS02NFdnbnVOaWVUZk9SOG1DVEp0b1NicUNIREZEOGtUSHE4YTVHVnV4YzhULVNhVmNoZ2VBeDZIU3JoUzFydlh6dzhVVFFIczZMTUxGY1Jvb1VEM1JJNGktX0JYLXMwY2g3RjQ5X0NqdzBvbFdRZnVScEVnR1B3Qmk1UnlCSnQyU0IyXzB4WnFHVW_SAdYBQVVfeXFMUGNlWG1hdzV5OUpXQ1hxbnVuc3ZGeFctX09BRlJDWW9XVEhmRzZjUVFoLWlmbEtpbDdMeG5BRVJScmp0d0RyeFBfSzJidFlVNldQTzNMSWhpQkE0Uk5Kal84UzNaaEtsVkM0VnRESlMtM09aS244a01NXzJNSFQxWDJhLXR4cWtnMExDOTVnV0JSTXZjM0pRMFF5LWZoX3VFT211aUlRenFYOHNmdzNiWG5oU1R2V3lNSTJIMExVbmItUEtkZ2t1T3hkWDdVT2Zid3UxT3hHUQ?oc=5",
+      "title": "IRGC harassment 'persists' in Hormuz, shipping remains subdued: Maritime monitor - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONC1nS2txS0dOX24tazhUanFNcXZZcnFBVzNGOWxHQ0dxNXFpTnBBT1RCOGxnMzdhWS02NFdnbnVOaWVUZk9SOG1DVEp0b1NicUNIREZEOGtUSHE4YTVHVnV4YzhULVNhVmNoZ2VBeDZIU3JoUzFydlh6dzhVVFFIczZMTUxGY1Jvb1VEM1JJNGktX0JYLXMwY2g3RjQ5X0NqdzBvbFdRZnVScEVnR1B3Qmk1UnlCSnQyU0IyXzB4WnFHVW_SAdYBQVVfeXFMUGNlWG1hdzV5OUpXQ1hxbnVuc3ZGeFctX09BRlJDWW9XVEhmRzZjUVFoLWlmbEtpbDdMeG5BRVJScmp0d0RyeFBfSzJidFlVNldQTzNMSWhpQkE0Uk5Kal84UzNaaEtsVkM0VnRESlMtM09aS244a01NXzJNSFQxWDJhLXR4cWtnMExDOTVnV0JSTXZjM0pRMFF5LWZoX3VFT211aUlRenFYOHNmdzNiWG5oU1R2V3lNSTJIMExVbmItUEtkZ2t1T3hkWDdVT2Zid3UxT3hHUQ?oc=5",
+      "source": "Gulf News",
+      "published": "2026-12-20T15:34:27+00:00",
+      "description": "IRGC harassment 'persists' in Hormuz, shipping remains subdued: Maritime monitor &nbsp;&nbsp; Gulf News"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzbF80WG1iWDZqS0ZRU0RvdGNSM2J6QlJtcWhWTUJmUTBWS3dPdVhiZWtaQlhuT01Oc1pZa1hSX2JIVi1Xcl8yWkIteXQxT2o1VkE?oc=5",
@@ -138,12 +402,12 @@
       "description": "Car blast near Tehran kills tech firm manager in suspected assassination &nbsp;&nbsp; Iran International"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVJtLUVIZjFHWDNCYVc2UFl2RXlaNER4WmM3LUMyRHBGWnI1c1l4NlhRUnptc01UM1k2dU91SXJNc1c4NnZJMURmS01BLUJETkQ1bEx2YmZ2WnFHbEpXRnhRVFRhdUUyM1dmQkd2R3NsVHZra3RXck0zbURTXzZlcWJFcmpfQnJxNlBMZ1pnYXI5SDBESl9MQnBHdU5ubEdieUNGcENQMmgtSWhjUnFzTGVWeGPSAboBQVVfeXFMUG1tNUlycWZ6eEpIa25IcW9RV0pFMkVnOFI3bndWOFM1ejFjSXBLLTZFTEdPdUxOa2JDT1RKU3pUbFd2Q1FtZ2ZsWkkyX1NOaTJNVFByaWJGRlhBOEJ2c2pXdWpYbzZ2OUgtZmUwMU9HLW9feTdNMkV6QkF6ZERlV1YyN29QN05tNXNIQVBNWHU0TG5pN2g2OUNnaE9XeVBMYUNBbXlPd01XcTFvWGtHV28wUG9NT2Z1OEN3?oc=5",
-      "title": "Iranian ‘technological specialist’ killed in allegedly targeted car blast near Tehran - The Times of Israel",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVJtLUVIZjFHWDNCYVc2UFl2RXlaNER4WmM3LUMyRHBGWnI1c1l4NlhRUnptc01UM1k2dU91SXJNc1c4NnZJMURmS01BLUJETkQ1bEx2YmZ2WnFHbEpXRnhRVFRhdUUyM1dmQkd2R3NsVHZra3RXck0zbURTXzZlcWJFcmpfQnJxNlBMZ1pnYXI5SDBESl9MQnBHdU5ubEdieUNGcENQMmgtSWhjUnFzTGVWeGPSAboBQVVfeXFMUG1tNUlycWZ6eEpIa25IcW9RV0pFMkVnOFI3bndWOFM1ejFjSXBLLTZFTEdPdUxOa2JDT1RKU3pUbFd2Q1FtZ2ZsWkkyX1NOaTJNVFByaWJGRlhBOEJ2c2pXdWpYbzZ2OUgtZmUwMU9HLW9feTdNMkV6QkF6ZERlV1YyN29QN05tNXNIQVBNWHU0TG5pN2g2OUNnaE9XeVBMYUNBbXlPd01XcTFvWGtHV28wUG9NT2Z1OEN3?oc=5",
-      "source": "The Times of Israel",
-      "published": "2026-12-20T14:48:00+00:00",
-      "description": "Iranian ‘technological specialist’ killed in allegedly targeted car blast near Tehran &nbsp;&nbsp; The Times of Israel"
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHSHZaRlhWcGdqcXdubC1JNlFVLWtiTWhGWGFWTkhtd1gyelNfUDllaDBuQ3o2VWtOOTh3YU5CTG0zcUU1TGVHNDQ0UmlwU0poV2c?oc=5",
+      "title": "Iranian official urges caution as probe continues into suspected assassination - Iran International",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHSHZaRlhWcGdqcXdubC1JNlFVLWtiTWhGWGFWTkhtd1gyelNfUDllaDBuQ3o2VWtOOTh3YU5CTG0zcUU1TGVHNDQ0UmlwU0poV2c?oc=5",
+      "source": "Iran International",
+      "published": "2026-12-20T14:21:00+00:00",
+      "description": "Iranian official urges caution as probe continues into suspected assassination &nbsp;&nbsp; Iran International"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaWQzYlViS2FELUZ4WkpGZ3lkaXI0QndDSXRJVlFYbFRYdjFmVWpCR0x4dXZ1M1hqM2tTLWFXMTBTZDZ6SkVJM0hiOE1IeVY3TmVBUHZTV1Z2M0wwUjVQRHJSeU1IdElDVVZHOWZ3dGVjTkZwMUdUa21ELXdnai1hTlhMTTFLUQ?oc=5",
@@ -170,6 +434,14 @@
       "description": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says &nbsp;&nbsp; CNBC"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbDFiWnhvRjYtT0hTU2htcEVfdUgyX1ZmOFlQTTlsM1J3emdGRzZxajMzaVdudFU4MmExNjhQYlNjSjl0QVU3eEhnc1BNa1ZMc00tQzRyMTNCNXBoTThoaWItc1c2R2VDVl9Lb01XbkhFQl95YjExVGZhVExlQU5veEFaSXZOcmstd2lEVktNOTNyRmxnemc2SE10blNVUGNlOVhqZWJ6WjBubE9GRVVTQm930gG3AUFVX3lxTE8xQ2hsVHA0NmRuN3pKNFRBanNOcFBwRS16azZzb0t2dHVQTjJCWFVFeXBXZDVSVG5mMGtpOEJzeE1vZXhpYjFSVS1aNTdUS3EwTUxlb0dabE5oTzRRei1Ebk9neHVhVE9rdlRYSTlweUY1WFNSaGxWSmNUanM1RzRqR0Q3LXFrdGduU2JDZDhPekZHcFp4WG1RWjdWcFJ6bUZiUVNsQS1pS25NOVk4RUxMT1Q4T3JfVQ?oc=5",
+      "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbDFiWnhvRjYtT0hTU2htcEVfdUgyX1ZmOFlQTTlsM1J3emdGRzZxajMzaVdudFU4MmExNjhQYlNjSjl0QVU3eEhnc1BNa1ZMc00tQzRyMTNCNXBoTThoaWItc1c2R2VDVl9Lb01XbkhFQl95YjExVGZhVExlQU5veEFaSXZOcmstd2lEVktNOTNyRmxnemc2SE10blNVUGNlOVhqZWJ6WjBubE9GRVVTQm930gG3AUFVX3lxTE8xQ2hsVHA0NmRuN3pKNFRBanNOcFBwRS16azZzb0t2dHVQTjJCWFVFeXBXZDVSVG5mMGtpOEJzeE1vZXhpYjFSVS1aNTdUS3EwTUxlb0dabE5oTzRRei1Ebk9neHVhVE9rdlRYSTlweUY1WFNSaGxWSmNUanM1RzRqR0Q3LXFrdGduU2JDZDhPekZHcFp4WG1RWjdWcFJ6bUZiUVNsQS1pS25NOVk4RUxMT1Q4T3JfVQ?oc=5",
+      "source": "Al Jazeera",
+      "published": "2026-12-20T12:52:34+00:00",
+      "description": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats &nbsp;&nbsp; Al Jazeera"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zTlpSZ2tHMnRWWWtmRGU2TlJPanNTanN1QXBqMmNic0ZpOGpHSTJ2TkRVMjBzR1I1YjhGWDZSWWhBZmRLZkFhVXBhZTdRR0k4LXc?oc=5",
       "title": "Iran orders nationwide closure of government offices to save energy - Iran International",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zTlpSZ2tHMnRWWWtmRGU2TlJPanNTanN1QXBqMmNic0ZpOGpHSTJ2TkRVMjBzR1I1YjhGWDZSWWhBZmRLZkFhVXBhZTdRR0k4LXc?oc=5",
@@ -178,28 +450,12 @@
       "description": "Iran orders nationwide closure of government offices to save energy &nbsp;&nbsp; Iran International"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0SDdLSWNJYjgyeVY0SElBckFHa2pzLTN1RERNQVVXUVRiTVVVVjA2RHNfSGNiZndiaV90RkZoVU1GR1Q2QTNxU3A4MHgyUnk3OFE?oc=5",
-      "title": "Senior technology specialist and driver assassinated near Tehran - IRGC outlet - Iran International",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0SDdLSWNJYjgyeVY0SElBckFHa2pzLTN1RERNQVVXUVRiTVVVVjA2RHNfSGNiZndiaV90RkZoVU1GR1Q2QTNxU3A4MHgyUnk3OFE?oc=5",
-      "source": "Iran International",
-      "published": "2026-12-20T12:33:52+00:00",
-      "description": "Senior technology specialist and driver assassinated near Tehran - IRGC outlet &nbsp;&nbsp; Iran International"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHR4V0tSMmNSZTllNjNPanVhWUJqWnlrN2UtUkNIYnZHX3N4dTVHb3NGSThqQ1E3bmhXNGMwUFI2TXNEcVlfRHFtRzQwRjlLTHdmZ1VJUDVnYTMzNWZzRkN1UnMwdkU1X1BwSW12ZGZYZWNRSVFlNEk5aF9LNnU4MVBYNS1JZncwbFFOMklCcFVHVWtNLWZqMUxnLTVqVjNnLVM1emhIblh1cTNsNTQzVFVGc0lyQlFz0gG-AUFVX3lxTE13LUNldkRMTWd3SDlWdGFMRFM5aDhHNHA0QTlQdTlNc1gzdTNRalladzY0Zm9LWndwa1VjVXRxbG1kTFU1M1pPeFZzNXVxMll4ZHo0SFBka0dET1ladWwydTVSYWQzSjJYWWRKazljSWFKUUtQODJKUzBWeFVmMEphQnhsd2p5RzJsLU1JcXNPYmlLN2VxWkY2dzJEdjhZY0RxSk9kZE1uTlFSaHRzRHNrazJQeTF2OGdIb0pHd3c?oc=5",
-      "title": "Iran war updates: Iranian ‘specialist assassinated’; 1 killed in Beirut - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHR4V0tSMmNSZTllNjNPanVhWUJqWnlrN2UtUkNIYnZHX3N4dTVHb3NGSThqQ1E3bmhXNGMwUFI2TXNEcVlfRHFtRzQwRjlLTHdmZ1VJUDVnYTMzNWZzRkN1UnMwdkU1X1BwSW12ZGZYZWNRSVFlNEk5aF9LNnU4MVBYNS1JZncwbFFOMklCcFVHVWtNLWZqMUxnLTVqVjNnLVM1emhIblh1cTNsNTQzVFVGc0lyQlFz0gG-AUFVX3lxTE13LUNldkRMTWd3SDlWdGFMRFM5aDhHNHA0QTlQdTlNc1gzdTNRalladzY0Zm9LWndwa1VjVXRxbG1kTFU1M1pPeFZzNXVxMll4ZHo0SFBka0dET1ladWwydTVSYWQzSjJYWWRKazljSWFKUUtQODJKUzBWeFVmMEphQnhsd2p5RzJsLU1JcXNPYmlLN2VxWkY2dzJEdjhZY0RxSk9kZE1uTlFSaHRzRHNrazJQeTF2OGdIb0pHd3c?oc=5",
-      "source": "Al Jazeera",
-      "published": "2026-12-20T12:12:04+00:00",
-      "description": "Iran war updates: Iranian ‘specialist assassinated’; 1 killed in Beirut &nbsp;&nbsp; Al Jazeera"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNjNET3gzbkZ4QVVuQlVlWGZXQnFBR3JxSHBBXzhaeF96U1VEa0R1aERtTDkxR2hpZm5pZjdKU0hSb3Vqc3V2N2xYU0FRNnlfNTh4d2V5dWc5bTE4OW56TmQtRjRLSGM4M3hGb3VmY2Z2dzllSndYOFMzckFCN3dPZDk3LS1sX290VlJwam00b0lQUGhXZDg0OdIBngFBVV95cUxOeUl2V0p4YVkzWi16RGNDblZRMkNJZjVzVkZzaEh5TmNVMlptN1ZmT2NYejl5Qkljcmhid3E2WTVvcjVjeERwaml2QUlBOUFNalMyRVN1T1hXeVNuT09CcktyUDU5ZU5ER0t2YU9LdEZ3UTN2d1MyRHBrTmI0S1NGNDRiOG4yendjMXpmVHpnQ0o5czA4WFVxOHJCNVN0QQ?oc=5",
-      "title": "How severe is Iran’s energy crisis as winter sets in? - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNjNET3gzbkZ4QVVuQlVlWGZXQnFBR3JxSHBBXzhaeF96U1VEa0R1aERtTDkxR2hpZm5pZjdKU0hSb3Vqc3V2N2xYU0FRNnlfNTh4d2V5dWc5bTE4OW56TmQtRjRLSGM4M3hGb3VmY2Z2dzllSndYOFMzckFCN3dPZDk3LS1sX290VlJwam00b0lQUGhXZDg0OdIBngFBVV95cUxOeUl2V0p4YVkzWi16RGNDblZRMkNJZjVzVkZzaEh5TmNVMlptN1ZmT2NYejl5Qkljcmhid3E2WTVvcjVjeERwaml2QUlBOUFNalMyRVN1T1hXeVNuT09CcktyUDU5ZU5ER0t2YU9LdEZ3UTN2d1MyRHBrTmI0S1NGNDRiOG4yendjMXpmVHpnQ0o5czA4WFVxOHJCNVN0QQ?oc=5",
-      "source": "Al Jazeera",
-      "published": "2026-12-20T12:09:44+00:00",
-      "description": "How severe is Iran’s energy crisis as winter sets in? &nbsp;&nbsp; Al Jazeera"
+      "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWWtMWlJTX210cy13V2Z0U2pLT1dNTjNsWjVoUTZtNHhVaHhhQUZjTVhCZ0Z2Nzg4aGZlMVVfTExnbTYzNlVBaWpVRGNUYUxxQW9EY3IyUVhHLVBRbjk4d05EYXlMMThhWXdxUTJnQ3IzUDd3d3c2RnJxeW9oSTZ6ejBmS3U0bU9BeWVmbVpySFNQX2xTZDVj?oc=5",
+      "title": "Where Iran has attacked ships in the Strait of Hormuz and the Persian Gulf - وكالة فيديو الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWWtMWlJTX210cy13V2Z0U2pLT1dNTjNsWjVoUTZtNHhVaHhhQUZjTVhCZ0Z2Nzg4aGZlMVVfTExnbTYzNlVBaWpVRGNUYUxxQW9EY3IyUVhHLVBRbjk4d05EYXlMMThhWXdxUTJnQ3IzUDd3d3c2RnJxeW9oSTZ6ejBmS3U0bU9BeWVmbVpySFNQX2xTZDVj?oc=5",
+      "source": "وكالة فيديو الإخبارية",
+      "published": "2026-12-20T12:25:40+00:00",
+      "description": "Where Iran has attacked ships in the Strait of Hormuz and the Persian Gulf &nbsp;&nbsp; وكالة فيديو الإخبارية"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUDVyQ2pnWXV5UTV6ak1nVUVNRlpCendBbGloVlo5TnBWTGJDRHFPRnhTOTRFX2lPN3ZkZmVLa1hpc1lzcVJRWE9zX3VKaEpHYWFfYWxRTFZTWkFuSVhNUlU5akMxWDhlbDhOS3NUcWEzaFhHWFJ6T0FfR1l0dVR3VWVpM2w1OWxuZFk5dHo4Tm9qaU9UWnhxRWVySHJ6dWJKUGfSAacBQVVfeXFMTk5ZN24weHhhdVJ5N1BJclVUc2V3VlowaGo3TThvT1JXNGZjY3NkRG5GTlllbDZ4OXRpRU9EREtpOGZxdWZnWHJjTFRYYjF2ZUp2UV9udndRSklYVnJpVm1Jck5rTDB4TVhIeTNzVUY3UHhXWlBFd2dqS1NiNFNWN3Q3RTA3WnppVTRtMktYbm5RR0J1VDRldWRLSjdvMEV6eTdrRWx0ZkU?oc=5",
@@ -210,276 +466,20 @@
       "description": "Iran appoints new oil minister amid war, ongoing shortages | Daily Sabah &nbsp;&nbsp; Daily Sabah"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSE9YVVl1VmdxMjlNOVpwUkJzVEp5Y2ZnQklsQXJkNVpXQll4Zl9oTS1CMU5VM1ExLUhTSDEyZVdxdnZjUEZlNTMwVmdfNHZUREdkT3hTTFV1Sm5INzhKYUluaWxvcUI4cURBTGYwY25UTy1nZEl0bDZUZkpzbTVUTWZscEtrYk5tZ3NaREdaSTZVSUNzb3dDV3lrckpSLUtPbXRPOUsyb2pSdzNuSndOb1dOa0xkYXfSAbwBQVVfeXFMUGl3R3Nnc0paNEo1VFFFV1FxWlRiY1hpOEVGVFRkSEZ0RkdkVmJ5VHFHSDk2VmJMdkVIOWFIQ1duZ3JFbFhQZEdLQnBNYnN5ZzZ6dno5QkotSW8zajZSR3V4aXBtYUNWOWJGUjJqendHbEk3a2lZNjRnbTBmRzhka3lkMFFNSFVmTUx0X25xenhxcno5b2hpMDBUT05pOUh5VEozeG5CYVlXWTByZTdWbFAybVdpRVJZdTFacFE?oc=5",
+      "title": "Rubio predicts positive Trump-Eisenkot meet, touts potential Lebanon, Syria peace deals - The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSE9YVVl1VmdxMjlNOVpwUkJzVEp5Y2ZnQklsQXJkNVpXQll4Zl9oTS1CMU5VM1ExLUhTSDEyZVdxdnZjUEZlNTMwVmdfNHZUREdkT3hTTFV1Sm5INzhKYUluaWxvcUI4cURBTGYwY25UTy1nZEl0bDZUZkpzbTVUTWZscEtrYk5tZ3NaREdaSTZVSUNzb3dDV3lrckpSLUtPbXRPOUsyb2pSdzNuSndOb1dOa0xkYXfSAbwBQVVfeXFMUGl3R3Nnc0paNEo1VFFFV1FxWlRiY1hpOEVGVFRkSEZ0RkdkVmJ5VHFHSDk2VmJMdkVIOWFIQ1duZ3JFbFhQZEdLQnBNYnN5ZzZ6dno5QkotSW8zajZSR3V4aXBtYUNWOWJGUjJqendHbEk3a2lZNjRnbTBmRzhka3lkMFFNSFVmTUx0X25xenhxcno5b2hpMDBUT05pOUh5VEozeG5CYVlXWTByZTdWbFAybVdpRVJZdTFacFE?oc=5",
+      "source": "The Times of Israel",
+      "published": "2026-12-20T07:40:00+00:00",
+      "description": "Rubio predicts positive Trump-Eisenkot meet, touts potential Lebanon, Syria peace deals &nbsp;&nbsp; The Times of Israel"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZV9WSm1hd2ZxSE9mbzZUb0dXeHlJUUtENF93V2JxRUlNRmhVWEp3WmYzcXJTeUpjdEpFX3JFTFRKdW5oTWRORWlVeDllUVE4ZUk3WF9CNzdtdnpZZXVRSEtvZGJmdkNKanA4N0dRbW9nT09QNDRqM0tsazFTVEFNV1B6VTFMajZ1MjBhRnNUVVBwUQ?oc=5",
       "title": "Rubio says US no closer to resolving Iran war - Türkiye Today",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZV9WSm1hd2ZxSE9mbzZUb0dXeHlJUUtENF93V2JxRUlNRmhVWEp3WmYzcXJTeUpjdEpFX3JFTFRKdW5oTWRORWlVeDllUVE4ZUk3WF9CNzdtdnpZZXVRSEtvZGJmdkNKanA4N0dRbW9nT09QNDRqM0tsazFTVEFNV1B6VTFMajZ1MjBhRnNUVVBwUQ?oc=5",
       "source": "Türkiye Today",
       "published": "2026-12-20T07:36:25+00:00",
       "description": "Rubio says US no closer to resolving Iran war &nbsp;&nbsp; Türkiye Today"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8td1NnM3FvUFJmd3NfbW9uT1pqUDlQOF9rQUFOcnk4SjRNcjEwM2dhYVpDTWhCS1RQYmRadkpvQnBMTmgzNExubU04SXBlNEJFUTJaQ2FFVQ?oc=5",
-      "title": "US sees opening for peace between Israel, Lebanon and Syria ahead of Trump-Eisenkot summit - Ynetnews",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8td1NnM3FvUFJmd3NfbW9uT1pqUDlQOF9rQUFOcnk4SjRNcjEwM2dhYVpDTWhCS1RQYmRadkpvQnBMTmgzNExubU04SXBlNEJFUTJaQ2FFVQ?oc=5",
-      "source": "Ynetnews",
-      "published": "2026-12-20T05:46:07+00:00",
-      "description": "US sees opening for peace between Israel, Lebanon and Syria ahead of Trump-Eisenkot summit &nbsp;&nbsp; Ynetnews"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTEwzZWc3SzlOcmlGcGV5WDMtVnpOekJfdzlhcndRSHc5ekZiU3JwOVZMcmZnaFRXZ0hMbnlGU3ZlSVhoRUlEZW1ub29SRGRFWGxHQjd2SEZzaFhMTDI0WlNFUmpoLW1KdkN6WWpkV3p0WnVrOXVIR0FmZ0RGdjlUQjZaTWc?oc=5",
-      "title": "Shipowners look to Indian ports for safety as Iran steps up attacks - Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTEwzZWc3SzlOcmlGcGV5WDMtVnpOekJfdzlhcndRSHc5ekZiU3JwOVZMcmZnaFRXZ0hMbnlGU3ZlSVhoRUlEZW1ub29SRGRFWGxHQjd2SEZzaFhMTDI0WlNFUmpoLW1KdkN6WWpkV3p0WnVrOXVIR0FmZ0RGdjlUQjZaTWc?oc=5",
-      "source": "Financial Times",
-      "published": "2026-12-20T05:00:30+00:00",
-      "description": "Shipowners look to Indian ports for safety as Iran steps up attacks &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UaUVvejI1c1BjY2JkT2ZucUw4akJtdXU0YkpCMFBtWW94Qk50OUctV0p6R1hkQmo0ZFlBbUhGdl9STGpvUS1vc0ZDNE81NVBXcFE?oc=5",
-      "title": "Iran-backed Houthis threaten to strike Saudi Arabia’s Red Sea ports - Iran International",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UaUVvejI1c1BjY2JkT2ZucUw4akJtdXU0YkpCMFBtWW94Qk50OUctV0p6R1hkQmo0ZFlBbUhGdl9STGpvUS1vc0ZDNE81NVBXcFE?oc=5",
-      "source": "Iran International",
-      "published": "2026-12-20T04:08:09+00:00",
-      "description": "Iran-backed Houthis threaten to strike Saudi Arabia’s Red Sea ports &nbsp;&nbsp; Iran International"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxUmJCTU8yaWdVbXktdnpiVEZCd205RDBqNk9DNldBa2hnLTdWZVd3di03WFk2aFdsaDRTVGt6bm1Yb05vWGNGa29YVmdYZzZMcWVFVlJjT3NXd1ZnLTNv?oc=5",
-      "title": "Israeli intel fed US assessment of Iranian dirty bomb, chemical threat to Washington - report - The Jerusalem Post",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxUmJCTU8yaWdVbXktdnpiVEZCd205RDBqNk9DNldBa2hnLTdWZVd3di03WFk2aFdsaDRTVGt6bm1Yb05vWGNGa29YVmdYZzZMcWVFVlJjT3NXd1ZnLTNv?oc=5",
-      "source": "The Jerusalem Post",
-      "published": "2026-12-20T02:55:10+00:00",
-      "description": "Israeli intel fed US assessment of Iranian dirty bomb, chemical threat to Washington - report &nbsp;&nbsp; The Jerusalem Post"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWXZ5OV9XNk1sTXlKZ1JEdVAxalo3TVB2bHZ1LTNhMTNUXzJCbzl0Q0lLTHhnTklESTBsM1hRdXBRWTdYRm9JelpyaVhYOFgtSzB2Q2pNbkkyYVRhUkthZGtsQXoyLVBYNGtTdVEwakx2NC13UFFjcDR1WEU3bUE1QWFvWHRyVmtLVmhNVjdrQVB0b0UwalQ3TkR30gGfAUFVX3lxTE5KbW9MNjNySTllWk9zRHA3OUJFcHo3X2RTRFJUUFVuVVk0U2ZNc1VUeVRsSTRPOEdBQk5CVkg1TUc3TlZxZFJVM2V0X2JySGxqWkJ2TF8tZlF2aDczbG1QaTVya0FfbER6bEJKd1JXTnNTQTk2V21zOUpTRmY1OUZ5aFJPWFBHN3dqODAtYlJTQlVwSUllUG5TQk53dzB0Yw?oc=5",
-      "title": "Why are US servicemen leaving the military? - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWXZ5OV9XNk1sTXlKZ1JEdVAxalo3TVB2bHZ1LTNhMTNUXzJCbzl0Q0lLTHhnTklESTBsM1hRdXBRWTdYRm9JelpyaVhYOFgtSzB2Q2pNbkkyYVRhUkthZGtsQXoyLVBYNGtTdVEwakx2NC13UFFjcDR1WEU3bUE1QWFvWHRyVmtLVmhNVjdrQVB0b0UwalQ3TkR30gGfAUFVX3lxTE5KbW9MNjNySTllWk9zRHA3OUJFcHo3X2RTRFJUUFVuVVk0U2ZNc1VUeVRsSTRPOEdBQk5CVkg1TUc3TlZxZFJVM2V0X2JySGxqWkJ2TF8tZlF2aDczbG1QaTVya0FfbER6bEJKd1JXTnNTQTk2V21zOUpTRmY1OUZ5aFJPWFBHN3dqODAtYlJTQlVwSUllUG5TQk53dzB0Yw?oc=5",
-      "source": "Al Jazeera",
-      "published": "2026-12-20T01:17:19+00:00",
-      "description": "Why are US servicemen leaving the military? &nbsp;&nbsp; Al Jazeera"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZi1EZ2dXcDhVT0otOGlSdkE0UXJkWGktSHpZeW4xQTFLNzhmMzZJcEx0TWthVHFRX2JZWFluSkwxX211bDE0ZjRoZ1FvdFdnc2ZsR1VfWDFWcDhMLTMxUVlwM01GRHc3c3prNWRGVWUxUTJQUXE3T2lEVURyY0U5eDQ5NXN4UEliTC1uT3Y2OENxbWMt0gGTAUFVX3lxTE9hTjlSVm5yZjlJZUdPU3RCNzhZXzJWZmRUNHRfQmZNbGhvVFJGQ0ZwOU92dm4zbkgzeXlEaGtiZHFYakZ6a1c4WG1sMXMycVZkLTdHQ2RyZkVEallyeENlMDQwQU14bUtka2JMOHJRMG9VRXF3Mm9zR0hDaUNHc25EazlOWTdINnhTdW9ZV19tWndmQQ?oc=5",
-      "title": "Trump is considering resuming large-scale strikes on Iran in 2027 — what the decision will depend on - Українські Національні Новини (УНН)",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZi1EZ2dXcDhVT0otOGlSdkE0UXJkWGktSHpZeW4xQTFLNzhmMzZJcEx0TWthVHFRX2JZWFluSkwxX211bDE0ZjRoZ1FvdFdnc2ZsR1VfWDFWcDhMLTMxUVlwM01GRHc3c3prNWRGVWUxUTJQUXE3T2lEVURyY0U5eDQ5NXN4UEliTC1uT3Y2OENxbWMt0gGTAUFVX3lxTE9hTjlSVm5yZjlJZUdPU3RCNzhZXzJWZmRUNHRfQmZNbGhvVFJGQ0ZwOU92dm4zbkgzeXlEaGtiZHFYakZ6a1c4WG1sMXMycVZkLTdHQ2RyZkVEallyeENlMDQwQU14bUtka2JMOHJRMG9VRXF3Mm9zR0hDaUNHc25EazlOWTdINnhTdW9ZV19tWndmQQ?oc=5",
-      "source": "Українські Національні Новини (УНН)",
-      "published": "2026-12-20T00:15:32+00:00",
-      "description": "Trump is considering resuming large-scale strikes on Iran in 2027 — what the decision will depend on &nbsp;&nbsp; Українські Національні Новини (УНН)"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUOUtNT19PdnNxYWtNdmpOWXltX21MY0diMnpMNlc5R09NQy16RGI3VzBrcjUzc2ZfdDlTNGUyeFp2VjJjTHVlM0pKVXJSeGtVcWc4Z2psbGlPMGhQ?oc=5",
-      "title": "Brett McGurk’s 'Brink' traces the long road to the January 2025 hostage deal - review - The Jerusalem Post",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUOUtNT19PdnNxYWtNdmpOWXltX21MY0diMnpMNlc5R09NQy16RGI3VzBrcjUzc2ZfdDlTNGUyeFp2VjJjTHVlM0pKVXJSeGtVcWc4Z2psbGlPMGhQ?oc=5",
-      "source": "The Jerusalem Post",
-      "published": "2026-12-19T23:13:48+00:00",
-      "description": "Brett McGurk’s 'Brink' traces the long road to the January 2025 hostage deal - review &nbsp;&nbsp; The Jerusalem Post"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PRkpqdkQzUHBXbVRxbEVyUjl1TGt1NkZNdFBVQjhnUC1zTDZrUGs4ekVsTGdCdHc4U0V1VndMeHIwenNwWkpZeVVwc2xrOG9BbXc?oc=5",
-      "title": "Eisenkot breaks with Netanyahu on Iran regime change ahead of Trump talks - Iran International",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PRkpqdkQzUHBXbVRxbEVyUjl1TGt1NkZNdFBVQjhnUC1zTDZrUGs4ekVsTGdCdHc4U0V1VndMeHIwenNwWkpZeVVwc2xrOG9BbXc?oc=5",
-      "source": "Iran International",
-      "published": "2026-12-19T22:50:07+00:00",
-      "description": "Eisenkot breaks with Netanyahu on Iran regime change ahead of Trump talks &nbsp;&nbsp; Iran International"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3dmpqX2ZTQUxSQnlTUG9RUkZVX2x2RUxfV1I2b2ljSkVjMXk0WFJnZHdCcEs3UDNhQ1BUd25WcDlvYWZIUmIxcDRIYm1ueW05blE?oc=5",
-      "title": "Iran expands attacks on shipping as US blockade holds – WaPo - Iran International",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3dmpqX2ZTQUxSQnlTUG9RUkZVX2x2RUxfV1I2b2ljSkVjMXk0WFJnZHdCcEs3UDNhQ1BUd25WcDlvYWZIUmIxcDRIYm1ueW05blE?oc=5",
-      "source": "Iran International",
-      "published": "2026-12-19T22:17:46+00:00",
-      "description": "Iran expands attacks on shipping as US blockade holds – WaPo &nbsp;&nbsp; Iran International"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTm5FOVpTcXcteFlTeHdVZklsNnZPc1U1eXRCUE84TE5YajNEOWlWQXdFYXJYaEJXSGFRaWU0YXNCSEdVOExpc1pBMFJYMURBTGdBdjFVaHFpakoxNnQxZzlKTXo1ZTRPclNzQlpNZW9UNTlaZmcyNGVpbWc1VzlTSmRpVm5QOXZqUWo3b2h1V0RqTlE4dks1amZZSXN3Y0VWMzVtQVhVQ3BSbk1lM3fSAbMBQVVfeXFMT2IxdW1sVEJlaTRIaWUwTWx3LVgtaGRXUTBmOWZQeHppT2wzN3pTVVNLb2tGVmpGNkx0ZWF5bEktSEIxbUptZ191ZDdlc0FfN2RHOHhkTlBiZlV0bVNpbFNYeDZjcDRpSnBZdzY3bEFBbDBzZmlkUllTWUN3cTdIbU5Na3FWcmNGTmNiMFhXQ2ZvZkNVR0d5OG1rTFptZUZvNDFyNUF6S01jNTlJb1BqS0swWm8?oc=5",
-      "title": "Houthis claim strikes on Saudi power stations, urge port evacuations - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTm5FOVpTcXcteFlTeHdVZklsNnZPc1U1eXRCUE84TE5YajNEOWlWQXdFYXJYaEJXSGFRaWU0YXNCSEdVOExpc1pBMFJYMURBTGdBdjFVaHFpakoxNnQxZzlKTXo1ZTRPclNzQlpNZW9UNTlaZmcyNGVpbWc1VzlTSmRpVm5QOXZqUWo3b2h1V0RqTlE4dks1amZZSXN3Y0VWMzVtQVhVQ3BSbk1lM3fSAbMBQVVfeXFMT2IxdW1sVEJlaTRIaWUwTWx3LVgtaGRXUTBmOWZQeHppT2wzN3pTVVNLb2tGVmpGNkx0ZWF5bEktSEIxbUptZ191ZDdlc0FfN2RHOHhkTlBiZlV0bVNpbFNYeDZjcDRpSnBZdzY3bEFBbDBzZmlkUllTWUN3cTdIbU5Na3FWcmNGTmNiMFhXQ2ZvZkNVR0d5OG1rTFptZUZvNDFyNUF6S01jNTlJb1BqS0swWm8?oc=5",
-      "source": "Al Jazeera",
-      "published": "2026-12-19T21:09:33+00:00",
-      "description": "Houthis claim strikes on Saudi power stations, urge port evacuations &nbsp;&nbsp; Al Jazeera"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM21vMTFuaWljY2xaM3FkZHpJZkpNb1VxdDl6MGdkYTV5dHRlZTFVaFdOaVhQbXpHbGI0cGN4N0h6QUVBZkRGRGdpOGE5Yi1GbFI0ZEdJc2FnLVhLdUxCTUtzcXBpdlk0UEJVZ2N3Qms5c1NNSzBrOEpUVkUycnc3UGN5MmNmWC1XWWdaaWhWX1lDVjZtWlpqeEZKcnEzYnBpOWN4XzY3QUhFMXlVdkFGajJB?oc=5",
-      "title": "Will Trump's lifeline be cut off? Iran's push to close Hormuz is paying off - Israel Hayom",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM21vMTFuaWljY2xaM3FkZHpJZkpNb1VxdDl6MGdkYTV5dHRlZTFVaFdOaVhQbXpHbGI0cGN4N0h6QUVBZkRGRGdpOGE5Yi1GbFI0ZEdJc2FnLVhLdUxCTUtzcXBpdlk0UEJVZ2N3Qms5c1NNSzBrOEpUVkUycnc3UGN5MmNmWC1XWWdaaWhWX1lDVjZtWlpqeEZKcnEzYnBpOWN4XzY3QUhFMXlVdkFGajJB?oc=5",
-      "source": "Israel Hayom",
-      "published": "2026-12-19T20:52:05+00:00",
-      "description": "Will Trump's lifeline be cut off? Iran's push to close Hormuz is paying off &nbsp;&nbsp; Israel Hayom"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZVZ3VnlaV2FVWHhzLS16TG5SY1VRM2JHZ1Vmd3FWd1lzX05sUmNHSW83NGRJWWFCajVaWFlhLUtFVFBiUV8wUkV6UWRTU2JwNDZvVXd2b1VOcUR5aW9kU1pJSVFudVdJM1JyS1lqSFZMSUVoSDZMbGxaNFlxYktaV3J2SGplU2VGNzJRRzAwdmJnc3I0NnFDUWFOY3BUN2t1S3pCVHBtVVhqYTBTZGNJRXFyYmhpcHpqdzl1OVZBcm5HNEE0eThQcXBMV2FKQkZBZWVR?oc=5",
-      "title": "Israel to reconsider toppling Iranian regime, prioritize highly enriched uranium: Eisenkot adviser - Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZVZ3VnlaV2FVWHhzLS16TG5SY1VRM2JHZ1Vmd3FWd1lzX05sUmNHSW83NGRJWWFCajVaWFlhLUtFVFBiUV8wUkV6UWRTU2JwNDZvVXd2b1VOcUR5aW9kU1pJSVFudVdJM1JyS1lqSFZMSUVoSDZMbGxaNFlxYktaV3J2SGplU2VGNzJRRzAwdmJnc3I0NnFDUWFOY3BUN2t1S3pCVHBtVVhqYTBTZGNJRXFyYmhpcHpqdzl1OVZBcm5HNEE0eThQcXBMV2FKQkZBZWVR?oc=5",
-      "source": "Anadolu Ajansı",
-      "published": "2026-12-19T20:17:58+00:00",
-      "description": "Israel to reconsider toppling Iranian regime, prioritize highly enriched uranium: Eisenkot adviser &nbsp;&nbsp; Anadolu Ajansı"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ1NvX3JFOHJzaGFRT1ZGd1pQLU9WZm9SVC1uQndNZHV6b2VTdXNtNV9qMW9xdFNnVXQ0WTdaX1ltZUJnX3N2T29xN0FDYjFlQXpOSlBfNlp2b2YyM2JseWNoVllka2VjbUEtVlFvOGxvTElGSWo3R292Xy1yRDFtSE9kTHRGS3NjMUdpamw2LVhZOFdHWkhUVWNEenJISHBiTlgwekxFT0llazlu0gGyAUFVX3lxTFBDSEozRDY0NWtTMlFwN0piUVduRWF6UGZJSEZNMVhXdWhtSEdLYTlIRU0xOW5ZNVZ4NDRMZ0VXTlFsZkU5OW1pU0NtYzg0blBpNV9KYi1tYkRpdEdLSGZSZWRvUzIyLXllWnRJbENKNVM2ZXBueXNjWlBfMUJsOThhaXpaWWFRTlV0XzFpRmZnbnBsc3dnTnBGNVgwalo5LUdkNzFEX1BUNXd0eE45RU52ZVE?oc=5",
-      "title": "In meeting with Eisenkot, Trump hoping to draft ‘playbook’ on Middle East — report - The Times of Israel",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ1NvX3JFOHJzaGFRT1ZGd1pQLU9WZm9SVC1uQndNZHV6b2VTdXNtNV9qMW9xdFNnVXQ0WTdaX1ltZUJnX3N2T29xN0FDYjFlQXpOSlBfNlp2b2YyM2JseWNoVllka2VjbUEtVlFvOGxvTElGSWo3R292Xy1yRDFtSE9kTHRGS3NjMUdpamw2LVhZOFdHWkhUVWNEenJISHBiTlgwekxFT0llazlu0gGyAUFVX3lxTFBDSEozRDY0NWtTMlFwN0piUVduRWF6UGZJSEZNMVhXdWhtSEdLYTlIRU0xOW5ZNVZ4NDRMZ0VXTlFsZkU5OW1pU0NtYzg0blBpNV9KYi1tYkRpdEdLSGZSZWRvUzIyLXllWnRJbENKNVM2ZXBueXNjWlBfMUJsOThhaXpaWWFRTlV0XzFpRmZnbnBsc3dnTnBGNVgwalo5LUdkNzFEX1BUNXd0eE45RU52ZVE?oc=5",
-      "source": "The Times of Israel",
-      "published": "2026-12-19T18:52:00+00:00",
-      "description": "In meeting with Eisenkot, Trump hoping to draft ‘playbook’ on Middle East — report &nbsp;&nbsp; The Times of Israel"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWDVzaGVLSV9VNmdtS0lTSmNYc3Vvb001S0RpM2FBTFhwR3pyZmpZYXdiOG9yS3BZMkNURnhuYzRRc2o4ZHFCVVUtUms1dzBHbC1jWmd3VmI2ektRcFpzbjBoOVFQUk1Ka0k4b1N5ZkZMeDFDRlZsV19zcW5UbkRtUl95TGs?oc=5",
-      "title": "Embattled Iran expands range of strikes in Gulf - JNS",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWDVzaGVLSV9VNmdtS0lTSmNYc3Vvb001S0RpM2FBTFhwR3pyZmpZYXdiOG9yS3BZMkNURnhuYzRRc2o4ZHFCVVUtUms1dzBHbC1jWmd3VmI2ektRcFpzbjBoOVFQUk1Ka0k4b1N5ZkZMeDFDRlZsV19zcW5UbkRtUl95TGs?oc=5",
-      "source": "JNS",
-      "published": "2026-12-19T18:44:58+00:00",
-      "description": "Embattled Iran expands range of strikes in Gulf &nbsp;&nbsp; JNS"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPazFUZzhsbWxnczQ4SEdrSElLU2pyU1JkZ1cycmNVQ0pia3VnUXUzNERvNm1XNnFDRUZBNUVLS1FwbnJDdDAzQjBrbHZxZDZxejdPRGtNbVE4dlVSR0lNbG44LXkxSG12NWlaRTNiUTVSdDk5Y1RXeHlzR0NHamMtSW9UOUpoT25VT0NJMTlaTGU4V0VsTEdOOVp0TE5TajFyYjBZd3pObTBCWEJnOTFIR0piSkVUQ3pW?oc=5",
-      "title": "With little progress breaking U.S. blockade, Iran escalates attacks - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPazFUZzhsbWxnczQ4SEdrSElLU2pyU1JkZ1cycmNVQ0pia3VnUXUzNERvNm1XNnFDRUZBNUVLS1FwbnJDdDAzQjBrbHZxZDZxejdPRGtNbVE4dlVSR0lNbG44LXkxSG12NWlaRTNiUTVSdDk5Y1RXeHlzR0NHamMtSW9UOUpoT25VT0NJMTlaTGU4V0VsTEdOOVp0TE5TajFyYjBZd3pObTBCWEJnOTFIR0piSkVUQ3pW?oc=5",
-      "source": "The Washington Post",
-      "published": "2026-12-19T18:00:00+00:00",
-      "description": "With little progress breaking U.S. blockade, Iran escalates attacks &nbsp;&nbsp; The Washington Post"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMlQ0NjhmRHptZUZ2cW84U3VhRG5INTk2MGtfQkR6RmUwWEpDb0NkUVFWQ3dEeUZxdWdxNHFVTDFrdHBsaDBxdlVmUGpEVkM0cGpFQkV2bjYydXlmNTljN08zNm55dUFPb2dZOXlTOFZ5QXFtVlh0VWl3Y3ZlNy1iWVQ5U3VaTjZ6SmpPODVySDc3Q3Q1SFZsS1RMMG9FMGd2NzgxR203bW11TUhad0toZkRRcmg2YmxaM0NDbUpFT0MwOVhjRXhYZ3U4ME9KZ0Zf?oc=5",
-      "title": "Intelligence Reports Suggest Iran Plotting Chemical or ‘Dirty Bomb’ Attacks on US Officials - ASHARQ AL-AWSAT English",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMlQ0NjhmRHptZUZ2cW84U3VhRG5INTk2MGtfQkR6RmUwWEpDb0NkUVFWQ3dEeUZxdWdxNHFVTDFrdHBsaDBxdlVmUGpEVkM0cGpFQkV2bjYydXlmNTljN08zNm55dUFPb2dZOXlTOFZ5QXFtVlh0VWl3Y3ZlNy1iWVQ5U3VaTjZ6SmpPODVySDc3Q3Q1SFZsS1RMMG9FMGd2NzgxR203bW11TUhad0toZkRRcmg2YmxaM0NDbUpFT0MwOVhjRXhYZ3U4ME9KZ0Zf?oc=5",
-      "source": "ASHARQ AL-AWSAT English",
-      "published": "2026-12-19T17:37:27+00:00",
-      "description": "Intelligence Reports Suggest Iran Plotting Chemical or ‘Dirty Bomb’ Attacks on US Officials &nbsp;&nbsp; ASHARQ AL-AWSAT English"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQVVjUzNMajJNVk82NDdoVXRYNWlvRDJORGNHMzhMXzNjYnJ0VHF3dmlCWE5yekM3MjFLaTRzUm0zNkpkOWFyNnNxVllHZGNkallzem40NmNIMTgxYXlYcG1GN2F6aUtid01UT055akg1ajJCcUVLRUdobC16LW9yekxFSXFPRUVkQkxDRG9vNk1tc3c2aUUxeUl4VmxqcVhwNXc?oc=5",
-      "title": "Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor - New York Post",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQVVjUzNMajJNVk82NDdoVXRYNWlvRDJORGNHMzhMXzNjYnJ0VHF3dmlCWE5yekM3MjFLaTRzUm0zNkpkOWFyNnNxVllHZGNkallzem40NmNIMTgxYXlYcG1GN2F6aUtid01UT055akg1ajJCcUVLRUdobC16LW9yekxFSXFPRUVkQkxDRG9vNk1tc3c2aUUxeUl4VmxqcVhwNXc?oc=5",
-      "source": "New York Post",
-      "published": "2026-12-19T16:56:00+00:00",
-      "description": "Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor &nbsp;&nbsp; New York Post"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HZ0g4WUkyZkRzSXZUYWhQeXd4UjZCYjJSZjRDT3Q2dFFmamhVODBGb3dSUUN5Z0g5Nlh4azdJYzB3UHl6R1Z0Qmt4d1k3dnhUNkE?oc=5",
-      "title": "Iran’s missiles and drones, not mines, disrupt oil shipments through Hormuz - Iran International",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HZ0g4WUkyZkRzSXZUYWhQeXd4UjZCYjJSZjRDT3Q2dFFmamhVODBGb3dSUUN5Z0g5Nlh4azdJYzB3UHl6R1Z0Qmt4d1k3dnhUNkE?oc=5",
-      "source": "Iran International",
-      "published": "2026-12-19T16:54:10+00:00",
-      "description": "Iran’s missiles and drones, not mines, disrupt oil shipments through Hormuz &nbsp;&nbsp; Iran International"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTV80c3dIWWY2d0Q3OXRub29uMFhEVmhjQ2tnb0FtUDRrb0dYZXRuR1hFSVFONjE1MHhPaFVMYUtRcnN2YzNxNWJ5TlVPU1hLd2NpdkpsWFdrTlMyYUI2OURVWVh0WVFXbXJjOUNnRjA0VG9IN21fcktmUXBhdjFzOW5rREx1a0lESmROMHF3S3FFSnhWZUdQZTVxdzhSLS11ZlpDdWQxUktyM2NNajdNNUlQQVVpaFk?oc=5",
-      "title": "Iran warns US troops will face greater risks if conflict resumes - Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTV80c3dIWWY2d0Q3OXRub29uMFhEVmhjQ2tnb0FtUDRrb0dYZXRuR1hFSVFONjE1MHhPaFVMYUtRcnN2YzNxNWJ5TlVPU1hLd2NpdkpsWFdrTlMyYUI2OURVWVh0WVFXbXJjOUNnRjA0VG9IN21fcktmUXBhdjFzOW5rREx1a0lESmROMHF3S3FFSnhWZUdQZTVxdzhSLS11ZlpDdWQxUktyM2NNajdNNUlQQVVpaFk?oc=5",
-      "source": "Anadolu Ajansı",
-      "published": "2026-12-19T15:55:35+00:00",
-      "description": "Iran warns US troops will face greater risks if conflict resumes &nbsp;&nbsp; Anadolu Ajansı"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
-      "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-19T15:26:28+00:00",
-      "description": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says &nbsp;&nbsp; Reuters"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZklxa2JVU3hJdHZEOXJaR1ZDNThCMUJuQy1GUGRTSmdYZEZJXy1YVHd2bEI5bmNOWm1ZX2FFUzUtd1VlX0o2ZGdSelAzYVNGWk9oU25VdmxNcVBxc0E1OTg5YW51YXJ1c3NqMDdmU2g2ekF1R203Y1hrOGUtRWtHVkRyV19uN09vakM2cTJJTUQ3UG1WRkxvaG04bGRUelo4UDBEamo4a19ndzNoV0JsQ2FDaGxEM1o4?oc=5",
-      "title": "Trump, Israel's new premier to discuss Iran, Gaza, regional conflicts: Report - Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZklxa2JVU3hJdHZEOXJaR1ZDNThCMUJuQy1GUGRTSmdYZEZJXy1YVHd2bEI5bmNOWm1ZX2FFUzUtd1VlX0o2ZGdSelAzYVNGWk9oU25VdmxNcVBxc0E1OTg5YW51YXJ1c3NqMDdmU2g2ekF1R203Y1hrOGUtRWtHVkRyV19uN09vakM2cTJJTUQ3UG1WRkxvaG04bGRUelo4UDBEamo4a19ndzNoV0JsQ2FDaGxEM1o4?oc=5",
-      "source": "Anadolu Ajansı",
-      "published": "2026-12-19T15:03:12+00:00",
-      "description": "Trump, Israel's new premier to discuss Iran, Gaza, regional conflicts: Report &nbsp;&nbsp; Anadolu Ajansı"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yM0JROXRkYWFBcG1ibUJpYjR3WHA2RURFVkZoN2dwM1BpTHRranZzS2ptYjQ4VkR0aGlJdnQ4ZXNiODFwVVUtMVMtcEFQVlczSl9MOXFR?oc=5",
-      "title": "The US got oil flowing through Hormuz again. Then Iran changed tactics - Ynetnews",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yM0JROXRkYWFBcG1ibUJpYjR3WHA2RURFVkZoN2dwM1BpTHRranZzS2ptYjQ4VkR0aGlJdnQ4ZXNiODFwVVUtMVMtcEFQVlczSl9MOXFR?oc=5",
-      "source": "Ynetnews",
-      "published": "2026-12-19T14:15:59+00:00",
-      "description": "The US got oil flowing through Hormuz again. Then Iran changed tactics &nbsp;&nbsp; Ynetnews"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2NETmpNYlhsTUJkRERpUzJSMnJMbVVjb2Rfak03REFQdVZPM2lDZlkxXzEwcWVhUnFXSFIwSjd3VWppOFBmYXVuOTlGbF9tSmtsS253cGhCUGxha2E3U2hMQXVVZnNSQmI1aDQ5c2VXS2xhRXFDZDJndTY3ckNicGs4bGxabHpJM1N5cGkwY19RelF1QzJNSXRhYzZZUktqUk9HX2NCd1k?oc=5",
-      "title": "U.S. blockade on Iran is straining the Navy, sources say - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2NETmpNYlhsTUJkRERpUzJSMnJMbVVjb2Rfak03REFQdVZPM2lDZlkxXzEwcWVhUnFXSFIwSjd3VWppOFBmYXVuOTlGbF9tSmtsS253cGhCUGxha2E3U2hMQXVVZnNSQmI1aDQ5c2VXS2xhRXFDZDJndTY3ckNicGs4bGxabHpJM1N5cGkwY19RelF1QzJNSXRhYzZZUktqUk9HX2NCd1k?oc=5",
-      "source": "NBC News",
-      "published": "2026-12-19T14:00:40+00:00",
-      "description": "U.S. blockade on Iran is straining the Navy, sources say &nbsp;&nbsp; NBC News"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNFNWQ21ETWNJeG55MmdvS3hiaVhfdjZ4Tm1hc3NVTEF5eTJMU1piZl9RSUlhMkx2cVZnRWZwVlFSX1FlcUczMThWNGFvc0VLTHdkamdDUzBpeWw4dW83Xy12RmVQd1Z5RjZfeTJnMllyc3N0Y3RFQ3pjOVZPdDBJdEpVblFSQnVoQllEdTZNamF2dkpJQ2FyNXlhWWdieVRTYVRXdHJQNjA4VGZRdG53N9IBtgFBVV95cUxNT1ZWZlItVUVfNzBDU0tIZFI0Z3lzZFZQbTVnNUF3Ql9BZ3EybU5oRWNjc2xLZnFNcW1jaWhRcFdFWkxKTThDM1BJZUg3d1VzVTJKZUwxSkN0WU5XMzZiUUIzZzlpWVFvNHF0bWMtZjNRd3VlcUM1d0VmeWt2N3pYaXV2cHN0WEl5TGVmOHpERFRvcWkwWnhtUWtlZTZoUk5kTjVVa0dpZmhsaXh0dlNSNS1EWThFUQ?oc=5",
-      "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping? - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNFNWQ21ETWNJeG55MmdvS3hiaVhfdjZ4Tm1hc3NVTEF5eTJMU1piZl9RSUlhMkx2cVZnRWZwVlFSX1FlcUczMThWNGFvc0VLTHdkamdDUzBpeWw4dW83Xy12RmVQd1Z5RjZfeTJnMllyc3N0Y3RFQ3pjOVZPdDBJdEpVblFSQnVoQllEdTZNamF2dkpJQ2FyNXlhWWdieVRTYVRXdHJQNjA4VGZRdG53N9IBtgFBVV95cUxNT1ZWZlItVUVfNzBDU0tIZFI0Z3lzZFZQbTVnNUF3Ql9BZ3EybU5oRWNjc2xLZnFNcW1jaWhRcFdFWkxKTThDM1BJZUg3d1VzVTJKZUwxSkN0WU5XMzZiUUIzZzlpWVFvNHF0bWMtZjNRd3VlcUM1d0VmeWt2N3pYaXV2cHN0WEl5TGVmOHpERFRvcWkwWnhtUWtlZTZoUk5kTjVVa0dpZmhsaXh0dlNSNS1EWThFUQ?oc=5",
-      "source": "Al Jazeera",
-      "published": "2026-12-19T13:32:07+00:00",
-      "description": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping? &nbsp;&nbsp; Al Jazeera"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdlNYeV83QkpHcFBjUnk4Q0hVb3NFZG5jMmZSM0ppUHRxWm1pRDVnLXFoTVp4djFqTjdaTy1kREpMMURUS3NDbEhWQ3VYejhZTXRTNnNXU3hhWWVUYlFpTUVBSk9hNXB2X1lJOF9ucU5uaWk3U1NLRHl2bnU4SmdVNWRNTVIxUjZyakhCdUxwVHdNSWdoUDNyOEswUVNHY1Y5TjJIcVp0aXVOOER6Qm5WMzZjREJTZw?oc=5",
-      "title": "Trump to reportedly sound out Eisenkot on Iran strikes in first meeting - Türkiye Today",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdlNYeV83QkpHcFBjUnk4Q0hVb3NFZG5jMmZSM0ppUHRxWm1pRDVnLXFoTVp4djFqTjdaTy1kREpMMURUS3NDbEhWQ3VYejhZTXRTNnNXU3hhWWVUYlFpTUVBSk9hNXB2X1lJOF9ucU5uaWk3U1NLRHl2bnU4SmdVNWRNTVIxUjZyakhCdUxwVHdNSWdoUDNyOEswUVNHY1Y5TjJIcVp0aXVOOER6Qm5WMzZjREJTZw?oc=5",
-      "source": "Türkiye Today",
-      "published": "2026-12-19T13:15:06+00:00",
-      "description": "Trump to reportedly sound out Eisenkot on Iran strikes in first meeting &nbsp;&nbsp; Türkiye Today"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tZGlDTnczMHVZSS0yWk5xaTdZTGpJSFNibFNVckNmME51M0RIQjZlVlBPYVdtSnhjTnlwWGViVEZvZ2JiR0VyY2x6NWw0RDBTVF82TWVSeGpGREpsXy1raFhJV21CcjR2R2JBU244OA?oc=5",
-      "title": "Trump looks to chart post-Bibi course in first meeting with Eisenkot - Axios",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tZGlDTnczMHVZSS0yWk5xaTdZTGpJSFNibFNVckNmME51M0RIQjZlVlBPYVdtSnhjTnlwWGViVEZvZ2JiR0VyY2x6NWw0RDBTVF82TWVSeGpGREpsXy1raFhJV21CcjR2R2JBU244OA?oc=5",
-      "source": "Axios",
-      "published": "2026-12-19T12:04:12+00:00",
-      "description": "Trump looks to chart post-Bibi course in first meeting with Eisenkot &nbsp;&nbsp; Axios"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdUtyNy1sVGJrZmNJUkswQlltY2V1WTdPUlNhLWExMGVFUF8tNDZPcUNXX3FNY2p1dERGalh3QUF2eFV3TFRSbzcyTDJJa1Brd3dpd1BLUlh2dUJtR1RKc1lpZ2ZrOVpyOFItTHZZRmtaWjN6RGozNHpTOW5uTWVtd2g2RE80ZmcxZDlnRXNybG1USm1NS0tzNS1JeE53TERua0x6TFh6cWZ0VldzcFQzMTJpYURvdUtTZDZDZXhQWF9fLTBLQTFyZ1BwZzJTUHpVX2hSNUxkUzBYX3BWMm5fS09yVlFXUdIB6wFBVV95cUxQSDR6bU9URG9rMEh3M1p6cVVlcVhUdHFFOXExNHRiamxQUjNRSmJHZkFLT0pUcGpKZHB2Z1gzamJ6bm5aZEZSd2pacmU4aElrbXNOY1dTdVlNbC0zTmZqekN5ay1ocEdyU3YwTWV2ZGhwcnFscVBSaUxRYXBSVGJBNnNTTERiaFgxd0U2M2xBYTl2ay1McXd1UFBMd0V0LXhacVhWUVNaUElxdGQ3ekU4TWktMkdSZkgtMDF2cGFxMkFQdG1pRHRQdnZ2OFAxdjJlbTVkZV82dlVQWjVNd19UME9paVNDYy16ZGpZ?oc=5",
-      "title": "US Senate to probe Trump’s decision to enter Iran war as Democrats prepare tougher oversight - Firstpost",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdUtyNy1sVGJrZmNJUkswQlltY2V1WTdPUlNhLWExMGVFUF8tNDZPcUNXX3FNY2p1dERGalh3QUF2eFV3TFRSbzcyTDJJa1Brd3dpd1BLUlh2dUJtR1RKc1lpZ2ZrOVpyOFItTHZZRmtaWjN6RGozNHpTOW5uTWVtd2g2RE80ZmcxZDlnRXNybG1USm1NS0tzNS1JeE53TERua0x6TFh6cWZ0VldzcFQzMTJpYURvdUtTZDZDZXhQWF9fLTBLQTFyZ1BwZzJTUHpVX2hSNUxkUzBYX3BWMm5fS09yVlFXUdIB6wFBVV95cUxQSDR6bU9URG9rMEh3M1p6cVVlcVhUdHFFOXExNHRiamxQUjNRSmJHZkFLT0pUcGpKZHB2Z1gzamJ6bm5aZEZSd2pacmU4aElrbXNOY1dTdVlNbC0zTmZqekN5ay1ocEdyU3YwTWV2ZGhwcnFscVBSaUxRYXBSVGJBNnNTTERiaFgxd0U2M2xBYTl2ay1McXd1UFBMd0V0LXhacVhWUVNaUElxdGQ3ekU4TWktMkdSZkgtMDF2cGFxMkFQdG1pRHRQdnZ2OFAxdjJlbTVkZV82dlVQWjVNd19UME9paVNDYy16ZGpZ?oc=5",
-      "source": "Firstpost",
-      "published": "2026-12-19T11:42:47+00:00",
-      "description": "US Senate to probe Trump’s decision to enter Iran war as Democrats prepare tougher oversight &nbsp;&nbsp; Firstpost"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLUNNSVdqRHV1TlZtaWlQdzNrZTh6MExaWnF0V3ZIZUUtb0tUeElfMUI5eVE5d3NNT0Jjclh1S2JaMEthbXV4QlRlbUd2bTZEVFE5Mi04bVpETjFUN3FoUjFERFd6Q0JIdEU0NEVTWExkSVNfR0MtbVZ4dnlOMi1lM1BnWUY?oc=5",
-      "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years - Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLUNNSVdqRHV1TlZtaWlQdzNrZTh6MExaWnF0V3ZIZUUtb0tUeElfMUI5eVE5d3NNT0Jjclh1S2JaMEthbXV4QlRlbUd2bTZEVFE5Mi04bVpETjFUN3FoUjFERFd6Q0JIdEU0NEVTWExkSVNfR0MtbVZ4dnlOMi1lM1BnWUY?oc=5",
-      "source": "Financial Times",
-      "published": "2026-12-19T11:00:00+00:00",
-      "description": "Iran stand-off threatens to derail US defence bill for first time in 65 years &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmNNdEJmV1VhTzFBTjNhSS1GOVdCcmdiV0V6OTF1S3ZFZUE1UWw0ZGs1Ulk2dWxzOGp3Zi10X3ZLNzhoMzNDTTZLdXBXamV3UWVXcldxQW9ESl9TSUxMOUp3eWtFaTIxTmR5UmJjMmhQWEpRRzFBY1ZDejh4MG93X2ZtVFVva0drY0wzU3dxMnJNVUhDWnc?oc=5",
-      "title": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies - CNN",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmNNdEJmV1VhTzFBTjNhSS1GOVdCcmdiV0V6OTF1S3ZFZUE1UWw0ZGs1Ulk2dWxzOGp3Zi10X3ZLNzhoMzNDTTZLdXBXamV3UWVXcldxQW9ESl9TSUxMOUp3eWtFaTIxTmR5UmJjMmhQWEpRRzFBY1ZDejh4MG93X2ZtVFVva0drY0wzU3dxMnJNVUhDWnc?oc=5",
-      "source": "CNN",
-      "published": "2026-12-19T05:01:21+00:00",
-      "description": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies &nbsp;&nbsp; CNN"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUjVTdVhyT1NfdHU5TWpOUllnY1VUY0hLVHRoZU1ZX2FNS0tSVUNqN2ozTTcxY085VUl5ZmtqNmtlM1RSeTlfOG44SUw2NVBpYVFISE9IMUhkYXh5QkMyY0RxTUh1NW5aRVpwbXM3YzQyc0VaaVZtbE9ROExFU0NTSmlCNGpTLTZXVnBHVWFYbUd6OHgyZVJiOFlkSzVWZ29LMjdjWUZCODdidTFyb2t6SjJIbXZNMGo5NHU0?oc=5",
-      "title": "Inside the Trump administration security scramble amid threats of an Iranian attack in DC - CNN",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUjVTdVhyT1NfdHU5TWpOUllnY1VUY0hLVHRoZU1ZX2FNS0tSVUNqN2ozTTcxY085VUl5ZmtqNmtlM1RSeTlfOG44SUw2NVBpYVFISE9IMUhkYXh5QkMyY0RxTUh1NW5aRVpwbXM3YzQyc0VaaVZtbE9ROExFU0NTSmlCNGpTLTZXVnBHVWFYbUd6OHgyZVJiOFlkSzVWZ29LMjdjWUZCODdidTFyb2t6SjJIbXZNMGo5NHU0?oc=5",
-      "source": "CNN",
-      "published": "2026-12-19T05:00:20+00:00",
-      "description": "Inside the Trump administration security scramble amid threats of an Iranian attack in DC &nbsp;&nbsp; CNN"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcDUyMU5fdHRJZjZWS3ZlRVh1RlQwbkFSS3o1UDAybXZMTHZoNzR6dVNqNTIwbklzS2sybnktNy1FaFJ1YVBlRk52dTRaaElORldaSkNHbjdMeXR1YmJGRXRLZHpzX1Fuc2tPaGl1ek5FTU9rMVJ1ZmVsQllJVkVDb0pybGZYVWZzNkFVMGVCSHM0aHFHcl9HWGR2LVBQdVBkNjV3UjVKS3JpUlpJUzk2M2NnQQ?oc=5",
-      "title": "Iran says US continues to arm insurgents, 500 weapons seized - Middle East Eye",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcDUyMU5fdHRJZjZWS3ZlRVh1RlQwbkFSS3o1UDAybXZMTHZoNzR6dVNqNTIwbklzS2sybnktNy1FaFJ1YVBlRk52dTRaaElORldaSkNHbjdMeXR1YmJGRXRLZHpzX1Fuc2tPaGl1ek5FTU9rMVJ1ZmVsQllJVkVDb0pybGZYVWZzNkFVMGVCSHM0aHFHcl9HWGR2LVBQdVBkNjV3UjVKS3JpUlpJUzk2M2NnQQ?oc=5",
-      "source": "Middle East Eye",
-      "published": "2026-12-19T01:09:00+00:00",
-      "description": "Iran says US continues to arm insurgents, 500 weapons seized &nbsp;&nbsp; Middle East Eye"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM25teDZCeUs5Yl9GMzhySkZ0UnJQcDJfYld3UF9qdGU4eHZ6VUJvNnJLek43V1Q2WlREWFBvWXJOc2h1WDVKd19wYlFYUkpJQXhiV0Y4b2cxUndEMXEtMVltbjBKNHVzOUtMdFhUOFdBTVBfemRmMEFsNjRPYTRXUFlLX2hPUQ?oc=5",
-      "title": "Iran Update, December 18, 2026 - Institute for the Study of War",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM25teDZCeUs5Yl9GMzhySkZ0UnJQcDJfYld3UF9qdGU4eHZ6VUJvNnJLek43V1Q2WlREWFBvWXJOc2h1WDVKd19wYlFYUkpJQXhiV0Y4b2cxUndEMXEtMVltbjBKNHVzOUtMdFhUOFdBTVBfemRmMEFsNjRPYTRXUFlLX2hPUQ?oc=5",
-      "source": "Institute for the Study of War",
-      "published": "2026-12-18T23:45:00+00:00",
-      "description": "Iran Update, December 18, 2026 &nbsp;&nbsp; Institute for the Study of War"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMmduWDQ1eWNCQkxjbW00dXdsdkdHcVpOc2MzTjBiSS1vV3RCdTc3Z3dONkJfVk5pS3ZQanRHTlhXLVV2RllCYnA4RGhtSGVxRFJzandveExUUFZ3TjR2SndnU0NDY1A2QVhFVnN3cFV6OW5FZVVtTzdtMzNnNXJJY2pYOFkzT0lxMEdMQ1RQR2sxQlhxcnU0UjRReTlkeWtMT2Jmd1pQcjR4QQ?oc=5",
-      "title": "Iran War Day 294: Iran Sets War’s 24-Hour Record for Tanker Strikes - The American Conservative",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMmduWDQ1eWNCQkxjbW00dXdsdkdHcVpOc2MzTjBiSS1vV3RCdTc3Z3dONkJfVk5pS3ZQanRHTlhXLVV2RllCYnA4RGhtSGVxRFJzandveExUUFZ3TjR2SndnU0NDY1A2QVhFVnN3cFV6OW5FZVVtTzdtMzNnNXJJY2pYOFkzT0lxMEdMQ1RQR2sxQlhxcnU0UjRReTlkeWtMT2Jmd1pQcjR4QQ?oc=5",
-      "source": "The American Conservative",
-      "published": "2026-12-18T21:35:00+00:00",
-      "description": "Iran War Day 294: Iran Sets War’s 24-Hour Record for Tanker Strikes &nbsp;&nbsp; The American Conservative"
     }
   ],
   "note": "Aggregated Google News RSS headlines. Headlines are not independently verified."
