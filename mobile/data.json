@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T05:48:39.602238+00:00",
-  "count": 136,
+  "updated_at": "2026-12-21T15:37:12.554592+00:00",
+  "count": 135,
   "products": [
     {
       "id": "ai-nova-2-5g",
@@ -122,25 +122,6 @@
       "original_price": null,
       "rams": [
         "8GB"
-      ],
-      "storages": [
-        "128GB"
-      ]
-    },
-    {
-      "id": "blackview-wave-10c",
-      "name": "Blackview Wave 10C",
-      "brand": "Blackview",
-      "variants": [
-        "4GB + 128GB",
-        "4GB + 32GB"
-      ],
-      "price": 14499,
-      "max_price": 17999,
-      "original_price": null,
-      "rams": [
-        "4GB",
-        "32GB"
       ],
       "storages": [
         "128GB"
