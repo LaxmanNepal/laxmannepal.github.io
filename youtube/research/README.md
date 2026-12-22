@@ -8,6 +8,7 @@ Each dated Markdown report includes ranked trend shortlists for Nepal and the US
 
 ## Daily archive
 
+- [2026-12-22](2026/12/2026-12-22.md)
 - [2026-12-21](2026/12/2026-12-21.md)
 
 Reports are organized by Nepal calendar date under `YYYY/MM/YYYY-MM-DD.md`.
