@@ -1,37 +1,301 @@
 {
-  "updated": "2026-12-21T19:28:44.390084+00:00",
+  "updated": "2026-12-22T01:45:53.900238+00:00",
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakNRU2wzTnlsSFhFcmtXU1pMaTNsUy1GZmJsVmwxY0pHVUNzLWpPVUZoWFNpWEFveFMybzlRU3VyNUtxR1JxYUZvNWRrYTVKVkhNWDU2dlU0U2NGUmQ4NkJWSUdNQVpuRlRxRVY0Qm5nYlJFbE9SVkJ0LWRuX2UwRVlHZWZLQms0M2I2eE05ejBOOUpQbnYwNlFyYU5aajI5X1NubE1pdmU4aGEyVzVXWlZ0VTV3anZQQzJV?oc=5",
-      "title": "U.S. forces launch strike in Iraq against Iran-backed militia, official says - The Washington Post",
+      "title": "U.S. forces launch strike in Iraq against Iranian-backed militia, official says - The Washington Post",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakNRU2wzTnlsSFhFcmtXU1pMaTNsUy1GZmJsVmwxY0pHVUNzLWpPVUZoWFNpWEFveFMybzlRU3VyNUtxR1JxYUZvNWRrYTVKVkhNWDU2dlU0U2NGUmQ4NkJWSUdNQVpuRlRxRVY0Qm5nYlJFbE9SVkJ0LWRuX2UwRVlHZWZLQms0M2I2eE05ejBOOUpQbnYwNlFyYU5aajI5X1NubE1pdmU4aGEyVzVXWlZ0VTV3anZQQzJV?oc=5",
       "source": "The Washington Post",
-      "published": "2026-12-21T19:11:54+00:00",
-      "description": "U.S. forces launch strike in Iraq against Iran-backed militia, official says &nbsp;&nbsp; The Washington Post"
+      "published": "2026-12-22T01:32:48+00:00",
+      "description": "U.S. forces launch strike in Iraq against Iranian-backed militia, official says &nbsp;&nbsp; The Washington Post"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CZnkxOFNqM3ctZ1d0WFFFQzdZQml2SmZBVXNoMlBodHpfVFNDUFFrR0dPWmNtVzVsaWlDUTdLczJqRG5hN0xQa3ZEVWJEbE5oUXc?oc=5",
+      "title": "Iran threatens retaliation after ex-UAE commander claims strikes on Tehran - Iran International",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CZnkxOFNqM3ctZ1d0WFFFQzdZQml2SmZBVXNoMlBodHpfVFNDUFFrR0dPWmNtVzVsaWlDUTdLczJqRG5hN0xQa3ZEVWJEbE5oUXc?oc=5",
+      "source": "Iran International",
+      "published": "2026-12-22T01:25:22+00:00",
+      "description": "Iran threatens retaliation after ex-UAE commander claims strikes on Tehran &nbsp;&nbsp; Iran International"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWWdjR1NRZEFfWUYyNnMya2xQYnllNFZlN0FQaTFtTEdPVWZDRjNLcGpmX0IyWUl4V0FJenBLTXduTHlNRkFRQS14SGVWVnQyVjVpSXdMVlFoVE1JeUhXaFl3bWFoeDN5WjZ0eXlDQ2NKSlFXZGRUR0hmYjVmMUZxZXdSTk1NMHFBWU1ROTZsa3gydFp2QzRVX0kyVmlZRm5HQmFRTDVyZDA5LXRTZ2JJTmNZaGJHcEo3ZEpwLTRBOEfSAcYBQVVfeXFMTmVVQ1NScl85OEczaUQwQk1HQV9LRFVzeXJpdVAycWl1bC0tYkhISUtwVXVYbU5tRlZRNUdVeG9RTUpaTVc3Rm5DSzdrSTEtaVVFd1Q3MzJZOU9YbEo2bTdSSVRxbG1JM3NfWmZldG1EMFhOeXhSTmpTZ2twOXZ4S1N1alFRMnpwaVU1RVQ2SVdlTzVndVp2UHFNdWswUjVrM1dmdEowNFNXZElOTXFJRlFHSmNzbUVESWI4YXJMX1drYmpsckp3?oc=5",
+      "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWWdjR1NRZEFfWUYyNnMya2xQYnllNFZlN0FQaTFtTEdPVWZDRjNLcGpmX0IyWUl4V0FJenBLTXduTHlNRkFRQS14SGVWVnQyVjVpSXdMVlFoVE1JeUhXaFl3bWFoeDN5WjZ0eXlDQ2NKSlFXZGRUR0hmYjVmMUZxZXdSTk1NMHFBWU1ROTZsa3gydFp2QzRVX0kyVmlZRm5HQmFRTDVyZDA5LXRTZ2JJTmNZaGJHcEo3ZEpwLTRBOEfSAcYBQVVfeXFMTmVVQ1NScl85OEczaUQwQk1HQV9LRFVzeXJpdVAycWl1bC0tYkhISUtwVXVYbU5tRlZRNUdVeG9RTUpaTVc3Rm5DSzdrSTEtaVVFd1Q3MzJZOU9YbEo2bTdSSVRxbG1JM3NfWmZldG1EMFhOeXhSTmpTZ2twOXZ4S1N1alFRMnpwaVU1RVQ2SVdlTzVndVp2UHFNdWswUjVrM1dmdEowNFNXZElOTXFJRlFHSmNzbUVESWI4YXJMX1drYmpsckp3?oc=5",
+      "source": "Al Jazeera",
+      "published": "2026-12-22T01:13:58+00:00",
+      "description": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike &nbsp;&nbsp; Al Jazeera"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUkNjdXg4VGxtZDRoaGRIY1BVVkdpcnJQMUM0a2JRZTE5Y2N5RmtuSTFfbmFFX0tkUkt5Ymx4eUZwcTJIaUtrN0F5ZEFwWVI4VG5WVVpvMmVmeTZqWjJ1NVR5eTJ4SHhMcEVjMUlKN1ZwN2FtdjRuRmVob1Zod1I3V2JKaTBWa21uTUl2cTNla1hNaGRuTGJWNFpHY002QnpZcTBmTWhkS2c4T1FpdmNqR0lFONIBuAFBVV95cUxOVVV6ZFJOS3kzdEZkc245Z2xWa0lrNXEtclNOWF9oeXU3S3VtSXZrbml5SjU5S0ZPaTZmWVljWkJoSWhBR2tpa1k1MW1xUW5QYmg4SjRlNy1FTjlRYmFjZ2JTd1d5UFNjRDFQUHBqaldZdDY4TEFENGVzWWNzZTVVYkxjYkZEaVl6TXl0VUhqbUpkNlNZMnZlOGZNRVZfeFVrVFI1YmVYUnBreWh0NzdrZ3BFVnFGOW13?oc=5",
+      "title": "Iran live updates: US carries out deadly airstrike in Iraq, US official confirms - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUkNjdXg4VGxtZDRoaGRIY1BVVkdpcnJQMUM0a2JRZTE5Y2N5RmtuSTFfbmFFX0tkUkt5Ymx4eUZwcTJIaUtrN0F5ZEFwWVI4VG5WVVpvMmVmeTZqWjJ1NVR5eTJ4SHhMcEVjMUlKN1ZwN2FtdjRuRmVob1Zod1I3V2JKaTBWa21uTUl2cTNla1hNaGRuTGJWNFpHY002QnpZcTBmTWhkS2c4T1FpdmNqR0lFONIBuAFBVV95cUxOVVV6ZFJOS3kzdEZkc245Z2xWa0lrNXEtclNOWF9oeXU3S3VtSXZrbml5SjU5S0ZPaTZmWVljWkJoSWhBR2tpa1k1MW1xUW5QYmg4SjRlNy1FTjlRYmFjZ2JTd1d5UFNjRDFQUHBqaldZdDY4TEFENGVzWWNzZTVVYkxjYkZEaVl6TXl0VUhqbUpkNlNZMnZlOGZNRVZfeFVrVFI1YmVYUnBreWh0NzdrZ3BFVnFGOW13?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-22T01:12:00+00:00",
+      "description": "Iran live updates: US carries out deadly airstrike in Iraq, US official confirms &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORWQ3NDN2b2FnQTNFZHE0akRYSXBrRDM0SXJDSHhXeTRETnBPMllKUjVzTnpyM2g3QWFVWjU2YkJlamVFbVgtSzdnQ1hDSm1pZk1ocDVoQWJ5QnIxWC04VFRBcU40M3c4ZnNPcmQ5T3dOaGRkSDI0U19wQmFrVnpFSnZvSHN6MGUwWUJZRE1ZRW1zWmFVc2VGNDZadGxCVWlWRl9aWEVCelNaczdtTXEtMUl2cWN5dXoxcnRzZHBWWTVtMXPSAcoBQVVfeXFMTW9kV01FZVJyenV3allfXzdsUVBWLUh2MzBhUDQzRGtOTWNBaWhfeFk4ZWRCcXdNc0xEU2V5aXNlYUE3d2hGOGlIblJMeDFDNkgybXBmaDRrOFBfSXdKTVhGNzdES0NXSURMdWdnUXl4N0cxTHBvenpkamZPdm9UN25xWGs3YXE4YXVDUW1hVnNfRWdsQldoTE1hWHFldDQ4VVRGaXhIbHh0dGl3YlJ0eEZGR3pRUjhaSlI4STZBaHNOYVh1T0VDd25hUQ?oc=5",
+      "title": "Iran’s Revolutionary Guards says US base in Kuwait hit, Patriot missile system targeted - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORWQ3NDN2b2FnQTNFZHE0akRYSXBrRDM0SXJDSHhXeTRETnBPMllKUjVzTnpyM2g3QWFVWjU2YkJlamVFbVgtSzdnQ1hDSm1pZk1ocDVoQWJ5QnIxWC04VFRBcU40M3c4ZnNPcmQ5T3dOaGRkSDI0U19wQmFrVnpFSnZvSHN6MGUwWUJZRE1ZRW1zWmFVc2VGNDZadGxCVWlWRl9aWEVCelNaczdtTXEtMUl2cWN5dXoxcnRzZHBWWTVtMXPSAcoBQVVfeXFMTW9kV01FZVJyenV3allfXzdsUVBWLUh2MzBhUDQzRGtOTWNBaWhfeFk4ZWRCcXdNc0xEU2V5aXNlYUE3d2hGOGlIblJMeDFDNkgybXBmaDRrOFBfSXdKTVhGNzdES0NXSURMdWdnUXl4N0cxTHBvenpkamZPdm9UN25xWGs3YXE4YXVDUW1hVnNfRWdsQldoTE1hWHFldDQ4VVRGaXhIbHh0dGl3YlJ0eEZGR3pRUjhaSlI4STZBaHNOYVh1T0VDd25hUQ?oc=5",
+      "source": "The Indian Express",
+      "published": "2026-12-22T00:42:04+00:00",
+      "description": "Iran’s Revolutionary Guards says US base in Kuwait hit, Patriot missile system targeted &nbsp;&nbsp; The Indian Express"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMTVHNlJISDc3SS1HLTF3YWp4WnlKdm9laTFwQWRjTzNaTmROaThfVk1oZXNrR2pfVlNWdXlQRFNIZm1IbENnY2VnQ3Y2OEhkcTZwTUFSYTN3SkFTTTBMMTJzd1E4Z0hUU0ZzdUpabHUzOGlzd3l3bS1Ib3lNd0txcUNjZURqbmJPeXh2RmpqZXdQazZOU0IxR2RORGpJMHlMZ09n0gGoAUFVX3lxTE9Da2FVTTBiQ01RZERJYmZ1VFBWNldrbTA1Y3ZuYUlSTlYxNXN3a2VKUFZ5TURMTUZxamVvRzd3NS1YMTJQaWRNb0NINUNJM1FBc1Zrd2pPUjJ6Qm9hRFJWdWJXZGd0emtnT096V0JYdERMZjNlenhhWjZaQi11WGhTamhCb2F6WGVOSzNFM21jME9nUFBKdDBRVUNsX29FeUJOVWljU3VrVg?oc=5",
+      "title": "Sirens sound as Kuwait comes under Iranian attack - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMTVHNlJISDc3SS1HLTF3YWp4WnlKdm9laTFwQWRjTzNaTmROaThfVk1oZXNrR2pfVlNWdXlQRFNIZm1IbENnY2VnQ3Y2OEhkcTZwTUFSYTN3SkFTTTBMMTJzd1E4Z0hUU0ZzdUpabHUzOGlzd3l3bS1Ib3lNd0txcUNjZURqbmJPeXh2RmpqZXdQazZOU0IxR2RORGpJMHlMZ09n0gGoAUFVX3lxTE9Da2FVTTBiQ01RZERJYmZ1VFBWNldrbTA1Y3ZuYUlSTlYxNXN3a2VKUFZ5TURMTUZxamVvRzd3NS1YMTJQaWRNb0NINUNJM1FBc1Zrd2pPUjJ6Qm9hRFJWdWJXZGd0emtnT096V0JYdERMZjNlenhhWjZaQi11WGhTamhCb2F6WGVOSzNFM21jME9nUFBKdDBRVUNsX29FeUJOVWljU3VrVg?oc=5",
+      "source": "Al Jazeera",
+      "published": "2026-12-22T00:34:19+00:00",
+      "description": "Sirens sound as Kuwait comes under Iranian attack &nbsp;&nbsp; Al Jazeera"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOV1kwdUtmNzc3NXo4a1YtVWJUNkxZdWZnRTNCQjdWaWt6bVdkNDVYR1FYdlJXYUR3MlVuM2JwMzhSS2RBYUdHajZPUkItWS14R2ctSkxWWmZKaFQtZXlRSDJ1Y1hLbzJBWlp1MXVZeDBNUXp3YU1IQ2dTUkRHRDdxY3NqM1hSbkZDRVlJQmVpVkFhNm9HY0dxc2VXYWduWGhFUFhqaC1DeUJzSUJ5U0sxaXk5aF9aOC0yOGFfc09QREhjelBBZklRLUdCSXcxRjVxTF9LMlhYakpqQk1lNy1FRjF1cUpiMEI5azF2b9IB8gFBVV95cUxQdXhiVk5SMHpHNjJyRENFakRFWEFpZEU4bzFIOXpFbGdVZUE1bWpvR2xvWl9BejRkUnhlTGZYdTk2c2gwWlk2VW5Xbzc2eTc5eVZmY3ViWkg4S2ZVY3BsSllOTVN0dVhsaHIxSURPZnBadDRDbkJ4dnlvTzkwLTFKcmVZcVhZT1ZzdG9YdmdwUkxoSzQ2ajBJX3Z2T3BaTnhRN3RUT0t1SkhacTJIQWNPMi1OVmpObFk1bE9yUnhVbWxzempVeGlPZXRTeUw4Y0E0MDdmMThEVG8ybDNyaVBpVHpndGVCT2VqUms0cXNod0Vjdw?oc=5",
+      "title": "Iran’s IRGC claims strike on US Patriot missile defence system at Kuwait military base | Hindustan Times - Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOV1kwdUtmNzc3NXo4a1YtVWJUNkxZdWZnRTNCQjdWaWt6bVdkNDVYR1FYdlJXYUR3MlVuM2JwMzhSS2RBYUdHajZPUkItWS14R2ctSkxWWmZKaFQtZXlRSDJ1Y1hLbzJBWlp1MXVZeDBNUXp3YU1IQ2dTUkRHRDdxY3NqM1hSbkZDRVlJQmVpVkFhNm9HY0dxc2VXYWduWGhFUFhqaC1DeUJzSUJ5U0sxaXk5aF9aOC0yOGFfc09QREhjelBBZklRLUdCSXcxRjVxTF9LMlhYakpqQk1lNy1FRjF1cUpiMEI5azF2b9IB8gFBVV95cUxQdXhiVk5SMHpHNjJyRENFakRFWEFpZEU4bzFIOXpFbGdVZUE1bWpvR2xvWl9BejRkUnhlTGZYdTk2c2gwWlk2VW5Xbzc2eTc5eVZmY3ViWkg4S2ZVY3BsSllOTVN0dVhsaHIxSURPZnBadDRDbkJ4dnlvTzkwLTFKcmVZcVhZT1ZzdG9YdmdwUkxoSzQ2ajBJX3Z2T3BaTnhRN3RUT0t1SkhacTJIQWNPMi1OVmpObFk1bE9yUnhVbWxzempVeGlPZXRTeUw4Y0E0MDdmMThEVG8ybDNyaVBpVHpndGVCT2VqUms0cXNod0Vjdw?oc=5",
+      "source": "Hindustan Times",
+      "published": "2026-12-22T00:23:49+00:00",
+      "description": "Iran’s IRGC claims strike on US Patriot missile defence system at Kuwait military base | Hindustan Times &nbsp;&nbsp; Hindustan Times"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNajZmQVpVU3FSYVYwZ1IzSFlCLVZmdFpaUUUtd0V0akZQa1VneUkyY25NRjV4TGZuZEZFd1hRWjZhVks5LTZDcEM4d1pHdTdfTVhzUnc5dUxSWk8wbXQ2QWo2cDJVTkVDbHkyN3dmNV9HUTh3UV9LMDdSVnpfNHg5bzRlUk9wZkJwZkxFZHRXUzViX1JqUzZnYXRqX1NvQzNrZl9jZld1VG5wWUXSAbMBQVVfeXFMTXBEWGVLZEY2YlFWTXNTUFBWR0VHSURwQnMxWm02eWRSOGdTOUUxUy1OTEhhZDRCTjVmcDEtTXB3M3hKTk1xX3gwcjF2NHNsUHU0aDhSbF9fUVh1ZGRqX1VxRWpfSkgyX2RYcklPOExLcjllQ0JMUFpJUEZ1aURSazY1LU53SHdqM2pkaGhtTzJvSi1xZ05QOE43ZDZMU2pmVjJpNmxDY0tVNW15QU9tY0lwUzQ?oc=5",
+      "title": "Iran Claims Drone Attack On Air Base In Kuwait Used By US Military - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNajZmQVpVU3FSYVYwZ1IzSFlCLVZmdFpaUUUtd0V0akZQa1VneUkyY25NRjV4TGZuZEZFd1hRWjZhVks5LTZDcEM4d1pHdTdfTVhzUnc5dUxSWk8wbXQ2QWo2cDJVTkVDbHkyN3dmNV9HUTh3UV9LMDdSVnpfNHg5bzRlUk9wZkJwZkxFZHRXUzViX1JqUzZnYXRqX1NvQzNrZl9jZld1VG5wWUXSAbMBQVVfeXFMTXBEWGVLZEY2YlFWTXNTUFBWR0VHSURwQnMxWm02eWRSOGdTOUUxUy1OTEhhZDRCTjVmcDEtTXB3M3hKTk1xX3gwcjF2NHNsUHU0aDhSbF9fUVh1ZGRqX1VxRWpfSkgyX2RYcklPOExLcjllQ0JMUFpJUEZ1aURSazY1LU53SHdqM2pkaGhtTzJvSi1xZ05QOE43ZDZMU2pmVjJpNmxDY0tVNW15QU9tY0lwUzQ?oc=5",
+      "source": "NDTV",
+      "published": "2026-12-22T00:23:23+00:00",
+      "description": "Iran Claims Drone Attack On Air Base In Kuwait Used By US Military &nbsp;&nbsp; NDTV"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc1VOMDJRcEhxUWc1YXBLWjlBUWRTZ1l4YWpVYnVXX2gwWXRUWWVrdnNvWURfQzFXZl9pZkJ1QkFTelozQ1l6RllpX1RKTjNhalFsb191Y0ZpdWdHNmlXQzZVRXd4c3dndWtEWmk3STN0bm5oR3luMElyRUNWZkdackhSZGVxMlNZYTgxak0wOVQyTWM5WmNkdnJTbWZLbWxNLVhZTTBOVmRfeHRRN3BSM3QtRkFabW9oVTFn?oc=5",
+      "title": "U.S. strikes vehicle in Iraq, killing multiple Iranians, U.S. official says - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc1VOMDJRcEhxUWc1YXBLWjlBUWRTZ1l4YWpVYnVXX2gwWXRUWWVrdnNvWURfQzFXZl9pZkJ1QkFTelozQ1l6RllpX1RKTjNhalFsb191Y0ZpdWdHNmlXQzZVRXd4c3dndWtEWmk3STN0bm5oR3luMElyRUNWZkdackhSZGVxMlNZYTgxak0wOVQyTWM5WmNkdnJTbWZLbWxNLVhZTTBOVmRfeHRRN3BSM3QtRkFabW9oVTFn?oc=5",
+      "source": "NBC News",
+      "published": "2026-12-22T00:23:00+00:00",
+      "description": "U.S. strikes vehicle in Iraq, killing multiple Iranians, U.S. official says &nbsp;&nbsp; NBC News"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR2tEOTZWN0VxcVN0NVRiZEpQNXhwQTFRRFI5TE9rSjBUbDU2aEJUWTkzeHg2R3hoSHJYbEJON3RKZVJ3WWlETUM2OUVfSEZNM2Y2TWp1MjIwUThPMnVNc2ItcG81dGlvdmJfc0J1Yi04X0xFTmVFMkxqZFFnRFJOdzVOVHFpc2JkcjBDU0gwRS1IUkVZSjBEVXVhUWJnU2VRaDkxY2FXT1poMnN1eUHSAbMBQVVfeXFMTjY4OGgxRzBDQzJ2Tm1QQ2xIWlhHak1jNGdIdWxobEZLcktBbFFnVk92VXBZV05tbEo4TWhMQ09SaUNtRkliRGRLRGdQeXA3bUVzMUlLelRPRlFqcDl3Wks1UENsdEVWQWxpMTJRNllibGZDSHZ2YzJJTGNGVHJtMmtwX1FvRFBoWXdpbHphQy1oRWdOT3IwRTVKSG1FX0xIMk84TU5hQkkwdUxQZERVVzRBdEk?oc=5",
+      "title": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait - Fox News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR2tEOTZWN0VxcVN0NVRiZEpQNXhwQTFRRFI5TE9rSjBUbDU2aEJUWTkzeHg2R3hoSHJYbEJON3RKZVJ3WWlETUM2OUVfSEZNM2Y2TWp1MjIwUThPMnVNc2ItcG81dGlvdmJfc0J1Yi04X0xFTmVFMkxqZFFnRFJOdzVOVHFpc2JkcjBDU0gwRS1IUkVZSjBEVXVhUWJnU2VRaDkxY2FXT1poMnN1eUHSAbMBQVVfeXFMTjY4OGgxRzBDQzJ2Tm1QQ2xIWlhHak1jNGdIdWxobEZLcktBbFFnVk92VXBZV05tbEo4TWhMQ09SaUNtRkliRGRLRGdQeXA3bUVzMUlLelRPRlFqcDl3Wks1UENsdEVWQWxpMTJRNllibGZDSHZ2YzJJTGNGVHJtMmtwX1FvRFBoWXdpbHphQy1oRWdOT3IwRTVKSG1FX0xIMk84TU5hQkkwdUxQZERVVzRBdEk?oc=5",
+      "source": "Fox News",
+      "published": "2026-12-22T00:18:08+00:00",
+      "description": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait &nbsp;&nbsp; Fox News"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX2dMZ18tdS1mLUZOaXJPV1Q2WVl1N2xyVURkRndDdUJaSzZGTF82dTViM3BUYU5tTGVFTlJMZ3RjZDVFazRTU29UaUxsZ3MxQVJRdGZSdnBJeHN5ZG9rXzBrNmpfX1N4OV9zRlQtQ2h1VmxaX2RrZTFuMVRLdE1jNHdEcnlodmtRcnc?oc=5",
+      "title": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX2dMZ18tdS1mLUZOaXJPV1Q2WVl1N2xyVURkRndDdUJaSzZGTF82dTViM3BUYU5tTGVFTlJMZ3RjZDVFazRTU29UaUxsZ3MxQVJRdGZSdnBJeHN5ZG9rXzBrNmpfX1N4OV9zRlQtQ2h1VmxaX2RrZTFuMVRLdE1jNHdEcnlodmtRcnc?oc=5",
+      "source": "The New York Times",
+      "published": "2026-12-21T23:38:06+00:00",
+      "description": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs &nbsp;&nbsp; The New York Times"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQamlYdkg1bmo2VFI3MlozcWhKZy10MWpRNDA0WVBIMU14NU1tcEMtZTVQdEhpcmxOekF1LVFjZm1YV1NEb2EzVkR5SS1VdG9vVi1YUlo3b2pFb0FXQkRRYlVXLUxwWllrMl9HN0tXcjgtMDktLXpnMjRSOHFIdmRMOG5ST3RqaVR3Q29IMlJJX1kya3JoQWdiWWlnZGlOZ3JNSnN5dVAwQV9GM19qVHFtdWkzMXNCTlZ4bXBqODVHa1dBZw?oc=5",
+      "title": "Iran says it targeted Patriot missile defense system at Kuwaiti air base - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQamlYdkg1bmo2VFI3MlozcWhKZy10MWpRNDA0WVBIMU14NU1tcEMtZTVQdEhpcmxOekF1LVFjZm1YV1NEb2EzVkR5SS1VdG9vVi1YUlo3b2pFb0FXQkRRYlVXLUxwWllrMl9HN0tXcjgtMDktLXpnMjRSOHFIdmRMOG5ST3RqaVR3Q29IMlJJX1kya3JoQWdiWWlnZGlOZ3JNSnN5dVAwQV9GM19qVHFtdWkzMXNCTlZ4bXBqODVHa1dBZw?oc=5",
+      "source": "Anadolu Ajansı",
+      "published": "2026-12-21T23:36:50+00:00",
+      "description": "Iran says it targeted Patriot missile defense system at Kuwaiti air base &nbsp;&nbsp; Anadolu Ajansı"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kZktzNTgyWDZkZlpnYmE5U3VhbVV5TWd4VmtoS29BT2FpS2NNaUltQ3RMbm5QRXIyMTZ3NTRGWEducDIzZDMxc3VzNEVnWUpHekdOaU9aOUFsUTBReWhCMEkwYUprUHJuWnc?oc=5",
+      "title": "Kuwait responds to hostile drone, missile threats as sirens sound nationwide - The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kZktzNTgyWDZkZlpnYmE5U3VhbVV5TWd4VmtoS29BT2FpS2NNaUltQ3RMbm5QRXIyMTZ3NTRGWEducDIzZDMxc3VzNEVnWUpHekdOaU9aOUFsUTBReWhCMEkwYUprUHJuWnc?oc=5",
+      "source": "The Jerusalem Post",
+      "published": "2026-12-21T23:03:10+00:00",
+      "description": "Kuwait responds to hostile drone, missile threats as sirens sound nationwide &nbsp;&nbsp; The Jerusalem Post"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPU2ZVRUpUUEs4cGYtZXd4TmtVSk1kUHBTdXZaY3NQRC1FZmVDZVZhQ3FGUmdGLXRGUUpPOW84RkhqLWphUkQwelFBN21rUG9HWWhsZFQ3ZEV6d0RLTmVYbnUxNlAyTUtrOGtsRXYyLXd1eThWWFpJOFNPM2RZVmY4NTFZQjIzanBBYU15NE5YQTd3MnpPRi1mUWZUYUpiNXE3MzB6OHhrM0ZTZnF6X29QWEt5WmpfakFZcnZlaVE3WTV0MXRNUVllRklfRVNGR2ZqZ2R2bEZONlRLN3hZVlh5Y1NmMzNWS3M?oc=5",
+      "title": "Iran says it's behind a drone attack on air base in Kuwait used by US forces, and other Mideast news - Star Beacon",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPU2ZVRUpUUEs4cGYtZXd4TmtVSk1kUHBTdXZaY3NQRC1FZmVDZVZhQ3FGUmdGLXRGUUpPOW84RkhqLWphUkQwelFBN21rUG9HWWhsZFQ3ZEV6d0RLTmVYbnUxNlAyTUtrOGtsRXYyLXd1eThWWFpJOFNPM2RZVmY4NTFZQjIzanBBYU15NE5YQTd3MnpPRi1mUWZUYUpiNXE3MzB6OHhrM0ZTZnF6X29QWEt5WmpfakFZcnZlaVE3WTV0MXRNUVllRklfRVNGR2ZqZ2R2bEZONlRLN3hZVlh5Y1NmMzNWS3M?oc=5",
+      "source": "Star Beacon",
+      "published": "2026-12-21T22:49:35+00:00",
+      "description": "Iran says it's behind a drone attack on air base in Kuwait used by US forces, and other Mideast news &nbsp;&nbsp; Star Beacon"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQckRhVVN3R0hDU1lUUHZVWWdWZVU2WUdhRW1OcXFDaEZqekE0aDFVUFpwc2F6cFppdFk5aDdWTnhEQXJlbW5qM0YxR19hSXpoMzhWSlI5ZE9mS3A4QUhnUktoYzBBNXh5M1RxajJJZ1kwWXBic3N1UnpnUmpXOUgxbXBJaTdFYkNJQ2RBQmZIZ1d4c0hKb1d4eG80Z29qTmJVaktEaER3?oc=5",
+      "title": "Why are missile and drone threats against Kuwait raising fears of a wider Gulf war? - Latest news from Azerbaijan",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQckRhVVN3R0hDU1lUUHZVWWdWZVU2WUdhRW1OcXFDaEZqekE0aDFVUFpwc2F6cFppdFk5aDdWTnhEQXJlbW5qM0YxR19hSXpoMzhWSlI5ZE9mS3A4QUhnUktoYzBBNXh5M1RxajJJZ1kwWXBic3N1UnpnUmpXOUgxbXBJaTdFYkNJQ2RBQmZIZ1d4c0hKb1d4eG80Z29qTmJVaktEaER3?oc=5",
+      "source": "Latest news from Azerbaijan",
+      "published": "2026-12-21T22:30:42+00:00",
+      "description": "Why are missile and drone threats against Kuwait raising fears of a wider Gulf war? &nbsp;&nbsp; Latest news from Azerbaijan"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSm9zQnNaaVozTFBRc2pQek5FVnRaRVU0RGZLTnFFd3phSkMwNlpXbUdMd3NNUnotUmVSWGRMVm9RakdQQXdMWk5JZDhuZzlNaW9vNk5WLVNSTG1LSmVJMVJaaVVjOW5pYkJXQzBreGx2Y3Q0d0h1VXFtUTk5anZySkhfWU40cVR1dlJ1cnFPR1RZSWcxM0U1TTZkZjFuOW1FSkM3dlRlVzVxRzZ6WDdZNlpB?oc=5",
+      "title": "Trump, Israel’s Eisenkot Set to Discuss Iran, Regional Security - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSm9zQnNaaVozTFBRc2pQek5FVnRaRVU0RGZLTnFFd3phSkMwNlpXbUdMd3NNUnotUmVSWGRMVm9RakdQQXdMWk5JZDhuZzlNaW9vNk5WLVNSTG1LSmVJMVJaaVVjOW5pYkJXQzBreGx2Y3Q0d0h1VXFtUTk5anZySkhfWU40cVR1dlJ1cnFPR1RZSWcxM0U1TTZkZjFuOW1FSkM3dlRlVzVxRzZ6WDdZNlpB?oc=5",
+      "source": "Bloomberg.com",
+      "published": "2026-12-21T22:15:31+00:00",
+      "description": "Trump, Israel’s Eisenkot Set to Discuss Iran, Regional Security &nbsp;&nbsp; Bloomberg.com"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU1FlYW5ZNk5FYURRbGVGeTQ4eTdxVkNQRG9ZaDZaRmRXMVJEcC03RGxCWldwWjZrLWlCTFVmMlhpVkJHTkdrSXVvdVN5bGJVdVczNExvOVE2NWV4UGVYb3RvUkNRU2NVeUtNRDVsbmtfVzg2Zi1mTWk1Ym1QR1BmcEpQY0hLT3VmVFlWMDQ1Q21qZHY4MXUtUjFKbGxEOXZkbkNUa202aGNValnSAbABQVVfeXFMTmhfODRvNTdnUzI3YnpSbzBkQVFxVGQ5R3pTVEpsbjBBQWVBalZIRE9zYkZTVThtNVhKLUNKZ05KRjV4YzRMNFNPYjhDYjM1XzJxSFVlVHJhOHJTQWk3VHFQc3B2WGpzanpNWHJpai1XT2RXVmt2Ym9wU0RoTlZueFJUenRCbFZQQnZSOG91R0JkNkt6ZlYwX2lIRHdYeEIyaUVQMFBfZGxPZ2hVTENpV2w?oc=5",
+      "title": "Netanyahu warns Iran ‘buying time’ for WMDs as IRGC vows 'multifaceted' Hormuz operation - Fox News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU1FlYW5ZNk5FYURRbGVGeTQ4eTdxVkNQRG9ZaDZaRmRXMVJEcC03RGxCWldwWjZrLWlCTFVmMlhpVkJHTkdrSXVvdVN5bGJVdVczNExvOVE2NWV4UGVYb3RvUkNRU2NVeUtNRDVsbmtfVzg2Zi1mTWk1Ym1QR1BmcEpQY0hLT3VmVFlWMDQ1Q21qZHY4MXUtUjFKbGxEOXZkbkNUa202aGNValnSAbABQVVfeXFMTmhfODRvNTdnUzI3YnpSbzBkQVFxVGQ5R3pTVEpsbjBBQWVBalZIRE9zYkZTVThtNVhKLUNKZ05KRjV4YzRMNFNPYjhDYjM1XzJxSFVlVHJhOHJTQWk3VHFQc3B2WGpzanpNWHJpai1XT2RXVmt2Ym9wU0RoTlZueFJUenRCbFZQQnZSOG91R0JkNkt6ZlYwX2lIRHdYeEIyaUVQMFBfZGxPZ2hVTENpV2w?oc=5",
+      "source": "Fox News",
+      "published": "2026-12-21T22:14:44+00:00",
+      "description": "Netanyahu warns Iran ‘buying time’ for WMDs as IRGC vows 'multifaceted' Hormuz operation &nbsp;&nbsp; Fox News"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXRXWm9QSUd0TkhkNHhIOHJWY05YM211SllTbFVKSHRWMllGYi1BeWI3NkdsOGQ1VXNaQnJMMW5rT0dYX2JubS1CQjBMLU8yaU84aGQybEdVUXdGaVVqOWVzNnNMYmxzb0JNOERWaG1xVlNzTWhXUjZvNjFNV0o5QTdRMDRKeUpCdzRtRlNSR2lXM2hEZWdWdXpYelA0d0Y2LWUtM1dpOHZEdw?oc=5",
+      "title": "Netanyahu claims Eisenkot canceled plans for new Israeli strikes on Iran - New York Post",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXRXWm9QSUd0TkhkNHhIOHJWY05YM211SllTbFVKSHRWMllGYi1BeWI3NkdsOGQ1VXNaQnJMMW5rT0dYX2JubS1CQjBMLU8yaU84aGQybEdVUXdGaVVqOWVzNnNMYmxzb0JNOERWaG1xVlNzTWhXUjZvNjFNV0o5QTdRMDRKeUpCdzRtRlNSR2lXM2hEZWdWdXpYelA0d0Y2LWUtM1dpOHZEdw?oc=5",
+      "source": "New York Post",
+      "published": "2026-12-21T22:13:00+00:00",
+      "description": "Netanyahu claims Eisenkot canceled plans for new Israeli strikes on Iran &nbsp;&nbsp; New York Post"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54WXo0WlMyRUNTbHQwRW1ZdnBXQW1jZ1BfR0NWNC1uLXJYWEdCcW9vcWNuQWN1VUpNTjVKOGpvSUJLVEwzaEh5c3VBREpUTXJReXJtQzFn?oc=5",
+      "title": "Kuwait under missile and drone attack hours after reported US strike in Iraq - Ynetnews",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54WXo0WlMyRUNTbHQwRW1ZdnBXQW1jZ1BfR0NWNC1uLXJYWEdCcW9vcWNuQWN1VUpNTjVKOGpvSUJLVEwzaEh5c3VBREpUTXJReXJtQzFn?oc=5",
+      "source": "Ynetnews",
+      "published": "2026-12-21T22:11:56+00:00",
+      "description": "Kuwait under missile and drone attack hours after reported US strike in Iraq &nbsp;&nbsp; Ynetnews"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWFBtNUJIRDlLczQ1NVpxWEtZTWlBbWduZWNWZjRXZ3J6Ykc1czdzWm9BaXNrcXg1Tmd6azgycUVkZ3h1cUZjcDVXY3NrNDl1TU1DcjE0SndrMVZjS0J5MktQaXUtUkZMeHJXTXQyQlhaTnBGNlItNF81VXI4SW9vT2l3aUM1ZnJ6Z2pUM0dXcC1FcHlqb25lTXl5WVc2OU5LbnF3S0swNmJZVXJnZkZ3RWtHU011ZFpRYmN3UNIBwgFBVV95cUxOS1Q1LVhVRF9VRXc3N25YTzlUQkZ6VFE1QjFSdFp4Vjh3ZTI1dE1JN3dIQ3lEaFhKTUhCZE9MWVliYk03V1FTVzlhcERIMDZ5dkZJVWE4WV93S3kyakpMWEh1NE1HSmd3dGVHV1ZETzIxWVpscnhEZW5CSkpJZE9JczFnRW9VSUlyQmhUMEU3RWRENlFNSE0xS2FsTUxSUXAtZm9EcHkxdVVHcFdiVE13eE1ETGRmZVllYTEzcVhmZUowQQ?oc=5",
+      "title": "Iran’s regime under pressure as Bessent backs striking truckers amid Trump’s economic crackdown - Fox News",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWFBtNUJIRDlLczQ1NVpxWEtZTWlBbWduZWNWZjRXZ3J6Ykc1czdzWm9BaXNrcXg1Tmd6azgycUVkZ3h1cUZjcDVXY3NrNDl1TU1DcjE0SndrMVZjS0J5MktQaXUtUkZMeHJXTXQyQlhaTnBGNlItNF81VXI4SW9vT2l3aUM1ZnJ6Z2pUM0dXcC1FcHlqb25lTXl5WVc2OU5LbnF3S0swNmJZVXJnZkZ3RWtHU011ZFpRYmN3UNIBwgFBVV95cUxOS1Q1LVhVRF9VRXc3N25YTzlUQkZ6VFE1QjFSdFp4Vjh3ZTI1dE1JN3dIQ3lEaFhKTUhCZE9MWVliYk03V1FTVzlhcERIMDZ5dkZJVWE4WV93S3kyakpMWEh1NE1HSmd3dGVHV1ZETzIxWVpscnhEZW5CSkpJZE9JczFnRW9VSUlyQmhUMEU3RWRENlFNSE0xS2FsTUxSUXAtZm9EcHkxdVVHcFdiVE13eE1ETGRmZVllYTEzcVhmZUowQQ?oc=5",
+      "source": "Fox News",
+      "published": "2026-12-21T22:03:14+00:00",
+      "description": "Iran’s regime under pressure as Bessent backs striking truckers amid Trump’s economic crackdown &nbsp;&nbsp; Fox News"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMG80UUlOQi1nRFFVU3lsUHdzUnNiZ253aVFydEZRWm5oVG5va3l2b2hvbUo2X0FJVk9YNWc1ajZfN1ZUS0JRYW5zdkhEbVE3T2lPZm9vRHo1ckd1endmUnJFaXQwQ0h2aVl1RVpVU2xmUGZjMU4wX2YxOWtSTmFaekZCeXhvLVQxVldUa2ZLYkcxbE1wZE5sdlh5Z2xxdlJLaGRLdXMxMTFzbzRo0gGyAUFVX3lxTFB3YWFGOWltZ3lpZ1BXZkhNZVAyZ2dqQ3U5SEFfSmItd2ZQN1Q2UFB3dl9QNl8tcllMd3ZXZ2p5QndyQWlFRVZZRXZJWWhBN1RhcHprWTMwNUduaGVDdV9TWVE4WEVFeFdVQlV6anV6V0lLcDJNTDJwR29TYnNDWFJzZnRGMEUzNWFIMDFCUng4SzRZOUl1ZElaSWRSNFYyRTBoN0hwbVYtWFhsd1RnM3JEUVE?oc=5",
+      "title": "Eisenkot to tell Trump Iranian regime can’t be toppled from the air — PM’s office - The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMG80UUlOQi1nRFFVU3lsUHdzUnNiZ253aVFydEZRWm5oVG5va3l2b2hvbUo2X0FJVk9YNWc1ajZfN1ZUS0JRYW5zdkhEbVE3T2lPZm9vRHo1ckd1endmUnJFaXQwQ0h2aVl1RVpVU2xmUGZjMU4wX2YxOWtSTmFaekZCeXhvLVQxVldUa2ZLYkcxbE1wZE5sdlh5Z2xxdlJLaGRLdXMxMTFzbzRo0gGyAUFVX3lxTFB3YWFGOWltZ3lpZ1BXZkhNZVAyZ2dqQ3U5SEFfSmItd2ZQN1Q2UFB3dl9QNl8tcllMd3ZXZ2p5QndyQWlFRVZZRXZJWWhBN1RhcHprWTMwNUduaGVDdV9TWVE4WEVFeFdVQlV6anV6V0lLcDJNTDJwR29TYnNDWFJzZnRGMEUzNWFIMDFCUng4SzRZOUl1ZElaSWRSNFYyRTBoN0hwbVYtWFhsd1RnM3JEUVE?oc=5",
+      "source": "The Times of Israel",
+      "published": "2026-12-21T21:57:00+00:00",
+      "description": "Eisenkot to tell Trump Iranian regime can’t be toppled from the air — PM’s office &nbsp;&nbsp; The Times of Israel"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYWpPdXFsc1pTQXRaSUw1OExxU0xMbUhibGRQQjh2YWppdjBzYVFvOG5fdTFzY0wxUEZUSlMwN0E0dm5wVDlwRlhFcjdjdHFMVFppQzZXRjlRWU04NE5rX0RyOFQwZ0kta3kwV2FlTTZSd2pxcnZSWFpaWVVmanZVY0tWck85RFNPOVpLZkt5Y1JqaW0yVXRKdVRoRnZQZW1nZ1l2N0I0YTd5MEV1d0JUT01SRXFHZUdBV0pfNi1Gc3RjNXdLOUJJRFRNU08?oc=5",
+      "title": "2026 Year in Review: How the Iran war plunged the Middle East into prolonged instability - Arab News",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYWpPdXFsc1pTQXRaSUw1OExxU0xMbUhibGRQQjh2YWppdjBzYVFvOG5fdTFzY0wxUEZUSlMwN0E0dm5wVDlwRlhFcjdjdHFMVFppQzZXRjlRWU04NE5rX0RyOFQwZ0kta3kwV2FlTTZSd2pxcnZSWFpaWVVmanZVY0tWck85RFNPOVpLZkt5Y1JqaW0yVXRKdVRoRnZQZW1nZ1l2N0I0YTd5MEV1d0JUT01SRXFHZUdBV0pfNi1Gc3RjNXdLOUJJRFRNU08?oc=5",
+      "source": "Arab News",
+      "published": "2026-12-21T21:56:08+00:00",
+      "description": "2026 Year in Review: How the Iran war plunged the Middle East into prolonged instability &nbsp;&nbsp; Arab News"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNODFQNkV6LWZBOXdjMVh6LWRYYkVSd3p1S3E1SkFaQWhMdVBacjVUMHRPU3lSemNydGFuaHdTN0VNcXVqaWVLYUFnSmtlVWRfbVlVeE5sSXVobGRjR1lPRHJnTDRSdEY5Y2Q2dm1TMlBuZjlocTZpVHFxdDZNNE5SZXBmLVAwU29HYTRYa1ZWV2Q4RUNhRmpBR3FBdFdJdm9Ud09tWTBDSGhXdm01QmtrYWp6Y2tzdw?oc=5",
+      "title": "Rubio Says US Is Not Closer to Ending Iran War as Strait of Hormuz Tanker Attacks Continue - Military.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNODFQNkV6LWZBOXdjMVh6LWRYYkVSd3p1S3E1SkFaQWhMdVBacjVUMHRPU3lSemNydGFuaHdTN0VNcXVqaWVLYUFnSmtlVWRfbVlVeE5sSXVobGRjR1lPRHJnTDRSdEY5Y2Q2dm1TMlBuZjlocTZpVHFxdDZNNE5SZXBmLVAwU29HYTRYa1ZWV2Q4RUNhRmpBR3FBdFdJdm9Ud09tWTBDSGhXdm01QmtrYWp6Y2tzdw?oc=5",
+      "source": "Military.com",
+      "published": "2026-12-21T21:51:20+00:00",
+      "description": "Rubio Says US Is Not Closer to Ending Iran War as Strait of Hormuz Tanker Attacks Continue &nbsp;&nbsp; Military.com"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSGdUNnV1T2ZFOUN0dVAxVWhDYkVKLS1qX09IMWFpTDhmdnpkN0NaMkxxT3pjaHlpbXpmaDh4eW1peVVqYTJpVjJyR3NMMkl4X2dPWmZRTGh0QVMxVWdVTXlaNTJyZ2NlRXRPR3pMRk1kYlFmMF9OY203OTN0aFhhbVJwNmZLcTNsUTg4cEVQclFmVzJja1o4OTFYUVFrdFVWZ3ZMS25vN2p1eW1NZWVpRnNzTDg5dnFl?oc=5",
+      "title": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians - Al-Monitor",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSGdUNnV1T2ZFOUN0dVAxVWhDYkVKLS1qX09IMWFpTDhmdnpkN0NaMkxxT3pjaHlpbXpmaDh4eW1peVVqYTJpVjJyR3NMMkl4X2dPWmZRTGh0QVMxVWdVTXlaNTJyZ2NlRXRPR3pMRk1kYlFmMF9OY203OTN0aFhhbVJwNmZLcTNsUTg4cEVQclFmVzJja1o4OTFYUVFrdFVWZ3ZMS25vN2p1eW1NZWVpRnNzTDg5dnFl?oc=5",
+      "source": "Al-Monitor",
+      "published": "2026-12-21T21:35:26+00:00",
+      "description": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians &nbsp;&nbsp; Al-Monitor"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QWU5FT3c2VE1idkE3aTZOVHoxNlM1NmxzLVpULV80SjJSS3lPdWViMDZ6WFBDUktQWmVoSExzWjhaME9BbGNUdDdGQkVlX0VEMF9tX1A1VVo4bURTblluaWl2UUFHS3FmQUE?oc=5",
+      "title": "Iran says advanced weapons puts US interests beyond Middle East within reach - The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QWU5FT3c2VE1idkE3aTZOVHoxNlM1NmxzLVpULV80SjJSS3lPdWViMDZ6WFBDUktQWmVoSExzWjhaME9BbGNUdDdGQkVlX0VEMF9tX1A1VVo4bURTblluaWl2UUFHS3FmQUE?oc=5",
+      "source": "The Jerusalem Post",
+      "published": "2026-12-21T20:41:59+00:00",
+      "description": "Iran says advanced weapons puts US interests beyond Middle East within reach &nbsp;&nbsp; The Jerusalem Post"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMENmdE4zemcySERLN2x0Sm9naHZDYnFDZGFDRW1lT2ZLUEh0ZUdENldDX0ZTdWthS2tBeG11UmZ3QkcwLVRfVTZ4a1UtQlBhdktIM1dINEhrQWZRTHRQMm9vbWZGV2Yybi1MVjZsa2lOQVZ5OWVvLTBBN00tb3l4Ui05ME4zcC12Y244UTZIcEZFTU52LVdFU2xLeWxUYWNnQTNXM1ZmMC15WkNPdDdZNjZOSQ?oc=5",
+      "title": "How Gadi Eisenkot plans to change Israel’s approach to Gaza, Iran and the U.S. - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMENmdE4zemcySERLN2x0Sm9naHZDYnFDZGFDRW1lT2ZLUEh0ZUdENldDX0ZTdWthS2tBeG11UmZ3QkcwLVRfVTZ4a1UtQlBhdktIM1dINEhrQWZRTHRQMm9vbWZGV2Yybi1MVjZsa2lOQVZ5OWVvLTBBN00tb3l4Ui05ME4zcC12Y244UTZIcEZFTU52LVdFU2xLeWxUYWNnQTNXM1ZmMC15WkNPdDdZNjZOSQ?oc=5",
+      "source": "NBC News",
+      "published": "2026-12-21T20:27:22+00:00",
+      "description": "How Gadi Eisenkot plans to change Israel’s approach to Gaza, Iran and the U.S. &nbsp;&nbsp; NBC News"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZU9oeEh0MHRyVlRVUk40Q0pVQUNqSTNWd2M1akd0LVd2UHpwM2duZmd2bFVaVnUwekduU1lkSGZtc1IxZV9qTVRRamtGSDMxcUs2MTRINUM5b3ZRYU5pckw0dnNWdF80QWxlUzNWMElWUzJEc21mUW9JSVBKMWJyZUlUTzdCd3lyLXpaMG1Ec041bDdJa29UUXFNS0pkaGpiNVZSYVhKV055WTNET3BER0VtMNIBuAFBVV95cUxOWF9CdnpoOEhRUEpQb0x4NUFkMDY0RnVTS2ZodUJwdk40SHJpSWc4N215TVBhOUdSZDVNb3dib3I1RTVqZ1Y5MFA0ZXlnUnhiVDRlUmFqdDVaT25vM0xIZWlZVzhnRTVsbVJtb0F2aldzT1pKc2NvQmRhalZsX2V2aFhiemV2V1Y4ZENNcXFfQjNEdEozblk0NWlGQm9aaG93TFUyZE9jY3dyX3R3Y1hoRWhqaDRJTG1o?oc=5",
+      "title": "Three Iranians killed in suspected US drone strike on Baghdad-Basra highway in southern Iraq - Fox News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZU9oeEh0MHRyVlRVUk40Q0pVQUNqSTNWd2M1akd0LVd2UHpwM2duZmd2bFVaVnUwekduU1lkSGZtc1IxZV9qTVRRamtGSDMxcUs2MTRINUM5b3ZRYU5pckw0dnNWdF80QWxlUzNWMElWUzJEc21mUW9JSVBKMWJyZUlUTzdCd3lyLXpaMG1Ec041bDdJa29UUXFNS0pkaGpiNVZSYVhKV055WTNET3BER0VtMNIBuAFBVV95cUxOWF9CdnpoOEhRUEpQb0x4NUFkMDY0RnVTS2ZodUJwdk40SHJpSWc4N215TVBhOUdSZDVNb3dib3I1RTVqZ1Y5MFA0ZXlnUnhiVDRlUmFqdDVaT25vM0xIZWlZVzhnRTVsbVJtb0F2aldzT1pKc2NvQmRhalZsX2V2aFhiemV2V1Y4ZENNcXFfQjNEdEozblk0NWlGQm9aaG93TFUyZE9jY3dyX3R3Y1hoRWhqaDRJTG1o?oc=5",
+      "source": "Fox News",
+      "published": "2026-12-21T20:25:51+00:00",
+      "description": "Three Iranians killed in suspected US drone strike on Baghdad-Basra highway in southern Iraq &nbsp;&nbsp; Fox News"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT2p0cE4xU2pTNkVpTlIxS0RDNEQtS1hPSVhZZDNXLU5iVEk3a3R1N0ZKM18tUGEwVVFtQXhlVzJpVVlvOU9qRk5lYUdfSXhTa041QVFaVFUyMlJIRTNiNU9CaG94S1BhcmdzMUFfSVpGQ2RDaXlZMG96QWxQM1lmMU9KWnQ4WGdVZER2SmQ3dEhEemVfR1BoWkVNbzdzbTFKNU8yNTlxMEtlLVNZWWlMbnByVHlENTZqZk53Vg?oc=5",
+      "title": "Kataeb Hezbollah commander, 3 Iranians killed in Iraq drone strike - France 24",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT2p0cE4xU2pTNkVpTlIxS0RDNEQtS1hPSVhZZDNXLU5iVEk3a3R1N0ZKM18tUGEwVVFtQXhlVzJpVVlvOU9qRk5lYUdfSXhTa041QVFaVFUyMlJIRTNiNU9CaG94S1BhcmdzMUFfSVpGQ2RDaXlZMG96QWxQM1lmMU9KWnQ4WGdVZER2SmQ3dEhEemVfR1BoWkVNbzdzbTFKNU8yNTlxMEtlLVNZWWlMbnByVHlENTZqZk53Vg?oc=5",
+      "source": "France 24",
+      "published": "2026-12-21T20:19:34+00:00",
+      "description": "Kataeb Hezbollah commander, 3 Iranians killed in Iraq drone strike &nbsp;&nbsp; France 24"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9jbU55UHpBMGc4Q1dnal9pUm1aaVd2QWhYeDVUSlVKMmR5MjZodEd4NnFVUUdIR0E4NTVJ?oc=5",
+      "title": "Netanyahu says he ordered preparations for major strike on Iran before leaving office - Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9jbU55UHpBMGc4Q1dnal9pUm1aaVd2QWhYeDVUSlVKMmR5MjZodEd4NnFVUUdIR0E4NTVJ?oc=5",
+      "source": "Howl.link",
+      "published": "2026-12-21T19:53:25+00:00",
+      "description": "Netanyahu says he ordered preparations for major strike on Iran before leaving office &nbsp;&nbsp; Howl.link"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVWV2TVVrSzFVSzJUcGZjYlpYTE1vYzQ5LWZXbS1nQ1JRQnNpUmYxS0lyWEppTmhnZmstd2VoTFpPNHpwWW9qeWtsYnBsVzEtU2xqNHc4UFpjb2lfYlk3YWdoUEpWOE5NQk96cV9PaGVueW85bnlNSW1tNDVkMWpwbGFQTlBDZDVqRzEyd29jcVJndWoxXzV4aWk0OEN3WUd6cHJTXzhockphd2FQdFdXRW9PUGtkYm52TUJnQXJyQ2d3eTFkSGJR0gHMAUFVX3lxTE1hM1NUa2NNa3dzM2ZXMlVKeUl4TjQwN1dXdndOUDVwZlliajJnSnI1aE8wQlg4V0g3U2xSaHJCU1dhTWh1Nk9ncURQMGhTUWIyX2k1dFhzdTlnanVvdG1mVWJ2bHVkZ2trdTNXdTBuXzhmOTVJdGUzT3liSlp6emxNVTFYdGR0bEV6ZTBoa2RyMnhaYnZkVGFSb3o3QUw2M0JxUzZMX1Q0Z0Q5dENEdUU4TTRkUzYzMWl2NlpUZWx2TFpwM09LaE9oWnZHVA?oc=5",
+      "title": "Netanyahu claims he told IDF to prepare to attack Iran, even without US, but Eisenkot canceled the directive; Yashar: Lies - The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVWV2TVVrSzFVSzJUcGZjYlpYTE1vYzQ5LWZXbS1nQ1JRQnNpUmYxS0lyWEppTmhnZmstd2VoTFpPNHpwWW9qeWtsYnBsVzEtU2xqNHc4UFpjb2lfYlk3YWdoUEpWOE5NQk96cV9PaGVueW85bnlNSW1tNDVkMWpwbGFQTlBDZDVqRzEyd29jcVJndWoxXzV4aWk0OEN3WUd6cHJTXzhockphd2FQdFdXRW9PUGtkYm52TUJnQXJyQ2d3eTFkSGJR0gHMAUFVX3lxTE1hM1NUa2NNa3dzM2ZXMlVKeUl4TjQwN1dXdndOUDVwZlliajJnSnI1aE8wQlg4V0g3U2xSaHJCU1dhTWh1Nk9ncURQMGhTUWIyX2k1dFhzdTlnanVvdG1mVWJ2bHVkZ2trdTNXdTBuXzhmOTVJdGUzT3liSlp6emxNVTFYdGR0bEV6ZTBoa2RyMnhaYnZkVGFSb3o3QUw2M0JxUzZMX1Q0Z0Q5dENEdUU4TTRkUzYzMWl2NlpUZWx2TFpwM09LaE9oWnZHVA?oc=5",
+      "source": "The Times of Israel",
+      "published": "2026-12-21T19:46:00+00:00",
+      "description": "Netanyahu claims he told IDF to prepare to attack Iran, even without US, but Eisenkot canceled the directive; Yashar: Lies &nbsp;&nbsp; The Times of Israel"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQZzgydDFObnpVNnRLd2NsYVVYZ0g1Y1Z6OFNjTzFTWEZNc2paWGE5UFg5Q2RpU1RxUVloRkpJMjJGY1RFUkVaOHBBc2lVbUhFQ0VCWENGR1ZOZ0x5UDJmRDIxaVZqNWtzblJyLVR5WmtQV0ZBaERCYUZvRDlhdzNuV2JhUmcyUHd3WjYyRElacDIwTFJLaXByZjZ4eGtsVEtoUVNEQTUwam1QOERueUx0YlV6MGUydFJFWF9mUXdjaTJueUN5ZV9sVFE3TU9yWE1WczU3MGJhZjBPRWZvZ1d1TUVIbHFmNWVsOXhCNFd4OFBKeUJYWVEzQ05kZE43UVNMUV82YllLWWs4VmR3eVZXenRTX2o4WGtSRDBpeS1JSQ?oc=5",
+      "title": "Lieberman: Netanyahu Issued Unlawful Order That Could Have Killed Thousands - Haaretz",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQZzgydDFObnpVNnRLd2NsYVVYZ0g1Y1Z6OFNjTzFTWEZNc2paWGE5UFg5Q2RpU1RxUVloRkpJMjJGY1RFUkVaOHBBc2lVbUhFQ0VCWENGR1ZOZ0x5UDJmRDIxaVZqNWtzblJyLVR5WmtQV0ZBaERCYUZvRDlhdzNuV2JhUmcyUHd3WjYyRElacDIwTFJLaXByZjZ4eGtsVEtoUVNEQTUwam1QOERueUx0YlV6MGUydFJFWF9mUXdjaTJueUN5ZV9sVFE3TU9yWE1WczU3MGJhZjBPRWZvZ1d1TUVIbHFmNWVsOXhCNFd4OFBKeUJYWVEzQ05kZE43UVNMUV82YllLWWs4VmR3eVZXenRTX2o4WGtSRDBpeS1JSQ?oc=5",
+      "source": "Haaretz",
+      "published": "2026-12-21T19:42:00+00:00",
+      "description": "Lieberman: Netanyahu Issued Unlawful Order That Could Have Killed Thousands &nbsp;&nbsp; Haaretz"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPWUx4QVNwN2NnQXZMV1RKM3MybzNwcFpqWTU0M0pyYlFLTWpvRzBxTWpwTHFuUUVDNE5ieEExQ09SQjN6OHJMQnc5MjdUbk50cXdHNFRzbmtrZkRBNUxjMUQ4bEJNTy1xRGlUZUlLVy04WGNUWjlrdWhoX01JSXJ5YUgzd3FIdkVReC1JbUJLdExyYVJ1TG56UXUtb19ZZnQ1ZGMwNll5d181aDY3RXNKT1R1eEFyOGpFS1M0Wkpia0JMZEllSWRPMDFfcERFNWRCSXJTMTVmNXBSc0Y1TFFDZmVoRmNpOGdPTFlqekFVQjhiejgxaUQ4Y1RfR3hhSlA4UVBIczVjZXBUM1d2d2xjZU5KVGZpd1p2RlE0SVMxMkJ6bkFMdzJISFVKWTVqRmtrNjRDNE5HTDkzVElIckE1QmI5blM3SjFXcVk3cHlFakppQUUt?oc=5",
+      "title": "Liberman says Netanyahu gave 'manifestly illegal order' to IDF, would have meant 'the killing of thousands of civilians and IDF soldiers,' after ex-PM claims his plan to attack Iran was canceled - The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPWUx4QVNwN2NnQXZMV1RKM3MybzNwcFpqWTU0M0pyYlFLTWpvRzBxTWpwTHFuUUVDNE5ieEExQ09SQjN6OHJMQnc5MjdUbk50cXdHNFRzbmtrZkRBNUxjMUQ4bEJNTy1xRGlUZUlLVy04WGNUWjlrdWhoX01JSXJ5YUgzd3FIdkVReC1JbUJLdExyYVJ1TG56UXUtb19ZZnQ1ZGMwNll5d181aDY3RXNKT1R1eEFyOGpFS1M0Wkpia0JMZEllSWRPMDFfcERFNWRCSXJTMTVmNXBSc0Y1TFFDZmVoRmNpOGdPTFlqekFVQjhiejgxaUQ4Y1RfR3hhSlA4UVBIczVjZXBUM1d2d2xjZU5KVGZpd1p2RlE0SVMxMkJ6bkFMdzJISFVKWTVqRmtrNjRDNE5HTDkzVElIckE1QmI5blM3SjFXcVk3cHlFakppQUUt?oc=5",
+      "source": "The Times of Israel",
+      "published": "2026-12-21T19:42:00+00:00",
+      "description": "Liberman says Netanyahu gave 'manifestly illegal order' to IDF, would have meant 'the killing of thousands of civilians and IDF soldiers,' after ex-PM claims his plan to attack Iran was canceled &nbsp;&nbsp; The Times of Israel"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tWF9VaDJOYlh5cldJZzVzTWo4cks3VUY0OVpnVDJMMXN2N29xNjdXZGNuQWl5bTV4c1VLcVdJR1kzSlRyLU5rdExYLVJ5TFpWRkE?oc=5",
+      "title": "Three Iranians killed in reported US strike on vehicle in southern Iraq - Iran International",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tWF9VaDJOYlh5cldJZzVzTWo4cks3VUY0OVpnVDJMMXN2N29xNjdXZGNuQWl5bTV4c1VLcVdJR1kzSlRyLU5rdExYLVJ5TFpWRkE?oc=5",
+      "source": "Iran International",
+      "published": "2026-12-21T19:32:03+00:00",
+      "description": "Three Iranians killed in reported US strike on vehicle in southern Iraq &nbsp;&nbsp; Iran International"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWHBnaUFvSVBRQi1sX01FckFNcFlPWktRdFJKM2NqLVNBTzA0b1RMYkZ1a05MRENKTXhxal92QUN4SERoVVNOTGYzNUtqQkJYVXVHbW9LeFlfUUV1cWg2UmVsWXg4SWYwb3drRW01QVI3ZEpYSlc4Y3BxZlByYm9Dclh5Zk4xLWt2blRRSXNhQ2VOVDk1eVVwTVJtTExUXzFnajVGSVhNUmEyNnUxMjB4dkhR?oc=5",
+      "title": "Inside story: ‘US strike’ in southern Iraq kills Iranians as shadow war widens - Amwaj.media",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWHBnaUFvSVBRQi1sX01FckFNcFlPWktRdFJKM2NqLVNBTzA0b1RMYkZ1a05MRENKTXhxal92QUN4SERoVVNOTGYzNUtqQkJYVXVHbW9LeFlfUUV1cWg2UmVsWXg4SWYwb3drRW01QVI3ZEpYSlc4Y3BxZlByYm9Dclh5Zk4xLWt2blRRSXNhQ2VOVDk1eVVwTVJtTExUXzFnajVGSVhNUmEyNnUxMjB4dkhR?oc=5",
+      "source": "Amwaj.media",
+      "published": "2026-12-21T19:30:08+00:00",
+      "description": "Inside story: ‘US strike’ in southern Iraq kills Iranians as shadow war widens &nbsp;&nbsp; Amwaj.media"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS0d6VDNVVUJlMWJfRmI3Um5YNjBqS0dSeWhITFE1d1RYVkxSTjBFODk2cGhGZnJ2OXl5SVMzanh4cDk3NFRTMTdqMERPSHpmR2V5b1RrMF9vTGRpSzA4R0p0TjNaWVI1NFFVaFdoLUV1NmY3MzVNY2RLQ0taYTF6ZXNuclFnTVlXZDY5enVBaExiQ3Z5Vml0OEpJQmxfV2UxZkt3NE4tMWZUU0Zt0gGyAUFVX3lxTE5fd2ZnTWVtQS1ZOWIwS1pSOUtzVURCb1otLXFlYXdwVndpZHJUemxNam1SY3FJci1ZOTBHZ3F3WTRGeEVyMFk1ZlkxNHF6VFFLQzAzOHV0cTlXM0o0ZGl5Y0tLd0xGcW9pbXg1Um9pX1BNeVV5QXl4OEQzSF85azRRb1RtbWdkNWpoRF9McjJHMWRPQnVlNVpuckV5YTdSRFdOeW1UbG90Z244amRrRmxxMkE?oc=5",
+      "title": "Commander in pro-Iran Kataeb Hezbollah said among 4 killed in Iraq car attack - The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS0d6VDNVVUJlMWJfRmI3Um5YNjBqS0dSeWhITFE1d1RYVkxSTjBFODk2cGhGZnJ2OXl5SVMzanh4cDk3NFRTMTdqMERPSHpmR2V5b1RrMF9vTGRpSzA4R0p0TjNaWVI1NFFVaFdoLUV1NmY3MzVNY2RLQ0taYTF6ZXNuclFnTVlXZDY5enVBaExiQ3Z5Vml0OEpJQmxfV2UxZkt3NE4tMWZUU0Zt0gGyAUFVX3lxTE5fd2ZnTWVtQS1ZOWIwS1pSOUtzVURCb1otLXFlYXdwVndpZHJUemxNam1SY3FJci1ZOTBHZ3F3WTRGeEVyMFk1ZlkxNHF6VFFLQzAzOHV0cTlXM0o0ZGl5Y0tLd0xGcW9pbXg1Um9pX1BNeVV5QXl4OEQzSF85azRRb1RtbWdkNWpoRF9McjJHMWRPQnVlNVpuckV5YTdSRFdOeW1UbG90Z244amRrRmxxMkE?oc=5",
+      "source": "The Times of Israel",
+      "published": "2026-12-21T19:27:00+00:00",
+      "description": "Commander in pro-Iran Kataeb Hezbollah said among 4 killed in Iraq car attack &nbsp;&nbsp; The Times of Israel"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYlRkYkRFd2Q4clhEVXpxZW9ndjFFV0oyZGM4RUZEOHFqNzNxUXhIbFlvekpqNG9EbFc1ZDdzWGVSakRfdmY3LURVcFo4ekxfal9IdW4ta0xXLWVQeFh3enhFeXlaTzh3QWp0WWdyVkhtQnVwV0lmSU1WeEM0bFNGa180OUkzRUozRktLOXdJbTg4azkzbjNDWUVVcTZaaWRTa0ZydTR3b2lUeXRSMkFROFRjclo?oc=5",
+      "title": "US strike in Iraq kills senior Iranian-backed militia commander, 2 Iranians - Israel Hayom",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYlRkYkRFd2Q4clhEVXpxZW9ndjFFV0oyZGM4RUZEOHFqNzNxUXhIbFlvekpqNG9EbFc1ZDdzWGVSakRfdmY3LURVcFo4ekxfal9IdW4ta0xXLWVQeFh3enhFeXlaTzh3QWp0WWdyVkhtQnVwV0lmSU1WeEM0bFNGa180OUkzRUozRktLOXdJbTg4azkzbjNDWUVVcTZaaWRTa0ZydTR3b2lUeXRSMkFROFRjclo?oc=5",
+      "source": "Israel Hayom",
+      "published": "2026-12-21T19:16:10+00:00",
+      "description": "US strike in Iraq kills senior Iranian-backed militia commander, 2 Iranians &nbsp;&nbsp; Israel Hayom"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVmVmQVd6OVhfQ01BTlotQUQ5M085Z0hNQkNCRUxtQkpqdjExMHhKMGVsVW1CNjlXNWdJaUxCaTd5ZGVLTHRHRDBnT3dwYThSdFFoSUxjQlluRDBqbU5jWUkzajlhdU85V2I5R2ZNbC1XbDgxVllhYUpCWlh1OWtBY2s5emJ2R1J6endnQjdBWGVZOEZUYk1NWHBFZENjYWhzU0JlM0Z6MjJjQWhkRVVhdDlQQmtVd1Z5cWVDNnFDdXU5azUxTWxCQU1wcnp0Snh4ODduNDlfUjRpRWQ5Z1R0VWFSWW9ZbURa?oc=5",
       "title": "Netanyahu doubles down on claim that Liberman overruled order to attack Iran upon entering Defense Ministry - The Times of Israel",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVmVmQVd6OVhfQ01BTlotQUQ5M085Z0hNQkNCRUxtQkpqdjExMHhKMGVsVW1CNjlXNWdJaUxCaTd5ZGVLTHRHRDBnT3dwYThSdFFoSUxjQlluRDBqbU5jWUkzajlhdU85V2I5R2ZNbC1XbDgxVllhYUpCWlh1OWtBY2s5emJ2R1J6endnQjdBWGVZOEZUYk1NWHBFZENjYWhzU0JlM0Z6MjJjQWhkRVVhdDlQQmtVd1Z5cWVDNnFDdXU5azUxTWxCQU1wcnp0Snh4ODduNDlfUjRpRWQ5Z1R0VWFSWW9ZbURa?oc=5",
       "source": "The Times of Israel",
-      "published": "2026-12-21T18:56:43+00:00",
+      "published": "2026-12-21T18:55:00+00:00",
       "description": "Netanyahu doubles down on claim that Liberman overruled order to attack Iran upon entering Defense Ministry &nbsp;&nbsp; The Times of Israel"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQi1oclQzUXN6M1hURkFzLVIzNXpGZmR3YU9rSUhTQXE1ME05YUVQRHlFUUVSUTlYNlBzR0I3OExjNGM3MWRIWVA5dXFKekhENGRTY0dCVEI5MXh0WnhZSl9sRGh3RlZPWUxvYlY4RmZ1OG9odTlqRDdWWUMtWmF6T2pKUmRmWmtmeVl2WkZ0MUdiQ3F0Vml1RlM1RUhBZGEydXFjOG1IV2tRNk55eG9zeGx30gG3AUFVX3lxTE16NHlXZm1xTTVBemZjQzNUSVV1Y25pTkljMlUyMm1sTEk4WWhEVUprTXc2S2txcTRvLVJjVFROeGpGUFYzVGFGU243RmthUm1RYUhqM1dDSTlEQ3NDVzVxN3hSdlozdzlGTGtYdzZyaTduUHR1UkpZNkE5YjR5QTd2UmxCUGhReFZ5UHp1eVJJd0g0SGJNYW1hNXhzR3ZHVmdtNGF2UGhZQkl2VXN3VHJzY05wR28wVQ?oc=5",
-      "title": "Trump Accuses Democrats Of Handing Iran A 'Hope Certificate' After Hampering Defense Bill - HuffPost",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQi1oclQzUXN6M1hURkFzLVIzNXpGZmR3YU9rSUhTQXE1ME05YUVQRHlFUUVSUTlYNlBzR0I3OExjNGM3MWRIWVA5dXFKekhENGRTY0dCVEI5MXh0WnhZSl9sRGh3RlZPWUxvYlY4RmZ1OG9odTlqRDdWWUMtWmF6T2pKUmRmWmtmeVl2WkZ0MUdiQ3F0Vml1RlM1RUhBZGEydXFjOG1IV2tRNk55eG9zeGx30gG3AUFVX3lxTE16NHlXZm1xTTVBemZjQzNUSVV1Y25pTkljMlUyMm1sTEk4WWhEVUprTXc2S2txcTRvLVJjVFROeGpGUFYzVGFGU243RmthUm1RYUhqM1dDSTlEQ3NDVzVxN3hSdlozdzlGTGtYdzZyaTduUHR1UkpZNkE5YjR5QTd2UmxCUGhReFZ5UHp1eVJJd0g0SGJNYW1hNXhzR3ZHVmdtNGF2UGhZQkl2VXN3VHJzY05wR28wVQ?oc=5",
-      "source": "HuffPost",
-      "published": "2026-12-21T18:51:01+00:00",
-      "description": "Trump Accuses Democrats Of Handing Iran A 'Hope Certificate' After Hampering Defense Bill &nbsp;&nbsp; HuffPost"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPay1KejNZZ0dPUnlVSGVRUHRtT01iWUIxUDNFN3lCWTdlX1pYeDE2WWFDbHRKaGRKMFQzY2pRcHRJaDU5MERqaWt4VzJaVEpnS2M3WUtQNEZ0LTZveWpaQmRYdkdFa1FTUjR3N3dfVlcxUUFqQUd4eE9Zbzh1c3JHbmVDeEphb1hCX0tSU1pnc2JXYUZDX1BoTXJ2a290WEdrV0tNNjBBY09iUHo2bHVGS0EtWXlrSlHSAbwBQVVfeXFMT2lxR0FXMVd3MkVNQ1JpbXlud21DOXdxRkczMHhPUFQzUjg4b3QxbGlnZjRfdWR3RzUzbjBBNGVrVHFWM1hrQXc5aGtLN0I5NE9iOVl3d1ZjU0hyUlhjMFZqX0hzdlhJZ2ZNc3BjbFBDWkFOOUJqTHhYV2NrMW41ZnRMcVB2cmZRSDNzdE5oa05WZTZQb2ZTWUFzSGRNWTNwVWx3X1oxY2Z6R0hwS0xnUXhiSHdpamlWWmwzQng?oc=5",
-      "title": "Trump says Democrats gave Iran ‘hope certificate’ by blocking defense bill - Middle East Monitor",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPay1KejNZZ0dPUnlVSGVRUHRtT01iWUIxUDNFN3lCWTdlX1pYeDE2WWFDbHRKaGRKMFQzY2pRcHRJaDU5MERqaWt4VzJaVEpnS2M3WUtQNEZ0LTZveWpaQmRYdkdFa1FTUjR3N3dfVlcxUUFqQUd4eE9Zbzh1c3JHbmVDeEphb1hCX0tSU1pnc2JXYUZDX1BoTXJ2a290WEdrV0tNNjBBY09iUHo2bHVGS0EtWXlrSlHSAbwBQVVfeXFMT2lxR0FXMVd3MkVNQ1JpbXlud21DOXdxRkczMHhPUFQzUjg4b3QxbGlnZjRfdWR3RzUzbjBBNGVrVHFWM1hrQXc5aGtLN0I5NE9iOVl3d1ZjU0hyUlhjMFZqX0hzdlhJZ2ZNc3BjbFBDWkFOOUJqTHhYV2NrMW41ZnRMcVB2cmZRSDNzdE5oa05WZTZQb2ZTWUFzSGRNWTNwVWx3X1oxY2Z6R0hwS0xnUXhiSHdpamlWWmwzQng?oc=5",
-      "source": "Middle East Monitor",
-      "published": "2026-12-21T18:45:00+00:00",
-      "description": "Trump says Democrats gave Iran ‘hope certificate’ by blocking defense bill &nbsp;&nbsp; Middle East Monitor"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSnB2RHhBazBsTjhOQ3l3LWg5VUZIMjJqZC0xTVRBN0toSU9CWl80VG5KQktmWkpYd1VsTnFWRi02MkNHVHhuOWh3ZTJVLXc5M3Mtc2JILXNPNHE3UlN0RGpCNGoyTjBGeEgtbTd1dC13Nk1icmhsc0FSOVViNkhFQ1lVd3VKWkFmbkNSa0VHZkZWSlpxOWw2RnJaVlZSRGhTdnMtTGpqUFR1ZnFRR2hjNk9wSERWSUFBTC1hMkNWTGxIRzBuY1ZNVUh4cE81UQ?oc=5",
@@ -40,14 +304,6 @@
       "source": "The Times of Israel",
       "published": "2026-12-21T18:41:43+00:00",
       "description": "White House official said to reject Netanyahu claim of planned mid-December Iran strike &nbsp;&nbsp; The Times of Israel"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNR0FmS2RKc3NCaF83TDh3ekFwRjAxZWhyMHY1eXowX0xGdGJYUGdXSnZRVDFuTXYwTUNfZE55OWZMTmdRT2ZIbzl0XzNjR1E0LVI1UUlvMHdBZi00Zm9nNDZKalNtdlN5NVRMTV9LYUZ0bldrVDFQWGNRUWlEQjlXR3ZkR0R6dUwwcHdyR29ic19yS21ZLUpfcDZrNllYN1h2SU9zd0Rqd3p3MHZLcWVOdlhadVFvLU0?oc=5",
-      "title": "New Israeli Leader Heads to Florida to Rebuild US Support at High-Stakes Meeting With Trump - Military.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNR0FmS2RKc3NCaF83TDh3ekFwRjAxZWhyMHY1eXowX0xGdGJYUGdXSnZRVDFuTXYwTUNfZE55OWZMTmdRT2ZIbzl0XzNjR1E0LVI1UUlvMHdBZi00Zm9nNDZKalNtdlN5NVRMTV9LYUZ0bldrVDFQWGNRUWlEQjlXR3ZkR0R6dUwwcHdyR29ic19yS21ZLUpfcDZrNllYN1h2SU9zd0Rqd3p3MHZLcWVOdlhadVFvLU0?oc=5",
-      "source": "Military.com",
-      "published": "2026-12-21T18:41:28+00:00",
-      "description": "New Israeli Leader Heads to Florida to Rebuild US Support at High-Stakes Meeting With Trump &nbsp;&nbsp; Military.com"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPandCZXIzcGV1NzE4aWxKOVVJYlREd20xQ3FyQnlTbGFPWkc1UnpKSmNUMVZEbXdzT3NCY000NDFiVVM5akwwdXQ2Z0JlZWE5Vlk3bHlNeXM4ODdPZm1xU05rRllock52aTRhRVZscEJiVEI1RjFONkRnRk1NZ284bWlkUzc3YUdYblRCNGhUREdTMUxGVVdxY3FJS1dLUm9vdVV3LXBOa0FaWjkxRkZPazhFTGpoRDVCZnNGUzdDSUJSeThZeXc5YkxISVFzTDVoa1d2YWUyaVltQQ?oc=5",
@@ -66,20 +322,28 @@
       "description": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails &nbsp;&nbsp; Al Jazeera"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcUNsZ2xzY2x5aWw3N2RIMWZVeEppZUk5NENMZ19oSFB6OHRHNTQxY1lqSDZZNmVqVVFtVkJkUy00UEVvUkhmV2swcmd1cEdURk15RkhoRmVXS1JpNWR6LTEzc1p5SlhEWF8yYWtySXhkZDlxdFdYZXpGTWEwZU1OaEpSZEN6ZWhUYXVscFFn?oc=5",
-      "title": "Reports: US Strike Kills Iranian Advisers in Iraq - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcUNsZ2xzY2x5aWw3N2RIMWZVeEppZUk5NENMZ19oSFB6OHRHNTQxY1lqSDZZNmVqVVFtVkJkUy00UEVvUkhmV2swcmd1cEdURk15RkhoRmVXS1JpNWR6LTEzc1p5SlhEWF8yYWtySXhkZDlxdFdYZXpGTWEwZU1OaEpSZEN6ZWhUYXVscFFn?oc=5",
-      "source": "Yahoo",
-      "published": "2026-12-21T18:26:35+00:00",
-      "description": "Reports: US Strike Kills Iranian Advisers in Iraq &nbsp;&nbsp; Yahoo"
+      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04U0JacXJzbGM4VjZ1T1NhRGVhVWNLdjgtZnN1WXNSZk1TbmJMc2tmNWpFd3FpdndMYzJYQnFKczVyX1RsLTY2UktpWTI1ZHhzZ1dNakJIUFVxb000NXgxQmxRN2E2VThrZV83a1Bycko?oc=5",
+      "title": "New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump - Boston Herald",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04U0JacXJzbGM4VjZ1T1NhRGVhVWNLdjgtZnN1WXNSZk1TbmJMc2tmNWpFd3FpdndMYzJYQnFKczVyX1RsLTY2UktpWTI1ZHhzZ1dNakJIUFVxb000NXgxQmxRN2E2VThrZV83a1Bycko?oc=5",
+      "source": "Boston Herald",
+      "published": "2026-12-21T18:16:24+00:00",
+      "description": "New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump &nbsp;&nbsp; Boston Herald"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUHVkZXRSc2JyNjZna0x4WVR6aEFIYnVVLVJRWGpfU29UNUs2SEFNcGtSTXNkN1hkZTZzcWlMT1N1V3k2X3NfTEwyMlVRRGJ1ZTZMVy01aXRsS2VYZDdRN014WDlRV2JOOFNtUHZOd2VsSFVSTjBMOU5Sbjgtam44c1lpa2xrUEN3eG9seWhaRkVxMk5FZW5RMm1JSHFrbWxSMloxQU9ZYXhOMERaZXZiZG5PWG1FMEo2NE1ya3hLMkdTWEZqQW5IMmVETG9fQTFwYk5pV3BaMm5aSnFjY1E?oc=5",
-      "title": "Report: IDF never received formal order to prepare for imminent Iran strike, despite Netanyahu's claim - The Times of Israel",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUHVkZXRSc2JyNjZna0x4WVR6aEFIYnVVLVJRWGpfU29UNUs2SEFNcGtSTXNkN1hkZTZzcWlMT1N1V3k2X3NfTEwyMlVRRGJ1ZTZMVy01aXRsS2VYZDdRN014WDlRV2JOOFNtUHZOd2VsSFVSTjBMOU5Sbjgtam44c1lpa2xrUEN3eG9seWhaRkVxMk5FZW5RMm1JSHFrbWxSMloxQU9ZYXhOMERaZXZiZG5PWG1FMEo2NE1ya3hLMkdTWEZqQW5IMmVETG9fQTFwYk5pV3BaMm5aSnFjY1E?oc=5",
-      "source": "The Times of Israel",
-      "published": "2026-12-21T18:21:43+00:00",
-      "description": "Report: IDF never received formal order to prepare for imminent Iran strike, despite Netanyahu's claim &nbsp;&nbsp; The Times of Israel"
+      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZHEzQkZwVTlmbllCeUdUQi12SUFxUlBLR1h4UEhrV3pER2F6Zy0tcWNiWWxmQUR2aDhXeEUxQXZ1WVJZSDZpYjMyaF8yQk9qd0dvNXpReXdsZWhhWmtzdTFUWEtxWTJDVjJaOElEck5BeFNVUWdzLWpHNVBtaC00T1NLSmhkMXJib25tcTVmNy1kU0xRdVBnSERtTmQ?oc=5",
+      "title": "Watch 2026’s 10 Most-Streamed FRONTLINE Documentaries - PBS",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZHEzQkZwVTlmbllCeUdUQi12SUFxUlBLR1h4UEhrV3pER2F6Zy0tcWNiWWxmQUR2aDhXeEUxQXZ1WVJZSDZpYjMyaF8yQk9qd0dvNXpReXdsZWhhWmtzdTFUWEtxWTJDVjJaOElEck5BeFNVUWdzLWpHNVBtaC00T1NLSmhkMXJib25tcTVmNy1kU0xRdVBnSERtTmQ?oc=5",
+      "source": "PBS",
+      "published": "2026-12-21T18:12:25+00:00",
+      "description": "Watch 2026’s 10 Most-Streamed FRONTLINE Documentaries &nbsp;&nbsp; PBS"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMm9Ha05DZW9Oei1UVUFUaGFXLXVMY3JBanUwaS04Rms4WFNuNlNwTVB0YzN1OFF5MGZLX3JuSU1DZjVDWlhELVNTbFYxN2pwQ29HaERJbndCS0N5dWo5X3ROOFdsQ1V0dDY4cnhiY3h5TXF6YnhtZnhiMGRfbF9xZXd0VVc5SHlZbm1FdFAwVW9yQXNFUWpBcFh3?oc=5",
+      "title": "Yashar denies claim that Eisenkot called off Iran strikes - JNS",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMm9Ha05DZW9Oei1UVUFUaGFXLXVMY3JBanUwaS04Rms4WFNuNlNwTVB0YzN1OFF5MGZLX3JuSU1DZjVDWlhELVNTbFYxN2pwQ29HaERJbndCS0N5dWo5X3ROOFdsQ1V0dDY4cnhiY3h5TXF6YnhtZnhiMGRfbF9xZXd0VVc5SHlZbm1FdFAwVW9yQXNFUWpBcFh3?oc=5",
+      "source": "JNS",
+      "published": "2026-12-21T18:12:09+00:00",
+      "description": "Yashar denies claim that Eisenkot called off Iran strikes &nbsp;&nbsp; JNS"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZmR2S3JTVWl1bWFUTGN4RTlONy1BdUljdTI4aDJhV1gxb3JjRVhqWGZITmJsNlZNRHROQWtMS21nZGg5WjBUVGNSUjM3Q1FCNy0tSjhOTWVTTWp6azRqSi1sdE43YzhnVnYwa2h3YktkZjlHWlljTldGSDFWcnJVS0lRcWdhOU53bm4tU0poZWtCUzMwMjRDWGszZnZfQmxmT2hvTDdkYmRRRU1mSTZhZ3dVcjBwQQ?oc=5",
@@ -90,28 +354,12 @@
       "description": "Netanyahu says decision to cancel Iran strike has 'dire ramifications' for Israel &nbsp;&nbsp; Sky News"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZHEzQkZwVTlmbllCeUdUQi12SUFxUlBLR1h4UEhrV3pER2F6Zy0tcWNiWWxmQUR2aDhXeEUxQXZ1WVJZSDZpYjMyaF8yQk9qd0dvNXpReXdsZWhhWmtzdTFUWEtxWTJDVjJaOElEck5BeFNVUWdzLWpHNVBtaC00T1NLSmhkMXJib25tcTVmNy1kU0xRdVBnSERtTmQ?oc=5",
-      "title": "Watch 2026’s 10 Most-Streamed FRONTLINE Documentaries - PBS",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZHEzQkZwVTlmbllCeUdUQi12SUFxUlBLR1h4UEhrV3pER2F6Zy0tcWNiWWxmQUR2aDhXeEUxQXZ1WVJZSDZpYjMyaF8yQk9qd0dvNXpReXdsZWhhWmtzdTFUWEtxWTJDVjJaOElEck5BeFNVUWdzLWpHNVBtaC00T1NLSmhkMXJib25tcTVmNy1kU0xRdVBnSERtTmQ?oc=5",
-      "source": "PBS",
-      "published": "2026-12-21T18:11:53+00:00",
-      "description": "Watch 2026’s 10 Most-Streamed FRONTLINE Documentaries &nbsp;&nbsp; PBS"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQmFQLWdfYnNaSUVXRU9WYUF0YnpNbkF2NWVwX0t6dUNfSXJJazFCQmVsY0RSSGlidlpJZlhMcDRGNE1XWEwyUVYxZXJ2NkVmVFlLWEpYYTBjZjRxQ1duRXY5M3hnNHY5SEw3VTl2REtvaXdaVkZZdzJ6cWFrbUR3dGRlaDJtUDFYaU9wYjJUbm51MXA2UFR5LTZwekJCeFM0RGQyaUlCbnBrQkZpZDlHSXlJWQ?oc=5",
-      "title": "US strike in southern Iraq reportedly kills Iran-backed militia figures - Al-Monitor",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQmFQLWdfYnNaSUVXRU9WYUF0YnpNbkF2NWVwX0t6dUNfSXJJazFCQmVsY0RSSGlidlpJZlhMcDRGNE1XWEwyUVYxZXJ2NkVmVFlLWEpYYTBjZjRxQ1duRXY5M3hnNHY5SEw3VTl2REtvaXdaVkZZdzJ6cWFrbUR3dGRlaDJtUDFYaU9wYjJUbm51MXA2UFR5LTZwekJCeFM0RGQyaUlCbnBrQkZpZDlHSXlJWQ?oc=5",
-      "source": "Al-Monitor",
-      "published": "2026-12-21T18:10:55+00:00",
-      "description": "US strike in southern Iraq reportedly kills Iran-backed militia figures &nbsp;&nbsp; Al-Monitor"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5veng1MWM1MWdjVXZpQmF5YldnMC0yaldHYnpHZHVBLW9mUWRfcVJkTkd6SEg1ck00TWozWHRKVTVXX3ltY2dGT2tZbVFrWXktb0VYbg?oc=5",
-      "title": "US Strikes Iran-Backed Forces in Iraq, Raising Middle East Tensions - bloomingbit",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5veng1MWM1MWdjVXZpQmF5YldnMC0yaldHYnpHZHVBLW9mUWRfcVJkTkd6SEg1ck00TWozWHRKVTVXX3ltY2dGT2tZbVFrWXktb0VYbg?oc=5",
-      "source": "bloomingbit",
-      "published": "2026-12-21T18:05:42+00:00",
-      "description": "US Strikes Iran-Backed Forces in Iraq, Raising Middle East Tensions &nbsp;&nbsp; bloomingbit"
+      "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX0plTzdRaDkwTGREZmt1NzNwRzlNVXhfYTg0Y05JQWxKZnloVXdUX0Qybkh6Qm9zVEpuZ1NWU2FpSXBWSGFzQVU1XzJUZ2swMHBwaG1WREJLbVRrcnUxa2dkLWl3QW94V1NKZ0ZRUWZtNms2LWtMN0V5RkdPYjlWWFBjZk1RdEdVdV9nWVkxeDc?oc=5",
+      "title": "IMO Chief Demands Action After 15 Ships Attacked in a Single Week - gCaptain",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX0plTzdRaDkwTGREZmt1NzNwRzlNVXhfYTg0Y05JQWxKZnloVXdUX0Qybkh6Qm9zVEpuZ1NWU2FpSXBWSGFzQVU1XzJUZ2swMHBwaG1WREJLbVRrcnUxa2dkLWl3QW94V1NKZ0ZRUWZtNms2LWtMN0V5RkdPYjlWWFBjZk1RdEdVdV9nWVkxeDc?oc=5",
+      "source": "gCaptain",
+      "published": "2026-12-21T18:07:13+00:00",
+      "description": "IMO Chief Demands Action After 15 Ships Attacked in a Single Week &nbsp;&nbsp; gCaptain"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PRnB5UWdkNkZGZS1PN1lfak5TdVBYaU4yeDVmb1JlRzN0ZURRUFpvZmpsM20xMExYaVp0N2s1YmRrWlFKVTRLUXpXUTQ0b2QwLXRmNXhn?oc=5",
@@ -130,17 +378,25 @@
       "description": "US kills Iranian officials in Iraq, Axios reports &nbsp;&nbsp; Middle East Eye"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KelU4RHM5RHp1RUQ2YW9uNWg5WjVqMWtpY3g5T0dMQmt0MU5Xd1lxMUJhS25maWc2QXU5Z0Jmdm92MFBBLUdhUEJOZ3NNTDZwWUE?oc=5",
+      "title": "Photo shows vehicle hit in alleged US strike in Iraq - Iran International",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KelU4RHM5RHp1RUQ2YW9uNWg5WjVqMWtpY3g5T0dMQmt0MU5Xd1lxMUJhS25maWc2QXU5Z0Jmdm92MFBBLUdhUEJOZ3NNTDZwWUE?oc=5",
+      "source": "Iran International",
+      "published": "2026-12-21T17:53:07+00:00",
+      "description": "Photo shows vehicle hit in alleged US strike in Iraq &nbsp;&nbsp; Iran International"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNekhqRHZESjVNMnVtS3hSWFJVcE1MNFNPTERkUmhuRGxMeDliOGpjTkluOG1GLWVoSnZMcVBRTTZfaXRNWlJCUDk5ZjV4cktDVTFSbGVyN0V6U20yaEIzaXdFcHBmb0pMMm9mb0FMTUx3NUM4Z0ZPeXhCVi1TYlIxa0lOdEloYVh4LTFCV0VCUU1hLTB0NElmakdDRGNfdUxBM3huNmg4U1gxNzZibFRVYUYxQk44aDlzVm1JYTJtZUhaRGhtRXc?oc=5",
-      "title": "2026 Was The Year The Iran War Changed The Middle East Without Settling It - Forbes",
+      "title": "Iran War 2026: What The Year Changed And What It Left Open - Forbes",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNekhqRHZESjVNMnVtS3hSWFJVcE1MNFNPTERkUmhuRGxMeDliOGpjTkluOG1GLWVoSnZMcVBRTTZfaXRNWlJCUDk5ZjV4cktDVTFSbGVyN0V6U20yaEIzaXdFcHBmb0pMMm9mb0FMTUx3NUM4Z0ZPeXhCVi1TYlIxa0lOdEloYVh4LTFCV0VCUU1hLTB0NElmakdDRGNfdUxBM3huNmg4U1gxNzZibFRVYUYxQk44aDlzVm1JYTJtZUhaRGhtRXc?oc=5",
       "source": "Forbes",
       "published": "2026-12-21T17:46:47+00:00",
-      "description": "2026 Was The Year The Iran War Changed The Middle East Without Settling It &nbsp;&nbsp; Forbes"
+      "description": "Iran War 2026: What The Year Changed And What It Left Open &nbsp;&nbsp; Forbes"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT1p2Y3NYeUs4a2ZEQ05IeDIwRnRWRmM5TjdLNW9ZTTRsTXNIUEdRX2hMZEtjMXpETm9FdmhSd19penFZdG1mRDBDa1lBbXJyc3lwY2lNRjZtRFJURFR1QURuMmFqcmw3dWk3dkNXTTFsZjB5V3hMVFdONHR3cEp1TDlKT3ZCd25aOWhqM2NkUEhWVXhyMThiN2xKT1NMV3RPQWlULXB5NXBNRWt4QUNJeFR2NzY?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT1p2Y3NYeUs4a2ZEQ05IeDIwRnRWRmM5TjdLNW9ZTTRsTXNIUEdRX2hMZEtjMXpETm9FdmhSd19penFZdG1mRDBDa1lBbXJyc3lwY2lNRjZtRFJURFR1QURuMmFqcmw3dWk3dkNXTTFsZjB5V3hMVFdONHR3cEp1TDlKT3ZCd25aOWhqM2NkUEhWVXhyMThiN2xKT1NMV3RPQWlULXB5NXBNRWt4QUNJeFR2NzbSAboBQVVfeXFMT05ldGh5eFJXa0VrbDViczM0V01HTW5FV2dEbFlqVUk1QWpfcFhnbjE1SElULWJHc1pTS2ZoWHExa0JrZmxYR1pSeXVoVU5CREZKeWFpMEZpYWUwQ2FaZDkwdFFUVkVZbl9EN0hPWGplQ2prLVpvMzJzdUhlWnJESFhQdmxQUkJSNF8ybDNfRmtaeWpMYVNaVlVCRmp1QktTeU9jZ01DOXM4OWJBbWR5cVhPY0dPSDhoREl3?oc=5",
       "title": "Netanyahu tells Knesset that new regime spiked 'massive strike on Iran' before Eisenkot-Trump meeting - Fox News",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT1p2Y3NYeUs4a2ZEQ05IeDIwRnRWRmM5TjdLNW9ZTTRsTXNIUEdRX2hMZEtjMXpETm9FdmhSd19penFZdG1mRDBDa1lBbXJyc3lwY2lNRjZtRFJURFR1QURuMmFqcmw3dWk3dkNXTTFsZjB5V3hMVFdONHR3cEp1TDlKT3ZCd25aOWhqM2NkUEhWVXhyMThiN2xKT1NMV3RPQWlULXB5NXBNRWt4QUNJeFR2NzY?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT1p2Y3NYeUs4a2ZEQ05IeDIwRnRWRmM5TjdLNW9ZTTRsTXNIUEdRX2hMZEtjMXpETm9FdmhSd19penFZdG1mRDBDa1lBbXJyc3lwY2lNRjZtRFJURFR1QURuMmFqcmw3dWk3dkNXTTFsZjB5V3hMVFdONHR3cEp1TDlKT3ZCd25aOWhqM2NkUEhWVXhyMThiN2xKT1NMV3RPQWlULXB5NXBNRWt4QUNJeFR2NzbSAboBQVVfeXFMT05ldGh5eFJXa0VrbDViczM0V01HTW5FV2dEbFlqVUk1QWpfcFhnbjE1SElULWJHc1pTS2ZoWHExa0JrZmxYR1pSeXVoVU5CREZKeWFpMEZpYWUwQ2FaZDkwdFFUVkVZbl9EN0hPWGplQ2prLVpvMzJzdUhlWnJESFhQdmxQUkJSNF8ybDNfRmtaeWpMYVNaVlVCRmp1QktTeU9jZ01DOXM4OWJBbWR5cVhPY0dPSDhoREl3?oc=5",
       "source": "Fox News",
       "published": "2026-12-21T17:27:21+00:00",
       "description": "Netanyahu tells Knesset that new regime spiked 'massive strike on Iran' before Eisenkot-Trump meeting &nbsp;&nbsp; Fox News"
@@ -154,20 +410,12 @@
       "description": "Eisenkot's office: There was no attack planned against Iran, we hope Netanyahu doesn't sabotage US visit &nbsp;&nbsp; The Times of Israel"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRGwwNlJfWXhLOExtbjJLOFMyRThXTGppMGZvMFd2WHplQ1ZRRmk0dUFwbjZjRl9JZW9mMHJUbTE1NUVWV2V4S2dncTBDd0JnaU9ocGFQeVN4T21KRGdjZ3dCeFFxcWRtcnhEZFdhWEstY29VQXRUM0dUSWIyWk9QSUJNRFlrVzRubGhnMlN5Q1k0dWV2?oc=5",
-      "title": "Eisenkot heads to US for Trump summit focused on Iran's nuclear program, Gaza peace plan - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRGwwNlJfWXhLOExtbjJLOFMyRThXTGppMGZvMFd2WHplQ1ZRRmk0dUFwbjZjRl9JZW9mMHJUbTE1NUVWV2V4S2dncTBDd0JnaU9ocGFQeVN4T21KRGdjZ3dCeFFxcWRtcnhEZFdhWEstY29VQXRUM0dUSWIyWk9QSUJNRFlrVzRubGhnMlN5Q1k0dWV2?oc=5",
-      "source": "Yahoo",
-      "published": "2026-12-21T17:00:22+00:00",
-      "description": "Eisenkot heads to US for Trump summit focused on Iran's nuclear program, Gaza peace plan &nbsp;&nbsp; Yahoo"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE45OGFTTXQ0ejhpVXh6YmVia3VrNllTLU5FYmtrTDBLb1lMNzBkSjUtc3ZNdzF1ajR2bThz?oc=5",
-      "title": "Two Iranian military advisers, Iraqi militia commander killed in drone strike - report - Howl.link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE45OGFTTXQ0ejhpVXh6YmVia3VrNllTLU5FYmtrTDBLb1lMNzBkSjUtc3ZNdzF1ajR2bThz?oc=5",
-      "source": "Howl.link",
-      "published": "2026-12-21T16:57:48+00:00",
-      "description": "Two Iranian military advisers, Iraqi militia commander killed in drone strike - report &nbsp;&nbsp; Howl.link"
+      "id": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTFJOOUhkNUU4UkdfRV8yM0VMQ1A1NGJDTjB1RnNNMVp5Y29MR2ZUVjRDWC1BYWl6eEp1MU1xTzM3OXNrYUZTcTdrbjhxeEV5NndmVUlUYjhZb3NfcDh1NkpMQkpfQmdpdWZ0OFJydnJkb0FqRGY3akV4UFJ0R01kWFVjY2oxc0gxTWFPaFQxUzZaNEEwQlVtS3VIVnU4cm96NTNhVkQ5aGpGQ2Q1SE9wRmNrRkR1M1Z2WUs2X1RxZ0Z4MDdqQTVnbUJlaHTSAdIBQVVfeXFMTmlxR2JMamgwUUJwaVU4aU1nazhyekphUFhMMW04NTVCM1MxNlFBSGFmdVhzSXFLVjNBMWwtWE5mSDRlZDk1VVEwaEgwR3R4d2Jzc2VVOEFOSDJPek9EOV9BMkVVV2tkMkxPSllidElRSzhTWjFZOV9pUmpuSXVDTjBCYVA5MU1IdDN6OFJ6WXlPcTNwRkhJeXFFcmcyc1pIcFVZUHFtekxkM3dKUHNFb2FjZ2JOWWhSYXVmU2ZIX0FST3JXdEhsQktwdFBNQXRuOHhB?oc=5",
+      "title": "US forces behind Iraq strike that killed Iran-backed militia commander: Official - Al Arabiya English",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTFJOOUhkNUU4UkdfRV8yM0VMQ1A1NGJDTjB1RnNNMVp5Y29MR2ZUVjRDWC1BYWl6eEp1MU1xTzM3OXNrYUZTcTdrbjhxeEV5NndmVUlUYjhZb3NfcDh1NkpMQkpfQmdpdWZ0OFJydnJkb0FqRGY3akV4UFJ0R01kWFVjY2oxc0gxTWFPaFQxUzZaNEEwQlVtS3VIVnU4cm96NTNhVkQ5aGpGQ2Q1SE9wRmNrRkR1M1Z2WUs2X1RxZ0Z4MDdqQTVnbUJlaHTSAdIBQVVfeXFMTmlxR2JMamgwUUJwaVU4aU1nazhyekphUFhMMW04NTVCM1MxNlFBSGFmdVhzSXFLVjNBMWwtWE5mSDRlZDk1VVEwaEgwR3R4d2Jzc2VVOEFOSDJPek9EOV9BMkVVV2tkMkxPSllidElRSzhTWjFZOV9pUmpuSXVDTjBCYVA5MU1IdDN6OFJ6WXlPcTNwRkhJeXFFcmcyc1pIcFVZUHFtekxkM3dKUHNFb2FjZ2JOWWhSYXVmU2ZIX0FST3JXdEhsQktwdFBNQXRuOHhB?oc=5",
+      "source": "Al Arabiya English",
+      "published": "2026-12-21T17:07:00+00:00",
+      "description": "US forces behind Iraq strike that killed Iran-backed militia commander: Official &nbsp;&nbsp; Al Arabiya English"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LUzRvVklNRWJiM1FVUFVvUGF6eFoxdXk1ZGtGTzY3Z1JIczVISEhvTXRMejFscHNVeU1mTURnZzM5TlEzTlYwT3kzR25rb1h2cVBEZkpZMFdOQ3FEanJQUTM1VFFDd2E1WVgxN3lwZlVxMmM?oc=5",
@@ -178,14 +426,6 @@
       "description": "Iran's war on shipping has spread beyond Hormuz to Djibouti &nbsp;&nbsp; qz.com"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1naTRlanhKWU5HOXhrMmNIYl8xOGNDX1hGN1lVR0I0eFMtS194SkRXOUxGT2tBeVktMFJjeEd1dTZvUFVsb3VpUG1IWjF4M2VxaWxLQkhRUQ?oc=5",
-      "title": "Eisenkot ahead of Trump meeting: 'Iran tops the agenda; there will be no compromises' - Ynetnews",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1naTRlanhKWU5HOXhrMmNIYl8xOGNDX1hGN1lVR0I0eFMtS194SkRXOUxGT2tBeVktMFJjeEd1dTZvUFVsb3VpUG1IWjF4M2VxaWxLQkhRUQ?oc=5",
-      "source": "Ynetnews",
-      "published": "2026-12-21T16:42:50+00:00",
-      "description": "Eisenkot ahead of Trump meeting: 'Iran tops the agenda; there will be no compromises' &nbsp;&nbsp; Ynetnews"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbER3SGZuenB5N3RZcm0wa1kyb2IxdDIyUGd4SWNUX1NVVGZpXzFKeXExSTFyZUowc3RaZmZzRC1JOV9lOEtRSHdkellGalllenJjUlRtU1AzX016Tms2ZUktbnl3NlBaOVlMci1nX3UyODU3STFFNmxkUDhqUXhxY0hn?oc=5",
       "title": "Senior Trump Officials Were Worried Iran Could Target Them With Dirty Bomb In U.S.: Report - International Business Times",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbER3SGZuenB5N3RZcm0wa1kyb2IxdDIyUGd4SWNUX1NVVGZpXzFKeXExSTFyZUowc3RaZmZzRC1JOV9lOEtRSHdkellGalllenJjUlRtU1AzX016Tms2ZUktbnl3NlBaOVlMci1nX3UyODU3STFFNmxkUDhqUXhxY0hn?oc=5",
@@ -194,11 +434,19 @@
       "description": "Senior Trump Officials Were Worried Iran Could Target Them With Dirty Bomb In U.S.: Report &nbsp;&nbsp; International Business Times"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWUxYWWNDc0UyMkNjNTFjb3l1Y3VCQVV5UmFVRFlmRlg5WXE3ZTB0OVhTaHJ4YTctYjh3VEhYaTN4YmkyM2liektIX0RmTW8tdVJzRVJaRjh3cFNBcnZkc0h1LTZ3YXBfVmcxTDN0YUVFeGxLVkVUTTlsaDlzRHMyaEtxYTZFNXRfZ3NLODFfN2hJb2hUMjM2eWx4M254LVp0TC1TVWZ6M19mU3VOZllUeUNVWjJGaEU?oc=5",
+      "title": "Attacks on Middle East Shipping Underpin Crude Oil Prices - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWUxYWWNDc0UyMkNjNTFjb3l1Y3VCQVV5UmFVRFlmRlg5WXE3ZTB0OVhTaHJ4YTctYjh3VEhYaTN4YmkyM2liektIX0RmTW8tdVJzRVJaRjh3cFNBcnZkc0h1LTZ3YXBfVmcxTDN0YUVFeGxLVkVUTTlsaDlzRHMyaEtxYTZFNXRfZ3NLODFfN2hJb2hUMjM2eWx4M254LVp0TC1TVWZ6M19mU3VOZllUeUNVWjJGaEU?oc=5",
+      "source": "TradingView",
+      "published": "2026-12-21T16:34:30+00:00",
+      "description": "Attacks on Middle East Shipping Underpin Crude Oil Prices &nbsp;&nbsp; TradingView"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdW9VbmtGU3RYeVZUYXFxeEJLbm9Cc3U4bi1RNWJlV0F5Vkw5M3FySjJYZmV6bGJkTklVOUtfWlBDSDhScllvdXFpRXJxa2dzcGxGbkJhYjhhYmduUmJWcXRLN1ZxM1ByLWh5YTBYRjBjV1JKSUpBLWQzb0sxRXoxSElLYjlkbC1ZYmNqczhEdWtHVDhKWlNLWTNwSTA5MXpkcWNIdVo3VnluQlVJb2tN0gG0AUFVX3lxTE11OW9oQmVacG9qZU9YWklMempxV2dlU2xIUFpIQWlvOFpFc1BKSEk1X3JBOTQ1TjBqQTMtRHlESWFtNlQ3LW5ZZ0cwQjRyVU56cC05N0VyaUlYVlpWUzVTVW9aZEIzX3ZTY0VtZ29tZlE3VGhLYzJyMUFoQ3k4ZDY4M24xYWpCSW1wVUg5LWdwSlgwcVdZX2tDTjdLV1pidGw1amZ1cExGQkZEeFMwWGZibTdNdw?oc=5",
       "title": "Netanyahu says Israel must strike Iran ‘with or without the US’ - Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdW9VbmtGU3RYeVZUYXFxeEJLbm9Cc3U4bi1RNWJlV0F5Vkw5M3FySjJYZmV6bGJkTklVOUtfWlBDSDhScllvdXFpRXJxa2dzcGxGbkJhYjhhYmduUmJWcXRLN1ZxM1ByLWh5YTBYRjBjV1JKSUpBLWQzb0sxRXoxSElLYjlkbC1ZYmNqczhEdWtHVDhKWlNLWTNwSTA5MXpkcWNIdVo3VnluQlVJb2tN0gG0AUFVX3lxTE11OW9oQmVacG9qZU9YWklMempxV2dlU2xIUFpIQWlvOFpFc1BKSEk1X3JBOTQ1TjBqQTMtRHlESWFtNlQ3LW5ZZ0cwQjRyVU56cC05N0VyaUlYVlpWUzVTVW9aZEIzX3ZTY0VtZ29tZlE3VGhLYzJyMUFoQ3k4ZDY4M24xYWpCSW1wVUg5LWdwSlgwcVdZX2tDTjdLV1pidGw1amZ1cExGQkZEeFMwWGZibTdNdw?oc=5",
       "source": "Al Jazeera",
-      "published": "2026-12-21T16:26:31+00:00",
+      "published": "2026-12-21T16:34:14+00:00",
       "description": "Netanyahu says Israel must strike Iran ‘with or without the US’ &nbsp;&nbsp; Al Jazeera"
     },
     {
@@ -218,14 +466,6 @@
       "description": "Trump and Eisenkot: Will They Agree on How to Stop Iran? &nbsp;&nbsp; TV7 Israel News"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QWU5FT3c2VE1idkE3aTZOVHoxNlM1NmxzLVpULV80SjJSS3lPdWViMDZ6WFBDUktQWmVoSExzWjhaME9BbGNUdDdGQkVlX0VEMF9tX1A1VVo4bURTblluaWl2UUFHS3FmQUE?oc=5",
-      "title": "Iran says advanced weapons puts US interests beyond Middle East within reach - The Jerusalem Post",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QWU5FT3c2VE1idkE3aTZOVHoxNlM1NmxzLVpULV80SjJSS3lPdWViMDZ6WFBDUktQWmVoSExzWjhaME9BbGNUdDdGQkVlX0VEMF9tX1A1VVo4bURTblluaWl2UUFHS3FmQUE?oc=5",
-      "source": "The Jerusalem Post",
-      "published": "2026-12-21T14:50:15+00:00",
-      "description": "Iran says advanced weapons puts US interests beyond Middle East within reach &nbsp;&nbsp; The Jerusalem Post"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTWdaZEVCVTFkQVo5MUt2MUNVaDdOS242aXhCUFlFbnJZTjB6NTdrU3hWOW9Jbmp6Ri1wdFVYdERQZHNCSFY3S18yOXMyVGhqYWV2d2NqMUtTQ2d3eEFkejFMdnlPVHRWUmkzY0l5Y2J5THJSTnF2cGhVSUx2WkFBMUpydGczUF95NEZUR1VwOWhQZkNnXzRRT0RJNG9VazJ4THBCc1laWEItR0djWUNQNktZeS0?oc=5",
       "title": "Trump says Democrats gave Iran 'hope certificate' by blocking defense bill - Anadolu Ajansı",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTWdaZEVCVTFkQVo5MUt2MUNVaDdOS242aXhCUFlFbnJZTjB6NTdrU3hWOW9Jbmp6Ri1wdFVYdERQZHNCSFY3S18yOXMyVGhqYWV2d2NqMUtTQ2d3eEFkejFMdnlPVHRWUmkzY0l5Y2J5THJSTnF2cGhVSUx2WkFBMUpydGczUF95NEZUR1VwOWhQZkNnXzRRT0RJNG9VazJ4THBCc1laWEItR0djWUNQNktZeS0?oc=5",
@@ -234,252 +474,12 @@
       "description": "Trump says Democrats gave Iran 'hope certificate' by blocking defense bill &nbsp;&nbsp; Anadolu Ajansı"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1LS20zem5SYzF3S0NtalFrdWg3UzRQNFNobjNUV3IwWDdJV281UEwwZVIwMzJNbmc3aTV1dXVCMktuVVZPZEgwY1VYSQ?oc=5",
-      "title": "Iran says some regional countries ‘provided assistance’ in strikes on US bases - The New Region",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1LS20zem5SYzF3S0NtalFrdWg3UzRQNFNobjNUV3IwWDdJV281UEwwZVIwMzJNbmc3aTV1dXVCMktuVVZPZEgwY1VYSQ?oc=5",
-      "source": "The New Region",
-      "published": "2026-12-21T14:30:23+00:00",
-      "description": "Iran says some regional countries ‘provided assistance’ in strikes on US bases &nbsp;&nbsp; The New Region"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNG80d2hfYnVwZi03bEhFMXJqSS1XSGF1T05OR19CWVk4SGlhRGoxOUxrSXlUTVZvQTMzT0ZFSlRDN1NMUmo4X3gwRnQ2VXdZcGwtTFdxN09WVFFTRDNWYmJXQWNrNXBvNzJPNmZCbE1zNzJkRFV0TVlUcXFrOXZlanBMaXpQSHhUUUdfUzRtZ1NOSVdZbHZPMDdDVzhmRUhSLUpGMVQzbWNCaEJpTnVQQWdzb0g?oc=5",
-      "title": "Hundreds Of Billions Later: The Costs And Goals Of The Iran War - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNG80d2hfYnVwZi03bEhFMXJqSS1XSGF1T05OR19CWVk4SGlhRGoxOUxrSXlUTVZvQTMzT0ZFSlRDN1NMUmo4X3gwRnQ2VXdZcGwtTFdxN09WVFFTRDNWYmJXQWNrNXBvNzJPNmZCbE1zNzJkRFV0TVlUcXFrOXZlanBMaXpQSHhUUUdfUzRtZ1NOSVdZbHZPMDdDVzhmRUhSLUpGMVQzbWNCaEJpTnVQQWdzb0g?oc=5",
-      "source": "Forbes",
-      "published": "2026-12-21T14:30:00+00:00",
-      "description": "Hundreds Of Billions Later: The Costs And Goals Of The Iran War &nbsp;&nbsp; Forbes"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS2Fja2xycllMNTBmYzVRQlNvdzB2TE1MNkYtSXhhMHltREh1NlVpZ2NiaUhRTF96cXlJcVM5Q29PVkdYa3RYZXJWN3VvVG1hZjBXYS1kVFB3Z0hsdTBia3pjdFZuTnFMOU1fYmJabFY0cThtQUo2THdoLVFQbHFBeVNETENSRzFLY3V5ckJUcjNUSGZuUGV0OFF5X0JJV0g4?oc=5",
-      "title": "‘Good News Soon’: Iran Vows ‘Complex Operation’ to Break US Blockade - Palestine Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS2Fja2xycllMNTBmYzVRQlNvdzB2TE1MNkYtSXhhMHltREh1NlVpZ2NiaUhRTF96cXlJcVM5Q29PVkdYa3RYZXJWN3VvVG1hZjBXYS1kVFB3Z0hsdTBia3pjdFZuTnFMOU1fYmJabFY0cThtQUo2THdoLVFQbHFBeVNETENSRzFLY3V5ckJUcjNUSGZuUGV0OFF5X0JJV0g4?oc=5",
-      "source": "Palestine Chronicle",
-      "published": "2026-12-21T14:29:04+00:00",
-      "description": "‘Good News Soon’: Iran Vows ‘Complex Operation’ to Break US Blockade &nbsp;&nbsp; Palestine Chronicle"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tb0VKSkxjc3JidW44SFR2NzV0Nkw5QlVieVl3Z3VuR2paOGY3TXNzdm1zRjVqa3BUZHZkYy1RQU40WDg3T001NmpQWVRIYmJFTi1xdUxjMzlKYzg?oc=5",
-      "title": "Strait of Hormuz ship attacks reach new weekly record - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tb0VKSkxjc3JidW44SFR2NzV0Nkw5QlVieVl3Z3VuR2paOGY3TXNzdm1zRjVqa3BUZHZkYy1RQU40WDg3T001NmpQWVRIYmJFTi1xdUxjMzlKYzg?oc=5",
-      "source": "BBC",
-      "published": "2026-12-21T14:02:10+00:00",
-      "description": "Strait of Hormuz ship attacks reach new weekly record &nbsp;&nbsp; BBC"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVUlNeEczZGtYWkx5M1lCalM4Vy1fWWhlTUFxSlRTTGZzNnlDRTJxVENQalQ3TzFGWVJRVFd1MWEtWlNWd2NjU2xCWHBJdmFYaV80Vk4wNWYzdi1yOXVqWHBaTjdoSU4tM3JuaFNRNTA2UUp6a3p0ZTRJVXR2SzRkenBuMThmN1N4RXEybVpsTFcxUlRkRVA2SndCOHF3Ql9ObGhMSktNOHU3YlZEN2poVngxcE5UQzhlM1E?oc=5",
-      "title": "Netanyahu confirms he was ready to attack Iran without the US; told IDF to get ready day before Eisenkot was sworn in; claims new PM canceled strike - The Times of Israel",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVUlNeEczZGtYWkx5M1lCalM4Vy1fWWhlTUFxSlRTTGZzNnlDRTJxVENQalQ3TzFGWVJRVFd1MWEtWlNWd2NjU2xCWHBJdmFYaV80Vk4wNWYzdi1yOXVqWHBaTjdoSU4tM3JuaFNRNTA2UUp6a3p0ZTRJVXR2SzRkenBuMThmN1N4RXEybVpsTFcxUlRkRVA2SndCOHF3Ql9ObGhMSktNOHU3YlZEN2poVngxcE5UQzhlM1E?oc=5",
-      "source": "The Times of Israel",
-      "published": "2026-12-21T13:56:43+00:00",
-      "description": "Netanyahu confirms he was ready to attack Iran without the US; told IDF to get ready day before Eisenkot was sworn in; claims new PM canceled strike &nbsp;&nbsp; The Times of Israel"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTDRKVlFoZWRUemFiOE1kX0JKbm1oV1FDeDNRaXM2c0phbGxpNEtVd016UkdHNnoyUXZqa3NTekVPT2xlRnJsSWYzMzBnQ3QwNHh4RU5pczdJVW1yeEE0TGE5eHB1UHEwcGFfN1R0ZzFfYko1dkczMFVqRnRjUFFSQkR4R0tQS0JSdkdwSjFscWhDQXRBYk1lWUxWdDVhZDNYSGRTdw?oc=5",
-      "title": "Iran accuses UAE of 'interference' after ex-commander's strike claims - Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTDRKVlFoZWRUemFiOE1kX0JKbm1oV1FDeDNRaXM2c0phbGxpNEtVd016UkdHNnoyUXZqa3NTekVPT2xlRnJsSWYzMzBnQ3QwNHh4RU5pczdJVW1yeEE0TGE5eHB1UHEwcGFfN1R0ZzFfYko1dkczMFVqRnRjUFFSQkR4R0tQS0JSdkdwSjFscWhDQXRBYk1lWUxWdDVhZDNYSGRTdw?oc=5",
-      "source": "Euronews.com",
-      "published": "2026-12-21T13:36:41+00:00",
-      "description": "Iran accuses UAE of 'interference' after ex-commander's strike claims &nbsp;&nbsp; Euronews.com"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNYWE1OFVCOExRVUVQV2dhZUtzUFdJU1dySnhUTUlFM3pCeG1WYk91OE43ZjBoYU83dDFvOHBLalRMWW9GdnhyMVgxR2E0QTh4QUQ3VjdBZG0wRTBaSkZ4MHdDYUVDT29UdC13WkJHaDJfR041bklmbzZXTU1nSFVnd2FNcDcydHJoMXNRbXc1emsyNVl5Q0Jwa2dBRkJoVDhHQ1cwODVlUDJMR09mMUo4bG9Pb1RJdXRoYk1ZR3NqZHhVYnFvT2pFRlpmYVQ1SjZkTDZvR3dtYjVVZ2xFWU1mQUlhTVFHejM2OEtKTFlIejcxdEtWbDJGQk1rNVc3Z29wdG1iTDZRNEhMZFVFbXFoLVA3RlgwMk42OXFpSzFpN3I?oc=5",
-      "title": "Netanyahu accuses Eisenkot of blocking Iran strike ordered before he left office - Haaretz",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNYWE1OFVCOExRVUVQV2dhZUtzUFdJU1dySnhUTUlFM3pCeG1WYk91OE43ZjBoYU83dDFvOHBLalRMWW9GdnhyMVgxR2E0QTh4QUQ3VjdBZG0wRTBaSkZ4MHdDYUVDT29UdC13WkJHaDJfR041bklmbzZXTU1nSFVnd2FNcDcydHJoMXNRbXc1emsyNVl5Q0Jwa2dBRkJoVDhHQ1cwODVlUDJMR09mMUo4bG9Pb1RJdXRoYk1ZR3NqZHhVYnFvT2pFRlpmYVQ1SjZkTDZvR3dtYjVVZ2xFWU1mQUlhTVFHejM2OEtKTFlIejcxdEtWbDJGQk1rNVc3Z29wdG1iTDZRNEhMZFVFbXFoLVA3RlgwMk42OXFpSzFpN3I?oc=5",
-      "source": "Haaretz",
-      "published": "2026-12-21T13:30:00+00:00",
-      "description": "Netanyahu accuses Eisenkot of blocking Iran strike ordered before he left office &nbsp;&nbsp; Haaretz"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUkNjdXg4VGxtZDRoaGRIY1BVVkdpcnJQMUM0a2JRZTE5Y2N5RmtuSTFfbmFFX0tkUkt5Ymx4eUZwcTJIaUtrN0F5ZEFwWVI4VG5WVVpvMmVmeTZqWjJ1NVR5eTJ4SHhMcEVjMUlKN1ZwN2FtdjRuRmVob1Zod1I3V2JKaTBWa21uTUl2cTNla1hNaGRuTGJWNFpHY002QnpZcTBmTWhkS2c4T1FpdmNqR0lFONIBuAFBVV95cUxOVVV6ZFJOS3kzdEZkc245Z2xWa0lrNXEtclNOWF9oeXU3S3VtSXZrbml5SjU5S0ZPaTZmWVljWkJoSWhBR2tpa1k1MW1xUW5QYmg4SjRlNy1FTjlRYmFjZ2JTd1d5UFNjRDFQUHBqaldZdDY4TEFENGVzWWNzZTVVYkxjYkZEaVl6TXl0VUhqbUpkNlNZMnZlOGZNRVZfeFVrVFI1YmVYUnBreWh0NzdrZ3BFVnFGOW13?oc=5",
-      "title": "Iran live updates: Tankers hit by projectiles in Strait of Hormuz, UKMTO says - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUkNjdXg4VGxtZDRoaGRIY1BVVkdpcnJQMUM0a2JRZTE5Y2N5RmtuSTFfbmFFX0tkUkt5Ymx4eUZwcTJIaUtrN0F5ZEFwWVI4VG5WVVpvMmVmeTZqWjJ1NVR5eTJ4SHhMcEVjMUlKN1ZwN2FtdjRuRmVob1Zod1I3V2JKaTBWa21uTUl2cTNla1hNaGRuTGJWNFpHY002QnpZcTBmTWhkS2c4T1FpdmNqR0lFONIBuAFBVV95cUxOVVV6ZFJOS3kzdEZkc245Z2xWa0lrNXEtclNOWF9oeXU3S3VtSXZrbml5SjU5S0ZPaTZmWVljWkJoSWhBR2tpa1k1MW1xUW5QYmg4SjRlNy1FTjlRYmFjZ2JTd1d5UFNjRDFQUHBqaldZdDY4TEFENGVzWWNzZTVVYkxjYkZEaVl6TXl0VUhqbUpkNlNZMnZlOGZNRVZfeFVrVFI1YmVYUnBreWh0NzdrZ3BFVnFGOW13?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-21T13:03:00+00:00",
-      "description": "Iran live updates: Tankers hit by projectiles in Strait of Hormuz, UKMTO says &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVTlTb0xTbzV5VWhSYTc3bUZaU3FHdmt2d1pvNTN4enZDMVkzelJKVUFaUEplRUhuUFpxMUNleEVGbEpkRW5PdmMtLWhMczFLdzRhXzZVOEEtS3o1M3F0LXZxOGkxMHA5d01LT3J6S0N0SmhYbFhUdi1SOUYtcHhsR2RpSXNnY3M?oc=5",
-      "title": "Rubio: US No Closer to Ending Conflict with Iran - ASHARQ AL-AWSAT English",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVTlTb0xTbzV5VWhSYTc3bUZaU3FHdmt2d1pvNTN4enZDMVkzelJKVUFaUEplRUhuUFpxMUNleEVGbEpkRW5PdmMtLWhMczFLdzRhXzZVOEEtS3o1M3F0LXZxOGkxMHA5d01LT3J6S0N0SmhYbFhUdi1SOUYtcHhsR2RpSXNnY3M?oc=5",
-      "source": "ASHARQ AL-AWSAT English",
-      "published": "2026-12-21T12:37:57+00:00",
-      "description": "Rubio: US No Closer to Ending Conflict with Iran &nbsp;&nbsp; ASHARQ AL-AWSAT English"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1uajZGc0JHOWtQZHdmQUlrZFd0RThlQjA2QkNqN1hQNlVGRV90WEFwdmpScmtPYVlIWnJJZnBFTS0weDNOMlkxaFFpYkJQNHlfUHdsS0NZSndDa2RBUHU2dEl6UmU3SlozS0JEM3U1X25LcXhra0FRQ09seU4?oc=5",
-      "title": "What Eisenkot Should Tell Trump - The Nation",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1uajZGc0JHOWtQZHdmQUlrZFd0RThlQjA2QkNqN1hQNlVGRV90WEFwdmpScmtPYVlIWnJJZnBFTS0weDNOMlkxaFFpYkJQNHlfUHdsS0NZSndDa2RBUHU2dEl6UmU3SlozS0JEM3U1X25LcXhra0FRQ09seU4?oc=5",
-      "source": "The Nation",
-      "published": "2026-12-21T12:32:53+00:00",
-      "description": "What Eisenkot Should Tell Trump &nbsp;&nbsp; The Nation"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPekVGREE3OTVlMkxFZ1RQNlY4OGEzTlR2M0xTMkdSSDEyNFdPN2NaNTR2dlFrVlk2Unh1WGl4T0dLSnFjc3ZOSzNCcmw1dDVTM0V0Zm9NQU1lT0tRMURqM09hb1lUSnhQQWtIaWNLb2R1cEUteUFSb2RRSUxOanRfS3hHQlNrMHJjZENtcjMySThRV3JrUXVJS19iWTQweV8tMWVZWDN2VWhLcXPSAbABQVVfeXFMTUFxZ2wyUm1kdGtPYjIzNFlFbDdWUzVkTDZsVjNCMDR4UXN1UlJJRW4tVEwwbWtZYkJpcjZGdFlSNVNadmk2Ym9JSzhCemtOc1owME9HbGZObXRIdVJlUUZ6aWJMM3ZqdzFLOElSSVhWdURzV2Vfc3NBS1N5N3ZmVGFNNkk0aDhNemFyN3lqUHVQWndaZWFlX05SNUFoaVFka0RMSlBwSUpTLXliTmdYVm8?oc=5",
-      "title": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know? - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPekVGREE3OTVlMkxFZ1RQNlY4OGEzTlR2M0xTMkdSSDEyNFdPN2NaNTR2dlFrVlk2Unh1WGl4T0dLSnFjc3ZOSzNCcmw1dDVTM0V0Zm9NQU1lT0tRMURqM09hb1lUSnhQQWtIaWNLb2R1cEUteUFSb2RRSUxOanRfS3hHQlNrMHJjZENtcjMySThRV3JrUXVJS19iWTQweV8tMWVZWDN2VWhLcXPSAbABQVVfeXFMTUFxZ2wyUm1kdGtPYjIzNFlFbDdWUzVkTDZsVjNCMDR4UXN1UlJJRW4tVEwwbWtZYkJpcjZGdFlSNVNadmk2Ym9JSzhCemtOc1owME9HbGZObXRIdVJlUUZ6aWJMM3ZqdzFLOElSSVhWdURzV2Vfc3NBS1N5N3ZmVGFNNkk0aDhNemFyN3lqUHVQWndaZWFlX05SNUFoaVFka0RMSlBwSUpTLXliTmdYVm8?oc=5",
-      "source": "Al Jazeera",
-      "published": "2026-12-21T12:14:03+00:00",
-      "description": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know? &nbsp;&nbsp; Al Jazeera"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNclRERXZpU3NtQ1QwRHYyNzZIc01ONFVuU3UtYm10ZG92NVpXcDFsSDRrdmhtX2pxUUROSmIzUW12dC1hQUZMbTVRSW9CTVpkQTI0ZTlVQVB2R1dTV2NIWEY5ZDd3OTgzWXlkVE44RzlGNElIREVYTzdrR3RhLUhrWWVrSdIBhgFBVV95cUxONE9vS3FvNjNidER0NVBVR2NfS2dyWWtxWlVHbWhyT3o4TFo2bDlVSThDQlZCRlM4OVlxb0JHMWF0MjhWUFJCQ0lYN1VWenBtUzBvOTJWdlB5WXZWWlphbUdVejlYNVZSUUtmclJCMG9VdXB5Y1EySEUybWVrSmdQZjBuZ2dIUQ?oc=5",
-      "title": "'Bound By Necessity': Why Iran And The Taliban Are Drawing Closer - Radio Free Europe/Radio Liberty",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNclRERXZpU3NtQ1QwRHYyNzZIc01ONFVuU3UtYm10ZG92NVpXcDFsSDRrdmhtX2pxUUROSmIzUW12dC1hQUZMbTVRSW9CTVpkQTI0ZTlVQVB2R1dTV2NIWEY5ZDd3OTgzWXlkVE44RzlGNElIREVYTzdrR3RhLUhrWWVrSdIBhgFBVV95cUxONE9vS3FvNjNidER0NVBVR2NfS2dyWWtxWlVHbWhyT3o4TFo2bDlVSThDQlZCRlM4OVlxb0JHMWF0MjhWUFJCQ0lYN1VWenBtUzBvOTJWdlB5WXZWWlphbUdVejlYNVZSUUtmclJCMG9VdXB5Y1EySEUybWVrSmdQZjBuZ2dIUQ?oc=5",
-      "source": "Radio Free Europe/Radio Liberty",
-      "published": "2026-12-21T12:07:21+00:00",
-      "description": "'Bound By Necessity': Why Iran And The Taliban Are Drawing Closer &nbsp;&nbsp; Radio Free Europe/Radio Liberty"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOamxfcHR1c1Y4WUoycFc5MlpINDFwOTFidVR6NjdPRURWUzN5ZFV0TVFWeXZ2LV9McUFKeklQN0xKZE8tZmlTZV82SHlKRWhULVQxNlBDUF80NkpFMm9IRklwT1pVSk1sUjNUOVhsUGVVQmlMZWJzUWVOaVg0YnozMU1xOUlhZWs4MWp2U3pJTkVIMTZtUENzd2c3LW1BSmxjMUM5OG5iQ0lhMFXSAbABQVVfeXFMT0U2QlVMZHVlZ043Nm5uZWg4WkpoVGlkaHQ2ZF9TOVpHcXAwUlhLeWl3T3ZEMEc5QUtYSGdodUlTMHBWVTk2SUFaN2paUWpQYXkwTGQydTF0Xy1HenplbGUzYnluc05zZGtZRTlJTGExT3d3WUREZVdKMldfZUdmWW9fWTFjQV84WTRIWHhzUDBhTEdYU20ycmR4UFNfUGpJRWNGNFQtb0Qxem9RaTBsX3Q?oc=5",
-      "title": "Iran’s push for expanded shipment attacks faces fresh limits - Al Arabiya English",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOamxfcHR1c1Y4WUoycFc5MlpINDFwOTFidVR6NjdPRURWUzN5ZFV0TVFWeXZ2LV9McUFKeklQN0xKZE8tZmlTZV82SHlKRWhULVQxNlBDUF80NkpFMm9IRklwT1pVSk1sUjNUOVhsUGVVQmlMZWJzUWVOaVg0YnozMU1xOUlhZWs4MWp2U3pJTkVIMTZtUENzd2c3LW1BSmxjMUM5OG5iQ0lhMFXSAbABQVVfeXFMT0U2QlVMZHVlZ043Nm5uZWg4WkpoVGlkaHQ2ZF9TOVpHcXAwUlhLeWl3T3ZEMEc5QUtYSGdodUlTMHBWVTk2SUFaN2paUWpQYXkwTGQydTF0Xy1HenplbGUzYnluc05zZGtZRTlJTGExT3d3WUREZVdKMldfZUdmWW9fWTFjQV84WTRIWHhzUDBhTEdYU20ycmR4UFNfUGpJRWNGNFQtb0Qxem9RaTBsX3Q?oc=5",
-      "source": "Al Arabiya English",
-      "published": "2026-12-21T11:25:00+00:00",
-      "description": "Iran’s push for expanded shipment attacks faces fresh limits &nbsp;&nbsp; Al Arabiya English"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMENmdE4zemcySERLN2x0Sm9naHZDYnFDZGFDRW1lT2ZLUEh0ZUdENldDX0ZTdWthS2tBeG11UmZ3QkcwLVRfVTZ4a1UtQlBhdktIM1dINEhrQWZRTHRQMm9vbWZGV2Yybi1MVjZsa2lOQVZ5OWVvLTBBN00tb3l4Ui05ME4zcC12Y244UTZIcEZFTU52LVdFU2xLeWxUYWNnQTNXM1ZmMC15WkNPdDdZNjZOSQ?oc=5",
-      "title": "How Gadi Eisenkot plans to change Israel’s approach to Gaza, Iran and the U.S. - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMENmdE4zemcySERLN2x0Sm9naHZDYnFDZGFDRW1lT2ZLUEh0ZUdENldDX0ZTdWthS2tBeG11UmZ3QkcwLVRfVTZ4a1UtQlBhdktIM1dINEhrQWZRTHRQMm9vbWZGV2Yybi1MVjZsa2lOQVZ5OWVvLTBBN00tb3l4Ui05ME4zcC12Y244UTZIcEZFTU52LVdFU2xLeWxUYWNnQTNXM1ZmMC15WkNPdDdZNjZOSQ?oc=5",
-      "source": "NBC News",
-      "published": "2026-12-21T11:07:26+00:00",
-      "description": "How Gadi Eisenkot plans to change Israel’s approach to Gaza, Iran and the U.S. &nbsp;&nbsp; NBC News"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE51dVAtbmFSM3hJb21MZ2xXcjh6OGRnQU03WWEyMms0QXlPbTFRb3VySGtRMl9NX3d1eUx4LWJMdVNXQ1Fzei0tVnRsOUo4T2xlcXBuUmVyNDdaalZyUnVNbmVSQWlEdnVEWjJjTTRIMVh3OVBZNTlYQ2JrNUM?oc=5",
-      "title": "Strait of Hormuz Latest: Two More Ships Struck and Set Ablaze as Attacks Choke World's Vital Oil Route - International Business Times Australia",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE51dVAtbmFSM3hJb21MZ2xXcjh6OGRnQU03WWEyMms0QXlPbTFRb3VySGtRMl9NX3d1eUx4LWJMdVNXQ1Fzei0tVnRsOUo4T2xlcXBuUmVyNDdaalZyUnVNbmVSQWlEdnVEWjJjTTRIMVh3OVBZNTlYQ2JrNUM?oc=5",
-      "source": "International Business Times Australia",
-      "published": "2026-12-21T10:49:28+00:00",
-      "description": "Strait of Hormuz Latest: Two More Ships Struck and Set Ablaze as Attacks Choke World's Vital Oil Route &nbsp;&nbsp; International Business Times Australia"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQajZOa1B5bmVQSjR2andZT1FlcHpiaXFUekc1dzNjRmVQc2toTGQtQXUwWXo0WXlUdDcwVDdWNVVUcmFGdVNBWkJ1aTYxWlBEMjJqQ1RPNklOaFdoR2pTVmltY0xYMEZjUDliZXU0NmJzMXNYbU1KNlE3SVN4eWhiQWczcjlvMVRiR242RTVQdXJQVl9QS0hMSUFfbERHLWVhd3A2SnpGUUM0a2RLcUtGZkpOR2NtTkZlY00yWU05U21fQ1o3dUE?oc=5",
-      "title": "Power cuts and skyrocketing prices: Iranians reel from energy and inflation crises - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQajZOa1B5bmVQSjR2andZT1FlcHpiaXFUekc1dzNjRmVQc2toTGQtQXUwWXo0WXlUdDcwVDdWNVVUcmFGdVNBWkJ1aTYxWlBEMjJqQ1RPNklOaFdoR2pTVmltY0xYMEZjUDliZXU0NmJzMXNYbU1KNlE3SVN4eWhiQWczcjlvMVRiR242RTVQdXJQVl9QS0hMSUFfbERHLWVhd3A2SnpGUUM0a2RLcUtGZkpOR2NtTkZlY00yWU05U21fQ1o3dUE?oc=5",
-      "source": "The Guardian",
-      "published": "2026-12-21T10:32:00+00:00",
-      "description": "Power cuts and skyrocketing prices: Iranians reel from energy and inflation crises &nbsp;&nbsp; The Guardian"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZjhZaDVmdWxqbTJiTnhZT1ZUbXRIWFZGdVFtZEY3Q1ktdWhUcTFackxVTU9YaTViOGNqbHFmZDZQaXhWeGc0YWk5TWluUnpEMTFKaU1KQnRNelBPWUpxTHM5Y2ZZLVpobE9IZnZ5b014SU9PLVUwX20yVGRpMVdteGdtNjVPT1JoS0REZTVRbzg?oc=5",
-      "title": "Two More Ships Attacked in Strait of Hormuz, Raising Fresh Concerns over Global Oil Supplies - Hindusthan Samachar English",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZjhZaDVmdWxqbTJiTnhZT1ZUbXRIWFZGdVFtZEY3Q1ktdWhUcTFackxVTU9YaTViOGNqbHFmZDZQaXhWeGc0YWk5TWluUnpEMTFKaU1KQnRNelBPWUpxTHM5Y2ZZLVpobE9IZnZ5b014SU9PLVUwX20yVGRpMVdteGdtNjVPT1JoS0REZTVRbzg?oc=5",
-      "source": "Hindusthan Samachar English",
-      "published": "2026-12-21T10:27:01+00:00",
-      "description": "Two More Ships Attacked in Strait of Hormuz, Raising Fresh Concerns over Global Oil Supplies &nbsp;&nbsp; Hindusthan Samachar English"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mOG9INnUxR3prN29QWFFxTVo4TG5jNmlQa1pEVG1iaG9XeWl5NUp5Rk92UjFmQU5zZDZhenBYT0hyU0R2OTVERjNndzR4SUMyZzhEc29ITzVMT1JaZEZCS1RiSnRxUWlocnVEUzdsQ1R2Z3lr?oc=5",
-      "title": "UPDATES: US War on Iran, Day 297 — Houthis Kill 1, Injure 2 in Attack on Saudi Port - EA WorldView",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mOG9INnUxR3prN29QWFFxTVo4TG5jNmlQa1pEVG1iaG9XeWl5NUp5Rk92UjFmQU5zZDZhenBYT0hyU0R2OTVERjNndzR4SUMyZzhEc29ITzVMT1JaZEZCS1RiSnRxUWlocnVEUzdsQ1R2Z3lr?oc=5",
-      "source": "EA WorldView",
-      "published": "2026-12-21T10:18:02+00:00",
-      "description": "UPDATES: US War on Iran, Day 297 — Houthis Kill 1, Injure 2 in Attack on Saudi Port &nbsp;&nbsp; EA WorldView"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTG9HTVpXN0xlSlZYQ1lNRllPZGdjZjhRTVF5ekpleVhPd3VuSkh5QUxDaXh0OF9SenFVdlNMMHdJQU9qUnZSMHFqczRvajEyMjN4NGJ3NTJBSkExZzRiNGtidzZtOHdVZmlMWlNGbC1LbWxHN1ViUTh0UVhSaWVXSkM5SFVwX1NKTkg0RVU3cjFtZjdDVXJEVFlFZWU3anlxTFNvRU9n?oc=5",
-      "title": "Iran War Pulls 19,000 Pacific Troops as Missile Stocks Run Low, Top Admiral Says - Military.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTG9HTVpXN0xlSlZYQ1lNRllPZGdjZjhRTVF5ekpleVhPd3VuSkh5QUxDaXh0OF9SenFVdlNMMHdJQU9qUnZSMHFqczRvajEyMjN4NGJ3NTJBSkExZzRiNGtidzZtOHdVZmlMWlNGbC1LbWxHN1ViUTh0UVhSaWVXSkM5SFVwX1NKTkg0RVU3cjFtZjdDVXJEVFlFZWU3anlxTFNvRU9n?oc=5",
-      "source": "Military.com",
-      "published": "2026-12-21T10:00:15+00:00",
-      "description": "Iran War Pulls 19,000 Pacific Troops as Missile Stocks Run Low, Top Admiral Says &nbsp;&nbsp; Military.com"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSndEVENVV0kxdXhRYm9EMVJmdFBRTUlMVjBFX1gzejYtM0NhR0l5SUhiR0lIRFBibmIxQkZYUUo4SFBheG8tUzVaVkFKcmY2ODBYbExzV2xsblljM3o1eFNiMWY3UXB6OHlLSmI2a2VqeU5GeU05bHB6V0s3dFRLVGhlRElKMkVMZ1B3UDI0VDJ1S0x2MG16NUxBaWk2V2M?oc=5",
-      "title": "Two killed in vehicle blast near Tehran, Iran decries ‘targeted assassination’ - The Arab Weekly",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSndEVENVV0kxdXhRYm9EMVJmdFBRTUlMVjBFX1gzejYtM0NhR0l5SUhiR0lIRFBibmIxQkZYUUo4SFBheG8tUzVaVkFKcmY2ODBYbExzV2xsblljM3o1eFNiMWY3UXB6OHlLSmI2a2VqeU5GeU05bHB6V0s3dFRLVGhlRElKMkVMZ1B3UDI0VDJ1S0x2MG16NUxBaWk2V2M?oc=5",
-      "source": "The Arab Weekly",
-      "published": "2026-12-21T09:54:07+00:00",
-      "description": "Two killed in vehicle blast near Tehran, Iran decries ‘targeted assassination’ &nbsp;&nbsp; The Arab Weekly"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMy04SXJqZjNrTXlNelBJQlFSa2VQYk9VQ3gzWWlZN2VpSFhvcm9YU3g1Wi1hQ2RBN1FUV051N2dTdzh6SEJXWi1oR1FmOGFkclkyZFZFT09qLU5RVC1qMTJtenVoZ3F3WHFvUll0ZjlmbnhEbkdTb1V5cTRqaWNuRlJwU3g0T1Fqd0ZRYWxXZ1JpNDg?oc=5",
-      "title": "Fresh wave of attacks threatens Gulf shipping and seafarer safety - safety4sea",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMy04SXJqZjNrTXlNelBJQlFSa2VQYk9VQ3gzWWlZN2VpSFhvcm9YU3g1Wi1hQ2RBN1FUV051N2dTdzh6SEJXWi1oR1FmOGFkclkyZFZFT09qLU5RVC1qMTJtenVoZ3F3WHFvUll0ZjlmbnhEbkdTb1V5cTRqaWNuRlJwU3g0T1Fqd0ZRYWxXZ1JpNDg?oc=5",
-      "source": "safety4sea",
-      "published": "2026-12-21T09:46:20+00:00",
-      "description": "Fresh wave of attacks threatens Gulf shipping and seafarer safety &nbsp;&nbsp; safety4sea"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWExjWGxodU5IaWxrNjlCNzlnRVFES2tIdlAyRGsyanJUV2hGdWVGZDVzSElTTWNsb0hOTEdpbk8yZ3g1aWlWOW14djB6MjZBMUZkZ2V1eHhWRlFvOTMxTEV6WEpsQ29wRFMxSnFFdFVqbmc5LWNUUndKT0pGd2t6aHRvdkNoWDNDNWxTMlZaVDRFRnVOYldEUzRfN1E3aUxfRkU4RDFJU0JCeVU1ZFRJYw?oc=5",
-      "title": "Iran Says Advanced Weapons Put US Interests Beyond Middle East Within Reach - The Media Line",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWExjWGxodU5IaWxrNjlCNzlnRVFES2tIdlAyRGsyanJUV2hGdWVGZDVzSElTTWNsb0hOTEdpbk8yZ3g1aWlWOW14djB6MjZBMUZkZ2V1eHhWRlFvOTMxTEV6WEpsQ29wRFMxSnFFdFVqbmc5LWNUUndKT0pGd2t6aHRvdkNoWDNDNWxTMlZaVDRFRnVOYldEUzRfN1E3aUxfRkU4RDFJU0JCeVU1ZFRJYw?oc=5",
-      "source": "The Media Line",
-      "published": "2026-12-21T09:38:05+00:00",
-      "description": "Iran Says Advanced Weapons Put US Interests Beyond Middle East Within Reach &nbsp;&nbsp; The Media Line"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYURCZjJGS2haNDBPZGVmM1N0OHFrQmJuUFVfMFdONXNrODFDTzZzcmdVY3BTal9Lc0g0M1F5ZW8zMThNV2tHZ1JKcklvem9IRlpULWRiSk56LTFydkJEWXRZTVA5RHNNNkVUckoyNXdXV3RMRXVRaVBaU3VXS2pvaFZKalZycjlDZllGY1U2bEpPRTl2WTJZaVh0eVRUeHdzNmh2LQ?oc=5",
-      "title": "Gulf Shipping Attacks Intensify as Security Risks Spread Across Region - Global Trade Magazine",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYURCZjJGS2haNDBPZGVmM1N0OHFrQmJuUFVfMFdONXNrODFDTzZzcmdVY3BTal9Lc0g0M1F5ZW8zMThNV2tHZ1JKcklvem9IRlpULWRiSk56LTFydkJEWXRZTVA5RHNNNkVUckoyNXdXV3RMRXVRaVBaU3VXS2pvaFZKalZycjlDZllGY1U2bEpPRTl2WTJZaVh0eVRUeHdzNmh2LQ?oc=5",
-      "source": "Global Trade Magazine",
-      "published": "2026-12-21T09:20:42+00:00",
-      "description": "Gulf Shipping Attacks Intensify as Security Risks Spread Across Region &nbsp;&nbsp; Global Trade Magazine"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN3Y3WGt6RXhMc2RsUlQ4dkVhaWcyenNFRVJ0Z1BQR3RCSGFnV3hTbzJnSEFNdFR3TXg3VXpUdUtGZ1hJNjdRal9HYWZoTmZrckJpNTJybGRYNnFsLUN4VHZvckdzZXdfb0RfV09XZTEtaF9tMjVPLXNOeWptei1vWGo3dnoycFhfSFhqMjFDbGl5R2FhbVN4VE5aYlBMWlBRNlFpNQ?oc=5",
-      "title": "Dire Straits: Unpacking a Year of the Iran Energy Crisis - Energy Digital",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN3Y3WGt6RXhMc2RsUlQ4dkVhaWcyenNFRVJ0Z1BQR3RCSGFnV3hTbzJnSEFNdFR3TXg3VXpUdUtGZ1hJNjdRal9HYWZoTmZrckJpNTJybGRYNnFsLUN4VHZvckdzZXdfb0RfV09XZTEtaF9tMjVPLXNOeWptei1vWGo3dnoycFhfSFhqMjFDbGl5R2FhbVN4VE5aYlBMWlBRNlFpNQ?oc=5",
-      "source": "Energy Digital",
-      "published": "2026-12-21T09:00:00+00:00",
-      "description": "Dire Straits: Unpacking a Year of the Iran Energy Crisis &nbsp;&nbsp; Energy Digital"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPXzBBWG9jTU9wMy1QUVZqTEpiWTFNQktPRG9NRll2ZjJXbER3YVBPSTBTT002RVQ1cFAwYmo4Uk1TRi05T05jWS1fRlQ3TXBEMEVjRWo3eWk4UkxUbERwM0g0bFRUdS1ZcXM2RjktWHFGeEJSTDJjRzlZeWRuNEhQOEhGZ2hHMnBZeXNCLXJhTkhaUkhqVEpGMU13emJlMXRwUlFIOW5aZFA1Y1dFZVZmVGthbw?oc=5",
-      "title": "The war that cannot finish: Washington’s strategic bind in West Asia - thenational.co.za",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPXzBBWG9jTU9wMy1QUVZqTEpiWTFNQktPRG9NRll2ZjJXbER3YVBPSTBTT002RVQ1cFAwYmo4Uk1TRi05T05jWS1fRlQ3TXBEMEVjRWo3eWk4UkxUbERwM0g0bFRUdS1ZcXM2RjktWHFGeEJSTDJjRzlZeWRuNEhQOEhGZ2hHMnBZeXNCLXJhTkhaUkhqVEpGMU13emJlMXRwUlFIOW5aZFA1Y1dFZVZmVGthbw?oc=5",
-      "source": "thenational.co.za",
-      "published": "2026-12-21T09:00:00+00:00",
-      "description": "The war that cannot finish: Washington’s strategic bind in West Asia &nbsp;&nbsp; thenational.co.za"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXBZVVBXRWxPd0NyeFlDOVdXTXlOUlgyTlhHM2dtSUFRb0hqbTdjcE4yZmNQeDRyQ0tfcXUybmRkc2FGaTI0Z29nbmhNaGgxbVJVdlc0UkFpMVo2MGhEekpvSEZERGFwNS1PczdpT2NBOGtpWGZlbktwWWF2ZzRJZ2htcEwtRDVaRldoQmlRZUh6RkJRODhodXRjWFZtOFpT0gGmAUFVX3lxTFBnbE51WG9WY3Y1MmJucUJLU2VhZWtXc0FOUUFFVHFQTDZwd2V5bl9WdFJxWFdsTkVWMlI0NnZEYmFMSW1rUnM2cGtqaEVaRTF2NzRTWnlwb1BMMm1pcHp0U2pXQnlfaV9FMWtaVmJPY0psdlZfUUJrYmhUeU1ZSUlBUlNWR0NYT3hsOHUtclpLa1o2dlRfbXlmT0ZRYU1VQ1dnQWJ0d2c?oc=5",
-      "title": "Two more ships attacked in Hormuz as Iran remains defiant - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXBZVVBXRWxPd0NyeFlDOVdXTXlOUlgyTlhHM2dtSUFRb0hqbTdjcE4yZmNQeDRyQ0tfcXUybmRkc2FGaTI0Z29nbmhNaGgxbVJVdlc0UkFpMVo2MGhEekpvSEZERGFwNS1PczdpT2NBOGtpWGZlbktwWWF2ZzRJZ2htcEwtRDVaRldoQmlRZUh6RkJRODhodXRjWFZtOFpT0gGmAUFVX3lxTFBnbE51WG9WY3Y1MmJucUJLU2VhZWtXc0FOUUFFVHFQTDZwd2V5bl9WdFJxWFdsTkVWMlI0NnZEYmFMSW1rUnM2cGtqaEVaRTF2NzRTWnlwb1BMMm1pcHp0U2pXQnlfaV9FMWtaVmJPY0psdlZfUUJrYmhUeU1ZSUlBUlNWR0NYT3hsOHUtclpLa1o2dlRfbXlmT0ZRYU1VQ1dnQWJ0d2c?oc=5",
-      "source": "Al Jazeera",
-      "published": "2026-12-21T08:49:12+00:00",
-      "description": "Two more ships attacked in Hormuz as Iran remains defiant &nbsp;&nbsp; Al Jazeera"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbkI4UlpQODVoaHhoZHBiclI1YmEtV2k2RDRoVktmVVpQRDFJQUxsMV92Mm5ad1IxRE1rSGI4eEhDa3FoYlRwY2UyY3dTb2dVUmZsazJ6RXRmcDNWajBmRXc2WUVUREplU2psVGF4Zkc0RTlLUmVyN19yQ0FHR3pzVjlUcDk0d2t0WFVNWE9aNXZ2SloxeHRzRTZjVHpLWFN2RE5YbjJlYTZpcW1kbzFF?oc=5",
-      "title": "Shipowners turn to Indian ports as attacks escalate in Strait of Hormuz - Daily Sun",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbkI4UlpQODVoaHhoZHBiclI1YmEtV2k2RDRoVktmVVpQRDFJQUxsMV92Mm5ad1IxRE1rSGI4eEhDa3FoYlRwY2UyY3dTb2dVUmZsazJ6RXRmcDNWajBmRXc2WUVUREplU2psVGF4Zkc0RTlLUmVyN19yQ0FHR3pzVjlUcDk0d2t0WFVNWE9aNXZ2SloxeHRzRTZjVHpLWFN2RE5YbjJlYTZpcW1kbzFF?oc=5",
-      "source": "Daily Sun",
-      "published": "2026-12-21T08:32:06+00:00",
-      "description": "Shipowners turn to Indian ports as attacks escalate in Strait of Hormuz &nbsp;&nbsp; Daily Sun"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMWxpLUc1WDlmdzk3cFJsQWNEVnlPckpodVRDdUtPNFE4cndObGtiVHBGVlFMaEtCV3hSRF9ZaFhDNS0zMnlvV3RmSm5zQnhHZS1EdW94ZGlTSzJKT1oya2VnMGZlY0Fxcy12a0tzMnRHaURzOXBpY1dtR2gxZGxXNEE5X3VwZzE4Z2FPMDZTWmVsNjJHZTEzSlowazlqMGVsLXc?oc=5",
-      "title": "Airmen earn medals for overcoming aircraft malfunctions during 2025 Iran strikes - Stars and Stripes",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMWxpLUc1WDlmdzk3cFJsQWNEVnlPckpodVRDdUtPNFE4cndObGtiVHBGVlFMaEtCV3hSRF9ZaFhDNS0zMnlvV3RmSm5zQnhHZS1EdW94ZGlTSzJKT1oya2VnMGZlY0Fxcy12a0tzMnRHaURzOXBpY1dtR2gxZGxXNEE5X3VwZzE4Z2FPMDZTWmVsNjJHZTEzSlowazlqMGVsLXc?oc=5",
-      "source": "Stars and Stripes",
-      "published": "2026-12-21T08:27:33+00:00",
-      "description": "Airmen earn medals for overcoming aircraft malfunctions during 2025 Iran strikes &nbsp;&nbsp; Stars and Stripes"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbG40bEc2MTFzX1lMUGJCZmMtaFZDWXdhdzZtdk83Ym9NUGVrb245RTRMN19RZURlbGJ0QjRFZ2E4NWVRSWRiS0dXcWtxX2dxZW9MZlhzcHlyMHhTaGh0dXBkZ2h2b3o0Yy1hTy1YdGViQVprdlB2eFh4TV9KOUsxRnl6Q0tJSTFTcVhHelc4eFJCQWtBNWVXOG5NbFpiS3U4Wm1EVzFISWE1bEhiUWw0dUZRMmtKWmJ1WWJqOFZ1R1HSAcYBQVVfeXFMUEFmOXkxV0FneVpRMXhIUEowczhyZFdTLUplVU55NFdFRC0zVER2U25IekZKUENNZXl0QU8xbVJiMUx6d015UkxFdTg2ZXhSQ0J1STFueWNxcHl1elN0d0NSc0NfRHhibEZFZHNUeTdMdmZlTUVVRktoSThRbnI5YTdJOG9HcXVRNUVPZzM0NDZDeDBEMVAwS2NfVUlNMFJvR0hfZ1ExTDZvTUFKY3BHaEhSbEEzTm1lWDNGUE00dWJ2TW5yNGNB?oc=5",
-      "title": "Iran war live: Drone strike in Iraq kills four, including two Iranians - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbG40bEc2MTFzX1lMUGJCZmMtaFZDWXdhdzZtdk83Ym9NUGVrb245RTRMN19RZURlbGJ0QjRFZ2E4NWVRSWRiS0dXcWtxX2dxZW9MZlhzcHlyMHhTaGh0dXBkZ2h2b3o0Yy1hTy1YdGViQVprdlB2eFh4TV9KOUsxRnl6Q0tJSTFTcVhHelc4eFJCQWtBNWVXOG5NbFpiS3U4Wm1EVzFISWE1bEhiUWw0dUZRMmtKWmJ1WWJqOFZ1R1HSAcYBQVVfeXFMUEFmOXkxV0FneVpRMXhIUEowczhyZFdTLUplVU55NFdFRC0zVER2U25IekZKUENNZXl0QU8xbVJiMUx6d015UkxFdTg2ZXhSQ0J1STFueWNxcHl1elN0d0NSc0NfRHhibEZFZHNUeTdMdmZlTUVVRktoSThRbnI5YTdJOG9HcXVRNUVPZzM0NDZDeDBEMVAwS2NfVUlNMFJvR0hfZ1ExTDZvTUFKY3BHaEhSbEEzTm1lWDNGUE00dWJ2TW5yNGNB?oc=5",
-      "source": "Al Jazeera",
-      "published": "2026-12-21T08:10:18+00:00",
-      "description": "Iran war live: Drone strike in Iraq kills four, including two Iranians &nbsp;&nbsp; Al Jazeera"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYkU3NGoyTEQ2eGVGVE91VEhlTXo4d2ktVzc3OVdvSjNjNzFNZS1fdGdqcXNvMWFzUHFKX1FiU2x6ZWd0aHMxcVBvX0Rpak5pNFYzTWtBOUZjakItQjhkSlRxSEJTTmVrV0dqWVlVMjRzemN0T1pYZDFXbTNxTTVkUFcyOFRPd3hHYkJZMk1yVW1SeGlHUVJ2eUlzd25kX3A2RFVzLTJTamdtREVabGpHaVpsV3JsY1HSAbwBQVVfeXFMTTdtdGdhRmpuZGtSWHdnU1h0QVZUM3pHVm1nX2FSSUI5UlpQWDZEczlKVUdhM05NNXBPdWZmWjYxbUJxWThfeGdRVkZIX282ZHdZeTRjZkhvZTM2N0VZWVlWa3ZVb1hoR2Z0Z0tBQkJQaTV0cFpOMFNWa2podFVieExUUW1MT1ZQVEdTS0tUVVdFT3oydlhyOHFZSmRvbXUwNlZPbjVjMWp6LXdMWlpENjUwSExHU1JJdkNpVnU?oc=5",
-      "title": "Iran’s security establishment is taking over rationing and losing cover - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYkU3NGoyTEQ2eGVGVE91VEhlTXo4d2ktVzc3OVdvSjNjNzFNZS1fdGdqcXNvMWFzUHFKX1FiU2x6ZWd0aHMxcVBvX0Rpak5pNFYzTWtBOUZjakItQjhkSlRxSEJTTmVrV0dqWVlVMjRzemN0T1pYZDFXbTNxTTVkUFcyOFRPd3hHYkJZMk1yVW1SeGlHUVJ2eUlzd25kX3A2RFVzLTJTamdtREVabGpHaVpsV3JsY1HSAbwBQVVfeXFMTTdtdGdhRmpuZGtSWHdnU1h0QVZUM3pHVm1nX2FSSUI5UlpQWDZEczlKVUdhM05NNXBPdWZmWjYxbUJxWThfeGdRVkZIX282ZHdZeTRjZkhvZTM2N0VZWVlWa3ZVb1hoR2Z0Z0tBQkJQaTV0cFpOMFNWa2podFVieExUUW1MT1ZQVEdTS0tUVVdFT3oydlhyOHFZSmRvbXUwNlZPbjVjMWp6LXdMWlpENjUwSExHU1JJdkNpVnU?oc=5",
-      "source": "Al Jazeera",
-      "published": "2026-12-21T08:05:53+00:00",
-      "description": "Iran’s security establishment is taking over rationing and losing cover &nbsp;&nbsp; Al Jazeera"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd3FoT01mSXZvaHk1d3lfYlo3SEJpWE9RREZKdlZVSU00bXhJSzdkUWROVmJsVVNyM2Njay1NQ1ZENE4tVVgtYXhseUdHcWZ4eDFPYVBXTUh5LWJ4c2hyaFJPN3BqaUtfS1lnN09qVlhEejMxcTZCQzVlNkxSMExUSTFDdHhLNUV0aWFiVG1QenY3WWkwZW5fbXpiTkJwUTBQS0hKbG4yTlF5ODZUdzdxWnBiLWZDN0pHeFlCbk9nWTFpal93UElhM3pKWm9mOGZyMXhzQw?oc=5",
-      "title": "Iran Releases First Footage of Emirati Fighter Jet Interception during US-Israeli War - Tasnim",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd3FoT01mSXZvaHk1d3lfYlo3SEJpWE9RREZKdlZVSU00bXhJSzdkUWROVmJsVVNyM2Njay1NQ1ZENE4tVVgtYXhseUdHcWZ4eDFPYVBXTUh5LWJ4c2hyaFJPN3BqaUtfS1lnN09qVlhEejMxcTZCQzVlNkxSMExUSTFDdHhLNUV0aWFiVG1QenY3WWkwZW5fbXpiTkJwUTBQS0hKbG4yTlF5ODZUdzdxWnBiLWZDN0pHeFlCbk9nWTFpal93UElhM3pKWm9mOGZyMXhzQw?oc=5",
-      "source": "Tasnim",
-      "published": "2026-12-21T07:42:35+00:00",
-      "description": "Iran Releases First Footage of Emirati Fighter Jet Interception during US-Israeli War &nbsp;&nbsp; Tasnim"
+      "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaXMtSkNsUUVBOEM0b0E1aWFlakFhOUVLQnp5Q2dDRl9LczVCN0M5TUd3eUtkdHFUNERabjJrZTQ1NmY3VnRGbV9vbVFCYzBMOXJXY2ltS1hvazM1OGhpakF4ZW9xcWh6VG1temtrOWJQQi1BMDBKN1dVODNjR2VCaFpxaVhMN0ZKNHZlazV6azJjLVpZU2dzX3YzMC1kT2NIY0ZpWUstVnRCR09QM09zUjVFaEN4QQ?oc=5",
+      "title": "Netanyahu says attack on Iran scrapped, successor’s party calls him liar - Arab News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaXMtSkNsUUVBOEM0b0E1aWFlakFhOUVLQnp5Q2dDRl9LczVCN0M5TUd3eUtkdHFUNERabjJrZTQ1NmY3VnRGbV9vbVFCYzBMOXJXY2ltS1hvazM1OGhpakF4ZW9xcWh6VG1temtrOWJQQi1BMDBKN1dVODNjR2VCaFpxaVhMN0ZKNHZlazV6azJjLVpZU2dzX3YzMC1kT2NIY0ZpWUstVnRCR09QM09zUjVFaEN4QQ?oc=5",
+      "source": "Arab News",
+      "published": "2026-12-21T14:44:31+00:00",
+      "description": "Netanyahu says attack on Iran scrapped, successor’s party calls him liar &nbsp;&nbsp; Arab News"
     }
   ],
   "note": "Aggregated Google News RSS headlines. Headlines are not independently verified."
