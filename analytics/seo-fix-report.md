@@ -1,6 +1,6 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-21T15:42:56.048434+00:00.
+Generated from the latest analytics snapshot: 2026-12-22T00:47:22.995991+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
@@ -13,16 +13,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about Drumkit with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Drumkit
-- Top queries: No page-query rows
-
-### /mobile-price-in-nepal/phones/oppo-reno-15/ — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: mobile price in nepal/phones/oppo reno 15 | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about mobile price in nepal/phones/oppo reno 15 with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: mobile price in nepal/phones/oppo reno 15
 - Top queries: No page-query rows
 
 ### /story.html — SEO score 0/100
@@ -2055,6 +2045,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: YouTube Title Generator
 - Top queries: No page-query rows
 
+### /brands/ — SEO score 40/100
+- Issues: Title length 28, Description length 37, Noindex, Thin content (93 words)
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Device brands — Laxman Nepal
+- Recommended title: Device brands — Laxman Nepal | Laxman Nepal
+- Current description: This page has moved.  Continue here .
+- Recommended description: Learn about Device brands — Laxman Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Device brands — Laxman Nepal
+- Top queries: No page-query rows
+
 ### /privacy-policy/ — SEO score 40/100
 - Issues: Title length 29, Description length 37, Noindex, Thin content (93 words)
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2195,6 +2195,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: YouTube Analytics — Redirecting
 - Top queries: No page-query rows
 
+### /osint/ — SEO score 55/100
+- Issues: Description length 40, Noindex, Thin content (101 words)
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Moving to All Sites Link | Laxman Nepal
+- Recommended title: Moving to All Sites Link | Laxman Nepal | Laxman Nepal
+- Current description: This page has moved to  All Sites Link .
+- Recommended description: Learn about Moving to All Sites Link | Laxman Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Moving to All Sites Link | Laxman Nepal
+- Top queries: No page-query rows
+
 ### /2026/01/facebook-post-generator.html — SEO score 55/100
 - Issues: Description length 46, Noindex, Thin content (145 words)
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2205,14 +2215,14 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: SocialPoster Pro
 - Top queries: No page-query rows
 
-### /osint/ — SEO score 55/100
-- Issues: Description length 40, Noindex, Thin content (101 words)
+### /gadgets/ — SEO score 55/100
+- Issues: Description length 37, Noindex, Thin content (93 words)
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Moving to All Sites Link | Laxman Nepal
-- Recommended title: Moving to All Sites Link | Laxman Nepal | Laxman Nepal
-- Current description: This page has moved to  All Sites Link .
-- Recommended description: Learn about Moving to All Sites Link | Laxman Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Moving to All Sites Link | Laxman Nepal
+- Current title: Gadget resources — Laxman Nepal
+- Recommended title: Gadget resources — Laxman Nepal | Laxman Nepal
+- Current description: This page has moved.  Continue here .
+- Recommended description: Learn about Gadget resources — Laxman Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Gadget resources — Laxman Nepal
 - Top queries: No page-query rows
 
 ### /youtube-tools/archive/youtube-hashtag-extractor.html — SEO score 55/100
@@ -4515,6 +4525,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: OPPO A6s Pro Price in Nepal
 - Top queries: No page-query rows
 
+### /mobile-price-in-nepal/phones/oppo-reno-15/ — SEO score 85/100
+- Issues: Title length 64
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: OPPO Reno 15 Price in Nepal, Specs & Store Offers | Laxman Nepal
+- Recommended title: OPPO Reno 15 Price in Nepal | Laxman Nepal
+- Current description: Compare OPPO Reno 15 price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
+- Recommended description: Learn about OPPO Reno 15 Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: OPPO Reno 15 Price in Nepal
+- Top queries: No page-query rows
+
 ### /mobile-price-in-nepal/phones/oppo-reno-15f/ — SEO score 85/100
 - Issues: Title length 65
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -6313,6 +6333,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: '); background-size: cover; background-position: center; } .channel-info { padding: 0 2rem 2rem; margin-top: -60px; position: relative; z-index: 1; } .channel-a
 - Recommended description: Learn about Enhanced YouTube Channel Analytics with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Enhanced YouTube Channel Analytics
+- Top queries: No page-query rows
+
+### /news/status/ — SEO score 85/100
+- Issues: Noindex
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: समाचार फिड स्थिति — Laxman Nepal | Laxman Nepal
+- Recommended title: समाचार फिड स्थिति | Laxman Nepal
+- Current description: स्वचालित समाचार फिडको अद्यावधिक समय, स्रोत स्थिति, समाचार संख्या र तस्बिर उपलब्धताको विवरण।
+- Recommended description: Learn about समाचार फिड स्थिति with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: समाचार फिड स्थिति
 - Top queries: No page-query rows
 
 ### /tech-news/how-to-free-up-whatsapp-storage/index.html — SEO score 85/100
