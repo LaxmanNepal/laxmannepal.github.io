@@ -1,6 +1,6 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-22T00:47:22.995991+00:00.
+Generated from the latest analytics snapshot: 2026-12-22T14:17:30.111223+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
@@ -4565,14 +4565,14 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: OPPO Reno 16F Price in Nepal
 - Top queries: No page-query rows
 
-### /mobile-price-in-nepal/phones/poco-f8-pro-5g-nbsp/ — SEO score 85/100
+### /mobile-price-in-nepal/phones/poco-f8-pro-5g/ — SEO score 85/100
 - Issues: Title length 65
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: POCO F8 Pro 5G&nbsp; Price in Nepal, Specs & Store Offers | Laxma
-- Recommended title: POCO F8 Pro 5G&nbsp; Price in Nepal | Laxman Nepal
-- Current description: Compare POCO F8 Pro 5G&nbsp; price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
-- Recommended description: Learn about POCO F8 Pro 5G&nbsp; Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: POCO F8 Pro 5G&nbsp; Price in Nepal
+- Current title: POCO F8 Pro 5G Price in Nepal, Specs & Store Offers | Laxman Nepa
+- Recommended title: POCO F8 Pro 5G Price in Nepal | Laxman Nepal
+- Current description: Compare POCO F8 Pro 5G price in Nepal across stores. See the lowest recorded offer, store-wise prices, full available specifications and product images.
+- Recommended description: Learn about POCO F8 Pro 5G Price in Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: POCO F8 Pro 5G Price in Nepal
 - Top queries: No page-query rows
 
 ### /mobile-price-in-nepal/phones/poco-f8-pro/ — SEO score 85/100
