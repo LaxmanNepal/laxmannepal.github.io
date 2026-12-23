@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T06:09:23.037782+00:00",
+  "updated_at": "2026-12-23T13:56:39.720062+00:00",
   "count": 130,
   "products": [
     {
@@ -122,25 +122,6 @@
       "original_price": null,
       "rams": [
         "8GB"
-      ],
-      "storages": [
-        "128GB"
-      ]
-    },
-    {
-      "id": "blackview-wave-10c",
-      "name": "Blackview Wave 10C",
-      "brand": "Blackview",
-      "variants": [
-        "4GB + 128GB",
-        "4GB + 32GB"
-      ],
-      "price": 14499,
-      "max_price": 17999,
-      "original_price": null,
-      "rams": [
-        "4GB",
-        "32GB"
       ],
       "storages": [
         "128GB"
@@ -1360,16 +1341,20 @@
       "name": "Samsung Galaxy A07",
       "brand": "Samsung",
       "variants": [
-        "4GB+64GB"
+        "4GB+64GB",
+        "4GB+128GB",
+        "6GB+128GB"
       ],
       "price": 25499,
-      "max_price": 25499,
+      "max_price": 33499,
       "original_price": null,
       "rams": [
-        "4GB"
+        "4GB",
+        "6GB"
       ],
       "storages": [
-        "64GB"
+        "64GB",
+        "128GB"
       ]
     },
     {
@@ -1394,15 +1379,19 @@
       "name": "Samsung Galaxy A08",
       "brand": "Samsung",
       "variants": [
-        "Samsung Galaxy A08 - 4GB - 128GB"
+        "Samsung Galaxy A08 - 4GB - 128GB",
+        "Samsung Galaxy A08 - 4GB - 64GB",
+        "Samsung Galaxy A08 - 6GB - 128GB"
       ],
-      "price": 40999,
-      "max_price": 40999,
+      "price": 34499,
+      "max_price": 47499,
       "original_price": null,
       "rams": [
-        "4GB"
+        "4GB",
+        "6GB"
       ],
       "storages": [
+        "64GB",
         "128GB"
       ]
     },
@@ -1411,16 +1400,20 @@
       "name": "Samsung Galaxy A17 5G",
       "brand": "Samsung",
       "variants": [
-        "6GB+128GB"
+        "6GB+128GB",
+        "8GB+128GB",
+        "8GB+256GB"
       ],
       "price": 44999,
-      "max_price": 44999,
+      "max_price": 56999,
       "original_price": null,
       "rams": [
-        "6GB"
+        "6GB",
+        "8GB"
       ],
       "storages": [
-        "128GB"
+        "128GB",
+        "256GB"
       ]
     },
     {
@@ -1428,16 +1421,19 @@
       "name": "Samsung Galaxy A27 5G",
       "brand": "Samsung",
       "variants": [
-        "6GB + 128GB"
+        "6GB + 128GB",
+        "8GB + 256GB"
       ],
       "price": 61999,
-      "max_price": 61999,
+      "max_price": 81999,
       "original_price": null,
       "rams": [
-        "6GB"
+        "6GB",
+        "8GB"
       ],
       "storages": [
-        "128GB"
+        "128GB",
+        "256GB"
       ]
     },
     {
@@ -1445,15 +1441,19 @@
       "name": "Samsung Galaxy A37 5G",
       "brand": "Samsung",
       "variants": [
-        "8GB+256GB"
+        "8GB+256GB",
+        "12GB+256GB",
+        "8GB+128GB"
       ],
-      "price": 86999,
-      "max_price": 86999,
+      "price": 74999,
+      "max_price": 96999,
       "original_price": null,
       "rams": [
-        "8GB"
+        "8GB",
+        "12GB"
       ],
       "storages": [
+        "128GB",
         "256GB"
       ]
     },
@@ -1462,12 +1462,14 @@
       "name": "Samsung Galaxy A57 5G",
       "brand": "Samsung",
       "variants": [
-        "12GB+256GB"
+        "12GB+256GB",
+        "8GB+256GB"
       ],
-      "price": 115999,
+      "price": 104999,
       "max_price": 115999,
       "original_price": null,
       "rams": [
+        "8GB",
         "12GB"
       ],
       "storages": [
@@ -1557,6 +1559,23 @@
       "price": 159999,
       "max_price": 169999,
       "original_price": 182999,
+      "rams": [
+        "12GB"
+      ],
+      "storages": [
+        "256GB"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-z-flip-8",
+      "name": "Samsung Galaxy Z Flip 8",
+      "brand": "Samsung",
+      "variants": [
+        "12GB+256GB"
+      ],
+      "price": 194999,
+      "max_price": 194999,
+      "original_price": null,
       "rams": [
         "12GB"
       ],
@@ -1813,13 +1832,15 @@
       "name": "Vivo V70 FE",
       "brand": "Vivo",
       "variants": [
-        "8GB + 256GB"
+        "8GB + 256GB",
+        "12GB + 256GB"
       ],
       "price": 62999,
-      "max_price": 62999,
+      "max_price": 72999,
       "original_price": null,
       "rams": [
-        "8GB"
+        "8GB",
+        "12GB"
       ],
       "storages": [
         "256GB"
@@ -1885,16 +1906,18 @@
       "name": "Vivo Y05",
       "brand": "Vivo",
       "variants": [
-        "4GB+64GB"
+        "4GB+64GB",
+        "4GB+128GB"
       ],
       "price": 24974,
-      "max_price": 24974,
+      "max_price": 28499,
       "original_price": null,
       "rams": [
         "4GB"
       ],
       "storages": [
-        "64GB"
+        "64GB",
+        "128GB"
       ]
     },
     {
@@ -1953,16 +1976,22 @@
       "name": "Vivo Y31d",
       "brand": "Vivo",
       "variants": [
-        "6GB+128GB"
+        "6GB+128GB",
+        "8GB+128GB",
+        "8GB+256GB",
+        "4GB+128GB"
       ],
-      "price": 37999,
-      "max_price": 37999,
+      "price": 32999,
+      "max_price": 51999,
       "original_price": null,
       "rams": [
-        "6GB"
+        "4GB",
+        "6GB",
+        "8GB"
       ],
       "storages": [
-        "128GB"
+        "128GB",
+        "256GB"
       ]
     },
     {
@@ -1970,16 +1999,20 @@
       "name": "Vivo Y32",
       "brand": "Vivo",
       "variants": [
-        "4GB + 128GB"
+        "4GB + 128GB",
+        "6GB + 128GB",
+        "6GB + 256GB"
       ],
       "price": 39999,
-      "max_price": 39999,
+      "max_price": 52999,
       "original_price": null,
       "rams": [
-        "4GB"
+        "4GB",
+        "6GB"
       ],
       "storages": [
-        "128GB"
+        "128GB",
+        "256GB"
       ]
     },
     {
@@ -1987,16 +2020,18 @@
       "name": "Vivo Y500",
       "brand": "Vivo",
       "variants": [
-        "8GB + 128GB"
+        "8GB + 128GB",
+        "8GB + 256GB"
       ],
       "price": 54999,
-      "max_price": 54999,
+      "max_price": 61999,
       "original_price": null,
       "rams": [
         "8GB"
       ],
       "storages": [
-        "128GB"
+        "128GB",
+        "256GB"
       ]
     },
     {
