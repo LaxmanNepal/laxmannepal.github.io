@@ -1,6 +1,6 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-23T14:00:12.949032+00:00.
+Generated from the latest analytics snapshot: 2026-12-23T23:11:38.084808+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
@@ -75,6 +75,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2024/09/convert anything to anything free.html
 - Top queries: No page-query rows
 
+### /p/disclaimer.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/disclaimer.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/disclaimer.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/disclaimer.html
+- Top queries: No page-query rows
+
 ### /p/link-shortner-generator.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -103,16 +113,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about p/about.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: p/about.html
-- Top queries: No page-query rows
-
-### /p/disclaimer.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/disclaimer.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/disclaimer.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/disclaimer.html
 - Top queries: No page-query rows
 
 ### /p/terms-and-conditions.html — SEO score 0/100
@@ -425,6 +425,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2023/07/free keyword generator by laxman nepal.html
 - Top queries: No page-query rows
 
+### /2025/03/top-8-free-alternatives-to-paid-software.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2025/03/top 8 free alternatives to paid software.html | Lax…
+- Current description: Missing
+- Recommended description: Learn about 2025/03/top 8 free alternatives to paid software.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2025/03/top 8 free alternatives to paid software.html
+- Top queries: No page-query rows
+
 ### /mobile-price-in-nepal/phones/samsung-galaxy-a53-5g-blue-128gb-8gb-128gb/ — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -453,6 +463,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about p/laxman nepal personal.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: p/laxman nepal personal.html
+- Top queries: No page-query rows
+
+### /2020/11 — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2020/11 | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about 2020/11 with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2020/11
 - Top queries: No page-query rows
 
 ### /2020/11/Ananta-prasad-nepal-poem.html — SEO score 0/100
@@ -563,16 +583,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2024/11/how to upload your music to spotify.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2024/11/how to upload your music to spotify.html
-- Top queries: No page-query rows
-
-### /2025/03/top-8-free-alternatives-to-paid-software.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2025/03/top 8 free alternatives to paid software.html | Lax…
-- Current description: Missing
-- Recommended description: Learn about 2025/03/top 8 free alternatives to paid software.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2025/03/top 8 free alternatives to paid software.html
 - Top queries: No page-query rows
 
 ### /2025/06/ebook-finder.html — SEO score 0/100
@@ -765,6 +775,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: mobile price in nepal/phones/vivo v60 lite 5g 12gb 256gb
 - Top queries: No page-query rows
 
+### /p/body-font-family-segoe-ui-tahoma-geneva_87.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/body font family segoe ui tahoma geneva_87.html | Laxman…
+- Current description: Missing
+- Recommended description: Learn about p/body font family segoe ui tahoma geneva_87.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/body font family segoe ui tahoma geneva_87.html
+- Top queries: No page-query rows
+
 ### /p/laxman-nepal-contacts.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -783,6 +803,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about p/laxman nepal website.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: p/laxman nepal website.html
+- Top queries: No page-query rows
+
+### /p/youtube-tools.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/youtube tools.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/youtube tools.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/youtube tools.html
 - Top queries: No page-query rows
 
 ### /tools/nepali-tools/type-nepai/ — SEO score 0/100
@@ -813,6 +843,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2020/12/business studies xii unit 2 notes in.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2020/12/business studies xii unit 2 notes in.html
+- Top queries: No page-query rows
+
+### /2021/07 — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2021/07 | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about 2021/07 with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2021/07
 - Top queries: No page-query rows
 
 ### /2022/09/kalimati-format — SEO score 0/100
@@ -1775,16 +1815,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: news/khabardhara premium.html
 - Top queries: No page-query rows
 
-### /p/body-font-family-segoe-ui-tahoma-geneva_87.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/body font family segoe ui tahoma geneva_87.html | Laxman…
-- Current description: Missing
-- Recommended description: Learn about p/body font family segoe ui tahoma geneva_87.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/body font family segoe ui tahoma geneva_87.html
-- Top queries: No page-query rows
-
 ### /submit-tool — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2185,6 +2215,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Laptop resources — Laxman Nepal
 - Top queries: No page-query rows
 
+### /2025/12/youtube-analytics.html — SEO score 55/100
+- Issues: Description length 43, Noindex, Thin content (94 words)
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: YouTube Analytics | Laxman Nepal
+- Recommended title: YouTube Analytics | Laxman Nepal | Laxman Nepal
+- Current description: This page has moved to  YouTube Analytics .
+- Recommended description: Learn about YouTube Analytics | Laxman Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: YouTube Analytics | Laxman Nepal
+- Top queries: No page-query rows
+
 ### /2026/07/youtube-channel-analytics-pro.html — SEO score 55/100
 - Issues: Description length 51, Noindex, Thin content (97 words)
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2203,16 +2243,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: This YouTube Analytics tool has moved to  /youtube-analytics.html .
 - Recommended description: Learn about YouTube Analytics — Redirecting with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: YouTube Analytics — Redirecting
-- Top queries: No page-query rows
-
-### /2025/12/youtube-analytics.html — SEO score 55/100
-- Issues: Description length 43, Noindex, Thin content (94 words)
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: YouTube Analytics | Laxman Nepal
-- Recommended title: YouTube Analytics | Laxman Nepal | Laxman Nepal
-- Current description: This page has moved to  YouTube Analytics .
-- Recommended description: Learn about YouTube Analytics | Laxman Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: YouTube Analytics | Laxman Nepal
 - Top queries: No page-query rows
 
 ### /osint/ — SEO score 55/100
@@ -6305,16 +6335,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Advanced YouTube Thumbnail Generator
 - Top queries: No page-query rows
 
-### /2025/11/youtube-video-title-description-tag.html — SEO score 85/100
-- Issues: Noindex
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: YouTube Content Suite - Complete Toolkit
-- Recommended title: YouTube Content Suite | Laxman Nepal
-- Current description: Your all-in-one toolkit for creating optimized YouTube content - generate titles, descriptions, tags, thumbnail prompts, and SEO recommendations.
-- Recommended description: Learn about YouTube Content Suite with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: YouTube Content Suite
-- Top queries: No page-query rows
-
 ### /2026/02/laxman-nepal-youtube-thumbnail.html — SEO score 85/100
 - Issues: Noindex
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -6323,6 +6343,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Extract high-quality thumbnails from any YouTube video instantly. Supports 4K, HD (1080p), and SD.
 - Recommended description: Learn about YouTube Thumbnail Downloader with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: YouTube Thumbnail Downloader
+- Top queries: No page-query rows
+
+### /2025/11/youtube-video-title-description-tag.html — SEO score 85/100
+- Issues: Noindex
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: YouTube Content Suite - Complete Toolkit
+- Recommended title: YouTube Content Suite | Laxman Nepal
+- Current description: Your all-in-one toolkit for creating optimized YouTube content - generate titles, descriptions, tags, thumbnail prompts, and SEO recommendations.
+- Recommended description: Learn about YouTube Content Suite with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: YouTube Content Suite
 - Top queries: No page-query rows
 
 ### /2026/02/youtube-tag-generator.html — SEO score 85/100
