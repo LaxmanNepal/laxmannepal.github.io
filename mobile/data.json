@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T14:06:07.866327+00:00",
-  "count": 132,
+  "updated_at": "2026-12-24T23:01:04.836149+00:00",
+  "count": 131,
   "products": [
     {
       "id": "ai-nova-2-5g",
@@ -489,15 +489,13 @@
       "name": "Infinix Hot 70",
       "brand": "Infinix",
       "variants": [
-        "6GB + 128GB",
-        "8GB + 128GB"
+        "6GB + 128GB"
       ],
       "price": 33999,
-      "max_price": 36999,
+      "max_price": 33999,
       "original_price": null,
       "rams": [
-        "6GB",
-        "8GB"
+        "6GB"
       ],
       "storages": [
         "128GB"
@@ -561,43 +559,20 @@
       ]
     },
     {
-      "id": "infinix-note-edge",
-      "name": "Infinix Note Edge",
-      "brand": "Infinix",
-      "variants": [
-        "8GB+128GB",
-        "Infinix Note Edge - 6GB - 128GB",
-        "8GB+256GB"
-      ],
-      "price": 41999,
-      "max_price": 47999,
-      "original_price": null,
-      "rams": [
-        "6GB",
-        "8GB"
-      ],
-      "storages": [
-        "128GB",
-        "256GB"
-      ]
-    },
-    {
       "id": "infinix-smart-20",
       "name": "Infinix Smart 20",
       "brand": "Infinix",
       "variants": [
-        "4GB + 64GB",
-        "4GB + 128GB"
+        "4GB + 64GB"
       ],
       "price": 21999,
-      "max_price": 23999,
+      "max_price": 21999,
       "original_price": null,
       "rams": [
         "4GB"
       ],
       "storages": [
-        "64GB",
-        "128GB"
+        "64GB"
       ]
     },
     {
