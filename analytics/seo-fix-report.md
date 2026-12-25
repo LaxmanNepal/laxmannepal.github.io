@@ -1,6 +1,6 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-24T18:54:40.251503+00:00.
+Generated from the latest analytics snapshot: 2026-12-25T06:21:24.250251+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
@@ -245,6 +245,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2024/10/top 20 websites for modded apks your.html
 - Top queries: No page-query rows
 
+### /2025/03/top-8-free-alternatives-to-paid-software.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2025/03/top 8 free alternatives to paid software.html | Lax…
+- Current description: Missing
+- Recommended description: Learn about 2025/03/top 8 free alternatives to paid software.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2025/03/top 8 free alternatives to paid software.html
+- Top queries: No page-query rows
+
 ### /2025/06/facebook-video-downloader-save-hd.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -363,16 +373,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about 2023/10/notepad by laxman nepal.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: 2023/10/notepad by laxman nepal.html
-- Top queries: No page-query rows
-
-### /2025/03/top-8-free-alternatives-to-paid-software.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2025/03/top 8 free alternatives to paid software.html | Lax…
-- Current description: Missing
-- Recommended description: Learn about 2025/03/top 8 free alternatives to paid software.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2025/03/top 8 free alternatives to paid software.html
 - Top queries: No page-query rows
 
 ### /2025/04/best-free-image-to-pdf-converter-online.html — SEO score 0/100
