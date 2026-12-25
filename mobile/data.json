@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T23:01:04.836149+00:00",
-  "count": 131,
+  "updated_at": "2026-12-25T06:15:34.244793+00:00",
+  "count": 136,
   "products": [
     {
       "id": "ai-nova-2-5g",
@@ -122,6 +122,25 @@
       "original_price": null,
       "rams": [
         "8GB"
+      ],
+      "storages": [
+        "128GB"
+      ]
+    },
+    {
+      "id": "blackview-wave-10c",
+      "name": "Blackview Wave 10C",
+      "brand": "Blackview",
+      "variants": [
+        "4GB + 128GB",
+        "4GB + 32GB"
+      ],
+      "price": 14499,
+      "max_price": 17999,
+      "original_price": null,
+      "rams": [
+        "4GB",
+        "32GB"
       ],
       "storages": [
         "128GB"
@@ -489,13 +508,15 @@
       "name": "Infinix Hot 70",
       "brand": "Infinix",
       "variants": [
-        "6GB + 128GB"
+        "6GB + 128GB",
+        "8GB + 128GB"
       ],
       "price": 33999,
-      "max_price": 33999,
+      "max_price": 36999,
       "original_price": null,
       "rams": [
-        "6GB"
+        "6GB",
+        "8GB"
       ],
       "storages": [
         "128GB"
@@ -559,20 +580,43 @@
       ]
     },
     {
+      "id": "infinix-note-edge",
+      "name": "Infinix Note Edge",
+      "brand": "Infinix",
+      "variants": [
+        "8GB+128GB",
+        "Infinix Note Edge - 6GB - 128GB",
+        "8GB+256GB"
+      ],
+      "price": 41999,
+      "max_price": 47999,
+      "original_price": null,
+      "rams": [
+        "6GB",
+        "8GB"
+      ],
+      "storages": [
+        "128GB",
+        "256GB"
+      ]
+    },
+    {
       "id": "infinix-smart-20",
       "name": "Infinix Smart 20",
       "brand": "Infinix",
       "variants": [
-        "4GB + 64GB"
+        "4GB + 64GB",
+        "4GB + 128GB"
       ],
       "price": 21999,
-      "max_price": 21999,
+      "max_price": 23999,
       "original_price": null,
       "rams": [
         "4GB"
       ],
       "storages": [
-        "64GB"
+        "64GB",
+        "128GB"
       ]
     },
     {
@@ -616,10 +660,29 @@
       "name": "OPPO A6",
       "brand": "OPPO",
       "variants": [
+        "8GB+256GB",
+        "8GB+128GB"
+      ],
+      "price": 40999,
+      "max_price": 46999,
+      "original_price": null,
+      "rams": [
+        "8GB"
+      ],
+      "storages": [
+        "128GB",
+        "256GB"
+      ]
+    },
+    {
+      "id": "oppo-a6-pro-4g",
+      "name": "OPPO A6 Pro 4G",
+      "brand": "OPPO",
+      "variants": [
         "8GB+256GB"
       ],
-      "price": 46999,
-      "max_price": 46999,
+      "price": 51999,
+      "max_price": 51999,
       "original_price": null,
       "rams": [
         "8GB"
@@ -633,16 +696,18 @@
       "name": "OPPO A6c",
       "brand": "OPPO",
       "variants": [
-        "4GB + 64GB"
+        "4GB + 64GB",
+        "4GB + 128GB"
       ],
       "price": 24999,
-      "max_price": 24999,
+      "max_price": 30999,
       "original_price": null,
       "rams": [
         "4GB"
       ],
       "storages": [
-        "64GB"
+        "64GB",
+        "128GB"
       ]
     },
     {
@@ -650,15 +715,17 @@
       "name": "OPPO A6k 4G",
       "brand": "OPPO",
       "variants": [
-        "6GB + 256GB"
+        "6GB + 256GB",
+        "6GB + 128GB"
       ],
-      "price": 43999,
+      "price": 38999,
       "max_price": 43999,
       "original_price": null,
       "rams": [
         "6GB"
       ],
       "storages": [
+        "128GB",
         "256GB"
       ]
     },
@@ -684,16 +751,20 @@
       "name": "OPPO A6x",
       "brand": "OPPO",
       "variants": [
-        "6GB + 128GB"
+        "6GB + 128GB",
+        "6GB + 256GB",
+        "4GB + 128GB"
       ],
-      "price": 32499,
-      "max_price": 32499,
+      "price": 27999,
+      "max_price": 34999,
       "original_price": null,
       "rams": [
+        "4GB",
         "6GB"
       ],
       "storages": [
-        "128GB"
+        "128GB",
+        "256GB"
       ]
     },
     {
@@ -1033,6 +1104,23 @@
       ],
       "storages": [
         "128GB"
+      ]
+    },
+    {
+      "id": "realme-c85",
+      "name": "Realme C85",
+      "brand": "Realme",
+      "variants": [
+        "8GB + 256GB"
+      ],
+      "price": 39999,
+      "max_price": 39999,
+      "original_price": null,
+      "rams": [
+        "8GB"
+      ],
+      "storages": [
+        "256GB"
       ]
     },
     {
@@ -1788,12 +1876,14 @@
       "name": "Tecno Spark 50 4G",
       "brand": "Tecno",
       "variants": [
-        "6GB + 128GB"
+        "6GB + 128GB",
+        "4GB + 128GB"
       ],
-      "price": 32999,
+      "price": 29999,
       "max_price": 32999,
       "original_price": null,
       "rams": [
+        "4GB",
         "6GB"
       ],
       "storages": [
@@ -1822,15 +1912,17 @@
       "name": "Tecno Spark Go 3",
       "brand": "Tecno",
       "variants": [
-        "4GB+128GB"
+        "4GB+128GB",
+        "4GB+64GB"
       ],
-      "price": 25999,
+      "price": 21999,
       "max_price": 25999,
       "original_price": null,
       "rams": [
         "4GB"
       ],
       "storages": [
+        "64GB",
         "128GB"
       ]
     },
@@ -2171,16 +2263,35 @@
       "name": "ZTE Nubia A57",
       "brand": "ZTE",
       "variants": [
-        "4GB + 64GB"
+        "4GB + 64GB",
+        "4GB + 128GB"
       ],
       "price": 18999,
-      "max_price": 18999,
+      "max_price": 24499,
       "original_price": 19999,
       "rams": [
         "4GB"
       ],
       "storages": [
-        "64GB"
+        "64GB",
+        "128GB"
+      ]
+    },
+    {
+      "id": "zte-nubia-a77",
+      "name": "ZTE Nubia A77",
+      "brand": "ZTE",
+      "variants": [
+        "4GB + 128GB"
+      ],
+      "price": 25499,
+      "max_price": 25499,
+      "original_price": null,
+      "rams": [
+        "4GB"
+      ],
+      "storages": [
+        "128GB"
       ]
     },
     {
@@ -2309,16 +2420,22 @@
       "name": "iPhone 18 Pro",
       "brand": "Apple",
       "variants": [
-        "12GB+256GB"
+        "12GB+256GB",
+        "12GB+512GB",
+        "12GB+1TB",
+        "12GB+2TB"
       ],
       "price": 252500,
-      "max_price": 252500,
-      "original_price": 259900,
+      "max_price": 500500,
+      "original_price": 513900,
       "rams": [
         "12GB"
       ],
       "storages": [
-        "256GB"
+        "256GB",
+        "512GB",
+        "1TB",
+        "2TB"
       ]
     },
     {
