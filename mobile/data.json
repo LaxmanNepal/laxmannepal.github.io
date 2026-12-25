@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T06:15:34.244793+00:00",
-  "count": 136,
+  "updated_at": "2026-12-25T14:02:37.309960+00:00",
+  "count": 135,
   "products": [
     {
       "id": "ai-nova-2-5g",
@@ -122,25 +122,6 @@
       "original_price": null,
       "rams": [
         "8GB"
-      ],
-      "storages": [
-        "128GB"
-      ]
-    },
-    {
-      "id": "blackview-wave-10c",
-      "name": "Blackview Wave 10C",
-      "brand": "Blackview",
-      "variants": [
-        "4GB + 128GB",
-        "4GB + 32GB"
-      ],
-      "price": 14499,
-      "max_price": 17999,
-      "original_price": null,
-      "rams": [
-        "4GB",
-        "32GB"
       ],
       "storages": [
         "128GB"
@@ -1876,14 +1857,12 @@
       "name": "Tecno Spark 50 4G",
       "brand": "Tecno",
       "variants": [
-        "6GB + 128GB",
-        "4GB + 128GB"
+        "6GB + 128GB"
       ],
-      "price": 29999,
+      "price": 32999,
       "max_price": 32999,
       "original_price": null,
       "rams": [
-        "4GB",
         "6GB"
       ],
       "storages": [
@@ -1912,17 +1891,15 @@
       "name": "Tecno Spark Go 3",
       "brand": "Tecno",
       "variants": [
-        "4GB+128GB",
-        "4GB+64GB"
+        "4GB+128GB"
       ],
-      "price": 21999,
+      "price": 25999,
       "max_price": 25999,
       "original_price": null,
       "rams": [
         "4GB"
       ],
       "storages": [
-        "64GB",
         "128GB"
       ]
     },
