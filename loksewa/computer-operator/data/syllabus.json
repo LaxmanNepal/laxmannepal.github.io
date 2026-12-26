@@ -14,20 +14,22 @@
         {
           "stage": "Written Paper I",
           "marks": 200,
-          "passMarks": 80,
+          "passMarks": 40,
           "duration": "दुई छुट्टाछुट्टै ४५ मिनेटका खण्ड",
           "parts": [
             {
               "name": "सामान्य ज्ञान तथा सार्वजनिक व्यवस्थापन",
               "marks": 100,
               "questions": 20,
-              "questionMarks": 2
+              "questionMarks": 2,
+              "passMarks": 40
             },
             {
               "name": "सेवा सम्बन्धित कार्यज्ञान",
               "marks": 100,
               "questions": 30,
-              "questionMarks": 2
+              "questionMarks": 2,
+              "passMarks": 40
             }
           ]
         },
@@ -240,13 +242,14 @@
           "title": "प्रयोगात्मक अभ्यास",
           "weight": "५० अङ्क · ४५ मिनेट",
           "topics": [
-            "नेपाली Unicode typing",
-            "English typing",
-            "Word processing task",
-            "Spreadsheet task",
-            "Database task",
-            "Presentation task",
-            "Web page designing task"
+            "देवनागरी Typing — ५ मिनेट, ५ अङ्क",
+            "English Typing — ५ मिनेट, ५ अङ्क",
+            "Word processing — १२ अङ्क",
+            "Electronic Spreadsheet — १२ अङ्क",
+            "Database Management System — ६ अङ्क",
+            "Presentation System — ५ अङ्क",
+            "Web Page Designing — ५ अङ्क",
+            "Typing मूल्याङ्कन: (टाइप गरिएका शब्द − गलत शब्द) ÷ ५ = Correct Words/Minute"
           ]
         }
       ]
