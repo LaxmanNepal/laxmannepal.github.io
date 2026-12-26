@@ -1,0 +1,149 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "notice": "यो पोर्टलले आयोगका आधिकारिक वेबसाइट र सूचनातर्फ लैजान्छ। विज्ञापनको अन्तिम मिति, योग्यता, शुल्क र पाठ्यक्रम सम्बन्धित आधिकारिक सूचनाबाट पुष्टि गर्नुहोस्।",
+  "resources": [
+    {
+      "id": "vacancy",
+      "title": "खुला विज्ञापन / Vacancy",
+      "description": "नयाँ पदपूर्ति विज्ञापन, खुला तथा समावेशी पदहरू",
+      "icon": "📢",
+      "url": "https://psc.gov.np/category/advertisement/all",
+      "commission": "federal"
+    },
+    {
+      "id": "syllabus",
+      "title": "पाठ्यक्रम / Syllabus",
+      "description": "पद, सेवा, समूह र तहअनुसार आधिकारिक पाठ्यक्रम",
+      "icon": "📚",
+      "url": "https://psc.gov.np/category/course",
+      "commission": "federal"
+    },
+    {
+      "id": "exam",
+      "title": "परीक्षा कार्यक्रम",
+      "description": "लिखित, प्रयोगात्मक तथा अन्तर्वार्ता तालिका",
+      "icon": "🗓️",
+      "url": "https://psc.gov.np/",
+      "commission": "federal"
+    },
+    {
+      "id": "results",
+      "title": "नतिजा / सिफारिस",
+      "description": "लिखित नतिजा, अन्तर्वार्ता र अन्तिम सिफारिस",
+      "icon": "🏆",
+      "url": "https://psc.gov.np/category/result/all",
+      "commission": "federal"
+    },
+    {
+      "id": "centres",
+      "title": "परीक्षा केन्द्र",
+      "description": "परीक्षा केन्द्र र प्रवेशपत्रसम्बन्धी सूचना",
+      "icon": "📍",
+      "url": "https://psc.gov.np/category/center/all",
+      "commission": "federal"
+    },
+    {
+      "id": "apply",
+      "title": "अनलाइन दरखास्त",
+      "description": "संघीय लोक सेवा आयोगको आवेदन पोर्टल",
+      "icon": "📝",
+      "url": "https://psconline1.psc.gov.np/",
+      "commission": "federal"
+    }
+  ],
+  "commissions": [
+    {
+      "id": "federal",
+      "name": "संघीय लोक सेवा आयोग",
+      "short": "Federal PSC",
+      "province": "संघीय",
+      "url": "https://psc.gov.np/",
+      "apply": "https://psconline1.psc.gov.np/",
+      "note": "संघीय निजामती सेवा तथा आयोगको क्षेत्राधिकारभित्रका पदहरू"
+    },
+    {
+      "id": "koshi",
+      "name": "प्रदेश लोक सेवा आयोग, कोशी",
+      "short": "Koshi PSC",
+      "province": "कोशी प्रदेश",
+      "url": "https://psc.koshi.gov.np/",
+      "note": "प्रदेश तथा स्थानीय सरकारी सेवा"
+    },
+    {
+      "id": "madhesh",
+      "name": "प्रदेश लोक सेवा आयोग, मधेश",
+      "short": "Madhesh PSC",
+      "province": "मधेश प्रदेश",
+      "url": "https://ppsc.p2.gov.np/",
+      "note": "प्रदेश तथा स्थानीय सरकारी सेवा"
+    },
+    {
+      "id": "bagmati",
+      "name": "प्रदेश लोक सेवा आयोग, बागमती",
+      "short": "Bagmati PSC",
+      "province": "बागमती प्रदेश",
+      "url": "https://ppsc.bagamati.gov.np/",
+      "note": "प्रदेश तथा स्थानीय सरकारी सेवा"
+    },
+    {
+      "id": "gandaki",
+      "name": "प्रदेश लोक सेवा आयोग, गण्डकी",
+      "short": "Gandaki PSC",
+      "province": "गण्डकी प्रदेश",
+      "url": "https://ppsc.gandaki.gov.np/",
+      "note": "प्रदेश तथा स्थानीय सरकारी सेवा"
+    },
+    {
+      "id": "lumbini",
+      "name": "प्रदेश लोक सेवा आयोग, लुम्बिनी",
+      "short": "Lumbini PSC",
+      "province": "लुम्बिनी प्रदेश",
+      "url": "https://ppsc.lumbini.gov.np/",
+      "note": "प्रदेश तथा स्थानीय सरकारी सेवा"
+    },
+    {
+      "id": "karnali",
+      "name": "प्रदेश लोक सेवा आयोग, कर्णाली",
+      "short": "Karnali PSC",
+      "province": "कर्णाली प्रदेश",
+      "url": "https://ppsc.karnali.gov.np/",
+      "note": "प्रदेश तथा स्थानीय सरकारी सेवा"
+    },
+    {
+      "id": "sudurpashchim",
+      "name": "प्रदेश लोक सेवा आयोग, सुदूरपश्चिम",
+      "short": "Sudurpashchim PSC",
+      "province": "सुदूरपश्चिम प्रदेश",
+      "url": "https://psc.sudurpashchim.gov.np/",
+      "note": "प्रदेश तथा स्थानीय सरकारी सेवा"
+    }
+  ],
+  "study": [
+    {
+      "title": "Computer Operator",
+      "level": "विभिन्न तह",
+      "url": "/computer-operator/",
+      "description": "Theory, Subjective, MCQ, Syllabus र Previous Questions",
+      "featured": true
+    },
+    {
+      "title": "खरिदार",
+      "level": "राजपत्र अनंकित द्वितीय श्रेणी",
+      "url": "#",
+      "description": "अध्ययन सामग्री क्रमशः थपिँदैछ"
+    },
+    {
+      "title": "नायब सुब्बा",
+      "level": "राजपत्र अनंकित प्रथम श्रेणी",
+      "url": "#",
+      "description": "अध्ययन सामग्री क्रमशः थपिँदैछ"
+    },
+    {
+      "title": "शाखा अधिकृत",
+      "level": "राजपत्रांकित तृतीय श्रेणी",
+      "url": "#",
+      "description": "अध्ययन सामग्री क्रमशः थपिँदैछ"
+    }
+  ]
+}
