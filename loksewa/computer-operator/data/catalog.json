@@ -3,12 +3,14 @@
     "subjective-notes.json"
   ],
   "objective-notes": [
-    "objective-notes.json"
+    "objective-notes.json",
+    "objective-questions-set-01.json"
   ],
   "subjective-exam": [
     "subjective-exam.json"
   ],
   "objective-exam": [
-    "objective-exam.json"
+    "objective-exam.json",
+    "objective-questions-set-01.json"
   ]
 }
