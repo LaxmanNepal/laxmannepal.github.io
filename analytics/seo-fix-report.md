@@ -1,10 +1,20 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-26T06:08:48.026446+00:00.
+Generated from the latest analytics snapshot: 2026-12-26T13:22:53.687740+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
 ## Priority pages
+### /2025/08/how-to-restore-snapchat-streak-without.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2025/08/how to restore snapchat streak without.html | Laxma…
+- Current description: Missing
+- Recommended description: Learn about 2025/08/how to restore snapchat streak without.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2025/08/how to restore snapchat streak without.html
+- Top queries: No page-query rows
+
 ### /Drumkit/ — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2315,16 +2325,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Free Image Download
 - Top queries: No page-query rows
 
-### /2025/08/how-to-restore-snapchat-streak-without.html — SEO score 70/100
-- Issues: Title length 63, Description length 27
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: How to Request a Snapchat Streak Restore: Steps and Limitations
-- Recommended title: How to Restore Snapchat Streak Without Paying [2025 Guide]…
-- Current description: Learn how to check Snapchat
-- Recommended description: Learn about How to Restore Snapchat Streak Without Paying [2025 Guide] with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: How to Restore Snapchat Streak Without Paying [2025 Guide]
-- Top queries: No page-query rows
-
 ### /2025/12/watch-movie-online-sites.html — SEO score 70/100
 - Issues: Title length 24, Description length 57
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2593,6 +2593,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: NEPSE market intelligence and short-term trading dashboard
 - Recommended description: Learn about Market overview with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Market overview
+- Top queries: No page-query rows
+
+### /pages/ — SEO score 70/100
+- Issues: Title length 24, Thin content (54 words)
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: All Pages — Laxman Nepal
+- Recommended title: All Pages | Laxman Nepal
+- Current description: Browse every page, tool, guide, app and learning resource on Laxman Nepal in one searchable directory.
+- Recommended description: Learn about All Pages with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: All Pages
 - Top queries: No page-query rows
 
 ### /pdf-tools/split/ — SEO score 70/100
@@ -3493,6 +3503,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Laxman Nepal is a Nepali technology creator, YouTuber, computer educator and digital builder. Explore his biography, work, projects, latest videos and public Yo
 - Recommended description: Learn about Laxman Nepal. with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Laxman Nepal.
+- Top queries: No page-query rows
+
+### /loksewa/ — SEO score 85/100
+- Issues: Thin content (147 words)
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: लोक सेवा तयारी केन्द्र | Laxman Nepal
+- Recommended title: लोक सेवा तयारी केन्द्र | Laxman Nepal
+- Current description: नेपालको संघीय तथा सातै प्रदेशका लोक सेवा आयोगका विज्ञापन, पाठ्यक्रम, परीक्षा कार्यक्रम, नतिजा र तयारी सामग्रीका आधिकारिक लिंक।
+- Recommended description: Learn about लोक सेवा तयारी केन्द्र with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: लोक सेवा तयारी केन्द्र
 - Top queries: No page-query rows
 
 ### /mobile-price-in-nepal/ — SEO score 85/100
