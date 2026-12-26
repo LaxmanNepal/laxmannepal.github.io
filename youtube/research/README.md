@@ -8,6 +8,8 @@ Each dated Markdown report includes ranked trend shortlists for Nepal and the US
 
 ## Daily archive
 
+- [2026-12-26](2026/12/2026-12-26.md)
+
 - [2026-12-25](2026/12/2026-12-25.md)
 - [2026-12-24](2026/12/2026-12-24.md)
 - [2026-12-23](2026/12/2026-12-23.md)
