@@ -1,0 +1,14 @@
+{
+  "subjective-notes": [
+    "subjective-notes.json"
+  ],
+  "objective-notes": [
+    "objective-notes.json"
+  ],
+  "subjective-exam": [
+    "subjective-exam.json"
+  ],
+  "objective-exam": [
+    "objective-exam.json"
+  ]
+}
