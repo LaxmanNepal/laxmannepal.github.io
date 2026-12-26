@@ -1,223 +1,223 @@
 {
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-26",
   "source": "GitHub public repository search",
   "count": 24,
   "tools": [
-    {
-      "name": "rakazo",
-      "url": "https://github.com/elie222/rakazo",
-      "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
-      "language": "TypeScript",
-      "stars": 12168,
-      "updatedAt": "2026-12-20T08:04:23Z",
-      "fullName": "elie222/rakazo"
-    },
-    {
-      "name": "senpi",
-      "url": "https://github.com/code-yeongyu/senpi",
-      "description": "pi had nothing (nothing), so I made something (something) — sorry mariozechner-senpai, I went ahead and lovingly soiled your pure pi for you. opinionated fork of badlogic/pi-mono with extension-first additions. ganbare ganbare senpi 頑張れ頑張れ先輩",
-      "language": "TypeScript",
-      "stars": 543,
-      "updatedAt": "2026-12-20T08:04:18Z",
-      "fullName": "code-yeongyu/senpi"
-    },
-    {
-      "name": "reformed-agent",
-      "url": "https://github.com/yungSNAT/reformed-agent",
-      "description": "The #1 Rust port of Hermes Agent. No Python or Node.js runtime required. Zero telemetry.",
-      "language": "Rust",
-      "stars": 891,
-      "updatedAt": "2026-12-20T08:04:16Z",
-      "fullName": "yungSNAT/reformed-agent"
-    },
-    {
-      "name": "awesome-agent-skills",
-      "url": "https://github.com/MertGedik35/awesome-agent-skills",
-      "description": "A curated, platform-independent directory of Agent Skills for humans and AI agents. Discover, compare and install skills from their original sources.",
-      "language": "Python",
-      "stars": 15,
-      "updatedAt": "2026-12-20T08:04:13Z",
-      "fullName": "MertGedik35/awesome-agent-skills"
-    },
-    {
-      "name": "claude-mem",
-      "url": "https://github.com/thedotmack/claude-mem",
-      "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode",
-      "language": "TypeScript",
-      "stars": 123502,
-      "updatedAt": "2026-12-20T08:04:11Z",
-      "fullName": "thedotmack/claude-mem"
-    },
     {
       "name": "physical-ai",
       "url": "https://github.com/autonomous-ai/physical-ai",
       "description": "The open-source operating system for agentic robotics. Give any AI agent a body and any robot a mind.",
       "language": "Rust",
-      "stars": 624,
-      "updatedAt": "2026-12-20T08:04:10Z",
+      "stars": 677,
+      "updatedAt": "2026-12-26T08:36:59Z",
       "fullName": "autonomous-ai/physical-ai"
     },
     {
-      "name": "claude-code-plugins",
-      "url": "https://github.com/melodic-software/claude-code-plugins",
-      "description": "Claude Code plugin marketplace: repo-agnostic skills, hooks, agents, and MCP servers.",
-      "language": "Shell",
-      "stars": 36,
-      "updatedAt": "2026-12-20T08:04:03Z",
-      "fullName": "melodic-software/claude-code-plugins"
-    },
-    {
-      "name": "token-monitor",
-      "url": "https://github.com/Javis603/token-monitor",
-      "description": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 57+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
+      "name": "atris",
+      "url": "https://github.com/atrislabs/atris",
+      "description": "The operating system for agent teams: shared memory, workspaces, and tools that run entire operations across code, research, and business.",
       "language": "JavaScript",
-      "stars": 4770,
-      "updatedAt": "2026-12-20T08:03:42Z",
-      "fullName": "Javis603/token-monitor"
-    },
-    {
-      "name": "ai-resources",
-      "url": "https://github.com/Drix10/ai-resources",
-      "description": "100,000+ AI briefings in 41 categories: models, dev tools, agents, research, funding. New briefings are fact-checked against their source post and link to it. Plain Markdown, CC BY 4.0. MCP server + Agent Skill let Claude, Cursor or VS Code ask for the latest.",
-      "language": "JavaScript",
-      "stars": 142,
-      "updatedAt": "2026-12-20T08:03:41Z",
-      "fullName": "Drix10/ai-resources"
-    },
-    {
-      "name": "dify",
-      "url": "https://github.com/langgenius/dify",
-      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "language": "Python",
-      "stars": 163369,
-      "updatedAt": "2026-12-20T08:03:28Z",
-      "fullName": "langgenius/dify"
-    },
-    {
-      "name": "gaia",
-      "url": "https://github.com/theexperiencecompany/gaia",
-      "description": "Proactive personal AI assistant you can self-host: inbox triage, calendar scheduling and follow-ups across Gmail, Outlook, Google Calendar, Slack and 30+ apps. Runs workflows on its own; chat from the web, desktop, WhatsApp or Telegram. Bring your own model or",
-      "language": "Python",
-      "stars": 337,
-      "updatedAt": "2026-12-20T08:02:54Z",
-      "fullName": "theexperiencecompany/gaia"
-    },
-    {
-      "name": "YUI",
-      "url": "https://github.com/yw0nam/YUI",
-      "description": "AI agent companion that turns the agent you already run (OpenClaw, Hermes Agent, or any OpenAI-compatible model) into a VRM waifu on your desktop.",
-      "language": "TypeScript",
-      "stars": 30,
-      "updatedAt": "2026-12-20T08:02:52Z",
-      "fullName": "yw0nam/YUI"
-    },
-    {
-      "name": "Shikigami-Protocol",
-      "url": "https://github.com/Shikigami-Lab/Shikigami-Protocol",
-      "description": "A local-first AI desktop companion for work, study and everyday life. Remembers your time together, has moods of its own, keeps you company while you focus, and sometimes speaks first. Works with cloud or local models.",
-      "language": "Python",
-      "stars": 25,
-      "updatedAt": "2026-12-20T08:02:47Z",
-      "fullName": "Shikigami-Lab/Shikigami-Protocol"
+      "stars": 72,
+      "updatedAt": "2026-12-26T08:36:59Z",
+      "fullName": "atrislabs/atris"
     },
     {
       "name": "unsloth",
       "url": "https://github.com/unslothai/unsloth",
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars": 84739,
-      "updatedAt": "2026-12-20T08:02:33Z",
+      "stars": 85260,
+      "updatedAt": "2026-12-26T08:36:47Z",
       "fullName": "unslothai/unsloth"
     },
     {
-      "name": "best-of-ai",
-      "url": "https://github.com/archestack/best-of-ai",
-      "description": "Open-source AI, ranked: apps, agents, models and the tools around them, each with strengths, weaknesses and a score from real GitHub signals. Re-checked twice a day.",
-      "language": "Open source",
-      "stars": 16,
-      "updatedAt": "2026-12-20T08:02:33Z",
-      "fullName": "archestack/best-of-ai"
+      "name": "hive",
+      "url": "https://github.com/hivecommons/hive",
+      "description": "AI agent orchestration for open and closed source — a fully customizable fleet of AI agents covering every level of project maintenance, from brainstorming to full autonomy",
+      "language": "Go",
+      "stars": 109,
+      "updatedAt": "2026-12-26T08:36:42Z",
+      "fullName": "hivecommons/hive"
     },
     {
-      "name": "mirabase",
-      "url": "https://github.com/mirabase/mirabase",
-      "description": "An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited context for its task.",
-      "language": "TypeScript",
-      "stars": 918,
-      "updatedAt": "2026-12-20T08:02:27Z",
-      "fullName": "mirabase/mirabase"
-    },
-    {
-      "name": "conduit",
-      "url": "https://github.com/cogwheel0/conduit",
-      "description": "Native iOS and Android client for Open WebUI, LibreChat, direct OpenAI-compatible and Ollama endpoints, and Hermes agents, with a desktop app for macOS, Windows and Linux.",
-      "language": "Dart",
-      "stars": 2655,
-      "updatedAt": "2026-12-20T08:02:26Z",
-      "fullName": "cogwheel0/conduit"
-    },
-    {
-      "name": "My-AI-Resource-List",
-      "url": "https://github.com/joylarkin/My-AI-Resource-List",
-      "description": "A useful opinionated repository of Artificial Intelligence ecosystem resources - AI event calendars, papers, books, articles, videos, AI leaderboards, and much more.",
-      "language": "Open source",
+      "name": "usual-bot",
+      "url": "https://github.com/usual-labs/usual-bot",
+      "description": "A new home for your Hermes Bots: a native Mac and iPhone messenger that works with Hermes Bot Mode. Chat with your Bots, approve commands, group them in rooms, call them.",
+      "language": "Swift",
       "stars": 23,
-      "updatedAt": "2026-12-20T08:02:10Z",
-      "fullName": "joylarkin/My-AI-Resource-List"
+      "updatedAt": "2026-12-26T08:36:42Z",
+      "fullName": "usual-labs/usual-bot"
     },
     {
-      "name": "gptme",
-      "url": "https://github.com/gptme/gptme",
-      "description": "Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web. Make your own persistent autonomous agent on top!",
+      "name": "litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
       "language": "Python",
-      "stars": 4512,
-      "updatedAt": "2026-12-20T08:02:09Z",
-      "fullName": "gptme/gptme"
+      "stars": 66124,
+      "updatedAt": "2026-12-26T08:36:39Z",
+      "fullName": "BerriAI/litellm"
     },
     {
-      "name": "mssql-mcp",
-      "url": "https://github.com/codegiveness/mssql-mcp",
-      "description": "MCP server (C#/.NET 11) for Microsoft SQL Server: list databases, inspect schemas, run read-only SQL with AST validation, query plans and health checks. npx, .NET tool or standalone binary; Restricted mode by default.",
-      "language": "C#",
-      "stars": 7,
-      "updatedAt": "2026-12-20T08:02:05Z",
-      "fullName": "codegiveness/mssql-mcp"
-    },
-    {
-      "name": "awesome-ai-agents",
-      "url": "https://github.com/aloth/awesome-ai-agents",
-      "description": "A curated list of AI agent frameworks, tools, platforms, research papers, and resources",
+      "name": "Tavotto",
+      "url": "https://github.com/Tavotto/Tavotto",
+      "description": "AI drew your research figure. Tavotto makes it publication-ready: edit matplotlib and AI-generated figures on a canvas, lay out multi-panel pages in mm, check journal rules before export. Scripts stay untouched.",
       "language": "Python",
-      "stars": 126,
-      "updatedAt": "2026-12-20T08:01:46Z",
-      "fullName": "aloth/awesome-ai-agents"
+      "stars": 853,
+      "updatedAt": "2026-12-26T08:36:35Z",
+      "fullName": "Tavotto/Tavotto"
     },
     {
-      "name": "mindroom",
-      "url": "https://github.com/mindroom-ai/mindroom",
-      "description": "AI agents that know you and your work, in a chat app anyone can use. Open source, any model, self-host or hosted.",
-      "language": "Python",
-      "stars": 444,
-      "updatedAt": "2026-12-20T08:01:44Z",
-      "fullName": "mindroom-ai/mindroom"
+      "name": "CoursIA",
+      "url": "https://github.com/jsboige/CoursIA",
+      "description": "Dépôt contenant les ressources et TPs d'un cours en IA en Python, C#, Rust et en Lean4",
+      "language": "Jupyter Notebook",
+      "stars": 21,
+      "updatedAt": "2026-12-26T08:36:09Z",
+      "fullName": "jsboige/CoursIA"
     },
     {
-      "name": "hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
+      "name": "Awesome-TCM-LLM",
+      "url": "https://github.com/tyang816/Awesome-TCM-LLM",
+      "description": "开源AI中医大模型、数据、新闻、专利、导师、学习资料合集 (Open-source Traditional Chinese Medical Large Language Models, Datasets, News and Patents hub.)",
       "language": "Python",
-      "stars": 274672,
-      "updatedAt": "2026-12-20T08:00:53Z",
-      "fullName": "NousResearch/hermes-agent"
+      "stars": 162,
+      "updatedAt": "2026-12-26T08:35:40Z",
+      "fullName": "tyang816/Awesome-TCM-LLM"
+    },
+    {
+      "name": "freelingo",
+      "url": "https://github.com/artcc/freelingo",
+      "description": "Open-source, self-hosted AI language learning platform with local or cloud LLMs, CEFR study plans, an AI tutor, voice conversations, flashcards, and spaced repetition.",
+      "language": "Python",
+      "stars": 396,
+      "updatedAt": "2026-12-26T08:35:36Z",
+      "fullName": "artcc/freelingo"
     },
     {
       "name": "vpn-tizi-fanqiang",
       "url": "https://github.com/zhaoyang51/vpn-tizi-fanqiang",
       "description": "2026 免费VPN梯子翻墙 科研翻墙 科学上网翻墙 高性价比机场翻墙 代理魔法 推荐 | 纯净防风控、家宽（Gemini/Claude Code/Antigravity/Codex GPT、跨境电商、运营） & 全网最便宜",
       "language": "Open source",
-      "stars": 552,
-      "updatedAt": "2026-12-20T08:00:39Z",
+      "stars": 666,
+      "updatedAt": "2026-12-26T08:35:05Z",
       "fullName": "zhaoyang51/vpn-tizi-fanqiang"
+    },
+    {
+      "name": "best-of-ai",
+      "url": "https://github.com/archestack/best-of-ai",
+      "description": "Open-source AI, ranked: apps, agents, models and the tools around them, each with strengths, weaknesses and a score from real GitHub signals. Re-checked twice a day.",
+      "language": "Open source",
+      "stars": 18,
+      "updatedAt": "2026-12-26T08:35:05Z",
+      "fullName": "archestack/best-of-ai"
+    },
+    {
+      "name": "locus",
+      "url": "https://github.com/springmusk026/locus",
+      "description": "A local-first AI agent for Android: bring your own model (API key, ChatGPT plan, local server or on-device Gemma), with a Linux workspace, a browser you can watch, sub-agents and approvals.",
+      "language": "Kotlin",
+      "stars": 22,
+      "updatedAt": "2026-12-26T08:34:52Z",
+      "fullName": "springmusk026/locus"
+    },
+    {
+      "name": "multiCAD-mcp",
+      "url": "https://github.com/AnCode666/multiCAD-mcp",
+      "description": "MCP server for use CAD software through AI assistants like Claude for Desktop or Cursor ",
+      "language": "Python",
+      "stars": 246,
+      "updatedAt": "2026-12-26T08:34:50Z",
+      "fullName": "AnCode666/multiCAD-mcp"
+    },
+    {
+      "name": "sglang",
+      "url": "https://github.com/sgl-project/sglang",
+      "description": "SGLang is a high-performance serving framework for large language models and multimodal models.",
+      "language": "Python",
+      "stars": 40218,
+      "updatedAt": "2026-12-26T08:34:39Z",
+      "fullName": "sgl-project/sglang"
+    },
+    {
+      "name": "awesome-mcp-servers",
+      "url": "https://github.com/Sagargupta16/awesome-mcp-servers",
+      "description": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
+      "language": "Python",
+      "stars": 927,
+      "updatedAt": "2026-12-26T08:34:28Z",
+      "fullName": "Sagargupta16/awesome-mcp-servers"
+    },
+    {
+      "name": "Wow",
+      "url": "https://github.com/Ahoo-Wang/Wow",
+      "description": "Domain Model as a Service for Kotlin & TypeScript — write aggregates once; get event-sourced APIs, read models, typed clients, data workbenches, and AI tools.",
+      "language": "Kotlin",
+      "stars": 304,
+      "updatedAt": "2026-12-26T08:34:19Z",
+      "fullName": "Ahoo-Wang/Wow"
+    },
+    {
+      "name": "rakazo",
+      "url": "https://github.com/elie222/rakazo",
+      "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
+      "language": "TypeScript",
+      "stars": 12620,
+      "updatedAt": "2026-12-26T08:34:16Z",
+      "fullName": "elie222/rakazo"
+    },
+    {
+      "name": "Tracely-ai",
+      "url": "https://github.com/Jwuthri/Tracely-ai",
+      "description": "Trace-native CI/CD for AI agents — production failures become regression tests that block the PR. Auto-detect, cluster, freeze into hermetic cases, replay in CI for $0.",
+      "language": "Python",
+      "stars": 1116,
+      "updatedAt": "2026-12-26T08:33:42Z",
+      "fullName": "Jwuthri/Tracely-ai"
+    },
+    {
+      "name": "dagu",
+      "url": "https://github.com/dagucloud/dagu",
+      "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternati",
+      "language": "Go",
+      "stars": 4928,
+      "updatedAt": "2026-12-26T08:33:41Z",
+      "fullName": "dagucloud/dagu"
+    },
+    {
+      "name": "gitmoot",
+      "url": "https://github.com/gitmoot/gitmoot",
+      "description": "Run a fleet of AI coding agents like a team: seats, messages and exact-commit reviews. Local-first, one static binary.",
+      "language": "Go",
+      "stars": 24,
+      "updatedAt": "2026-12-26T08:33:19Z",
+      "fullName": "gitmoot/gitmoot"
+    },
+    {
+      "name": "liseur-sync",
+      "url": "https://github.com/chmouel/liseur-sync",
+      "description": "Self-hostable reading-position sync and statistics server for Liseur, KOReader, and friends",
+      "language": "Go",
+      "stars": 38,
+      "updatedAt": "2026-12-26T08:33:16Z",
+      "fullName": "chmouel/liseur-sync"
+    },
+    {
+      "name": "cad-ai-agent",
+      "url": "https://github.com/jeremylongshore/cad-ai-agent",
+      "description": "Drawing intelligence for AEC: analyze and safely edit DXF or vector PDF; DWG requires the optional ODA File Converter. Model-agnostic, typed, deterministic.",
+      "language": "Python",
+      "stars": 67,
+      "updatedAt": "2026-12-26T08:33:14Z",
+      "fullName": "jeremylongshore/cad-ai-agent"
+    },
+    {
+      "name": "vibe-bar",
+      "url": "https://github.com/AstroQore/vibe-bar",
+      "description": "Native macOS menu-bar dashboard for AI subscription quotas, reset forecasts, local token costs, and provider status — Codex, Claude, Gemini, Grok, and more.",
+      "language": "Swift",
+      "stars": 23,
+      "updatedAt": "2026-12-26T08:32:45Z",
+      "fullName": "AstroQore/vibe-bar"
     }
   ]
 }
