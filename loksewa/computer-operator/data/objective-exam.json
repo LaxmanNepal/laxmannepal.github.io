@@ -1,0 +1,15 @@
+[
+  {
+    "id": "obj-exam-001",
+    "subject": "Computer Fundamentals",
+    "question": "कम्प्युटरमा निर्देशन तथा program को समूहलाई के भनिन्छ?",
+    "options": [
+      "Hardware",
+      "Software",
+      "Firmware मात्र",
+      "Output"
+    ],
+    "answerIndex": 1,
+    "explanation": "Software भनेको कम्प्युटरलाई काम गराउन प्रयोग हुने program र instruction को समूह हो।"
+  }
+]
