@@ -1,0 +1,752 @@
+[
+  {
+    "id": "set01-q01",
+    "originalId": 1,
+    "section": "सामान्य ज्ञान",
+    "subject": "सामान्य ज्ञान",
+    "question": "SAPTA लाई अनुमोदन गर्ने अन्तिम राष्ट्र कुन हो ?",
+    "options": [
+      "A) नेपाल",
+      "B) भारत",
+      "C) बंगलादेश",
+      "D) भूटान"
+    ],
+    "answerIndex": 2,
+    "answer": "C) बंगलादेश"
+  },
+  {
+    "id": "set01-q02",
+    "originalId": 2,
+    "section": "सामान्य ज्ञान",
+    "subject": "सामान्य ज्ञान",
+    "question": "नेपालमा बनेको पहिलो राजमार्ग कुन हो ?",
+    "options": [
+      "A) महेन्द्र राजमार्ग",
+      "B) त्रिभुवन राजपथ",
+      "C) पृथ्वी राजपथ",
+      "D) अरनिको राजमार्ग"
+    ],
+    "answerIndex": 1,
+    "answer": "B) त्रिभुवन राजपथ"
+  },
+  {
+    "id": "set01-q03",
+    "originalId": 3,
+    "section": "सामान्य ज्ञान",
+    "subject": "सामान्य ज्ञान",
+    "question": "'कविन्द्र' भनेर कुन राजालाई भनिन्छ ??",
+    "options": [
+      "A) प्रताप मल्ल",
+      "B) जयस्थिति मल्ल",
+      "C) पृथ्वीनारायण शाह",
+      "D) राम शाह"
+    ],
+    "answerIndex": 0,
+    "answer": "A) प्रताप मल्ल"
+  },
+  {
+    "id": "set01-q04",
+    "originalId": 4,
+    "section": "सामान्य ज्ञान",
+    "subject": "सामान्य ज्ञान",
+    "question": "जगेडा कोषको रकम केबाट सिर्जना गरिन्छ ?",
+    "options": [
+      "A) घाटाबाट",
+      "B) राजस्वबाट",
+      "C) नाफाबाट",
+      "D) कुनै पनि होइन"
+    ],
+    "answerIndex": 2,
+    "answer": "C) नाफाबाट"
+  },
+  {
+    "id": "set01-q05",
+    "originalId": 5,
+    "section": "सामान्य ज्ञान",
+    "subject": "सामान्य ज्ञान",
+    "question": "विश्वको अग्लो स्थानमा रहेको राष्ट्रिय निकुञ्ज देहायका मध्ये कुन हो ?",
+    "options": [
+      "A) बर्दिया राष्ट्रिय निकुञ्ज",
+      "B) पर्सा राष्ट्रिय निकुञ्ज",
+      "C) बाँके राष्ट्रिय निकुञ्ज",
+      "D) सगरमाथा राष्ट्रिय निकुञ्ज"
+    ],
+    "answerIndex": 3,
+    "answer": "D) सगरमाथा राष्ट्रिय निकुञ्ज"
+  },
+  {
+    "id": "set01-q06",
+    "originalId": 6,
+    "section": "सामान्य ज्ञान",
+    "subject": "सामान्य ज्ञान",
+    "question": "Chemical Evolution of Life सिद्धान्तका प्रकाशक/प्रतिपादक को थिए ?",
+    "options": [
+      "A) हल्डेन",
+      "B) जिन लेमार्क",
+      "C) अरिस्टोटल",
+      "D) लुईपाश्चर"
+    ],
+    "answerIndex": 0,
+    "answer": "A) हल्डेन"
+  },
+  {
+    "id": "set01-q07",
+    "originalId": 7,
+    "section": "सामान्य ज्ञान",
+    "subject": "सामान्य ज्ञान",
+    "question": "मौरी र महको प्रयोगद्वारा गरिने रोगको उपचार विधिलाई के भनिन्छ ?",
+    "options": [
+      "A) हेलियोथेरापी",
+      "B) सेरिथेरापी",
+      "C) एपिथेरापी",
+      "D) फिजियोथेरापी"
+    ],
+    "answerIndex": 2,
+    "answer": "C) एपिथेरापी"
+  },
+  {
+    "id": "set01-q08",
+    "originalId": 8,
+    "section": "सामान्य ज्ञान",
+    "subject": "सामान्य ज्ञान",
+    "question": "सोह्रौं योजनाको अन्त्य सम्ममा प्रतिव्यक्ति आय कति पुर्‍याउने लक्ष्य रहेको छ?",
+    "options": [
+      "A) अमेरिकी डलर १४५६",
+      "B) अमेरिकी डलर २३५१",
+      "C) अमेरिकी डलर २३०१",
+      "D) अमेरिकी डलर २३००"
+    ],
+    "answerIndex": 1,
+    "answer": "B) अमेरिकी डलर २३५१"
+  },
+  {
+    "id": "set01-q09",
+    "originalId": 9,
+    "section": "सामान्य ज्ञान",
+    "subject": "सामान्य ज्ञान",
+    "question": "राष्ट्रिय जनगणना अनुसार सबै भन्दा कम जनसंख्या भएका जिल्लाहरुको सहि क्रम छुट्याउनुहोस्।",
+    "options": [
+      "A) मनाङ, मुस्ताङ, डोल्पा, हुम्ला",
+      "B) मनाङ, मुस्ताङ, डोल्पा, रसुवा",
+      "C) मनाङ, मुस्ताङ, हुम्ला, रसुवा",
+      "D) मनाङ, मुस्ताङ, रसुवा, डोल्पा"
+    ],
+    "answerIndex": 1,
+    "answer": "B) मनाङ, मुस्ताङ, डोल्पा, रसुवा"
+  },
+  {
+    "id": "set01-q10",
+    "originalId": 10,
+    "section": "सामान्य ज्ञान",
+    "subject": "सामान्य ज्ञान",
+    "question": "नेपालमा हाल कति वटा औद्योगिक क्षेत्रहरु सञ्चालनमा रहेका छन् ?",
+    "options": [
+      "A) ८",
+      "B) ९",
+      "C) १०",
+      "D) ११"
+    ],
+    "answerIndex": 2,
+    "answer": "C) १०"
+  },
+  {
+    "id": "set01-q11",
+    "originalId": 11,
+    "section": "सामान्य ज्ञान",
+    "subject": "सामान्य ज्ञान",
+    "question": "कार्यालयमा प्रयुक्त जनशक्तिलाई कति प्रकारमा विभाजन गर्न सकिन्छ ?",
+    "options": [
+      "A) २",
+      "B) ३",
+      "C) ४",
+      "D) ५"
+    ],
+    "answerIndex": 1,
+    "answer": "B) ३"
+  },
+  {
+    "id": "set01-q12",
+    "originalId": 12,
+    "section": "सामान्य ज्ञान",
+    "subject": "सामान्य ज्ञान",
+    "question": "यातायातलाई कति प्रकारमा विभाजन गर्न सकिन्छ ?",
+    "options": [
+      "A) २",
+      "B) ३",
+      "C) ४",
+      "D) ५"
+    ],
+    "answerIndex": 1,
+    "answer": "B) ३"
+  },
+  {
+    "id": "set01-q13",
+    "originalId": 13,
+    "section": "सामान्य ज्ञान",
+    "subject": "सामान्य ज्ञान",
+    "question": "उत्कृष्ट निजामती सेवा पुरस्कार कति जनालाई दिइन्छ ?",
+    "options": [
+      "A) ५",
+      "B) १०",
+      "C) २०",
+      "D) ३०"
+    ],
+    "answerIndex": 1,
+    "answer": "B) १०"
+  },
+  {
+    "id": "set01-q14",
+    "originalId": 14,
+    "section": "सामान्य ज्ञान",
+    "subject": "सामान्य ज्ञान",
+    "question": "निजामती सेवा ऐन, २०४९ तथा नियमावली, २०५० अनुसार निजामती कर्मचारीले अध्ययन विदा लिन कति वर्ष सेवा अवधि पुगेको हुनुपर्दछ?",
+    "options": [
+      "A) २ वर्ष",
+      "B) ३ वर्ष",
+      "C) ४ वर्ष",
+      "D) ५ वर्ष"
+    ],
+    "answerIndex": 1,
+    "answer": "B) ३ वर्ष"
+  },
+  {
+    "id": "set01-q15",
+    "originalId": 15,
+    "section": "सामान्य ज्ञान",
+    "subject": "सामान्य ज्ञान",
+    "question": "सार्वजनिक वडापत्रको अवधारणा सर्वप्रथम लागू गर्ने मुलुक कुन हो ?",
+    "options": [
+      "A) अमेरिका",
+      "B) रसिया",
+      "C) अष्ट्रेलिया",
+      "D) बेलायत"
+    ],
+    "answerIndex": 3,
+    "answer": "D) बेलायत"
+  },
+  {
+    "id": "set01-q16",
+    "originalId": 16,
+    "section": "सामान्य ज्ञान",
+    "subject": "सामान्य ज्ञान",
+    "question": "सार्वजनिक सेवा प्रवाहका व्यवस्थाहरू मध्ये नेपालमा कुन व्यवस्था अवलम्बन गरिएको छ ?",
+    "options": [
+      "A) नागरिक वडापत्र",
+      "B) सार्वजनिक सुनुवाई",
+      "C) उजुरी पेटिका",
+      "D) माथिका सबै"
+    ],
+    "answerIndex": 3,
+    "answer": "D) माथिका सबै"
+  },
+  {
+    "id": "set01-q17",
+    "originalId": 17,
+    "section": "सामान्य ज्ञान",
+    "subject": "सामान्य ज्ञान",
+    "question": "निम्नमध्ये कुन सिद्धान्त सार्वजनिक सेवा प्रवाहको सिद्धान्त होइन ?",
+    "options": [
+      "A) मितव्ययिता र प्रभावकारिता",
+      "B) गुणस्तरीयता",
+      "C) पहुँच र सहभागिता",
+      "D) छनौटको सीमितता"
+    ],
+    "answerIndex": 3,
+    "answer": "D) छनौटको सीमितता"
+  },
+  {
+    "id": "set01-q18",
+    "originalId": 18,
+    "section": "सामान्य ज्ञान",
+    "subject": "सामान्य ज्ञान",
+    "question": "सरकारी कार्यालयको आन्तरिक लेखापरीक्षण कसले गर्दछ ?",
+    "options": [
+      "A) सम्बन्धित कार्यालय स्वयंमले",
+      "B) कोष तथा लेखा नियन्त्रक कार्यालयले",
+      "C) महालेखा परीक्षकको कार्यालयले",
+      "D) अर्थ मन्त्रालयले"
+    ],
+    "answerIndex": 1,
+    "answer": "B) कोष तथा लेखा नियन्त्रक कार्यालयले"
+  },
+  {
+    "id": "set01-q19",
+    "originalId": 19,
+    "section": "सामान्य ज्ञान",
+    "subject": "सामान्य ज्ञान",
+    "question": "निजामती कर्मचारीले प्रसुति स्याहार विदा कति दिन पाउने व्यवस्था छ?",
+    "options": [
+      "A) १५ दिन",
+      "B) ९८ दिन",
+      "C) ६० दिन",
+      "D) ९० दिन"
+    ],
+    "answerIndex": 0,
+    "answer": "A) १५ दिन"
+  },
+  {
+    "id": "set01-q20",
+    "originalId": 20,
+    "section": "सामान्य ज्ञान",
+    "subject": "सामान्य ज्ञान",
+    "question": "आन्तरिक लेखापरिक्षण कति समयमा गर्नुपर्दछ?",
+    "options": [
+      "A) ४ महिना",
+      "B) ३ महिना",
+      "C) वर्षमा १ पटक",
+      "D) वर्षमा २ पटक"
+    ],
+    "answerIndex": 1,
+    "answer": "B) ३ महिना"
+  },
+  {
+    "id": "set01-q21",
+    "originalId": 21,
+    "section": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "subject": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "question": "The full form of MICR is.....",
+    "options": [
+      "a. Magnetic Ink Character Reader",
+      "b. Magnetic Ink Character Recognition",
+      "c. Magnetic Ink Coding Reader",
+      "d. Magnet Ink Character Recognition"
+    ],
+    "answerIndex": 1,
+    "answer": "b. Magnetic Ink Character Recognition"
+  },
+  {
+    "id": "set01-q22",
+    "originalId": 22,
+    "section": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "subject": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "question": "The branch of science that deals with helping machine to solve complex problems like human fashion",
+    "options": [
+      "a. General Science",
+      "b. Artificial Intelligence",
+      "c. Computer Science",
+      "d. All"
+    ],
+    "answerIndex": 1,
+    "answer": "b. Artificial Intelligence"
+  },
+  {
+    "id": "set01-q23",
+    "originalId": 23,
+    "section": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "subject": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "question": "The software are made available free of charge on trail based software are called.",
+    "options": [
+      "a. Firmware",
+      "b. Shareware",
+      "c. Application software",
+      "d. System software"
+    ],
+    "answerIndex": 1,
+    "answer": "b. Shareware"
+  },
+  {
+    "id": "set01-q24",
+    "originalId": 24,
+    "section": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "subject": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "question": "1 nibble contains ........... bits",
+    "options": [
+      "a. 8 bits",
+      "b. 3 bits",
+      "c. 4 bits",
+      "d. 1 byte"
+    ],
+    "answerIndex": 2,
+    "answer": "c. 4 bits"
+  },
+  {
+    "id": "set01-q25",
+    "originalId": 25,
+    "section": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "subject": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "question": "The way a computer is designed is known as",
+    "options": [
+      "a. Assembler",
+      "b. Application",
+      "c. Architecture",
+      "d. Utility"
+    ],
+    "answerIndex": 2,
+    "answer": "c. Architecture"
+  },
+  {
+    "id": "set01-q26",
+    "originalId": 26,
+    "section": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "subject": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "question": "The personnel which deal with the computer its management put together is known as",
+    "options": [
+      "a. Firmware",
+      "b. Human ware",
+      "c. Software",
+      "d. Hardware"
+    ],
+    "answerIndex": 1,
+    "answer": "b. Human ware"
+  },
+  {
+    "id": "set01-q27",
+    "originalId": 27,
+    "section": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "subject": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "question": "A memory that does not change its contents without external causes is known as",
+    "options": [
+      "a. Dynamic memory",
+      "b. Static memory",
+      "c. RAM",
+      "d. EEPROM"
+    ],
+    "answerIndex": 1,
+    "answer": "b. Static memory"
+  },
+  {
+    "id": "set01-q28",
+    "originalId": 28,
+    "section": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "subject": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "question": "Another name for secondary storage is",
+    "options": [
+      "a. cylinder storage",
+      "b. density",
+      "c. auxiliary storage",
+      "d. memory"
+    ],
+    "answerIndex": 2,
+    "answer": "c. auxiliary storage"
+  },
+  {
+    "id": "set01-q29",
+    "originalId": 29,
+    "section": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "subject": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "question": "Which of the following computer have the same architecture?",
+    "options": [
+      "a. IBM and Macintosh",
+      "b. IBM compatible and Apple",
+      "c. IBM and Apple",
+      "d. IBM and IBM Compatible"
+    ],
+    "answerIndex": 3,
+    "answer": "d. IBM and IBM Compatible"
+  },
+  {
+    "id": "set01-q30",
+    "originalId": 30,
+    "section": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "subject": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "question": "Today's computer giant IBM was earlier known by a different name which was changed in 1924. What was that name:",
+    "options": [
+      "a) Tabulator Machine Corp.",
+      "b) Computer Tabulating Recording Corp.",
+      "c) International Computer Limited",
+      "d) None of The Above"
+    ],
+    "answerIndex": 1,
+    "answer": "b) Computer Tabulating Recording Corp."
+  },
+  {
+    "id": "set01-q31",
+    "originalId": 31,
+    "section": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "subject": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "question": "Which one is not a valid floppy disk capacity?",
+    "options": [
+      "a. 1.24 MB",
+      "b. 1.44 MB",
+      "c. 360 KB",
+      "d. 720 KB"
+    ],
+    "answerIndex": 0,
+    "answer": "a. 1.24 MB"
+  },
+  {
+    "id": "set01-q32",
+    "originalId": 32,
+    "section": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "subject": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "question": "In case of microcomputer hard disk is known as",
+    "options": [
+      "a. Removable disk",
+      "b. Portable disk",
+      "c. Fixed disk",
+      "d. None"
+    ],
+    "answerIndex": 2,
+    "answer": "c. Fixed disk"
+  },
+  {
+    "id": "set01-q33",
+    "originalId": 33,
+    "section": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "subject": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "question": "What device is the brain of the microcomputer?",
+    "options": [
+      "a. Microprocessor",
+      "b. Mini processor",
+      "c. Macro zoom",
+      "d. Brain stem"
+    ],
+    "answerIndex": 0,
+    "answer": "a. Microprocessor"
+  },
+  {
+    "id": "set01-q34",
+    "originalId": 34,
+    "section": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "subject": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "question": "Which of the following storage media provides sequential access only?",
+    "options": [
+      "a) Floppy disk",
+      "b) Magnetic disk",
+      "c) Magnetic tape",
+      "d) Optical disc"
+    ],
+    "answerIndex": 2,
+    "answer": "c) Magnetic tape"
+  },
+  {
+    "id": "set01-q35",
+    "originalId": 35,
+    "section": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "subject": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "question": "Which of the following statements are not correct about cache memory?",
+    "options": [
+      "(a) Cache memory is used to store data temporarily.",
+      "(b) It holds that data and program which has to be executed within a short period of time.",
+      "(c) It consumes less access time as compared to the RAM.",
+      "(d) All are correct."
+    ],
+    "answerIndex": 3,
+    "answer": "(d) All are correct."
+  },
+  {
+    "id": "set01-q36",
+    "originalId": 36,
+    "section": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "subject": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "question": "The diameter of CD's is __.",
+    "options": [
+      "a) 10 inches",
+      "b) 2.2 inches",
+      "c) 4.75 inches",
+      "d) 4 inches"
+    ],
+    "answerIndex": 2,
+    "answer": "c) 4.75 inches"
+  },
+  {
+    "id": "set01-q37",
+    "originalId": 37,
+    "section": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "subject": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "question": "Which printer is used to print only characters and symbols and cannot print graphics?",
+    "options": [
+      "A) Ink-jet printer",
+      "B) Thermal printer",
+      "C) Daisy wheel printer",
+      "D) Laser printer"
+    ],
+    "answerIndex": 2,
+    "answer": "C) Daisy wheel printer"
+  },
+  {
+    "id": "set01-q38",
+    "originalId": 38,
+    "section": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "subject": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "question": "The storage device used to compensate for the difference in rates of flow of data from one device to another is termed as",
+    "options": [
+      "a) Chip",
+      "b) buffer",
+      "c) Floppy",
+      "d) Call"
+    ],
+    "answerIndex": 1,
+    "answer": "b) buffer"
+  },
+  {
+    "id": "set01-q39",
+    "originalId": 39,
+    "section": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "subject": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "question": "Translates the source code into machine language...",
+    "options": [
+      "A) operating system",
+      "B) programming language",
+      "C) language processor",
+      "D) all of these"
+    ],
+    "answerIndex": 2,
+    "answer": "C) language processor"
+  },
+  {
+    "id": "set01-q40",
+    "originalId": 40,
+    "section": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "subject": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "question": "How many alphabets/symbols are there in Binary language?",
+    "options": [
+      "A) 2",
+      "B) 3",
+      "C) 4",
+      "D) 5"
+    ],
+    "answerIndex": 0,
+    "answer": "A) 2"
+  },
+  {
+    "id": "set01-q41",
+    "originalId": 41,
+    "section": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "subject": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "question": "We write programs in?",
+    "options": [
+      "A) Low-Level Language",
+      "B) Middle-Level Language",
+      "C) High-Level Language",
+      "D) Decimal-Format"
+    ],
+    "answerIndex": 2,
+    "answer": "C) High-Level Language"
+  },
+  {
+    "id": "set01-q42",
+    "originalId": 42,
+    "section": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "subject": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "question": "GIF stands for",
+    "options": [
+      "a. Graphic Interconnection File",
+      "b. Graphical Interface Format",
+      "c. Graphic Information Format",
+      "d. Graphic Interchange Format"
+    ],
+    "answerIndex": 3,
+    "answer": "d. Graphic Interchange Format"
+  },
+  {
+    "id": "set01-q43",
+    "originalId": 43,
+    "section": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "subject": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "question": "MPEG (Motion Picture Expert Group) is used to compress",
+    "options": [
+      "a. Frames",
+      "b. Images",
+      "c. Audio",
+      "d. Video"
+    ],
+    "answerIndex": 3,
+    "answer": "d. Video"
+  },
+  {
+    "id": "set01-q44",
+    "originalId": 44,
+    "section": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "subject": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "question": "Full form of UTF is __",
+    "options": [
+      "a. Universal Translation Format",
+      "b. Unicode Transformation Format",
+      "c. Uniform Transformation Format",
+      "d. Unified Translation Format"
+    ],
+    "answerIndex": 1,
+    "answer": "b. Unicode Transformation Format"
+  },
+  {
+    "id": "set01-q45",
+    "originalId": 45,
+    "section": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "subject": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "question": "Speed of ... printer is measured in CPS.",
+    "options": [
+      "A) Dot matrix",
+      "B) Line",
+      "C) Ink jet",
+      "D) Laser"
+    ],
+    "answerIndex": 0,
+    "answer": "A) Dot matrix"
+  },
+  {
+    "id": "set01-q46",
+    "originalId": 46,
+    "section": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "subject": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "question": "What method does an inkjet printer use to print a page?",
+    "options": [
+      "A) One dot at a time to form a character",
+      "B) Spray-painting a character",
+      "C) Striking an inked ribbon",
+      "D) Dropping ink onto the paper"
+    ],
+    "answerIndex": 1,
+    "answer": "B) Spray-painting a character"
+  },
+  {
+    "id": "set01-q47",
+    "originalId": 47,
+    "section": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "subject": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "question": "Which of the following is not a ROM?",
+    "options": [
+      "A) PROM",
+      "B) EPROM",
+      "C) EEPROM",
+      "D) EDPROM"
+    ],
+    "answerIndex": 3,
+    "answer": "D) EDPROM"
+  },
+  {
+    "id": "set01-q48",
+    "originalId": 48,
+    "section": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "subject": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "question": "Which of the following is largest manufacturer of Hard Disk?",
+    "options": [
+      "A. IBM",
+      "B. Seagate",
+      "C. Microsoft",
+      "D. 3M"
+    ],
+    "answerIndex": 1,
+    "answer": "B. Seagate"
+  },
+  {
+    "id": "set01-q49",
+    "originalId": 49,
+    "section": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "subject": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "question": "The basic architecture of computer was developed by",
+    "options": [
+      "A. John von Neumann",
+      "B. Charles Babbage",
+      "C. Blaise Pascal",
+      "D. Garden Moore"
+    ],
+    "answerIndex": 0,
+    "answer": "A. John von Neumann"
+  },
+  {
+    "id": "set01-q50",
+    "originalId": 50,
+    "section": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "subject": "सेवा सम्बन्धी कार्य-ज्ञान (Computer)",
+    "question": "The policy intends to declare the IT Park located in Banepa, Kavre as a:",
+    "options": [
+      "A) National Heritage Site",
+      "B) Special Economic Zone (SEZ)",
+      "C) Government Integrated Data Center",
+      "D) University Campus"
+    ],
+    "answerIndex": 2,
+    "answer": "C) Government Integrated Data Center"
+  }
+]
