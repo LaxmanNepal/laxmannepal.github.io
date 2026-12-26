@@ -60,7 +60,11 @@
       "province": "संघीय",
       "url": "https://psc.gov.np/",
       "apply": "https://psconline1.psc.gov.np/",
-      "note": "संघीय निजामती सेवा तथा आयोगको क्षेत्राधिकारभित्रका पदहरू"
+      "note": "संघीय निजामती सेवा तथा आयोगको क्षेत्राधिकारभित्रका पदहरू",
+      "vacancy": "https://psc.gov.np/category/advertisement/all",
+      "syllabus": "https://psc.gov.np/category/course",
+      "exam": "https://psc.gov.np/",
+      "results": "https://psc.gov.np/category/result/all"
     },
     {
       "id": "koshi",
@@ -68,15 +72,25 @@
       "short": "Koshi PSC",
       "province": "कोशी प्रदेश",
       "url": "https://psc.koshi.gov.np/",
-      "note": "प्रदेश तथा स्थानीय सरकारी सेवा"
+      "note": "प्रदेश तथा स्थानीय सरकारी सेवा",
+      "vacancy": "https://psc.koshi.gov.np/category/82/",
+      "syllabus": "https://psc.koshi.gov.np/",
+      "exam": "https://psc.koshi.gov.np/",
+      "results": "https://psc.koshi.gov.np/",
+      "apply": "https://psc.koshi.gov.np/"
     },
     {
       "id": "madhesh",
       "name": "प्रदेश लोक सेवा आयोग, मधेश",
       "short": "Madhesh PSC",
       "province": "मधेश प्रदेश",
-      "url": "https://ppsc.p2.gov.np/",
-      "note": "प्रदेश तथा स्थानीय सरकारी सेवा"
+      "url": "https://ppsc.madhesh.gov.np/",
+      "note": "प्रदेश तथा स्थानीय सरकारी सेवा",
+      "vacancy": "https://ppsc.madhesh.gov.np/category/advertisement/",
+      "syllabus": "https://ppsc.p2.gov.np/course",
+      "exam": "https://ppsc.madhesh.gov.np/",
+      "results": "https://ppsc.madhesh.gov.np/",
+      "apply": "https://ppsc.madhesh.gov.np/"
     },
     {
       "id": "bagmati",
@@ -84,7 +98,12 @@
       "short": "Bagmati PSC",
       "province": "बागमती प्रदेश",
       "url": "https://ppsc.bagamati.gov.np/",
-      "note": "प्रदेश तथा स्थानीय सरकारी सेवा"
+      "note": "प्रदेश तथा स्थानीय सरकारी सेवा",
+      "vacancy": "https://ppsc.bagamati.gov.np/",
+      "syllabus": "https://ppsc.bagamati.gov.np/",
+      "exam": "https://ppsc.bagamati.gov.np/",
+      "results": "https://ppsc.bagamati.gov.np/",
+      "apply": "https://ppsc.bagamati.gov.np/"
     },
     {
       "id": "gandaki",
@@ -92,7 +111,12 @@
       "short": "Gandaki PSC",
       "province": "गण्डकी प्रदेश",
       "url": "https://ppsc.gandaki.gov.np/",
-      "note": "प्रदेश तथा स्थानीय सरकारी सेवा"
+      "note": "प्रदेश तथा स्थानीय सरकारी सेवा",
+      "vacancy": "https://ppsc.gandaki.gov.np/",
+      "syllabus": "https://ppsc.gandaki.gov.np/courses",
+      "exam": "https://ppsc.gandaki.gov.np/",
+      "results": "https://ppsc.gandaki.gov.np/",
+      "apply": "https://ppsc.gandaki.gov.np/"
     },
     {
       "id": "lumbini",
@@ -100,7 +124,12 @@
       "short": "Lumbini PSC",
       "province": "लुम्बिनी प्रदेश",
       "url": "https://ppsc.lumbini.gov.np/",
-      "note": "प्रदेश तथा स्थानीय सरकारी सेवा"
+      "note": "प्रदेश तथा स्थानीय सरकारी सेवा",
+      "vacancy": "https://ppsc.lumbini.gov.np/",
+      "syllabus": "https://ppsc.lumbini.gov.np/",
+      "exam": "https://ppsc.lumbini.gov.np/",
+      "results": "https://ppsc.lumbini.gov.np/",
+      "apply": "https://ppsc.lumbini.gov.np/"
     },
     {
       "id": "karnali",
@@ -108,7 +137,12 @@
       "short": "Karnali PSC",
       "province": "कर्णाली प्रदेश",
       "url": "https://ppsc.karnali.gov.np/",
-      "note": "प्रदेश तथा स्थानीय सरकारी सेवा"
+      "note": "प्रदेश तथा स्थानीय सरकारी सेवा",
+      "vacancy": "https://ppsc.karnali.gov.np/",
+      "syllabus": "https://ppsc.karnali.gov.np/",
+      "exam": "https://ppsc.karnali.gov.np/",
+      "results": "https://ppsc.karnali.gov.np/",
+      "apply": "https://ppsconline.karnali.gov.np/"
     },
     {
       "id": "sudurpashchim",
@@ -116,7 +150,12 @@
       "short": "Sudurpashchim PSC",
       "province": "सुदूरपश्चिम प्रदेश",
       "url": "https://psc.sudurpashchim.gov.np/",
-      "note": "प्रदेश तथा स्थानीय सरकारी सेवा"
+      "note": "प्रदेश तथा स्थानीय सरकारी सेवा",
+      "vacancy": "https://psc.sudurpashchim.gov.np/advertisements",
+      "syllabus": "https://psc.sudurpashchim.gov.np/curriculum",
+      "exam": "https://psc.sudurpashchim.gov.np/",
+      "results": "https://psc.sudurpashchim.gov.np/",
+      "apply": "https://psc.sudurpashchim.gov.np/"
     }
   ],
   "study": [
