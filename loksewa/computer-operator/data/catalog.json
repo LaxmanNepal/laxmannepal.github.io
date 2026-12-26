@@ -12,5 +12,11 @@
   "objective-exam": [
     "objective-exam.json",
     "objective-questions-set-01.json"
+  ],
+  "theory": [
+    "theory-notes.json"
+  ],
+  "previous-questions": [
+    "previous-questions.json"
   ]
 }
