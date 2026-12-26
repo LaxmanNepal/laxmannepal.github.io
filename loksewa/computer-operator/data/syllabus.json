@@ -1,0 +1,618 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "notice": "यो syllabus index आधिकारिक आयोगका उपलब्ध PDF बाट संरचना गरिएको हो। विज्ञापन/परीक्षा अघि सम्बन्धित आयोगको पछिल्लो पाठ्यक्रम पुनः जाँच गर्नुहोस्।",
+  "tracks": [
+    {
+      "id": "federal-computer-operator",
+      "name": "संघीय लोक सेवा आयोग",
+      "post": "नेपाल विविध सेवा, राजपत्र अनंकित प्रथम श्रेणी — कम्प्युटर अपरेटर/डाटा इन्ट्री सुपरभाइजर",
+      "level": "प्रथम श्रेणी",
+      "source": "https://psc.gov.np/site_uploads/course/2024020706362365c324e776b76.pdf",
+      "effectiveDate": "२०८०/१०/२२",
+      "exam": [
+        {
+          "stage": "Written Paper I",
+          "marks": 200,
+          "passMarks": 80,
+          "duration": "दुई छुट्टाछुट्टै ४५ मिनेटका खण्ड",
+          "parts": [
+            {
+              "name": "सामान्य ज्ञान तथा सार्वजनिक व्यवस्थापन",
+              "marks": 100,
+              "questions": 20,
+              "questionMarks": 2
+            },
+            {
+              "name": "सेवा सम्बन्धित कार्यज्ञान",
+              "marks": 100,
+              "questions": 30,
+              "questionMarks": 2
+            }
+          ]
+        },
+        {
+          "stage": "Written Paper II",
+          "marks": 100,
+          "passMarks": 40,
+          "duration": "२ घण्टा १५ मिनेट",
+          "format": "१२ छोटो उत्तर × ४ अङ्क + ४ लामो उत्तर × १० अङ्क"
+        },
+        {
+          "stage": "Practical",
+          "marks": 50,
+          "passMarks": 25,
+          "duration": "४५ मिनेट"
+        },
+        {
+          "stage": "Interview",
+          "marks": 30
+        }
+      ],
+      "negativeMarking": "MCQ मा गलत उत्तरको २०% कट्टा; खाली छोड्दा कट्टा हुँदैन।",
+      "units": [
+        {
+          "id": "f-ga",
+          "paper": "Paper I · General Awareness",
+          "title": "सामान्य ज्ञान",
+          "weight": "१० प्रश्न × २ = २० अङ्क",
+          "topics": [
+            "नेपालको भौगोलिक अवस्था, प्राकृतिक स्रोत र साधन",
+            "नेपालको ऐतिहासिक, सांस्कृतिक र सामाजिक अवस्था",
+            "नेपालको आर्थिक अवस्था र चालु आवधिक योजना",
+            "जैविक विविधता, दिगो विकास, वातावरण, प्रदूषण, जलवायु परिवर्तन र जनसंख्या व्यवस्थापन",
+            "विज्ञान तथा प्रविधिका महत्वपूर्ण उपलब्धि",
+            "जनस्वास्थ्य, रोग, खाद्य र पोषण",
+            "नेपालको संविधान: भाग १–५ र अनुसूची",
+            "संयुक्त राष्ट्रसंघ तथा विशिष्टीकृत संस्था",
+            "SAARC, BIMSTEC, ASEAN र युरोपियन संघ",
+            "राष्ट्रिय तथा अन्तर्राष्ट्रिय समसामयिक गतिविधि"
+          ]
+        },
+        {
+          "id": "f-pm",
+          "paper": "Paper I · Public Management",
+          "title": "सार्वजनिक व्यवस्थापन",
+          "weight": "१० प्रश्न × २ = २० अङ्क",
+          "topics": [
+            "कार्यालय व्यवस्थापन: कार्यालयको परिचय, महत्व, कार्य र प्रकार",
+            "सहायक कर्मचारीका कार्य र गुण; कार्यालय स्रोत साधन",
+            "कार्यालय सञ्चार, पत्राचार, दर्ता–चलानी, फाइलिङ, परिपत्र, तोक आदेश र टिप्पणी लेखन",
+            "अभिलेख व्यवस्थापन",
+            "निजामती सेवा: गठन, संगठन, पदपूर्ति, नियुक्ति, सरुवा, बढुवा, बिदा, सजाय र अवकाश",
+            "कर्मचारी आचरण, नैतिक दायित्व र कर्तव्य",
+            "संघीय मामिला तथा सामान्य प्रशासन मन्त्रालय",
+            "संवैधानिक निकाय",
+            "सरकारी बजेट, लेखा र लेखापरीक्षण",
+            "सार्वजनिक सेवा प्रवाह, मानव अधिकार, सुशासन, सूचनाको हक र नागरिक बडापत्र",
+            "व्यवस्थापन, निर्देशन, नियन्त्रण, समन्वय, निर्णय, उत्प्रेरणा, नेतृत्व, मानवीय मूल्य र अनुशासन"
+          ]
+        },
+        {
+          "id": "f-cf",
+          "paper": "Paper I & II · Job Knowledge",
+          "title": "Computer Fundamentals",
+          "weight": "Paper I मा job knowledge का ३० प्रश्नमध्ये समावेश",
+          "topics": [
+            "Computer: परिभाषा, इतिहास, पुस्ता, विशेषता, प्रकार र प्रयोग",
+            "Data तथा data processing; computer system overview",
+            "Hardware: input, CPU, output, primary तथा auxiliary storage",
+            "Software: प्रकार र programming language",
+            "Firmware र cache memory",
+            "Multimedia",
+            "Disk को physical structure; file, folder र extension",
+            "ASCII र Unicode standard"
+          ]
+        },
+        {
+          "id": "f-os",
+          "paper": "Paper I & II · Job Knowledge",
+          "title": "Operating System",
+          "topics": [
+            "Operating System को परिचय, प्रकार र कार्य",
+            "Command line: copy, move तथा file attributes",
+            "Windows GUI र आधारभूत elements",
+            "Windows start/shutdown तथा File Explorer",
+            "Control Panel, Character Map र Paint",
+            "File/folder खोजी र परिणाम सुरक्षित गर्ने",
+            "Command line बाट program चलाउने",
+            "Program add/remove, taskbar customization र settings",
+            "Desktop shortcut",
+            "Disk scan, defragment, backup, restore र format"
+          ]
+        },
+        {
+          "id": "f-word",
+          "paper": "Paper I & II · Job Knowledge",
+          "title": "Word Processing",
+          "topics": [
+            "Word processing को अवधारणा",
+            "Document create, save, open, preview, print र default settings",
+            "Menu, toolbar, status bar, ruler र scrollbar",
+            "Text editing, font, size, color, alignment, spacing, find/replace र page layout",
+            "Bullets र numbering",
+            "Table, border र shading",
+            "Indentation, tab र newspaper columns",
+            "Header/footer, footnote/endnote, page number, page/section break",
+            "Picture, chart, WordArt, symbol र organization chart",
+            "Mail merge",
+            "AutoCorrect, spelling, grammar र thesaurus",
+            "Document security तथा Devanagari fonts"
+          ]
+        },
+        {
+          "id": "f-sheet",
+          "paper": "Paper I & II · Job Knowledge",
+          "title": "Electronic Spreadsheet",
+          "topics": [
+            "Spreadsheet अवधारणा र workbook/worksheet संरचना",
+            "Cell, row, column र workspace",
+            "Workbook create/open/save/print तथा default settings",
+            "Cell editing, formatting, protection; row/column/sheet formatting",
+            "Relative र absolute cell reference",
+            "Basic functions र formula",
+            "Series, sorting, filtering र subtotal",
+            "Charts"
+          ]
+        },
+        {
+          "id": "f-db",
+          "paper": "Paper I & II · Job Knowledge",
+          "title": "Database Management System",
+          "topics": [
+            "Data, database र DBMS परिचय",
+            "Table, field, record, relationship र indexing",
+            "Database application र data types",
+            "Table create/modify/delete; field validation",
+            "Simple query create/modify/delete/use",
+            "Form, report र macro"
+          ]
+        },
+        {
+          "id": "f-presentation",
+          "paper": "Paper I & II · Job Knowledge",
+          "title": "Presentation System",
+          "topics": [
+            "Presentation application परिचय",
+            "Slide create/open/save र formatting",
+            "Slide show र animation",
+            "Picture, table, chart, graph र organization chart insert"
+          ]
+        },
+        {
+          "id": "f-web",
+          "paper": "Paper I & II · Job Knowledge",
+          "title": "Web Page Designing and Social Media",
+          "topics": [
+            "Web page र CMS परिचय",
+            "HTML document, tags र basic structure",
+            "Text, hyperlink, image, list, form, table र frame",
+            "Social media को सरकारी/व्यावसायिक प्रयोग र व्यवस्थापन"
+          ]
+        },
+        {
+          "id": "f-network",
+          "paper": "Paper I & II · Job Knowledge",
+          "title": "Computer Network",
+          "topics": [
+            "Network परिचय र प्रकार",
+            "Topology, transmission media र network devices",
+            "IP address र आधारभूत network configuration",
+            "Internet, intranet, extranet र web services"
+          ]
+        },
+        {
+          "id": "f-security",
+          "paper": "Paper I & II · Job Knowledge",
+          "title": "Cyber Security",
+          "topics": [
+            "Malware, virus, worm, Trojan र phishing",
+            "Authentication, authorization र access control",
+            "Firewall र सुरक्षित प्रयोग अभ्यास",
+            "Data backup, privacy र digital safety"
+          ]
+        },
+        {
+          "id": "f-maintenance",
+          "paper": "Paper I & II · Job Knowledge",
+          "title": "Hardware Maintenance and Troubleshooting",
+          "topics": [
+            "Computer components र peripherals",
+            "BIOS/booting तथा common hardware faults",
+            "Printer, display, keyboard, mouse र connector समस्या",
+            "OS/driver installation, backup र recovery"
+          ]
+        },
+        {
+          "id": "f-law",
+          "paper": "Paper I & II · Job Knowledge",
+          "title": "ICT सम्बन्धी नीति, कानून र संस्था",
+          "topics": [
+            "नेपालको ICT Policy",
+            "Electronic Transactions Act तथा सम्बन्धित नियम",
+            "सरकारी IT संस्था र डिजिटल सेवा सम्बन्धी व्यवस्था",
+            "पाठ्यक्रममा उल्लिखित कानुनको परीक्षा मितिभन्दा ३ महिना अघिसम्मको संशोधित अवस्था"
+          ]
+        },
+        {
+          "id": "f-practical",
+          "paper": "Practical",
+          "title": "प्रयोगात्मक अभ्यास",
+          "weight": "५० अङ्क · ४५ मिनेट",
+          "topics": [
+            "नेपाली Unicode typing",
+            "English typing",
+            "Word processing task",
+            "Spreadsheet task",
+            "Database task",
+            "Presentation task",
+            "Web page designing task"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bagmati-computer-operator-level5",
+      "name": "बागमती प्रदेश लोक सेवा आयोग",
+      "post": "विविध सेवा, पाँचौँ तह — कम्प्युटर अपरेटर",
+      "level": "पाँचौँ तह",
+      "source": "https://spsc.bagamati.gov.np/progressfiles/download-%288%29-1642922186.pdf",
+      "effectiveDate": "२०७७/०९/१२",
+      "exam": [
+        {
+          "stage": "Written",
+          "marks": 100,
+          "passMarks": 40,
+          "duration": "४५ मिनेट",
+          "format": "५० MCQ × २ अङ्क"
+        },
+        {
+          "stage": "Practical",
+          "marks": 50,
+          "passMarks": 25,
+          "duration": "४५ मिनेट"
+        },
+        {
+          "stage": "Interview",
+          "marks": 20
+        }
+      ],
+      "negativeMarking": "गलत MCQ उत्तरमा २०% अङ्क कट्टा।",
+      "questionDistribution": [
+        {
+          "unit": "Computer Fundamental",
+          "questions": 10
+        },
+        {
+          "unit": "Operating System",
+          "questions": 5
+        },
+        {
+          "unit": "Word Processing",
+          "questions": 10
+        },
+        {
+          "unit": "Electronic Spreadsheet",
+          "questions": 8
+        },
+        {
+          "unit": "Database Management System",
+          "questions": 5
+        },
+        {
+          "unit": "Presentation System",
+          "questions": 3
+        },
+        {
+          "unit": "Web Page Designing",
+          "questions": 3
+        },
+        {
+          "unit": "बागमती प्रदेशको आवधिक योजना",
+          "questions": 2
+        },
+        {
+          "unit": "English",
+          "questions": 2
+        },
+        {
+          "unit": "नेपाली",
+          "questions": 2
+        }
+      ],
+      "units": [
+        {
+          "id": "b5-cf",
+          "title": "Computer Fundamental",
+          "topics": [
+            "Computer definition, generation, classification, types and applications",
+            "Data processing; hardware, input devices, CPU (ALU/CU/MU), output and storage",
+            "Software, genuine/pirated software, liveware, firmware and cache",
+            "Computer room protection, virus/worm/Trojan/phishing and remedies",
+            "Multimedia; disk structure, files, folders, wildcards, pathnames and extensions",
+            "LAN/MAN/WAN/wireless, email, internet, intranet, extranet, WWW and browsers",
+            "IP address, subnet mask, gateway, topology, protocol, Microsoft network and fiber optic",
+            "नेपालको IT Policy तथा Electronic Transaction Act"
+          ]
+        },
+        {
+          "id": "b5-os",
+          "title": "Operating System",
+          "topics": [
+            "OS introduction, types and functions",
+            "MS-DOS/Linux/iOS/Windows",
+            "Command line operations and file attributes",
+            "Windows GUI, desktop, taskbar, My Computer and Recycle Bin",
+            "Explorer, search, Control Panel, Paint and system tools",
+            "Install/remove software and hardware; shortcuts, backup, restore and format"
+          ]
+        },
+        {
+          "id": "b5-word",
+          "title": "Word Processing",
+          "topics": [
+            "Word processing concepts and types",
+            "Create/save/open documents; interface elements",
+            "Text editing, formatting, find/replace and Devanagari Unicode fonts",
+            "Bullets, numbering, tables, borders, shading, indent and tabs",
+            "Columns, headers, footers, footnotes, page numbers and breaks",
+            "Graphics, charts, WordArt, symbols and organization chart",
+            "Mail merge, equations, AutoCorrect, spelling, grammar and thesaurus",
+            "Document security, master document, cross reference, index, table of contents, page setup and printing"
+          ]
+        },
+        {
+          "id": "b5-sheet",
+          "title": "Electronic Spreadsheet",
+          "topics": [
+            "Spreadsheet types and workbook/worksheet structure",
+            "Create/open/save workbook and interface",
+            "Cell editing, Devanagari fonts, formatting and protection",
+            "Relative/absolute references and basic functions",
+            "Series, sorting, filtering, subtotal and charts",
+            "Header/footer, spell check, import/export and printing",
+            "Pivot Table, Goal Seek, Scenario and Audit"
+          ]
+        },
+        {
+          "id": "b5-db",
+          "title": "Database Management System",
+          "topics": [
+            "Data, database, DBMS",
+            "Tables, fields, records, relationships and indexing",
+            "Data types; create/modify/delete tables",
+            "Queries, forms, reports and macros"
+          ]
+        },
+        {
+          "id": "b5-presentation",
+          "title": "Presentation System",
+          "topics": [
+            "Create/open/save slides",
+            "Slide formatting, slide show and animation",
+            "Insert pictures, tables, charts, graphs and organization charts"
+          ]
+        },
+        {
+          "id": "b5-web",
+          "title": "Web Page Designing",
+          "topics": [
+            "Web page and CMS",
+            "HTML document, tags and structure",
+            "Text, hyperlinks, images, lists, forms, tables and frames"
+          ]
+        },
+        {
+          "id": "b5-periodic",
+          "title": "बागमती प्रदेशको आवधिक योजना",
+          "topics": [
+            "सूचना तथा सञ्चारसम्बन्धी प्रदेशको आवधिक योजना र लक्ष्य"
+          ]
+        },
+        {
+          "id": "b5-english",
+          "title": "English",
+          "topics": [
+            "Parts of speech: noun, pronoun, adjective, determiner, verb, adverb, preposition, conjunction, interjection",
+            "Infinitive, gerund, reported speech and tense",
+            "Correct sentence, letter and report writing"
+          ]
+        },
+        {
+          "id": "b5-nepali",
+          "title": "नेपाली",
+          "topics": [
+            "वर्णविन्यास, पदसङ्गति, नाम, सर्वनाम, क्रियापद, विशेषण र काल",
+            "वाच्य, पदवर्ग, कारक/विभक्ति, वचन, पुरुष र लिङ्ग",
+            "पर्यायवाची, विपरीतार्थी, तत्सम, तद्भव, आगन्तुक शब्द",
+            "उपसर्ग, प्रत्यय, समास, द्वित्व, ह्रस्वदीर्घ तथा श/ष/स शुद्धाशुद्धि"
+          ]
+        },
+        {
+          "id": "b5-practical",
+          "title": "प्रयोगात्मक परीक्षा",
+          "weight": "५० अङ्क · ४५ मिनेट",
+          "topics": [
+            "नेपाली Unicode typing — १५",
+            "English typing — ५",
+            "Word processing — १०",
+            "Spreadsheet — १०",
+            "Database — ४",
+            "Presentation — ३",
+            "Web page designing — ३"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bagmati-assistant-computer-operator-level4",
+      "name": "बागमती प्रदेश लोक सेवा आयोग",
+      "post": "विविध सेवा, चौथो तह — सहायक कम्प्युटर अपरेटर",
+      "level": "चौथो तह",
+      "source": "https://spsc.bagamati.gov.np/syllabus-files/download-%2829%29-1642922868.pdf",
+      "exam": [
+        {
+          "stage": "Written",
+          "marks": 50,
+          "passMarks": 20,
+          "duration": "४५ मिनेट",
+          "format": "५० MCQ × १ अङ्क"
+        },
+        {
+          "stage": "Practical",
+          "marks": 50,
+          "passMarks": 25,
+          "duration": "४५ मिनेट"
+        },
+        {
+          "stage": "Interview",
+          "marks": 20
+        }
+      ],
+      "negativeMarking": "गलत MCQ उत्तरमा २०% अङ्क कट्टा।",
+      "questionDistribution": [
+        {
+          "unit": "Computer Fundamental",
+          "questions": 9
+        },
+        {
+          "unit": "Operating System",
+          "questions": 5
+        },
+        {
+          "unit": "Word Processing",
+          "questions": 14
+        },
+        {
+          "unit": "Electronic Spreadsheet",
+          "questions": 12
+        },
+        {
+          "unit": "Database Management System",
+          "questions": 3
+        },
+        {
+          "unit": "Presentation System",
+          "questions": 2
+        },
+        {
+          "unit": "आवधिक योजना",
+          "questions": 1
+        },
+        {
+          "unit": "English",
+          "questions": 2
+        },
+        {
+          "unit": "नेपाली",
+          "questions": 2
+        }
+      ],
+      "units": [
+        {
+          "id": "b4-cf",
+          "title": "Computer Fundamental",
+          "topics": [
+            "Computer definition, generation, classification, types and applications",
+            "Data processing; hardware, input, CPU, output and storage",
+            "Software, genuine/pirated software, liveware, firmware and cache",
+            "Computer threats, protection and multimedia",
+            "File/folder, pathname and file extensions",
+            "Networking, LAN/MAN/WAN, internet, email, intranet/extranet and browsers",
+            "Electronic Transaction Act and Regulation"
+          ]
+        },
+        {
+          "id": "b4-os",
+          "title": "Operating System",
+          "topics": [
+            "OS introduction, types and functions",
+            "MS-DOS, Linux, iOS and Windows",
+            "Command line, copy/move and file attributes",
+            "Windows GUI, desktop, taskbar, Explorer and Control Panel",
+            "Search, shortcuts, settings, install/remove, disk scan, backup, restore and format"
+          ]
+        },
+        {
+          "id": "b4-word",
+          "title": "Word Processing",
+          "topics": [
+            "Word processing concept and types",
+            "Create/save/open documents and interface",
+            "Text editing, formatting, find/replace, Devanagari and Unicode fonts",
+            "Bullets, numbering, tables, borders, shading, indentation and tabs",
+            "Columns, header/footer, footnotes, endnotes, page numbers and breaks",
+            "Pictures, charts, WordArt, symbols and organization chart",
+            "Mail merge, equations, AutoCorrect, spelling, grammar, thesaurus and security",
+            "Page layout, preview and printing"
+          ]
+        },
+        {
+          "id": "b4-sheet",
+          "title": "Electronic Spreadsheet",
+          "topics": [
+            "Spreadsheet concept, types and workbook structure",
+            "Create/open/save; interface and cell editing",
+            "Devanagari fonts, cell formatting, row/column/sheet formatting",
+            "Relative/absolute reference and basic functions",
+            "Series, sorting, filtering, subtotal and charts",
+            "Header/footer, spell check, import/export, page setup and printing"
+          ]
+        },
+        {
+          "id": "b4-db",
+          "title": "Database Management System",
+          "topics": [
+            "Data, database and DBMS",
+            "Tables, fields, records, relationships and indexing",
+            "Data types; create/modify/delete tables, forms and reports"
+          ]
+        },
+        {
+          "id": "b4-presentation",
+          "title": "Presentation System",
+          "topics": [
+            "Create/open/save slides, formatting, slide show and animation",
+            "Insert pictures, tables, charts, graphs and organization chart"
+          ]
+        },
+        {
+          "id": "b4-periodic",
+          "title": "आवधिक योजना",
+          "topics": [
+            "आयोगले तोकेको सम्बन्धित आवधिक योजना र सूचना/सञ्चारसँग सम्बन्धित विषय"
+          ]
+        },
+        {
+          "id": "b4-english",
+          "title": "English",
+          "topics": [
+            "Parts of speech, tense, sentence structure and basic writing"
+          ]
+        },
+        {
+          "id": "b4-nepali",
+          "title": "नेपाली",
+          "topics": [
+            "वर्णविन्यास, पदसङ्गति, नाम, सर्वनाम, क्रिया, विशेषण, काल, वाच्य",
+            "कारक, विभक्ति, वचन, पुरुष, लिङ्ग, पर्यायवाची, तत्सम/तद्भव",
+            "उपसर्ग, प्रत्यय, समास, द्वित्व, ह्रस्वदीर्घ तथा श/ष/स शुद्धाशुद्धि"
+          ]
+        },
+        {
+          "id": "b4-practical",
+          "title": "प्रयोगात्मक परीक्षा",
+          "weight": "५० अङ्क · ४५ मिनेट",
+          "topics": [
+            "नेपाली Unicode typing — १५",
+            "English typing — ५",
+            "Word processing — १२",
+            "Spreadsheet — १२",
+            "Database — ३",
+            "Presentation — ३"
+          ]
+        }
+      ]
+    }
+  ]
+}
