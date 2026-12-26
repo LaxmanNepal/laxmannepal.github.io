@@ -1,9 +1,9 @@
 {
   "status": "verified",
-  "last_attempted_at": "2026-12-25T12:28:44.283827+00:00",
+  "last_attempted_at": "2026-12-26T11:49:59.410661+00:00",
   "latest": {
     "date": "2026-12-25",
-    "updated_at": "2026-12-25T12:28:44.283827+00:00",
+    "updated_at": "2026-12-26T11:49:59.410661+00:00",
     "fine_gold_tola": 248400,
     "tejabi_gold_tola": 245900,
     "silver_tola": 3140,
@@ -604,7 +604,7 @@
     },
     {
       "date": "2026-12-25",
-      "updated_at": "2026-12-25T12:28:44.283827+00:00",
+      "updated_at": "2026-12-26T11:49:59.410661+00:00",
       "fine_gold_tola": 248400,
       "tejabi_gold_tola": 245900,
       "silver_tola": 3140,
