@@ -1,0 +1,15 @@
+[
+  {
+    "id": "mcq-computer-001",
+    "subject": "Computer Fundamentals",
+    "question": "कम्प्युटरको आधारभूत कार्य चक्र कुन हो?",
+    "options": [
+      "Input → Processing → Output → Storage",
+      "Output → Input → Storage → Processing",
+      "Processing → Input → Output → Storage",
+      "Storage → Output → Input → Processing"
+    ],
+    "answerIndex": 0,
+    "explanation": "कम्प्युटरले पहिले data input लिन्छ, त्यसपछि process गर्छ, output दिन्छ र आवश्यक data store गर्छ।"
+  }
+]
