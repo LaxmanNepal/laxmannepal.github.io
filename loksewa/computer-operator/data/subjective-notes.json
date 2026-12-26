@@ -1,0 +1,16 @@
+[
+  {
+    "id": "basic-computer-intro",
+    "subject": "Computer Fundamentals",
+    "topic": "Computer परिचय",
+    "title": "Computer भनेको के हो?",
+    "duration": "३ MIN READ",
+    "summary": "Computer एउटा electronic device हो जसले data लाई input का रूपमा लिन्छ, तोकिएको instruction अनुसार process गर्छ, आवश्यक output दिन्छ र data store गर्न सक्छ।",
+    "points": [
+      "Input → Processing → Output → Storage कम्प्युटरको आधारभूत कार्य चक्र हो।",
+      "Hardware भनेको छुन र देख्न सकिने भौतिक भाग हो।",
+      "Software भनेको कम्प्युटरलाई काम गराउने program तथा instruction हो।"
+    ],
+    "memoryTip": "IPOS सम्झनुहोस्: Input, Processing, Output, Storage।"
+  }
+]
