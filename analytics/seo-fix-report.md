@@ -1,20 +1,10 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-26T13:22:53.687740+00:00.
+Generated from the latest analytics snapshot: 2026-12-26T22:00:19.979843+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
 ## Priority pages
-### /2025/08/how-to-restore-snapchat-streak-without.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2025/08/how to restore snapchat streak without.html | Laxma…
-- Current description: Missing
-- Recommended description: Learn about 2025/08/how to restore snapchat streak without.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2025/08/how to restore snapchat streak without.html
-- Top queries: No page-query rows
-
 ### /Drumkit/ — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2235,16 +2225,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: YouTube Analytics | Laxman Nepal
 - Top queries: No page-query rows
 
-### /2026/07/youtube-channel-analytics-pro.html — SEO score 55/100
-- Issues: Description length 51, Noindex, Thin content (97 words)
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: YouTube Channel Analytics | Laxman Nepal
-- Recommended title: YouTube Channel Analytics | Laxman Nepal | Laxman Nepal
-- Current description: This page has moved to  YouTube Channel Analytics .
-- Recommended description: Learn about YouTube Channel Analytics | Laxman Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: YouTube Channel Analytics | Laxman Nepal
-- Top queries: No page-query rows
-
 ### /gadgets/ — SEO score 55/100
 - Issues: Description length 37, Noindex, Thin content (93 words)
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2253,6 +2233,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: This page has moved.  Continue here .
 - Recommended description: Learn about Gadget resources — Laxman Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Gadget resources — Laxman Nepal
+- Top queries: No page-query rows
+
+### /2026/07/youtube-channel-analytics-pro.html — SEO score 55/100
+- Issues: Description length 51, Noindex, Thin content (97 words)
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: YouTube Channel Analytics | Laxman Nepal
+- Recommended title: YouTube Channel Analytics | Laxman Nepal | Laxman Nepal
+- Current description: This page has moved to  YouTube Channel Analytics .
+- Recommended description: Learn about YouTube Channel Analytics | Laxman Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: YouTube Channel Analytics | Laxman Nepal
 - Top queries: No page-query rows
 
 ### /osint/ — SEO score 55/100
@@ -2323,6 +2313,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Free Image Download — practical tools, tutorials and digital resources from Laxman Nepal.
 - Recommended description: Learn about Free Image Download with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Free Image Download
+- Top queries: No page-query rows
+
+### /2025/08/how-to-restore-snapchat-streak-without.html — SEO score 70/100
+- Issues: Title length 63, Description length 27
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: How to Request a Snapchat Streak Restore: Steps and Limitations
+- Recommended title: How to Restore Snapchat Streak Without Paying [2025 Guide]…
+- Current description: Learn how to check Snapchat
+- Recommended description: Learn about How to Restore Snapchat Streak Without Paying [2025 Guide] with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: How to Restore Snapchat Streak Without Paying [2025 Guide]
 - Top queries: No page-query rows
 
 ### /2025/12/watch-movie-online-sites.html — SEO score 70/100
@@ -2765,16 +2765,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Android Apps and Games — GitHub Explorer
 - Top queries: No page-query rows
 
-### /2025/11/youtube-video-seo-analyzer.html — SEO score 70/100
-- Issues: Noindex, Thin content (126 words)
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Advanced YouTube Video SEO Analyzer
-- Recommended title: Advanced YouTube Video SEO Analyzer | Laxman Nepal
-- Current description: Fetching data from YouTube API and generating comprehensive analysis...
-- Recommended description: Learn about Advanced YouTube Video SEO Analyzer with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Advanced YouTube Video SEO Analyzer
-- Top queries: No page-query rows
-
 ### /blog/index.html — SEO score 70/100
 - Issues: Title length 19, Thin content (56 words)
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2793,6 +2783,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Discover lesser-known, openly licensed Android apps, privacy tools and FOSS projects from GitHub.
 - Recommended description: Learn about Hidden Open-Source Android Apps — GitHub Explorer with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Hidden Open-Source Android Apps — GitHub Explorer
+- Top queries: No page-query rows
+
+### /2025/11/youtube-video-seo-analyzer.html — SEO score 70/100
+- Issues: Noindex, Thin content (126 words)
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Advanced YouTube Video SEO Analyzer
+- Recommended title: Advanced YouTube Video SEO Analyzer | Laxman Nepal
+- Current description: Fetching data from YouTube API and generating comprehensive analysis...
+- Recommended description: Learn about Advanced YouTube Video SEO Analyzer with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Advanced YouTube Video SEO Analyzer
 - Top queries: No page-query rows
 
 ### /2025/11/youtube-channel-id-finder-analytics.html — SEO score 70/100
@@ -6355,16 +6355,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Advanced YouTube Thumbnail Generator
 - Top queries: No page-query rows
 
-### /2025/11/youtube-video-title-description-tag.html — SEO score 85/100
-- Issues: Noindex
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: YouTube Content Suite - Complete Toolkit
-- Recommended title: YouTube Content Suite | Laxman Nepal
-- Current description: Your all-in-one toolkit for creating optimized YouTube content - generate titles, descriptions, tags, thumbnail prompts, and SEO recommendations.
-- Recommended description: Learn about YouTube Content Suite with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: YouTube Content Suite
-- Top queries: No page-query rows
-
 ### /blogs/index.html — SEO score 85/100
 - Issues: Thin content (101 words)
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -6385,6 +6375,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Enhanced YouTube Channel Analytics
 - Top queries: No page-query rows
 
+### /2025/11/youtube-video-title-description-tag.html — SEO score 85/100
+- Issues: Noindex
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: YouTube Content Suite - Complete Toolkit
+- Recommended title: YouTube Content Suite | Laxman Nepal
+- Current description: Your all-in-one toolkit for creating optimized YouTube content - generate titles, descriptions, tags, thumbnail prompts, and SEO recommendations.
+- Recommended description: Learn about YouTube Content Suite with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: YouTube Content Suite
+- Top queries: No page-query rows
+
 ### /2026/02/laxman-nepal-youtube-thumbnail.html — SEO score 85/100
 - Issues: Noindex
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -6395,16 +6395,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: YouTube Thumbnail Downloader
 - Top queries: No page-query rows
 
-### /2026/02/youtube-tag-generator.html — SEO score 85/100
-- Issues: Noindex
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Laxman Nepal - SEO Tag Generator
-- Recommended title: Rapid Tags Generator | Laxman Nepal
-- Current description: Boost your videos and blogs on LaxmanNepal.com.np. Generate optimized tags from YouTube & Google instantly.
-- Recommended description: Learn about Rapid Tags Generator with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Rapid Tags Generator
-- Top queries: No page-query rows
-
 ### /news/status/ — SEO score 85/100
 - Issues: Noindex
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -6413,6 +6403,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: स्वचालित समाचार फिडको अद्यावधिक समय, स्रोत स्थिति, समाचार संख्या र तस्बिर उपलब्धताको विवरण।
 - Recommended description: Learn about समाचार फिड स्थिति with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: समाचार फिड स्थिति
+- Top queries: No page-query rows
+
+### /2026/02/youtube-tag-generator.html — SEO score 85/100
+- Issues: Noindex
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Laxman Nepal - SEO Tag Generator
+- Recommended title: Rapid Tags Generator | Laxman Nepal
+- Current description: Boost your videos and blogs on LaxmanNepal.com.np. Generate optimized tags from YouTube & Google instantly.
+- Recommended description: Learn about Rapid Tags Generator with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Rapid Tags Generator
 - Top queries: No page-query rows
 
 ### /tech-news/how-to-free-up-whatsapp-storage/index.html — SEO score 85/100
