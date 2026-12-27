@@ -1,6 +1,6 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-27T13:33:48.795439+00:00.
+Generated from the latest analytics snapshot: 2026-12-27T22:27:26.461328+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
@@ -2235,16 +2235,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Gadget resources — Laxman Nepal
 - Top queries: No page-query rows
 
-### /2026/07/youtube-channel-analytics-pro.html — SEO score 55/100
-- Issues: Description length 51, Noindex, Thin content (97 words)
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: YouTube Channel Analytics | Laxman Nepal
-- Recommended title: YouTube Channel Analytics | Laxman Nepal | Laxman Nepal
-- Current description: This page has moved to  YouTube Channel Analytics .
-- Recommended description: Learn about YouTube Channel Analytics | Laxman Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: YouTube Channel Analytics | Laxman Nepal
-- Top queries: No page-query rows
-
 ### /osint/ — SEO score 55/100
 - Issues: Description length 40, Noindex, Thin content (101 words)
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2273,6 +2263,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Design professional social graphics instantly.
 - Recommended description: Learn about SocialPoster Pro with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: SocialPoster Pro
+- Top queries: No page-query rows
+
+### /2026/07/youtube-channel-analytics-pro.html — SEO score 55/100
+- Issues: Description length 51, Noindex, Thin content (97 words)
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: YouTube Channel Analytics | Laxman Nepal
+- Recommended title: YouTube Channel Analytics | Laxman Nepal | Laxman Nepal
+- Current description: This page has moved to  YouTube Channel Analytics .
+- Recommended description: Learn about YouTube Channel Analytics | Laxman Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: YouTube Channel Analytics | Laxman Nepal
 - Top queries: No page-query rows
 
 ### /youtube-tools/archive/youtube-hashtag-extractor.html — SEO score 55/100
@@ -6355,6 +6355,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Advanced YouTube Thumbnail Generator
 - Top queries: No page-query rows
 
+### /2025/11/youtube-video-title-description-tag.html — SEO score 85/100
+- Issues: Noindex
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: YouTube Content Suite - Complete Toolkit
+- Recommended title: YouTube Content Suite | Laxman Nepal
+- Current description: Your all-in-one toolkit for creating optimized YouTube content - generate titles, descriptions, tags, thumbnail prompts, and SEO recommendations.
+- Recommended description: Learn about YouTube Content Suite with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: YouTube Content Suite
+- Top queries: No page-query rows
+
 ### /blogs/index.html — SEO score 85/100
 - Issues: Thin content (101 words)
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -6373,16 +6383,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: '); background-size: cover; background-position: center; } .channel-info { padding: 0 2rem 2rem; margin-top: -60px; position: relative; z-index: 1; } .channel-a
 - Recommended description: Learn about Enhanced YouTube Channel Analytics with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Enhanced YouTube Channel Analytics
-- Top queries: No page-query rows
-
-### /2025/11/youtube-video-title-description-tag.html — SEO score 85/100
-- Issues: Noindex
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: YouTube Content Suite - Complete Toolkit
-- Recommended title: YouTube Content Suite | Laxman Nepal
-- Current description: Your all-in-one toolkit for creating optimized YouTube content - generate titles, descriptions, tags, thumbnail prompts, and SEO recommendations.
-- Recommended description: Learn about YouTube Content Suite with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: YouTube Content Suite
 - Top queries: No page-query rows
 
 ### /2026/02/laxman-nepal-youtube-thumbnail.html — SEO score 85/100
