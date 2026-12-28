@@ -1,6 +1,6 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-28T06:54:27.859696+00:00.
+Generated from the latest analytics snapshot: 2026-12-28T22:39:36.287697+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
@@ -185,6 +185,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: p/privacy policy.html
 - Top queries: No page-query rows
 
+### /p/sitemap.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/sitemap.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/sitemap.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/sitemap.html
+- Top queries: No page-query rows
+
 ### /tool.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -293,16 +303,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about p/google drive download link generator.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: p/google drive download link generator.html
-- Top queries: No page-query rows
-
-### /p/sitemap.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/sitemap.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/sitemap.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/sitemap.html
 - Top queries: No page-query rows
 
 ### /2020/11/Ekadashi.html — SEO score 0/100
@@ -2115,6 +2115,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Privacy policy — Laxman Nepal
 - Top queries: No page-query rows
 
+### /youtube-tools/archive/youtube-nepal-trend-explorer.html — SEO score 40/100
+- Issues: Title length 22, Description length 51, Noindex, Thin content (133 words)
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: YouTube Trend Explorer
+- Recommended title: YouTube Trend Explorer | Laxman Nepal
+- Current description: Discover the most popular videos trending worldwide
+- Recommended description: Learn about YouTube Trend Explorer with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: YouTube Trend Explorer
+- Top queries: No page-query rows
+
 ### /2025/12/iban-checker-free.html — SEO score 55/100
 - Issues: Title length 17, Description length 43, Thin content (129 words)
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2805,6 +2815,26 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: YouTube Channel Analytics
 - Top queries: No page-query rows
 
+### /2025/11/youtube-hashtag-extractor.html — SEO score 70/100
+- Issues: Title length 25, Noindex
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: YouTube Hashtag Extractor
+- Recommended title: YouTube Hashtag Extractor | Laxman Nepal
+- Current description: Enter a YouTube video URL to extract all hashtags used in the video description.
+- Recommended description: Learn about YouTube Hashtag Extractor with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: YouTube Hashtag Extractor
+- Top queries: No page-query rows
+
+### /2025/11/youtube-video-analytics.html — SEO score 70/100
+- Issues: Description length 59, Noindex
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: YouTube Video Analytics | Blog Analytics
+- Recommended title: YouTube Video Analytics | Laxman Nepal
+- Current description: Get detailed insights about any YouTube video for your blog
+- Recommended description: Learn about YouTube Video Analytics with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: YouTube Video Analytics
+- Top queries: No page-query rows
+
 ### /2025/12/strong-password-generator.html — SEO score 70/100
 - Issues: Description length 63, Noindex
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2845,16 +2875,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: YouTube Channel Analytics
 - Top queries: No page-query rows
 
-### /2025/11/youtube-hashtag-extractor.html — SEO score 70/100
-- Issues: Title length 25, Noindex
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: YouTube Hashtag Extractor
-- Recommended title: YouTube Hashtag Extractor | Laxman Nepal
-- Current description: Enter a YouTube video URL to extract all hashtags used in the video description.
-- Recommended description: Learn about YouTube Hashtag Extractor with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: YouTube Hashtag Extractor
-- Top queries: No page-query rows
-
 ### /2025/11/youtube-tag-extractor.html — SEO score 70/100
 - Issues: Description length 22, Noindex
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2873,16 +2893,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Comprehensive keyword analysis with advanced metrics and insights
 - Recommended description: Learn about Advanced YouTube Keyword Explorer with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Advanced YouTube Keyword Explorer
-- Top queries: No page-query rows
-
-### /2025/11/youtube-video-analytics.html — SEO score 70/100
-- Issues: Description length 59, Noindex
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: YouTube Video Analytics | Blog Analytics
-- Recommended title: YouTube Video Analytics | Laxman Nepal
-- Current description: Get detailed insights about any YouTube video for your blog
-- Recommended description: Learn about YouTube Video Analytics with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: YouTube Video Analytics
 - Top queries: No page-query rows
 
 ### /2025/12/qr-code-generator.html — SEO score 70/100
@@ -6345,16 +6355,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Laxman Nepal.
 - Top queries: No page-query rows
 
-### /2025/11/youtube-thumbnail-downloader.html — SEO score 85/100
-- Issues: Noindex
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Advanced YouTube Thumbnail Generator
-- Recommended title: Advanced YouTube Thumbnail Generator | Laxman Nepal
-- Current description: Extract ultra high-quality thumbnails from any YouTube video with auto-fetch and multiple quality options
-- Recommended description: Learn about Advanced YouTube Thumbnail Generator with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Advanced YouTube Thumbnail Generator
-- Top queries: No page-query rows
-
 ### /2025/11/youtube-video-title-description-tag.html — SEO score 85/100
 - Issues: Noindex
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -6383,6 +6383,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: '); background-size: cover; background-position: center; } .channel-info { padding: 0 2rem 2rem; margin-top: -60px; position: relative; z-index: 1; } .channel-a
 - Recommended description: Learn about Enhanced YouTube Channel Analytics with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Enhanced YouTube Channel Analytics
+- Top queries: No page-query rows
+
+### /2025/11/youtube-thumbnail-downloader.html — SEO score 85/100
+- Issues: Noindex
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Advanced YouTube Thumbnail Generator
+- Recommended title: Advanced YouTube Thumbnail Generator | Laxman Nepal
+- Current description: Extract ultra high-quality thumbnails from any YouTube video with auto-fetch and multiple quality options
+- Recommended description: Learn about Advanced YouTube Thumbnail Generator with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Advanced YouTube Thumbnail Generator
 - Top queries: No page-query rows
 
 ### /2026/02/laxman-nepal-youtube-thumbnail.html — SEO score 85/100
