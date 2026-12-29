@@ -1,52 +1,43 @@
 {
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "source": "GitHub public repository search",
   "count": 24,
   "tools": [
     {
-      "name": "hive",
-      "url": "https://github.com/hivecommons/hive",
-      "description": "AI agent orchestration for open and closed source — a fully customizable fleet of AI agents covering every level of project maintenance, from brainstorming to full autonomy",
-      "language": "Go",
-      "stars": 110,
-      "updatedAt": "2026-12-28T09:45:32Z",
-      "fullName": "hivecommons/hive"
-    },
-    {
-      "name": "hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
+      "name": "abi",
+      "url": "https://github.com/jupyter-naas/abi",
+      "description": "Open AI Operating System",
       "language": "Python",
-      "stars": 276779,
-      "updatedAt": "2026-12-28T09:45:22Z",
-      "fullName": "NousResearch/hermes-agent"
+      "stars": 180,
+      "updatedAt": "2026-12-29T09:29:28Z",
+      "fullName": "jupyter-naas/abi"
     },
     {
-      "name": "unsloth",
-      "url": "https://github.com/unslothai/unsloth",
-      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "name": "dify",
+      "url": "https://github.com/langgenius/dify",
+      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "language": "Python",
-      "stars": 85513,
-      "updatedAt": "2026-12-28T09:45:17Z",
-      "fullName": "unslothai/unsloth"
+      "stars": 163916,
+      "updatedAt": "2026-12-29T09:29:26Z",
+      "fullName": "langgenius/dify"
     },
     {
-      "name": "anything_about_game",
-      "url": "https://github.com/killop/anything_about_game",
-      "description": "A wonderful list of Game Development resources.",
-      "language": "Open source",
-      "stars": 4316,
-      "updatedAt": "2026-12-28T09:45:17Z",
-      "fullName": "killop/anything_about_game"
+      "name": "Hephaestus",
+      "url": "https://github.com/hephaestus-build/Hephaestus",
+      "description": "AI mentor that helps software developers grow in the engineering practices their team values. It reads pull requests, issues and reviews and can suggest what to improve, with the evidence. Open source, self-hosted with Helm.",
+      "language": "Java",
+      "stars": 24,
+      "updatedAt": "2026-12-29T09:29:21Z",
+      "fullName": "hephaestus-build/Hephaestus"
     },
     {
-      "name": "oracle-ai-developer-hub",
-      "url": "https://github.com/oracle-devrel/oracle-ai-developer-hub",
-      "description": "Reference apps, notebooks, and workshops for RAG, vector and hybrid search, AI agents, and agent memory on Oracle AI Database and OCI Generative AI, with LangChain and LangGraph examples.",
-      "language": "Jupyter Notebook",
-      "stars": 4530,
-      "updatedAt": "2026-12-28T09:45:14Z",
-      "fullName": "oracle-devrel/oracle-ai-developer-hub"
+      "name": "zooza-mcp-server",
+      "url": "https://github.com/zooza-dev/zooza-mcp-server",
+      "description": "MCP server for Zooza — natural language class scheduling, attendance tracking, and booking management for dance schools, language academies, swim schools, sports clubs, and activity franchises. Works with Claude and ChatGPT.",
+      "language": "TypeScript",
+      "stars": 6,
+      "updatedAt": "2026-12-29T09:29:12Z",
+      "fullName": "zooza-dev/zooza-mcp-server"
     },
     {
       "name": "lab",
@@ -54,170 +45,179 @@
       "description": "research & development",
       "language": "Python",
       "stars": 303,
-      "updatedAt": "2026-12-28T09:45:04Z",
+      "updatedAt": "2026-12-29T09:29:10Z",
       "fullName": "hongbo-miao/lab"
     },
     {
-      "name": "OpenAutark",
-      "url": "https://github.com/teydra/OpenAutark",
-      "description": "Open-source AI team on your PC. A manager delegates to specialist agents that work in parallel, use your apps, and report back. Bring your own models.",
-      "language": "TypeScript",
-      "stars": 64,
-      "updatedAt": "2026-12-28T09:45:01Z",
-      "fullName": "teydra/OpenAutark"
-    },
-    {
-      "name": "vpn-tizi-fanqiang",
-      "url": "https://github.com/zhaoyang51/vpn-tizi-fanqiang",
-      "description": "2026 免费VPN梯子翻墙 科研翻墙 科学上网翻墙 高性价比机场翻墙 代理魔法 推荐 | 纯净防风控、家宽（Gemini/Claude Code/Antigravity/Codex GPT、跨境电商、运营） & 全网最便宜",
-      "language": "Open source",
-      "stars": 716,
-      "updatedAt": "2026-12-28T09:44:59Z",
-      "fullName": "zhaoyang51/vpn-tizi-fanqiang"
-    },
-    {
-      "name": "anonde",
-      "url": "https://github.com/anonde-io/anonde",
-      "description": "Local-first PII anonymization and de-anonymization in Go. Multilingual via GLiNER NER, Multiple recognizers. Self-host runs as a single binary that never leaves your network.",
-      "language": "Go",
+      "name": "CoursIA",
+      "url": "https://github.com/jsboige/CoursIA",
+      "description": "Dépôt contenant les ressources et TPs d'un cours en IA en Python, C#, Rust et en Lean4",
+      "language": "Jupyter Notebook",
       "stars": 21,
-      "updatedAt": "2026-12-28T09:44:57Z",
-      "fullName": "anonde-io/anonde"
+      "updatedAt": "2026-12-29T09:29:07Z",
+      "fullName": "jsboige/CoursIA"
     },
     {
-      "name": "cs249r_book",
-      "url": "https://github.com/harvard-edge/cs249r_book",
-      "description": "Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai",
-      "language": "Python",
-      "stars": 30703,
-      "updatedAt": "2026-12-28T09:44:46Z",
-      "fullName": "harvard-edge/cs249r_book"
-    },
-    {
-      "name": "Awesome-Jailbreak-on-LLMs",
-      "url": "https://github.com/yueliu1999/Awesome-Jailbreak-on-LLMs",
-      "description": "Awesome-Jailbreak-on-LLMs is a collection of state-of-the-art, novel, exciting jailbreak methods on LLMs. It contains papers, codes, datasets, evaluations, and analyses.",
-      "language": "Open source",
-      "stars": 2109,
-      "updatedAt": "2026-12-28T09:44:37Z",
-      "fullName": "yueliu1999/Awesome-Jailbreak-on-LLMs"
-    },
-    {
-      "name": "gortex",
-      "url": "https://github.com/zzet/gortex",
-      "description": "Fast code graph and code intelligence with real-time updates. Connect code, infrastructure, docs across multiple repositories and worktrees. One local daemon serves Claude Code, Codex, Cursor, and 18 more agents at once: exact source, callers and blast radius ",
+      "name": "PiG",
+      "url": "https://github.com/Pi-in-Go/PiG",
+      "description": "PiG (Pi in Go) is a faithful Go port of upstream Pi, the TypeScript codebase behind the Pi coding agent. It is a parity-bound translation, not a rewrite: upstream behavior is the contract, and Go is the implementation language.",
       "language": "Go",
-      "stars": 3077,
-      "updatedAt": "2026-12-28T09:44:31Z",
-      "fullName": "zzet/gortex"
+      "stars": 999,
+      "updatedAt": "2026-12-29T09:29:02Z",
+      "fullName": "Pi-in-Go/PiG"
     },
     {
-      "name": "Sentient",
-      "url": "https://github.com/existence-master/Sentient",
-      "description": "Your personal AI assistant, running on your own computer. Long-running tasks, real memory, proactive help, voice, phones and smart glasses. Any model, local or cloud. No account.",
+      "name": "hive",
+      "url": "https://github.com/hivecommons/hive",
+      "description": "AI agent orchestration for open and closed source — a fully customizable fleet of AI agents covering every level of project maintenance, from brainstorming to full autonomy",
+      "language": "Go",
+      "stars": 110,
+      "updatedAt": "2026-12-29T09:29:02Z",
+      "fullName": "hivecommons/hive"
+    },
+    {
+      "name": "semantic-router",
+      "url": "https://github.com/vllm-project/semantic-router",
+      "description": "An open, programmable decision layer for models and compute.",
+      "language": "Go",
+      "stars": 7006,
+      "updatedAt": "2026-12-29T09:29:01Z",
+      "fullName": "vllm-project/semantic-router"
+    },
+    {
+      "name": "vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
       "language": "Python",
-      "stars": 760,
-      "updatedAt": "2026-12-28T09:44:29Z",
-      "fullName": "existence-master/Sentient"
+      "stars": 99816,
+      "updatedAt": "2026-12-29T09:28:58Z",
+      "fullName": "vllm-project/vllm"
     },
     {
-      "name": "gaia-skill-tree",
-      "url": "https://github.com/gaia-research/gaia-skill-tree",
-      "description": "Gaia is a living, open registry of every AI agent skill — structured as a leveling skill graph. Live site: https://gaiaskilltree.com/",
-      "language": "Python",
-      "stars": 23,
-      "updatedAt": "2026-12-28T09:44:03Z",
-      "fullName": "gaia-research/gaia-skill-tree"
-    },
-    {
-      "name": "spiceai",
-      "url": "https://github.com/spiceai/spiceai",
-      "description": "Add a real-time analytics node to your operational database. Spice is a portable, accelerated SQL query, search, and LLM-inference engine in Rust for data-grounded AI apps and agents.",
-      "language": "Rust",
-      "stars": 3149,
-      "updatedAt": "2026-12-28T09:43:54Z",
-      "fullName": "spiceai/spiceai"
-    },
-    {
-      "name": "awesome-mcp-servers",
-      "url": "https://github.com/Sagargupta16/awesome-mcp-servers",
-      "description": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
-      "language": "Python",
-      "stars": 1019,
-      "updatedAt": "2026-12-28T09:43:48Z",
-      "fullName": "Sagargupta16/awesome-mcp-servers"
-    },
-    {
-      "name": "awesome-tools",
-      "url": "https://github.com/jattanjie21/awesome-tools",
-      "description": "Essential open source software and AI tools for building faster. No fluff, just tools that solve real problems.",
-      "language": "JavaScript",
-      "stars": 6,
-      "updatedAt": "2026-12-28T09:43:35Z",
-      "fullName": "jattanjie21/awesome-tools"
-    },
-    {
-      "name": "PraisonAI",
-      "url": "https://github.com/MervinPraison/PraisonAI",
-      "description": "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on your own computer.",
-      "language": "Python",
-      "stars": 10637,
-      "updatedAt": "2026-12-28T09:43:27Z",
-      "fullName": "MervinPraison/PraisonAI"
-    },
-    {
-      "name": "GothicAI",
-      "url": "https://github.com/kaifaty/GothicAI",
-      "description": "AI NPCs and voice dialogue for Gothic II: Night of the Raven. Open-source LLM integration on OpenGothic.",
+      "name": "WasmEdge",
+      "url": "https://github.com/WasmEdge/WasmEdge",
+      "description": "WasmEdge is a lightweight, high-performance, and extensible WebAssembly runtime for cloud native, edge, and decentralized applications. It powers serverless apps, embedded functions, microservices, smart contracts, and IoT devices.",
       "language": "C++",
-      "stars": 31,
-      "updatedAt": "2026-12-28T09:43:22Z",
-      "fullName": "kaifaty/GothicAI"
+      "stars": 10904,
+      "updatedAt": "2026-12-29T09:28:45Z",
+      "fullName": "WasmEdge/WasmEdge"
     },
     {
-      "name": "Corvid-lang",
-      "url": "https://github.com/Micrurus-Ai/Corvid-lang",
-      "description": "Build the whole app in one language. Interface, backend, database and AI.",
-      "language": "Rust",
-      "stars": 258,
-      "updatedAt": "2026-12-28T09:42:48Z",
-      "fullName": "Micrurus-Ai/Corvid-lang"
-    },
-    {
-      "name": "magpie",
-      "url": "https://github.com/yetone/magpie",
-      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-      "language": "Go",
-      "stars": 52975,
-      "updatedAt": "2026-12-28T09:42:43Z",
-      "fullName": "yetone/magpie"
-    },
-    {
-      "name": "nautilus_trader",
-      "url": "https://github.com/nautechsystems/nautilus_trader",
-      "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
-      "language": "Rust",
-      "stars": 32919,
-      "updatedAt": "2026-12-28T09:42:30Z",
-      "fullName": "nautechsystems/nautilus_trader"
-    },
-    {
-      "name": "nightskill",
-      "url": "https://github.com/melih-unsal/nightskill",
-      "description": "Your AI does the job once. After that, it's one command, no model, $0. Turns web and desktop apps, even ones with no API, into tested MCP tools and skills for Claude Code, Codex, OpenClaw or any MCP client.",
+      "name": "Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 87,
-      "updatedAt": "2026-12-28T09:42:28Z",
-      "fullName": "melih-unsal/nightskill"
+      "stars": 29030,
+      "updatedAt": "2026-12-29T09:28:09Z",
+      "fullName": "BitterSecurity/Decepticon"
     },
     {
-      "name": "frai",
-      "url": "https://github.com/sebuzdugan/frai",
-      "description": "Does your AI agent keep its promises? Test it, sign the result, let your buyer check it.",
-      "language": "JavaScript",
-      "stars": 54,
-      "updatedAt": "2026-12-28T09:42:28Z",
-      "fullName": "sebuzdugan/frai"
+      "name": "sail",
+      "url": "https://github.com/lakehq/sail",
+      "description": "Drop-in Apache Spark replacement written in Rust, unifying batch processing, stream processing, and compute-intensive AI workloads.",
+      "language": "Rust",
+      "stars": 3593,
+      "updatedAt": "2026-12-29T09:28:09Z",
+      "fullName": "lakehq/sail"
+    },
+    {
+      "name": "Yo",
+      "url": "https://github.com/shd101wyy/Yo",
+      "description": "Yo (柚) - A programming language that's LLM-friendly to write and human-friendly to read",
+      "language": "Python",
+      "stars": 46,
+      "updatedAt": "2026-12-29T09:28:07Z",
+      "fullName": "shd101wyy/Yo"
+    },
+    {
+      "name": "AReno",
+      "url": "https://github.com/inclusionAI/AReno",
+      "description": "An easy-to-use, fast toolkit to scale up RL post-training on a single node.",
+      "language": "Python",
+      "stars": 502,
+      "updatedAt": "2026-12-29T09:27:55Z",
+      "fullName": "inclusionAI/AReno"
+    },
+    {
+      "name": "gufo",
+      "url": "https://github.com/gufo-org/gufo",
+      "description": "The open-source AI engine for AMD Ryzen AI: Strix Halo, Gorgon Halo, Strix Point and Gorgon Point, 32 to 192 GiB. Text, embedding, speech, image, video and music models in one binary, with OpenAI-compatible APIs, caching for coding agents and model extensions.",
+      "language": "C++",
+      "stars": 1864,
+      "updatedAt": "2026-12-29T09:27:46Z",
+      "fullName": "gufo-org/gufo"
+    },
+    {
+      "name": "LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langfl",
+      "language": "Python",
+      "stars": 27795,
+      "updatedAt": "2026-12-29T09:27:36Z",
+      "fullName": "langbot-app/LangBot"
+    },
+    {
+      "name": "vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "language": "Python",
+      "stars": 3608,
+      "updatedAt": "2026-12-29T09:27:36Z",
+      "fullName": "vllm-project/vllm-ascend"
+    },
+    {
+      "name": "ontosmith",
+      "url": "https://github.com/Dongbumlee/ontosmith",
+      "description": "A decision-model-based ontology & knowledge-graph builder — builds governed knowledge graphs from your documents, every fact gated and traceable to its evidence.",
+      "language": "Python",
+      "stars": 363,
+      "updatedAt": "2026-12-29T09:27:35Z",
+      "fullName": "Dongbumlee/ontosmith"
+    },
+    {
+      "name": "vok",
+      "url": "https://github.com/vok-sh/vok",
+      "description": "Zero-Python local LLM & multimodal (video/image/audio/3D) inference engine + self-hosted LLVM compiler (TypeScript syntax, 984 KiB static binaries, VokDB, live web apps). Apache-2.0.",
+      "language": "TypeScript",
+      "stars": 44,
+      "updatedAt": "2026-12-29T09:27:28Z",
+      "fullName": "vok-sh/vok"
+    },
+    {
+      "name": "LongMemory",
+      "url": "https://github.com/CaviraOSS/LongMemory",
+      "description": "Local persistent memory store for LLM applications including claude desktop, github copilot, codex, antigravity, etc.",
+      "language": "TypeScript",
+      "stars": 4660,
+      "updatedAt": "2026-12-29T09:27:25Z",
+      "fullName": "CaviraOSS/LongMemory"
+    },
+    {
+      "name": "xyne-spaces",
+      "url": "https://github.com/juspay/xyne-spaces",
+      "description": "The AI Org-OS — a collaborative platform for humans and agents. Explore: https://spaces.xyne.ai",
+      "language": "TypeScript",
+      "stars": 947,
+      "updatedAt": "2026-12-29T09:27:19Z",
+      "fullName": "juspay/xyne-spaces"
+    },
+    {
+      "name": "openeverest",
+      "url": "https://github.com/openeverest/openeverest",
+      "description": "OpenEverest is an open-source platform for automated database, storage and LLMs provisioning and management. It supports multiple technologies and can be hosted on any Kubernetes infrastructure, in the cloud or on-premises.",
+      "language": "Go",
+      "stars": 1027,
+      "updatedAt": "2026-12-29T09:27:07Z",
+      "fullName": "openeverest/openeverest"
+    },
+    {
+      "name": "kvcached",
+      "url": "https://github.com/ovg-project/kvcached",
+      "description": "Virtualized Elastic KV Cache for Dynamic GPU Sharing and Beyond",
+      "language": "Python",
+      "stars": 2013,
+      "updatedAt": "2026-12-29T09:26:37Z",
+      "fullName": "ovg-project/kvcached"
     }
   ]
 }
