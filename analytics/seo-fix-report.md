@@ -1,10 +1,20 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-29T07:20:56.056022+00:00.
+Generated from the latest analytics snapshot: 2026-12-29T20:07:36.401117+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
 ## Priority pages
+### /2026/03/hidden-android-features-most-users-dont.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: 2026/03/hidden android features most users dont.html | Laxm…
+- Current description: Missing
+- Recommended description: Learn about 2026/03/hidden android features most users dont.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: 2026/03/hidden android features most users dont.html
+- Top queries: No page-query rows
+
 ### /Drumkit/ — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -55,6 +65,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: 2023/01/how to extract youtube video title.html
 - Top queries: No page-query rows
 
+### /p/link-shortner-generator.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/link shortner generator.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/link shortner generator.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/link shortner generator.html
+- Top queries: No page-query rows
+
 ### /2023/12/download-nepali-and-english-cursive-font.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -85,16 +105,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: p/disclaimer.html
 - Top queries: No page-query rows
 
-### /p/link-shortner-generator.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/link shortner generator.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/link shortner generator.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/link shortner generator.html
-- Top queries: No page-query rows
-
 ### /2025/01/25-trusted-sites-that-pay-in-usd-for.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -123,6 +133,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about p/about.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: p/about.html
+- Top queries: No page-query rows
+
+### /p/privacy-policy.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/privacy policy.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/privacy policy.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/privacy policy.html
 - Top queries: No page-query rows
 
 ### /p/terms-and-conditions.html — SEO score 0/100
@@ -173,16 +193,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about p/cookies policy.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: p/cookies policy.html
-- Top queries: No page-query rows
-
-### /p/privacy-policy.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/privacy policy.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/privacy policy.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/privacy policy.html
 - Top queries: No page-query rows
 
 ### /p/sitemap.html — SEO score 0/100
@@ -1725,6 +1735,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: mobile price in nepal/phones/apple iphone 16e 128gb
 - Top queries: No page-query rows
 
+### /mobile-price-in-nepal/phones/honor-x6d-5g-4gb-128gb/ — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: mobile price in nepal/phones/honor x6d 5g 4gb 128gb | Laxma…
+- Current description: Missing
+- Recommended description: Learn about mobile price in nepal/phones/honor x6d 5g 4gb 128gb with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: mobile price in nepal/phones/honor x6d 5g 4gb 128gb
+- Top queries: No page-query rows
+
 ### /mobile-price-in-nepal/phones/honor-x9d-8gb-256gb/ — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2113,6 +2133,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: This page has moved.  Continue here .
 - Recommended description: Learn about Privacy policy — Laxman Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Privacy policy — Laxman Nepal
+- Top queries: No page-query rows
+
+### /youtube-tools/archive/ai-powered-youtube-seo-deep-analyzer.html — SEO score 40/100
+- Issues: Title length 62, Description length 47, Noindex, Thin content (126 words)
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: AI YouTube SEO Analyzer — Free YouTube SEO Tool | Laxman Nepal
+- Recommended title: AI-Powered YouTube SEO Deep Analyzer | Laxman Nepal
+- Current description: Running AI analysis and deep data processing...
+- Recommended description: Learn about AI-Powered YouTube SEO Deep Analyzer with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: AI-Powered YouTube SEO Deep Analyzer
 - Top queries: No page-query rows
 
 ### /youtube-tools/archive/youtube-nepal-trend-explorer.html — SEO score 40/100
@@ -3173,16 +3203,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Reclaim your privacy and ownership in a world of proprietary algorithms.
 - Recommended description: Learn about Breaking Free: The Ultimate Guide to Open-Source Music Streaming in 2024 with practical steps, useful tips and clear guidance from Laxman Nepa…
 - Recommended H1: Breaking Free: The Ultimate Guide to Open-Source Music Streaming in 2…
-- Top queries: No page-query rows
-
-### /2026/03/hidden-android-features-most-users-dont.html — SEO score 85/100
-- Issues: Title length 62
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Hidden Android Features Most Users Don’t Know (Complete Guide)
-- Recommended title: Hidden Android Features Most Users Don’t Know (Complete Gui…
-- Current description: Hidden Android Features Most Users Don’t Know (Complete Guide) — practical tools, tutorials and digital resources from Laxman Nepal.
-- Recommended description: Learn about Hidden Android Features Most Users Don’t Know (Complete Guide) with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Hidden Android Features Most Users Don’t Know (Complete Guide)
 - Top queries: No page-query rows
 
 ### /2026/03/nepse.html — SEO score 85/100
@@ -6355,6 +6375,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Laxman Nepal.
 - Top queries: No page-query rows
 
+### /2025/11/youtube-thumbnail-downloader.html — SEO score 85/100
+- Issues: Noindex
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Advanced YouTube Thumbnail Generator
+- Recommended title: Advanced YouTube Thumbnail Generator | Laxman Nepal
+- Current description: Extract ultra high-quality thumbnails from any YouTube video with auto-fetch and multiple quality options
+- Recommended description: Learn about Advanced YouTube Thumbnail Generator with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Advanced YouTube Thumbnail Generator
+- Top queries: No page-query rows
+
 ### /2025/11/youtube-video-title-description-tag.html — SEO score 85/100
 - Issues: Noindex
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -6375,6 +6405,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Blogs & Tutorials
 - Top queries: No page-query rows
 
+### /news/status/ — SEO score 85/100
+- Issues: Noindex
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: समाचार फिड स्थिति — Laxman Nepal | Laxman Nepal
+- Recommended title: समाचार फिड स्थिति | Laxman Nepal
+- Current description: स्वचालित समाचार फिडको अद्यावधिक समय, स्रोत स्थिति, समाचार संख्या र तस्बिर उपलब्धताको विवरण।
+- Recommended description: Learn about समाचार फिड स्थिति with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: समाचार फिड स्थिति
+- Top queries: No page-query rows
+
 ### /2025/11/youtube-channel-info-extractor.html — SEO score 85/100
 - Issues: Noindex
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -6383,16 +6423,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: '); background-size: cover; background-position: center; } .channel-info { padding: 0 2rem 2rem; margin-top: -60px; position: relative; z-index: 1; } .channel-a
 - Recommended description: Learn about Enhanced YouTube Channel Analytics with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Enhanced YouTube Channel Analytics
-- Top queries: No page-query rows
-
-### /2025/11/youtube-thumbnail-downloader.html — SEO score 85/100
-- Issues: Noindex
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Advanced YouTube Thumbnail Generator
-- Recommended title: Advanced YouTube Thumbnail Generator | Laxman Nepal
-- Current description: Extract ultra high-quality thumbnails from any YouTube video with auto-fetch and multiple quality options
-- Recommended description: Learn about Advanced YouTube Thumbnail Generator with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Advanced YouTube Thumbnail Generator
 - Top queries: No page-query rows
 
 ### /2026/02/laxman-nepal-youtube-thumbnail.html — SEO score 85/100
@@ -6405,16 +6435,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: YouTube Thumbnail Downloader
 - Top queries: No page-query rows
 
-### /news/status/ — SEO score 85/100
-- Issues: Noindex
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: समाचार फिड स्थिति — Laxman Nepal | Laxman Nepal
-- Recommended title: समाचार फिड स्थिति | Laxman Nepal
-- Current description: स्वचालित समाचार फिडको अद्यावधिक समय, स्रोत स्थिति, समाचार संख्या र तस्बिर उपलब्धताको विवरण।
-- Recommended description: Learn about समाचार फिड स्थिति with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: समाचार फिड स्थिति
-- Top queries: No page-query rows
-
 ### /2026/02/youtube-tag-generator.html — SEO score 85/100
 - Issues: Noindex
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -6423,6 +6443,26 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Boost your videos and blogs on LaxmanNepal.com.np. Generate optimized tags from YouTube & Google instantly.
 - Recommended description: Learn about Rapid Tags Generator with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Rapid Tags Generator
+- Top queries: No page-query rows
+
+### /youtube-tools/archive/laxman-nepal-youtube-thumbnail.html — SEO score 85/100
+- Issues: Noindex
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Laxman Nepal - YouTube Thumbnail Downloader
+- Recommended title: YouTube Thumbnail Downloader | Laxman Nepal
+- Current description: Extract high-quality thumbnails from any YouTube video instantly. Supports 4K, HD (1080p), and SD.
+- Recommended description: Learn about YouTube Thumbnail Downloader with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: YouTube Thumbnail Downloader
+- Top queries: No page-query rows
+
+### /youtube-tools/archive/youtube-thuwembnail-downloader.html — SEO score 85/100
+- Issues: Noindex
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Advanced YouTube Thumbnail Generator
+- Recommended title: Advanced YouTube Thumbnail Generator | Laxman Nepal
+- Current description: Extract ultra high-quality thumbnails from any YouTube video with auto-fetch and multiple quality options
+- Recommended description: Learn about Advanced YouTube Thumbnail Generator with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Advanced YouTube Thumbnail Generator
 - Top queries: No page-query rows
 
 ### /tech-news/how-to-free-up-whatsapp-storage/index.html — SEO score 85/100
@@ -6445,16 +6485,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: How to Take a Screenshot in Windows 11: Every Easy Method
 - Top queries: No page-query rows
 
-### /youtube-tools/archive/laxman-nepal-youtube-thumbnail.html — SEO score 85/100
-- Issues: Noindex
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Laxman Nepal - YouTube Thumbnail Downloader
-- Recommended title: YouTube Thumbnail Downloader | Laxman Nepal
-- Current description: Extract high-quality thumbnails from any YouTube video instantly. Supports 4K, HD (1080p), and SD.
-- Recommended description: Learn about YouTube Thumbnail Downloader with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: YouTube Thumbnail Downloader
-- Top queries: No page-query rows
-
 ### /youtube-tools/archive/youtube-channel-info-extractor.html — SEO score 85/100
 - Issues: Noindex
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -6473,16 +6503,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Boost your videos and blogs on LaxmanNepal.com.np. Generate optimized tags from YouTube & Google instantly.
 - Recommended description: Learn about Rapid Tags Generator with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Rapid Tags Generator
-- Top queries: No page-query rows
-
-### /youtube-tools/archive/youtube-thuwembnail-downloader.html — SEO score 85/100
-- Issues: Noindex
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Advanced YouTube Thumbnail Generator
-- Recommended title: Advanced YouTube Thumbnail Generator | Laxman Nepal
-- Current description: Extract ultra high-quality thumbnails from any YouTube video with auto-fetch and multiple quality options
-- Recommended description: Learn about Advanced YouTube Thumbnail Generator with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Advanced YouTube Thumbnail Generator
 - Top queries: No page-query rows
 
 ### /youtube-tools/archive/youtube-video-title-description-tag.html — SEO score 85/100
