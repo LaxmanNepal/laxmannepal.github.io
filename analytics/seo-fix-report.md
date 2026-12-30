@@ -1,6 +1,6 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-30T06:44:49.004596+00:00.
+Generated from the latest analytics snapshot: 2026-12-30T19:42:39.793189+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
@@ -785,6 +785,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: jobs/roster of field technicians for nwash data collection and verifi…
 - Top queries: No page-query rows
 
+### /mobile-price-in-nepal/phones/oneplus-nord-ce-6-5g-8gb-256gb/ — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: mobile price in nepal/phones/oneplus nord ce 6 5g 8gb 256gb…
+- Current description: Missing
+- Recommended description: Learn about mobile price in nepal/phones/oneplus nord ce 6 5g 8gb 256gb with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: mobile price in nepal/phones/oneplus nord ce 6 5g 8gb 256gb
+- Top queries: No page-query rows
+
 ### /mobile-price-in-nepal/phones/samsung-galaxy-a25-5g-black-128gb-8gb-128gb/ — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -793,6 +803,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about mobile price in nepal/phones/samsung galaxy a25 5g black 128gb 8gb 128gb with practical steps, useful tips and clear guidance from Laxman Nepa…
 - Recommended H1: mobile price in nepal/phones/samsung galaxy a25 5g black 128gb 8gb 12…
+- Top queries: No page-query rows
+
+### /mobile-price-in-nepal/phones/samsung-galaxy-a25-5g-black-256gb-8gb-256gb/ — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: mobile price in nepal/phones/samsung galaxy a25 5g black 25…
+- Current description: Missing
+- Recommended description: Learn about mobile price in nepal/phones/samsung galaxy a25 5g black 256gb 8gb 256gb with practical steps, useful tips and clear guidance from Laxman Nepa…
+- Recommended H1: mobile price in nepal/phones/samsung galaxy a25 5g black 256gb 8gb 25…
 - Top queries: No page-query rows
 
 ### /mobile-price-in-nepal/phones/vivo-v60-lite-5g-12gb-256gb/ — SEO score 0/100
@@ -2165,6 +2185,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Apps & Tools
 - Top queries: No page-query rows
 
+### /githubdroid/app.html — SEO score 55/100
+- Issues: Title length 25, Description length 12, Thin content (95 words)
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: App details — GitHubDroid
+- Recommended title: App details — GitHubDroid | Laxman Nepal
+- Current description: Loading app…
+- Recommended description: Learn about App details — GitHubDroid with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: App details — GitHubDroid
+- Top queries: No page-query rows
+
 ### /laptop-price-in-nepal/laptops/ — SEO score 55/100
 - Issues: Title length 22, Description length 45, Thin content (86 words)
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2293,16 +2323,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Design professional social graphics instantly.
 - Recommended description: Learn about SocialPoster Pro with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: SocialPoster Pro
-- Top queries: No page-query rows
-
-### /2026/07/youtube-channel-analytics-pro.html — SEO score 55/100
-- Issues: Description length 51, Noindex, Thin content (97 words)
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: YouTube Channel Analytics | Laxman Nepal
-- Recommended title: YouTube Channel Analytics | Laxman Nepal | Laxman Nepal
-- Current description: This page has moved to  YouTube Channel Analytics .
-- Recommended description: Learn about YouTube Channel Analytics | Laxman Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: YouTube Channel Analytics | Laxman Nepal
 - Top queries: No page-query rows
 
 ### /youtube-tools/archive/youtube-hashtag-extractor.html — SEO score 55/100
@@ -2745,6 +2765,26 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Nepali Tools
 - Top queries: No page-query rows
 
+### /user.html — SEO score 70/100
+- Issues: Description length 23, Thin content (92 words)
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Developer Profile | GitHubDroid
+- Recommended title: Developer | Laxman Nepal
+- Current description: Public Android projects
+- Recommended description: Learn about Developer with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Developer
+- Top queries: No page-query rows
+
+### /user/laxmannepal/ — SEO score 70/100
+- Issues: Description length 56, Thin content (105 words)
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Laxman Nepal — App Catalogue | GitHubDroid
+- Recommended title: Laxman Nepal | Laxman Nepal
+- Current description: Browse Android apps and games published by Laxman Nepal.
+- Recommended description: Learn about Laxman Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Laxman Nepal
+- Top queries: No page-query rows
+
 ### /youtube-video-seo-analyzer.html — SEO score 70/100
 - Issues: Title length 65, Thin content (124 words)
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2815,16 +2855,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Hidden Open-Source Android Apps — GitHub Explorer
 - Top queries: No page-query rows
 
-### /2025/11/youtube-video-seo-analyzer.html — SEO score 70/100
-- Issues: Noindex, Thin content (126 words)
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Advanced YouTube Video SEO Analyzer
-- Recommended title: Advanced YouTube Video SEO Analyzer | Laxman Nepal
-- Current description: Fetching data from YouTube API and generating comprehensive analysis...
-- Recommended description: Learn about Advanced YouTube Video SEO Analyzer with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Advanced YouTube Video SEO Analyzer
-- Top queries: No page-query rows
-
 ### /2025/11/youtube-channel-id-finder-analytics.html — SEO score 70/100
 - Issues: Title length 25, Noindex
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2835,16 +2865,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: YouTube Channel Analytics
 - Top queries: No page-query rows
 
-### /2025/11/youtube-hashtag-extractor.html — SEO score 70/100
-- Issues: Title length 25, Noindex
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: YouTube Hashtag Extractor
-- Recommended title: YouTube Hashtag Extractor | Laxman Nepal
-- Current description: Enter a YouTube video URL to extract all hashtags used in the video description.
-- Recommended description: Learn about YouTube Hashtag Extractor with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: YouTube Hashtag Extractor
-- Top queries: No page-query rows
-
 ### /2025/11/youtube-video-analytics.html — SEO score 70/100
 - Issues: Description length 59, Noindex
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2853,6 +2873,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Get detailed insights about any YouTube video for your blog
 - Recommended description: Learn about YouTube Video Analytics with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: YouTube Video Analytics
+- Top queries: No page-query rows
+
+### /2025/11/youtube-video-seo-analyzer.html — SEO score 70/100
+- Issues: Noindex, Thin content (126 words)
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Advanced YouTube Video SEO Analyzer
+- Recommended title: Advanced YouTube Video SEO Analyzer | Laxman Nepal
+- Current description: Fetching data from YouTube API and generating comprehensive analysis...
+- Recommended description: Learn about Advanced YouTube Video SEO Analyzer with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Advanced YouTube Video SEO Analyzer
 - Top queries: No page-query rows
 
 ### /2025/12/strong-password-generator.html — SEO score 70/100
@@ -2895,14 +2925,14 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: YouTube Channel Analytics
 - Top queries: No page-query rows
 
-### /2025/11/youtube-tag-extractor.html — SEO score 70/100
-- Issues: Description length 22, Noindex
+### /2025/11/youtube-hashtag-extractor.html — SEO score 70/100
+- Issues: Title length 25, Noindex
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Advanced YouTube Tag Extractor
-- Recommended title: Advanced YouTube Tag Extractor | Laxman Nepal
-- Current description: Fetching video tags...
-- Recommended description: Learn about Advanced YouTube Tag Extractor with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Advanced YouTube Tag Extractor
+- Current title: YouTube Hashtag Extractor
+- Recommended title: YouTube Hashtag Extractor | Laxman Nepal
+- Current description: Enter a YouTube video URL to extract all hashtags used in the video description.
+- Recommended description: Learn about YouTube Hashtag Extractor with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: YouTube Hashtag Extractor
 - Top queries: No page-query rows
 
 ### /2025/11/youtube-trending-keywords.html — SEO score 70/100
@@ -3343,6 +3373,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Explore Tools from Laxman Nepal.
 - Recommended description: Learn about Tools with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Tools
+- Top queries: No page-query rows
+
+### /githubdroid/ — SEO score 85/100
+- Issues: Thin content (137 words)
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: GitHubDroid — Android App Catalogue | Laxman Nepal
+- Recommended title: Apps & games | Laxman Nepal
+- Current description: Discover Android apps and games. Browse by category and open app details with direct APK downloads.
+- Recommended description: Learn about Apps & games with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Apps & games
 - Top queries: No page-query rows
 
 ### /gold-price-history-nepal/ — SEO score 85/100
@@ -6385,16 +6425,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Advanced YouTube Thumbnail Generator
 - Top queries: No page-query rows
 
-### /2025/11/youtube-video-title-description-tag.html — SEO score 85/100
-- Issues: Noindex
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: YouTube Content Suite - Complete Toolkit
-- Recommended title: YouTube Content Suite | Laxman Nepal
-- Current description: Your all-in-one toolkit for creating optimized YouTube content - generate titles, descriptions, tags, thumbnail prompts, and SEO recommendations.
-- Recommended description: Learn about YouTube Content Suite with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: YouTube Content Suite
-- Top queries: No page-query rows
-
 ### /blogs/index.html — SEO score 85/100
 - Issues: Thin content (101 words)
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -6425,6 +6455,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Enhanced YouTube Channel Analytics
 - Top queries: No page-query rows
 
+### /2025/11/youtube-video-title-description-tag.html — SEO score 85/100
+- Issues: Noindex
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: YouTube Content Suite - Complete Toolkit
+- Recommended title: YouTube Content Suite | Laxman Nepal
+- Current description: Your all-in-one toolkit for creating optimized YouTube content - generate titles, descriptions, tags, thumbnail prompts, and SEO recommendations.
+- Recommended description: Learn about YouTube Content Suite with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: YouTube Content Suite
+- Top queries: No page-query rows
+
 ### /2026/02/laxman-nepal-youtube-thumbnail.html — SEO score 85/100
 - Issues: Noindex
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -6445,26 +6485,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Rapid Tags Generator
 - Top queries: No page-query rows
 
-### /youtube-tools/archive/laxman-nepal-youtube-thumbnail.html — SEO score 85/100
-- Issues: Noindex
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Laxman Nepal - YouTube Thumbnail Downloader
-- Recommended title: YouTube Thumbnail Downloader | Laxman Nepal
-- Current description: Extract high-quality thumbnails from any YouTube video instantly. Supports 4K, HD (1080p), and SD.
-- Recommended description: Learn about YouTube Thumbnail Downloader with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: YouTube Thumbnail Downloader
-- Top queries: No page-query rows
-
-### /youtube-tools/archive/youtube-thuwembnail-downloader.html — SEO score 85/100
-- Issues: Noindex
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Advanced YouTube Thumbnail Generator
-- Recommended title: Advanced YouTube Thumbnail Generator | Laxman Nepal
-- Current description: Extract ultra high-quality thumbnails from any YouTube video with auto-fetch and multiple quality options
-- Recommended description: Learn about Advanced YouTube Thumbnail Generator with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Advanced YouTube Thumbnail Generator
-- Top queries: No page-query rows
-
 ### /tech-news/how-to-free-up-whatsapp-storage/index.html — SEO score 85/100
 - Issues: Title length 64
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -6483,6 +6503,26 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Learn the fastest Windows 11 screenshot methods for the full screen, a single window and a selected area.
 - Recommended description: Learn about How to Take a Screenshot in Windows 11: Every Easy Method with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: How to Take a Screenshot in Windows 11: Every Easy Method
+- Top queries: No page-query rows
+
+### /youtube-tools/archive/laxman-nepal-youtube-thumbnail.html — SEO score 85/100
+- Issues: Noindex
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Laxman Nepal - YouTube Thumbnail Downloader
+- Recommended title: YouTube Thumbnail Downloader | Laxman Nepal
+- Current description: Extract high-quality thumbnails from any YouTube video instantly. Supports 4K, HD (1080p), and SD.
+- Recommended description: Learn about YouTube Thumbnail Downloader with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: YouTube Thumbnail Downloader
+- Top queries: No page-query rows
+
+### /youtube-tools/archive/youtube-thuwembnail-downloader.html — SEO score 85/100
+- Issues: Noindex
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Advanced YouTube Thumbnail Generator
+- Recommended title: Advanced YouTube Thumbnail Generator | Laxman Nepal
+- Current description: Extract ultra high-quality thumbnails from any YouTube video with auto-fetch and multiple quality options
+- Recommended description: Learn about Advanced YouTube Thumbnail Generator with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Advanced YouTube Thumbnail Generator
 - Top queries: No page-query rows
 
 ### /youtube-tools/archive/youtube-channel-info-extractor.html — SEO score 85/100
