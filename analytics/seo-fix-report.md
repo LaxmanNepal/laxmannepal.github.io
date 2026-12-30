@@ -1,20 +1,10 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-29T20:07:36.401117+00:00.
+Generated from the latest analytics snapshot: 2026-12-30T06:44:49.004596+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
 ## Priority pages
-### /2026/03/hidden-android-features-most-users-dont.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: 2026/03/hidden android features most users dont.html | Laxm…
-- Current description: Missing
-- Recommended description: Learn about 2026/03/hidden android features most users dont.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: 2026/03/hidden android features most users dont.html
-- Top queries: No page-query rows
-
 ### /Drumkit/ — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -3203,6 +3193,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Reclaim your privacy and ownership in a world of proprietary algorithms.
 - Recommended description: Learn about Breaking Free: The Ultimate Guide to Open-Source Music Streaming in 2024 with practical steps, useful tips and clear guidance from Laxman Nepa…
 - Recommended H1: Breaking Free: The Ultimate Guide to Open-Source Music Streaming in 2…
+- Top queries: No page-query rows
+
+### /2026/03/hidden-android-features-most-users-dont.html — SEO score 85/100
+- Issues: Title length 62
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Hidden Android Features Most Users Don’t Know (Complete Guide)
+- Recommended title: Hidden Android Features Most Users Don’t Know (Complete Gui…
+- Current description: Hidden Android Features Most Users Don’t Know (Complete Guide) — practical tools, tutorials and digital resources from Laxman Nepal.
+- Recommended description: Learn about Hidden Android Features Most Users Don’t Know (Complete Guide) with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Hidden Android Features Most Users Don’t Know (Complete Guide)
 - Top queries: No page-query rows
 
 ### /2026/03/nepse.html — SEO score 85/100
