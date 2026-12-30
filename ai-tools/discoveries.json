@@ -1,70 +1,61 @@
 {
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "source": "GitHub public repository search",
   "count": 24,
   "tools": [
     {
-      "name": "abi",
-      "url": "https://github.com/jupyter-naas/abi",
-      "description": "Open AI Operating System",
+      "name": "AgentPitch",
+      "url": "https://github.com/gangtao/AgentPitch",
+      "description": "An LLM-powered soccer simulation where every player on the field is an AI agent. ",
       "language": "Python",
-      "stars": 180,
-      "updatedAt": "2026-12-29T09:29:28Z",
-      "fullName": "jupyter-naas/abi"
+      "stars": 30,
+      "updatedAt": "2026-12-30T09:17:16Z",
+      "fullName": "gangtao/AgentPitch"
     },
     {
-      "name": "dify",
-      "url": "https://github.com/langgenius/dify",
-      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "name": "vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
       "language": "Python",
-      "stars": 163916,
-      "updatedAt": "2026-12-29T09:29:26Z",
-      "fullName": "langgenius/dify"
+      "stars": 3612,
+      "updatedAt": "2026-12-30T09:17:06Z",
+      "fullName": "vllm-project/vllm-ascend"
     },
     {
-      "name": "Hephaestus",
-      "url": "https://github.com/hephaestus-build/Hephaestus",
-      "description": "AI mentor that helps software developers grow in the engineering practices their team values. It reads pull requests, issues and reviews and can suggest what to improve, with the evidence. Open source, self-hosted with Helm.",
-      "language": "Java",
-      "stars": 24,
-      "updatedAt": "2026-12-29T09:29:21Z",
-      "fullName": "hephaestus-build/Hephaestus"
-    },
-    {
-      "name": "zooza-mcp-server",
-      "url": "https://github.com/zooza-dev/zooza-mcp-server",
-      "description": "MCP server for Zooza — natural language class scheduling, attendance tracking, and booking management for dance schools, language academies, swim schools, sports clubs, and activity franchises. Works with Claude and ChatGPT.",
+      "name": "medusa",
+      "url": "https://github.com/medusajs/medusa",
+      "description": "The world's most flexible commerce platform for agents and developers",
       "language": "TypeScript",
-      "stars": 6,
-      "updatedAt": "2026-12-29T09:29:12Z",
-      "fullName": "zooza-dev/zooza-mcp-server"
+      "stars": 37967,
+      "updatedAt": "2026-12-30T09:17:02Z",
+      "fullName": "medusajs/medusa"
     },
     {
-      "name": "lab",
-      "url": "https://github.com/hongbo-miao/lab",
-      "description": "research & development",
+      "name": "KiroCrew",
+      "url": "https://github.com/kirodotdev/KiroCrew",
+      "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
       "language": "Python",
-      "stars": 303,
-      "updatedAt": "2026-12-29T09:29:10Z",
-      "fullName": "hongbo-miao/lab"
+      "stars": 5587,
+      "updatedAt": "2026-12-30T09:16:55Z",
+      "fullName": "kirodotdev/KiroCrew"
     },
     {
-      "name": "CoursIA",
-      "url": "https://github.com/jsboige/CoursIA",
-      "description": "Dépôt contenant les ressources et TPs d'un cours en IA en Python, C#, Rust et en Lean4",
-      "language": "Jupyter Notebook",
-      "stars": 21,
-      "updatedAt": "2026-12-29T09:29:07Z",
-      "fullName": "jsboige/CoursIA"
+      "name": "hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 277790,
+      "updatedAt": "2026-12-30T09:16:24Z",
+      "fullName": "NousResearch/hermes-agent"
     },
     {
-      "name": "PiG",
-      "url": "https://github.com/Pi-in-Go/PiG",
-      "description": "PiG (Pi in Go) is a faithful Go port of upstream Pi, the TypeScript codebase behind the Pi coding agent. It is a parity-bound translation, not a rewrite: upstream behavior is the contract, and Go is the implementation language.",
-      "language": "Go",
-      "stars": 999,
-      "updatedAt": "2026-12-29T09:29:02Z",
-      "fullName": "Pi-in-Go/PiG"
+      "name": "physical-ai",
+      "url": "https://github.com/autonomous-ai/physical-ai",
+      "description": "The open-source operating system for agentic robotics. Give any AI agent a body and any robot a mind.",
+      "language": "Rust",
+      "stars": 694,
+      "updatedAt": "2026-12-30T09:16:24Z",
+      "fullName": "autonomous-ai/physical-ai"
     },
     {
       "name": "hive",
@@ -72,152 +63,161 @@
       "description": "AI agent orchestration for open and closed source — a fully customizable fleet of AI agents covering every level of project maintenance, from brainstorming to full autonomy",
       "language": "Go",
       "stars": 110,
-      "updatedAt": "2026-12-29T09:29:02Z",
+      "updatedAt": "2026-12-30T09:16:22Z",
       "fullName": "hivecommons/hive"
     },
     {
-      "name": "semantic-router",
-      "url": "https://github.com/vllm-project/semantic-router",
-      "description": "An open, programmable decision layer for models and compute.",
-      "language": "Go",
-      "stars": 7006,
-      "updatedAt": "2026-12-29T09:29:01Z",
-      "fullName": "vllm-project/semantic-router"
-    },
-    {
-      "name": "vllm",
-      "url": "https://github.com/vllm-project/vllm",
-      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "name": "omnigent",
+      "url": "https://github.com/omnigent-ai/omnigent",
+      "description": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.",
       "language": "Python",
-      "stars": 99816,
-      "updatedAt": "2026-12-29T09:28:58Z",
-      "fullName": "vllm-project/vllm"
+      "stars": 11988,
+      "updatedAt": "2026-12-30T09:16:11Z",
+      "fullName": "omnigent-ai/omnigent"
     },
     {
-      "name": "WasmEdge",
-      "url": "https://github.com/WasmEdge/WasmEdge",
-      "description": "WasmEdge is a lightweight, high-performance, and extensible WebAssembly runtime for cloud native, edge, and decentralized applications. It powers serverless apps, embedded functions, microservices, smart contracts, and IoT devices.",
-      "language": "C++",
-      "stars": 10904,
-      "updatedAt": "2026-12-29T09:28:45Z",
-      "fullName": "WasmEdge/WasmEdge"
+      "name": "nocobase",
+      "url": "https://github.com/nocobase/nocobase",
+      "description": "NocoBase is the open-source foundation for building business software with AI.  With 30+ built-in enterprise capabilities including authentication, permissions, organization management, and approvals, coding agents ship faster and more reliably.",
+      "language": "TypeScript",
+      "stars": 25467,
+      "updatedAt": "2026-12-30T09:16:00Z",
+      "fullName": "nocobase/nocobase"
     },
     {
-      "name": "Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
+      "name": "synaplan",
+      "url": "https://github.com/metadist/synaplan",
+      "description": "Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side.",
+      "language": "PHP",
+      "stars": 1753,
+      "updatedAt": "2026-12-30T09:15:59Z",
+      "fullName": "metadist/synaplan"
+    },
+    {
+      "name": "litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
       "language": "Python",
-      "stars": 29030,
-      "updatedAt": "2026-12-29T09:28:09Z",
-      "fullName": "BitterSecurity/Decepticon"
+      "stars": 66398,
+      "updatedAt": "2026-12-30T09:15:58Z",
+      "fullName": "BerriAI/litellm"
     },
     {
-      "name": "sail",
-      "url": "https://github.com/lakehq/sail",
-      "description": "Drop-in Apache Spark replacement written in Rust, unifying batch processing, stream processing, and compute-intensive AI workloads.",
+      "name": "APIbase",
+      "url": "https://github.com/whiteknightonhorse/APIbase",
+      "description": "One MCP + REST endpoint to APIbase's live tool catalog (counts: https://apibase.pro/llms.txt), plus Integrator: an MCP storefront for any shop, paid by AI agents straight to the merchant wallet. No signup, no subscription, no API key to start — pay per call in",
+      "language": "TypeScript",
+      "stars": 10,
+      "updatedAt": "2026-12-30T09:15:57Z",
+      "fullName": "whiteknightonhorse/APIbase"
+    },
+    {
+      "name": "CPersona",
+      "url": "https://github.com/Cloto-dev/CPersona",
+      "description": "CPersona — local memory for AI agents over MCP. It never calls a generative model to store or recall, and reconstruct quotes the stored records behind each answer. One SQLite file you own. MIT licensed.",
+      "language": "Python",
+      "stars": 132,
+      "updatedAt": "2026-12-30T09:15:51Z",
+      "fullName": "Cloto-dev/CPersona"
+    },
+    {
+      "name": "scikit-learn-in-rust",
+      "url": "https://github.com/dmoliveira/scikit-learn-in-rust",
+      "description": "Scikit-learn in Rust 🦀 | A personal, experimental machine learning project for learning by doing. Explore interactive 3D models, Rust notebooks and Python examples on GitHub Pages.",
       "language": "Rust",
-      "stars": 3593,
-      "updatedAt": "2026-12-29T09:28:09Z",
-      "fullName": "lakehq/sail"
+      "stars": 110,
+      "updatedAt": "2026-12-30T09:15:35Z",
+      "fullName": "dmoliveira/scikit-learn-in-rust"
     },
     {
-      "name": "Yo",
-      "url": "https://github.com/shd101wyy/Yo",
-      "description": "Yo (柚) - A programming language that's LLM-friendly to write and human-friendly to read",
+      "name": "CoursIA",
+      "url": "https://github.com/jsboige/CoursIA",
+      "description": "Dépôt contenant les ressources et TPs d'un cours en IA en Python, C#, Rust et en Lean4",
+      "language": "Jupyter Notebook",
+      "stars": 21,
+      "updatedAt": "2026-12-30T09:15:34Z",
+      "fullName": "jsboige/CoursIA"
+    },
+    {
+      "name": "coinpaprika-mcp",
+      "url": "https://github.com/coinpaprika/coinpaprika-mcp",
+      "description": "MCP server for CoinPaprika market data: prices, tickers, exchanges and OHLCV for 12,000+ coins. Hosted at mcp.coinpaprika.com, no API key to start.",
+      "language": "JavaScript",
+      "stars": 30,
+      "updatedAt": "2026-12-30T09:15:33Z",
+      "fullName": "coinpaprika/coinpaprika-mcp"
+    },
+    {
+      "name": "dify",
+      "url": "https://github.com/langgenius/dify",
+      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "language": "Python",
-      "stars": 46,
-      "updatedAt": "2026-12-29T09:28:07Z",
-      "fullName": "shd101wyy/Yo"
+      "stars": 163971,
+      "updatedAt": "2026-12-30T09:15:27Z",
+      "fullName": "langgenius/dify"
     },
     {
-      "name": "AReno",
-      "url": "https://github.com/inclusionAI/AReno",
-      "description": "An easy-to-use, fast toolkit to scale up RL post-training on a single node.",
-      "language": "Python",
-      "stars": 502,
-      "updatedAt": "2026-12-29T09:27:55Z",
-      "fullName": "inclusionAI/AReno"
-    },
-    {
-      "name": "gufo",
-      "url": "https://github.com/gufo-org/gufo",
-      "description": "The open-source AI engine for AMD Ryzen AI: Strix Halo, Gorgon Halo, Strix Point and Gorgon Point, 32 to 192 GiB. Text, embedding, speech, image, video and music models in one binary, with OpenAI-compatible APIs, caching for coding agents and model extensions.",
-      "language": "C++",
-      "stars": 1864,
-      "updatedAt": "2026-12-29T09:27:46Z",
-      "fullName": "gufo-org/gufo"
-    },
-    {
-      "name": "LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langfl",
-      "language": "Python",
-      "stars": 27795,
-      "updatedAt": "2026-12-29T09:27:36Z",
-      "fullName": "langbot-app/LangBot"
-    },
-    {
-      "name": "vllm-ascend",
-      "url": "https://github.com/vllm-project/vllm-ascend",
-      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
-      "language": "Python",
-      "stars": 3608,
-      "updatedAt": "2026-12-29T09:27:36Z",
-      "fullName": "vllm-project/vllm-ascend"
-    },
-    {
-      "name": "ontosmith",
-      "url": "https://github.com/Dongbumlee/ontosmith",
-      "description": "A decision-model-based ontology & knowledge-graph builder — builds governed knowledge graphs from your documents, every fact gated and traceable to its evidence.",
-      "language": "Python",
-      "stars": 363,
-      "updatedAt": "2026-12-29T09:27:35Z",
-      "fullName": "Dongbumlee/ontosmith"
-    },
-    {
-      "name": "vok",
-      "url": "https://github.com/vok-sh/vok",
-      "description": "Zero-Python local LLM & multimodal (video/image/audio/3D) inference engine + self-hosted LLVM compiler (TypeScript syntax, 984 KiB static binaries, VokDB, live web apps). Apache-2.0.",
+      "name": "emdash",
+      "url": "https://github.com/generalaction/emdash",
+      "description": "Emdash Classic is the open-source desktop app for running coding agents in parallel. Use your favorite agents in isolated Git worktrees, locally or over SSH.",
       "language": "TypeScript",
-      "stars": 44,
-      "updatedAt": "2026-12-29T09:27:28Z",
-      "fullName": "vok-sh/vok"
+      "stars": 6425,
+      "updatedAt": "2026-12-30T09:15:23Z",
+      "fullName": "generalaction/emdash"
     },
     {
-      "name": "LongMemory",
-      "url": "https://github.com/CaviraOSS/LongMemory",
-      "description": "Local persistent memory store for LLM applications including claude desktop, github copilot, codex, antigravity, etc.",
+      "name": "repomix",
+      "url": "https://github.com/yamadashy/repomix",
+      "description": "📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, ",
       "language": "TypeScript",
-      "stars": 4660,
-      "updatedAt": "2026-12-29T09:27:25Z",
-      "fullName": "CaviraOSS/LongMemory"
+      "stars": 30220,
+      "updatedAt": "2026-12-30T09:15:18Z",
+      "fullName": "yamadashy/repomix"
     },
     {
-      "name": "xyne-spaces",
-      "url": "https://github.com/juspay/xyne-spaces",
-      "description": "The AI Org-OS — a collaborative platform for humans and agents. Explore: https://spaces.xyne.ai",
+      "name": "cx-core",
+      "url": "https://github.com/cxlinux-ai/cx-core",
+      "description": "CX Linux — AI-powered Linux OS. Natural language system administration for Ubuntu & Debian. The AI layer for Linux infrastructure.",
+      "language": "Rust",
+      "stars": 86,
+      "updatedAt": "2026-12-30T09:15:15Z",
+      "fullName": "cxlinux-ai/cx-core"
+    },
+    {
+      "name": "vpn-tizi-fanqiang",
+      "url": "https://github.com/zhaoyang51/vpn-tizi-fanqiang",
+      "description": "2026 免费VPN梯子翻墙 科研翻墙 科学上网翻墙 高性价比机场翻墙 代理魔法 推荐 | 纯净防风控、家宽（Gemini/Claude Code/Antigravity/Codex GPT、跨境电商、运营） & 全网最便宜",
+      "language": "Open source",
+      "stars": 764,
+      "updatedAt": "2026-12-30T09:14:51Z",
+      "fullName": "zhaoyang51/vpn-tizi-fanqiang"
+    },
+    {
+      "name": "rakazo",
+      "url": "https://github.com/elie222/rakazo",
+      "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
       "language": "TypeScript",
-      "stars": 947,
-      "updatedAt": "2026-12-29T09:27:19Z",
-      "fullName": "juspay/xyne-spaces"
+      "stars": 12848,
+      "updatedAt": "2026-12-30T09:14:48Z",
+      "fullName": "elie222/rakazo"
     },
     {
-      "name": "openeverest",
-      "url": "https://github.com/openeverest/openeverest",
-      "description": "OpenEverest is an open-source platform for automated database, storage and LLMs provisioning and management. It supports multiple technologies and can be hosted on any Kubernetes infrastructure, in the cloud or on-premises.",
-      "language": "Go",
-      "stars": 1027,
-      "updatedAt": "2026-12-29T09:27:07Z",
-      "fullName": "openeverest/openeverest"
-    },
-    {
-      "name": "kvcached",
-      "url": "https://github.com/ovg-project/kvcached",
-      "description": "Virtualized Elastic KV Cache for Dynamic GPU Sharing and Beyond",
+      "name": "agentrial",
+      "url": "https://github.com/alepot55/agentrial",
+      "description": "Statistical evaluation framework for AI agents",
       "language": "Python",
-      "stars": 2013,
-      "updatedAt": "2026-12-29T09:26:37Z",
-      "fullName": "ovg-project/kvcached"
+      "stars": 21,
+      "updatedAt": "2026-12-30T09:14:46Z",
+      "fullName": "alepot55/agentrial"
+    },
+    {
+      "name": "moli",
+      "url": "https://github.com/lexmount/moli",
+      "description": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
+      "language": "Rust",
+      "stars": 25716,
+      "updatedAt": "2026-12-30T09:14:26Z",
+      "fullName": "lexmount/moli"
     }
   ]
 }
