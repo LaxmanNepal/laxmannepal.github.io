@@ -420,6 +420,18 @@
     "date": ""
   },
   {
+    "title": "App details — GitHubDroid",
+    "category": "Apps",
+    "type": "resource",
+    "url": "/githubdroid/app.html",
+    "description": "App details — GitHubDroid",
+    "headings": "",
+    "content": "Loading app…",
+    "keywords": "app details githubdroid loading app.html",
+    "image": "",
+    "date": ""
+  },
+  {
     "title": "App details — Laxman Nepal",
     "category": "Apps",
     "type": "resource",
@@ -1272,14 +1284,14 @@
     "date": ""
   },
   {
-    "title": "GitHubDroid — Discover Android Apps & Games | Laxman Nepal",
+    "title": "GitHubDroid — Android App Catalogue | Laxman Nepal",
     "category": "Mobile",
     "type": "resource",
     "url": "/githubdroid/index.html",
-    "description": "Discover open-source Android apps, games and APK releases from GitHub. Read project details, track the latest releases and download APKs directly from their developers.",
-    "headings": "Discover apps. Own your experience.",
-    "content": "THE OPEN-SOURCE ANDROID HUB Discover apps. Own your experience. Explore Android apps and games built in the open. Read the source, inspect releases and download directly from developers. Explore catalogue ↗ ↗ Publisher-hosted releases",
-    "keywords": "githubdroid discover android apps games laxman nepal open-source and apk releases from github. read project details track the latest download apks directly their developers. apps. own your experience. hub explore built in open. source inspect catalogue publisher-hosted index.html",
+    "description": "Discover Android apps and games. Browse by category and open app details with direct APK downloads.",
+    "headings": "Apps & games",
+    "content": "DISCOVER Apps & games Browse Android projects by category. Tap an icon to view the app. Live catalogue ⌕",
+    "keywords": "githubdroid android app catalogue laxman nepal discover apps and games. browse by category open details with direct apk downloads. games projects category. tap an icon to view the app. live index.html",
     "image": "",
     "date": ""
   },
@@ -2361,6 +2373,18 @@
     "content": "← Laxman Nepal",
     "keywords": "laxman nepal youtube growth dashboard subscribers views uploads trends popular videos and channel insights. old index.html",
     "image": "",
+    "date": ""
+  },
+  {
+    "title": "Laxman Nepal — App Catalogue | GitHubDroid",
+    "category": "Apps",
+    "type": "resource",
+    "url": "/user/laxmannepal/index.html",
+    "description": "Browse Android apps and games published by Laxman Nepal.",
+    "headings": "Laxman Nepal Published apps",
+    "content": "DEVELOPER PROFILE Laxman Nepal @LaxmanNepal · Android apps and open-source projects Published apps Loading apps…",
+    "keywords": "laxman nepal app catalogue githubdroid browse android apps and games published by nepal. developer profile laxmannepal open-source projects loading user index.html",
+    "image": "https://github.com/LaxmanNepal.png",
     "date": ""
   },
   {
