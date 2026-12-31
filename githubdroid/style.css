@@ -14,3 +14,6 @@
 @keyframes download-spin{to{transform:rotate(360deg)}}
 @keyframes download-pulse{from{box-shadow:0 0 0 0 #5268ee20}to{box-shadow:0 0 0 7px #5268ee38}}
 @media(prefers-reduced-motion:reduce){.detail-actions a.download-btn,.download-spinner{animation:none;transition:none}}
+
+/* Top 100 ranking */
+.ranked-card{position:relative;border:1px solid #e9eaf0;border-radius:17px;padding:12px 5px 10px;background:#fff}.rank-number{display:inline-flex;align-items:center;justify-content:center;min-width:30px;height:22px;padding:0 7px;margin:0 auto 8px;border-radius:8px;background:#22232d;color:#fff;font-size:10px;font-weight:800}.rank-stars{font-size:10px;color:#a17a25;margin-top:6px;font-weight:700}.top100-chip{font-weight:800!important;border-color:#c9cafa!important}.top100-chip.selected{background:#5268ee!important;border-color:#5268ee!important}
