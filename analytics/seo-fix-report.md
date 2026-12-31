@@ -1,6 +1,6 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2026-12-31T06:43:48.051721+00:00.
+Generated from the latest analytics snapshot: 2026-12-31T19:59:33.359621+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
@@ -2095,16 +2095,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: YouTube Trend Explorer
 - Top queries: No page-query rows
 
-### /2025/11/youtube-description-extractor.html — SEO score 40/100
-- Issues: Title length 29, Description length 25, Noindex, Thin content (122 words)
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: YouTube Description Extractor
-- Recommended title: YouTube Description Extractor | Laxman Nepal
-- Current description: Extracting description...
-- Recommended description: Learn about YouTube Description Extractor with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: YouTube Description Extractor
-- Top queries: No page-query rows
-
 ### /blogs/download-entire-youtube-channel-using-cmd — SEO score 40/100
 - Issues: Title length 13, Description length 39, Noindex, Thin content (90 words)
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2123,6 +2113,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: This page has moved.  Continue here .
 - Recommended description: Learn about Device brands — Laxman Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Device brands — Laxman Nepal
+- Top queries: No page-query rows
+
+### /2025/11/youtube-description-extractor.html — SEO score 40/100
+- Issues: Title length 29, Description length 25, Noindex, Thin content (122 words)
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: YouTube Description Extractor
+- Recommended title: YouTube Description Extractor | Laxman Nepal
+- Current description: Extracting description...
+- Recommended description: Learn about YouTube Description Extractor with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: YouTube Description Extractor
 - Top queries: No page-query rows
 
 ### /2025/11/youtube-title-generator.html — SEO score 40/100
@@ -2275,16 +2275,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Laptop resources — Laxman Nepal
 - Top queries: No page-query rows
 
-### /2025/12/youtube-analytics.html — SEO score 55/100
-- Issues: Description length 43, Noindex, Thin content (94 words)
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: YouTube Analytics | Laxman Nepal
-- Recommended title: YouTube Analytics | Laxman Nepal | Laxman Nepal
-- Current description: This page has moved to  YouTube Analytics .
-- Recommended description: Learn about YouTube Analytics | Laxman Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: YouTube Analytics | Laxman Nepal
-- Top queries: No page-query rows
-
 ### /gadgets/ — SEO score 55/100
 - Issues: Description length 37, Noindex, Thin content (93 words)
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2295,6 +2285,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Gadget resources — Laxman Nepal
 - Top queries: No page-query rows
 
+### /2025/12/youtube-analytics.html — SEO score 55/100
+- Issues: Description length 43, Noindex, Thin content (94 words)
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: YouTube Analytics | Laxman Nepal
+- Recommended title: YouTube Analytics | Laxman Nepal | Laxman Nepal
+- Current description: This page has moved to  YouTube Analytics .
+- Recommended description: Learn about YouTube Analytics | Laxman Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: YouTube Analytics | Laxman Nepal
+- Top queries: No page-query rows
+
 ### /osint/ — SEO score 55/100
 - Issues: Description length 40, Noindex, Thin content (101 words)
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2303,16 +2303,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: This page has moved to  All Sites Link .
 - Recommended description: Learn about Moving to All Sites Link | Laxman Nepal with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Moving to All Sites Link | Laxman Nepal
-- Top queries: No page-query rows
-
-### /2025/11/youtube-analytics.html — SEO score 55/100
-- Issues: Description length 67, Noindex, Thin content (95 words)
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: YouTube Analytics — Redirecting
-- Recommended title: YouTube Analytics — Redirecting | Laxman Nepal
-- Current description: This YouTube Analytics tool has moved to  /youtube-analytics.html .
-- Recommended description: Learn about YouTube Analytics — Redirecting with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: YouTube Analytics — Redirecting
 - Top queries: No page-query rows
 
 ### /2026/01/facebook-post-generator.html — SEO score 55/100
@@ -2865,26 +2855,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: YouTube Channel Analytics
 - Top queries: No page-query rows
 
-### /2025/11/youtube-video-analytics.html — SEO score 70/100
-- Issues: Description length 59, Noindex
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: YouTube Video Analytics | Blog Analytics
-- Recommended title: YouTube Video Analytics | Laxman Nepal
-- Current description: Get detailed insights about any YouTube video for your blog
-- Recommended description: Learn about YouTube Video Analytics with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: YouTube Video Analytics
-- Top queries: No page-query rows
-
-### /2025/11/youtube-video-seo-analyzer.html — SEO score 70/100
-- Issues: Noindex, Thin content (126 words)
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Advanced YouTube Video SEO Analyzer
-- Recommended title: Advanced YouTube Video SEO Analyzer | Laxman Nepal
-- Current description: Fetching data from YouTube API and generating comprehensive analysis...
-- Recommended description: Learn about Advanced YouTube Video SEO Analyzer with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Advanced YouTube Video SEO Analyzer
-- Top queries: No page-query rows
-
 ### /2025/12/strong-password-generator.html — SEO score 70/100
 - Issues: Description length 63, Noindex
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2943,6 +2913,26 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Comprehensive keyword analysis with advanced metrics and insights
 - Recommended description: Learn about Advanced YouTube Keyword Explorer with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Advanced YouTube Keyword Explorer
+- Top queries: No page-query rows
+
+### /2025/11/youtube-video-analytics.html — SEO score 70/100
+- Issues: Description length 59, Noindex
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: YouTube Video Analytics | Blog Analytics
+- Recommended title: YouTube Video Analytics | Laxman Nepal
+- Current description: Get detailed insights about any YouTube video for your blog
+- Recommended description: Learn about YouTube Video Analytics with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: YouTube Video Analytics
+- Top queries: No page-query rows
+
+### /2025/11/youtube-video-seo-analyzer.html — SEO score 70/100
+- Issues: Noindex, Thin content (126 words)
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Advanced YouTube Video SEO Analyzer
+- Recommended title: Advanced YouTube Video SEO Analyzer | Laxman Nepal
+- Current description: Fetching data from YouTube API and generating comprehensive analysis...
+- Recommended description: Learn about Advanced YouTube Video SEO Analyzer with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Advanced YouTube Video SEO Analyzer
 - Top queries: No page-query rows
 
 ### /2025/12/qr-code-generator.html — SEO score 70/100
@@ -3373,16 +3363,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Explore Tools from Laxman Nepal.
 - Recommended description: Learn about Tools with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Tools
-- Top queries: No page-query rows
-
-### /githubdroid/ — SEO score 85/100
-- Issues: Thin content (137 words)
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: GitHubDroid — Android App Catalogue | Laxman Nepal
-- Recommended title: Apps & games | Laxman Nepal
-- Current description: Discover Android apps and games. Browse by category and open app details with direct APK downloads.
-- Recommended description: Learn about Apps & games with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Apps & games
 - Top queries: No page-query rows
 
 ### /gold-price-history-nepal/ — SEO score 85/100
@@ -6445,16 +6425,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: समाचार फिड स्थिति
 - Top queries: No page-query rows
 
-### /2025/11/youtube-channel-info-extractor.html — SEO score 85/100
-- Issues: Noindex
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Enhanced YouTube Channel Analytics | laxmannepal.com.np
-- Recommended title: Enhanced YouTube Channel Analytics | Laxman Nepal
-- Current description: '); background-size: cover; background-position: center; } .channel-info { padding: 0 2rem 2rem; margin-top: -60px; position: relative; z-index: 1; } .channel-a
-- Recommended description: Learn about Enhanced YouTube Channel Analytics with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Enhanced YouTube Channel Analytics
-- Top queries: No page-query rows
-
 ### /2025/11/youtube-video-title-description-tag.html — SEO score 85/100
 - Issues: Noindex
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -6463,6 +6433,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Your all-in-one toolkit for creating optimized YouTube content - generate titles, descriptions, tags, thumbnail prompts, and SEO recommendations.
 - Recommended description: Learn about YouTube Content Suite with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: YouTube Content Suite
+- Top queries: No page-query rows
+
+### /2025/11/youtube-channel-info-extractor.html — SEO score 85/100
+- Issues: Noindex
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Enhanced YouTube Channel Analytics | laxmannepal.com.np
+- Recommended title: Enhanced YouTube Channel Analytics | Laxman Nepal
+- Current description: '); background-size: cover; background-position: center; } .channel-info { padding: 0 2rem 2rem; margin-top: -60px; position: relative; z-index: 1; } .channel-a
+- Recommended description: Learn about Enhanced YouTube Channel Analytics with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Enhanced YouTube Channel Analytics
 - Top queries: No page-query rows
 
 ### /2026/02/laxman-nepal-youtube-thumbnail.html — SEO score 85/100
