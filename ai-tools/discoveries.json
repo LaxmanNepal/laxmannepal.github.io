@@ -1,133 +1,16 @@
 {
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "source": "GitHub public repository search",
   "count": 24,
   "tools": [
     {
-      "name": "AgentPitch",
-      "url": "https://github.com/gangtao/AgentPitch",
-      "description": "An LLM-powered soccer simulation where every player on the field is an AI agent. ",
-      "language": "Python",
-      "stars": 30,
-      "updatedAt": "2026-12-30T09:17:16Z",
-      "fullName": "gangtao/AgentPitch"
-    },
-    {
-      "name": "vllm-ascend",
-      "url": "https://github.com/vllm-project/vllm-ascend",
-      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
-      "language": "Python",
-      "stars": 3612,
-      "updatedAt": "2026-12-30T09:17:06Z",
-      "fullName": "vllm-project/vllm-ascend"
-    },
-    {
-      "name": "medusa",
-      "url": "https://github.com/medusajs/medusa",
-      "description": "The world's most flexible commerce platform for agents and developers",
-      "language": "TypeScript",
-      "stars": 37967,
-      "updatedAt": "2026-12-30T09:17:02Z",
-      "fullName": "medusajs/medusa"
-    },
-    {
-      "name": "KiroCrew",
-      "url": "https://github.com/kirodotdev/KiroCrew",
-      "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
-      "language": "Python",
-      "stars": 5587,
-      "updatedAt": "2026-12-30T09:16:55Z",
-      "fullName": "kirodotdev/KiroCrew"
-    },
-    {
-      "name": "hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
-      "language": "Python",
-      "stars": 277790,
-      "updatedAt": "2026-12-30T09:16:24Z",
-      "fullName": "NousResearch/hermes-agent"
-    },
-    {
-      "name": "physical-ai",
-      "url": "https://github.com/autonomous-ai/physical-ai",
-      "description": "The open-source operating system for agentic robotics. Give any AI agent a body and any robot a mind.",
-      "language": "Rust",
-      "stars": 694,
-      "updatedAt": "2026-12-30T09:16:24Z",
-      "fullName": "autonomous-ai/physical-ai"
-    },
-    {
-      "name": "hive",
-      "url": "https://github.com/hivecommons/hive",
-      "description": "AI agent orchestration for open and closed source — a fully customizable fleet of AI agents covering every level of project maintenance, from brainstorming to full autonomy",
-      "language": "Go",
-      "stars": 110,
-      "updatedAt": "2026-12-30T09:16:22Z",
-      "fullName": "hivecommons/hive"
-    },
-    {
-      "name": "omnigent",
-      "url": "https://github.com/omnigent-ai/omnigent",
-      "description": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.",
-      "language": "Python",
-      "stars": 11988,
-      "updatedAt": "2026-12-30T09:16:11Z",
-      "fullName": "omnigent-ai/omnigent"
-    },
-    {
-      "name": "nocobase",
-      "url": "https://github.com/nocobase/nocobase",
-      "description": "NocoBase is the open-source foundation for building business software with AI.  With 30+ built-in enterprise capabilities including authentication, permissions, organization management, and approvals, coding agents ship faster and more reliably.",
-      "language": "TypeScript",
-      "stars": 25467,
-      "updatedAt": "2026-12-30T09:16:00Z",
-      "fullName": "nocobase/nocobase"
-    },
-    {
-      "name": "synaplan",
-      "url": "https://github.com/metadist/synaplan",
-      "description": "Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side.",
-      "language": "PHP",
-      "stars": 1753,
-      "updatedAt": "2026-12-30T09:15:59Z",
-      "fullName": "metadist/synaplan"
-    },
-    {
-      "name": "litellm",
-      "url": "https://github.com/BerriAI/litellm",
-      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-      "language": "Python",
-      "stars": 66398,
-      "updatedAt": "2026-12-30T09:15:58Z",
-      "fullName": "BerriAI/litellm"
-    },
-    {
-      "name": "APIbase",
-      "url": "https://github.com/whiteknightonhorse/APIbase",
-      "description": "One MCP + REST endpoint to APIbase's live tool catalog (counts: https://apibase.pro/llms.txt), plus Integrator: an MCP storefront for any shop, paid by AI agents straight to the merchant wallet. No signup, no subscription, no API key to start — pay per call in",
-      "language": "TypeScript",
-      "stars": 10,
-      "updatedAt": "2026-12-30T09:15:57Z",
-      "fullName": "whiteknightonhorse/APIbase"
-    },
-    {
-      "name": "CPersona",
-      "url": "https://github.com/Cloto-dev/CPersona",
-      "description": "CPersona — local memory for AI agents over MCP. It never calls a generative model to store or recall, and reconstruct quotes the stored records behind each answer. One SQLite file you own. MIT licensed.",
-      "language": "Python",
-      "stars": 132,
-      "updatedAt": "2026-12-30T09:15:51Z",
-      "fullName": "Cloto-dev/CPersona"
-    },
-    {
-      "name": "scikit-learn-in-rust",
-      "url": "https://github.com/dmoliveira/scikit-learn-in-rust",
-      "description": "Scikit-learn in Rust 🦀 | A personal, experimental machine learning project for learning by doing. Explore interactive 3D models, Rust notebooks and Python examples on GitHub Pages.",
-      "language": "Rust",
-      "stars": 110,
-      "updatedAt": "2026-12-30T09:15:35Z",
-      "fullName": "dmoliveira/scikit-learn-in-rust"
+      "name": "modelplan",
+      "url": "https://github.com/modelplan/modelplan",
+      "description": "Never get cut off. Never leave quota on the table. A Mac instrument panel for every AI coding subscription: pace, run-out forecasts, official reset news, and each model's ability and ★ recommended effort. Free and open source; also at modelplan.ai.",
+      "language": "Swift",
+      "stars": 70,
+      "updatedAt": "2026-12-31T09:21:47Z",
+      "fullName": "modelplan/modelplan"
     },
     {
       "name": "CoursIA",
@@ -135,89 +18,206 @@
       "description": "Dépôt contenant les ressources et TPs d'un cours en IA en Python, C#, Rust et en Lean4",
       "language": "Jupyter Notebook",
       "stars": 21,
-      "updatedAt": "2026-12-30T09:15:34Z",
+      "updatedAt": "2026-12-31T09:21:38Z",
       "fullName": "jsboige/CoursIA"
     },
     {
-      "name": "coinpaprika-mcp",
-      "url": "https://github.com/coinpaprika/coinpaprika-mcp",
-      "description": "MCP server for CoinPaprika market data: prices, tickers, exchanges and OHLCV for 12,000+ coins. Hosted at mcp.coinpaprika.com, no API key to start.",
-      "language": "JavaScript",
-      "stars": 30,
-      "updatedAt": "2026-12-30T09:15:33Z",
-      "fullName": "coinpaprika/coinpaprika-mcp"
-    },
-    {
-      "name": "dify",
-      "url": "https://github.com/langgenius/dify",
-      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "name": "Awesome-AI-Market-Maps",
+      "url": "https://github.com/joylarkin/Awesome-AI-Market-Maps",
+      "description": "An Awesome List of 500+ AI Market Maps from 2026 and 2025.",
       "language": "Python",
-      "stars": 163971,
-      "updatedAt": "2026-12-30T09:15:27Z",
-      "fullName": "langgenius/dify"
+      "stars": 359,
+      "updatedAt": "2026-12-31T09:21:36Z",
+      "fullName": "joylarkin/Awesome-AI-Market-Maps"
     },
     {
-      "name": "emdash",
-      "url": "https://github.com/generalaction/emdash",
-      "description": "Emdash Classic is the open-source desktop app for running coding agents in parallel. Use your favorite agents in isolated Git worktrees, locally or over SSH.",
+      "name": "unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 86120,
+      "updatedAt": "2026-12-31T09:21:35Z",
+      "fullName": "unslothai/unsloth"
+    },
+    {
+      "name": "avibe",
+      "url": "https://github.com/avibe-bot/avibe",
+      "description": "Make your computer a home for your AI partner. Avibe is the local-first Agent OS, with desktop apps for Mac and Windows, an iPhone app, and a command line for Linux. Vibey, its built-in AI partner, works out of the box, and developers can run Claude Code, Code",
+      "language": "Python",
+      "stars": 666,
+      "updatedAt": "2026-12-31T09:21:34Z",
+      "fullName": "avibe-bot/avibe"
+    },
+    {
+      "name": "paperclip",
+      "url": "https://github.com/paperclipai/paperclip",
+      "description": "The open-source app everyone uses to manage agents at work",
       "language": "TypeScript",
-      "stars": 6425,
-      "updatedAt": "2026-12-30T09:15:23Z",
-      "fullName": "generalaction/emdash"
+      "stars": 125824,
+      "updatedAt": "2026-12-31T09:21:30Z",
+      "fullName": "paperclipai/paperclip"
     },
     {
-      "name": "repomix",
-      "url": "https://github.com/yamadashy/repomix",
-      "description": "📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, ",
+      "name": "hive",
+      "url": "https://github.com/hivecommons/hive",
+      "description": "AI agent orchestration for open and closed source — a fully customizable fleet of AI agents covering every level of project maintenance, from brainstorming to full autonomy",
+      "language": "Go",
+      "stars": 110,
+      "updatedAt": "2026-12-31T09:21:30Z",
+      "fullName": "hivecommons/hive"
+    },
+    {
+      "name": "qwen-code",
+      "url": "https://github.com/QwenLM/qwen-code",
+      "description": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
       "language": "TypeScript",
-      "stars": 30220,
-      "updatedAt": "2026-12-30T09:15:18Z",
-      "fullName": "yamadashy/repomix"
+      "stars": 31727,
+      "updatedAt": "2026-12-31T09:21:28Z",
+      "fullName": "QwenLM/qwen-code"
     },
     {
-      "name": "cx-core",
-      "url": "https://github.com/cxlinux-ai/cx-core",
-      "description": "CX Linux — AI-powered Linux OS. Natural language system administration for Ubuntu & Debian. The AI layer for Linux infrastructure.",
-      "language": "Rust",
-      "stars": 86,
-      "updatedAt": "2026-12-30T09:15:15Z",
-      "fullName": "cxlinux-ai/cx-core"
+      "name": "promptscript",
+      "url": "https://github.com/mrwogu/promptscript",
+      "description": "Prompt-as-Code for Enterprise AI. Standardize, audit, and deploy instructions across any AI coding assistant.",
+      "language": "TypeScript",
+      "stars": 327,
+      "updatedAt": "2026-12-31T09:21:26Z",
+      "fullName": "mrwogu/promptscript"
+    },
+    {
+      "name": "harness-relay",
+      "url": "https://github.com/Agentic-System-Lab/harness-relay",
+      "description": "Built for AI-native users. A local workspace where the real Claude Code, Codex, Grok, Antigravity, Copilot and Muse Code CLIs, and five open-source coding agents (OpenCode, Goose, Cline, OpenHands and Pi) on the model backends you choose, work together as your",
+      "language": "TypeScript",
+      "stars": 78,
+      "updatedAt": "2026-12-31T09:21:17Z",
+      "fullName": "Agentic-System-Lab/harness-relay"
+    },
+    {
+      "name": "flutter_agent_harness",
+      "url": "https://github.com/IstiN/flutter_agent_harness",
+      "description": "Fa - Factory Agent. Cross-platform AI agent harness for Dart and Flutter — streaming providers, agent loop with tools, session persistence, compaction; backend agent mode: fa behind product Go backends",
+      "language": "Dart",
+      "stars": 97,
+      "updatedAt": "2026-12-31T09:21:15Z",
+      "fullName": "IstiN/flutter_agent_harness"
+    },
+    {
+      "name": "sglang",
+      "url": "https://github.com/sgl-project/sglang",
+      "description": "SGLang is a high-performance serving framework for large language models and multimodal models.",
+      "language": "Python",
+      "stars": 40349,
+      "updatedAt": "2026-12-31T09:21:05Z",
+      "fullName": "sgl-project/sglang"
+    },
+    {
+      "name": "MCP_CREO_MechDog",
+      "url": "https://github.com/wudahua/MCP_CREO_MechDog",
+      "description": "用 MCP 把 Creo 变成 AI 可直接建模的后端：一句话生成可编辑的原生特征树——草图、拉伸、旋转、孔、钣金、装配、工程图、放样、翼型。官方 Toolkit 驱动，每步保存重载回读验证。Windows，Creo 9/10/12。",
+      "language": "C",
+      "stars": 109,
+      "updatedAt": "2026-12-31T09:20:57Z",
+      "fullName": "wudahua/MCP_CREO_MechDog"
+    },
+    {
+      "name": "NIMStats",
+      "url": "https://github.com/MauroDruwel/NIMStats",
+      "description": "📊 Automated hourly benchmarks for 20+ NVIDIA NIM models — interactive dashboard, zero infra, self-hostable. Open-source & community-driven.",
+      "language": "JavaScript",
+      "stars": 66,
+      "updatedAt": "2026-12-31T09:20:50Z",
+      "fullName": "MauroDruwel/NIMStats"
+    },
+    {
+      "name": "gaia",
+      "url": "https://github.com/theexperiencecompany/gaia",
+      "description": "Open-source, proactive, personal assistant for daily work and life",
+      "language": "Python",
+      "stars": 348,
+      "updatedAt": "2026-12-31T09:20:24Z",
+      "fullName": "theexperiencecompany/gaia"
+    },
+    {
+      "name": "Agent-FleetOps",
+      "url": "https://github.com/sherifican/Agent-FleetOps",
+      "description": "A harness for multi-agent AI fleets: a Stop hook that blocks unchecked claims about running jobs, guards tested with planted faults, dispatch templates with a time limit, a Textual terminal monitor, skills and specs. The core checks ship with proof that they c",
+      "language": "Python",
+      "stars": 36,
+      "updatedAt": "2026-12-31T09:20:01Z",
+      "fullName": "sherifican/Agent-FleetOps"
     },
     {
       "name": "vpn-tizi-fanqiang",
       "url": "https://github.com/zhaoyang51/vpn-tizi-fanqiang",
       "description": "2026 免费VPN梯子翻墙 科研翻墙 科学上网翻墙 高性价比机场翻墙 代理魔法 推荐 | 纯净防风控、家宽（Gemini/Claude Code/Antigravity/Codex GPT、跨境电商、运营） & 全网最便宜",
       "language": "Open source",
-      "stars": 764,
-      "updatedAt": "2026-12-30T09:14:51Z",
+      "stars": 802,
+      "updatedAt": "2026-12-31T09:19:49Z",
       "fullName": "zhaoyang51/vpn-tizi-fanqiang"
     },
     {
-      "name": "rakazo",
-      "url": "https://github.com/elie222/rakazo",
-      "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
-      "language": "TypeScript",
-      "stars": 12848,
-      "updatedAt": "2026-12-30T09:14:48Z",
-      "fullName": "elie222/rakazo"
-    },
-    {
-      "name": "agentrial",
-      "url": "https://github.com/alepot55/agentrial",
-      "description": "Statistical evaluation framework for AI agents",
+      "name": "AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
       "language": "Python",
-      "stars": 21,
-      "updatedAt": "2026-12-30T09:14:46Z",
-      "fullName": "alepot55/agentrial"
+      "stars": 188844,
+      "updatedAt": "2026-12-31T09:19:31Z",
+      "fullName": "Significant-Gravitas/AutoGPT"
     },
     {
-      "name": "moli",
-      "url": "https://github.com/lexmount/moli",
-      "description": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
-      "language": "Rust",
-      "stars": 25716,
-      "updatedAt": "2026-12-30T09:14:26Z",
-      "fullName": "lexmount/moli"
+      "name": "Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 32598,
+      "updatedAt": "2026-12-31T09:19:13Z",
+      "fullName": "BitterSecurity/Decepticon"
+    },
+    {
+      "name": "dsh-our-free-model",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
+      "language": "JavaScript",
+      "stars": 103634,
+      "updatedAt": "2026-12-31T09:19:06Z",
+      "fullName": "Ebony-Vinyl/dsh-our-free-model"
+    },
+    {
+      "name": "cogflo",
+      "url": "https://github.com/chanx88/cogflo",
+      "description": "Formerly dcc123456/browser-copilot. Cogflo is an AI browser-automation extension for Chrome and Firefox with a side-panel agent, visual workflows, scheduled runs, skills, and an MCP bridge.",
+      "language": "TypeScript",
+      "stars": 68,
+      "updatedAt": "2026-12-31T09:18:57Z",
+      "fullName": "chanx88/cogflo"
+    },
+    {
+      "name": "CliRelay",
+      "url": "https://github.com/kittors/CliRelay",
+      "description": "Self-hosted AI gateway for coding CLIs — one OpenAI/Claude/Gemini/Codex-compatible endpoint, with a multi-tenant web console, request logs, and spend quotas. Docs: https://kittors.github.io/CliRelay/",
+      "language": "Go",
+      "stars": 1089,
+      "updatedAt": "2026-12-31T09:18:45Z",
+      "fullName": "kittors/CliRelay"
+    },
+    {
+      "name": "PiG",
+      "url": "https://github.com/Pi-in-Go/PiG",
+      "description": "PiG (Pi in Go) is a faithful Go port of upstream Pi, the TypeScript codebase behind the Pi coding agent. It is a parity-bound translation, not a rewrite: upstream behavior is the contract, and Go is the implementation language.",
+      "language": "Go",
+      "stars": 1012,
+      "updatedAt": "2026-12-31T09:18:27Z",
+      "fullName": "Pi-in-Go/PiG"
+    },
+    {
+      "name": "openai-agents-python",
+      "url": "https://github.com/openai/openai-agents-python",
+      "description": "A lightweight, powerful framework for multi-agent workflows",
+      "language": "Python",
+      "stars": 31707,
+      "updatedAt": "2026-12-31T09:17:58Z",
+      "fullName": "openai/openai-agents-python"
     }
   ]
 }
