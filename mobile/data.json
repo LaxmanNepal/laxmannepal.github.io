@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T19:56:03.293203+00:00",
+  "updated_at": "2027-01-01T07:04:33.227582+00:00",
   "count": 136,
   "products": [
     {
@@ -768,6 +768,25 @@
       ]
     },
     {
+      "id": "oppo-a7-pro-5g",
+      "name": "OPPO A7 Pro 5G",
+      "brand": "OPPO",
+      "variants": [
+        "8GB + 128GB",
+        "8GB + 256GB"
+      ],
+      "price": 67999,
+      "max_price": 77999,
+      "original_price": 79999,
+      "rams": [
+        "8GB"
+      ],
+      "storages": [
+        "128GB",
+        "256GB"
+      ]
+    },
+    {
       "id": "oppo-find-x10",
       "name": "OPPO Find X10",
       "brand": "OPPO",
@@ -1282,15 +1301,13 @@
       "name": "Redmi 17 4G",
       "brand": "Xiaomi",
       "variants": [
-        "4GB + 128GB",
-        "6GB + 128GB"
+        "4GB + 128GB"
       ],
       "price": 32499,
-      "max_price": 37999,
+      "max_price": 32499,
       "original_price": null,
       "rams": [
-        "4GB",
-        "6GB"
+        "4GB"
       ],
       "storages": [
         "128GB"
@@ -1301,20 +1318,16 @@
       "name": "Redmi 17 5G",
       "brand": "Xiaomi",
       "variants": [
-        "4GB + 128GB",
-        "4GB + 256GB",
-        "6GB + 256GB"
+        "4GB + 128GB"
       ],
       "price": 33999,
-      "max_price": 45999,
+      "max_price": 33999,
       "original_price": null,
       "rams": [
-        "4GB",
-        "6GB"
+        "4GB"
       ],
       "storages": [
-        "128GB",
-        "256GB"
+        "128GB"
       ]
     },
     {
@@ -1339,18 +1352,16 @@
       "name": "Redmi A7 Pro 4G",
       "brand": "Xiaomi",
       "variants": [
-        "4GB + 64GB",
-        "4GB + 128GB"
+        "4GB + 64GB"
       ],
       "price": 21499,
-      "max_price": 23999,
+      "max_price": 21499,
       "original_price": null,
       "rams": [
         "4GB"
       ],
       "storages": [
-        "64GB",
-        "128GB"
+        "64GB"
       ]
     },
     {
@@ -1378,19 +1389,16 @@
       "name": "Redmi Note 17 4G",
       "brand": "Xiaomi",
       "variants": [
-        "6GB + 128GB",
-        "8GB + 256GB"
+        "6GB + 128GB"
       ],
       "price": 42999,
-      "max_price": 47999,
+      "max_price": 42999,
       "original_price": null,
       "rams": [
-        "6GB",
-        "8GB"
+        "6GB"
       ],
       "storages": [
-        "128GB",
-        "256GB"
+        "128GB"
       ]
     },
     {
@@ -1398,38 +1406,16 @@
       "name": "Redmi Note 17 5G",
       "brand": "Xiaomi",
       "variants": [
-        "6GB + 128GB",
-        "8GB - 256GB"
+        "6GB + 128GB"
       ],
       "price": 47999,
-      "max_price": 52999,
+      "max_price": 47999,
       "original_price": null,
       "rams": [
-        "6GB",
-        "8GB"
+        "6GB"
       ],
       "storages": [
-        "128GB",
-        "256GB"
-      ]
-    },
-    {
-      "id": "redmi-note-17-pro",
-      "name": "Redmi Note 17 Pro",
-      "brand": "Xiaomi",
-      "variants": [
-        "8GB + 256GB",
-        "12GB + 256GB"
-      ],
-      "price": 57999,
-      "max_price": 64999,
-      "original_price": null,
-      "rams": [
-        "8GB",
-        "12GB"
-      ],
-      "storages": [
-        "256GB"
+        "128GB"
       ]
     },
     {
@@ -1671,8 +1657,8 @@
       "variants": [
         "12GB+256GB"
       ],
-      "price": 159999,
-      "max_price": 169999,
+      "price": 169999,
+      "max_price": 172999,
       "original_price": 182999,
       "rams": [
         "12GB"
