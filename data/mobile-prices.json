@@ -1,14 +1,16 @@
 {
-  "updated_at": "2026-12-31T08:01:24.794466+00:00",
+  "updated_at": "2027-01-01T08:32:39.912687+00:00",
   "status": "Daily retailer refresh; last-known offers are marked stale when a source refresh is incomplete",
   "source_status": {
     "Brother Mart": {
-      "candidates": 268,
-      "priced_offers_found": 111,
+      "candidates": 0,
+      "priced_offers_found": 0,
       "previous_offers": 111,
       "minimum_expected_offers": 39,
-      "status": "complete",
-      "errors": []
+      "status": "stale",
+      "errors": [
+        "https://brother-mart.com/collections/smartphones-mobilephones-price-in-nepal: HTTPError: 403 Client Error: Forbidden for url: https://brother-mart.com/collections/smartphones-mobilephones-price-in-nepal"
+      ]
     },
     "Daraz": {
       "candidates": 0,
@@ -68,8 +70,8 @@
       "errors": []
     }
   },
-  "fresh_offer_count": 138,
-  "stale_offer_count": 103,
+  "fresh_offer_count": 27,
+  "stale_offer_count": 214,
   "phones": [
     {
       "slug": "ai-nova-2-5g",
@@ -340,7 +342,7 @@
           "store": "Quality Computer",
           "price": 145999,
           "url": "https://qualitycomputer.com.np/shop/apple-iphone-15-48358?category=833&order=create_date+desc",
-          "checked_at": "2026-12-31",
+          "checked_at": "2027-01-01",
           "warranty": null
         }
       ],
@@ -383,7 +385,7 @@
         "chipset": "A16 Bionic chip with 5-core GPU and all-day battery lif",
         "camera": "48MP, 26 mm, ƒ/1.6, sensor-shift OIS; 2x telephoto option"
       },
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "b": "T",
       "bank": "Choose a Bank Machhchhapuchhre Bank Nabil Bank",
       "term (in month)": "Choose a term",
@@ -685,6 +687,10 @@
         {
           "date": "2026-12-31",
           "price": 145999
+        },
+        {
+          "date": "2027-01-01",
+          "price": 145999
         }
       ]
     },
@@ -700,7 +706,9 @@
           "price": 145993,
           "url": "https://brother-mart.com/products/apple-iphone-15-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/Apple_iPhone_15_128GB_Black_Color_available_in_Nepal.png?v=1766292109",
@@ -722,9 +730,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/apple-iphone-15-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -935,7 +943,7 @@
           "store": "Quality Computer",
           "price": 165099,
           "url": "https://qualitycomputer.com.np/shop/apple-iphone-16-51326?category=833&order=create_date+desc",
-          "checked_at": "2026-12-31",
+          "checked_at": "2027-01-01",
           "warranty": null
         }
       ],
@@ -979,7 +987,7 @@
         "ram": "128GB or 256GB or 512GB",
         "camera": "48MP Fusion, 26 mm, ƒ/1.6, sensor-shift OIS; 2x telephoto option"
       },
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "b": "T",
       "bank": "Choose a Bank Machhchhapuchhre Bank Nabil Bank",
       "term (in month)": "Choose a term",
@@ -1283,6 +1291,10 @@
         {
           "date": "2026-12-31",
           "price": 165099
+        },
+        {
+          "date": "2027-01-01",
+          "price": 165099
         }
       ]
     },
@@ -1298,7 +1310,9 @@
           "price": 165093,
           "url": "https://brother-mart.com/products/iphone-16-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/buy-apple-iphone-16-price-in-nepal-brother-mart.webp_21d96d31-0c24-468e-987b-ca0be4b1d88c.png?v=1797498782",
@@ -1321,9 +1335,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/iphone-16-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -1534,7 +1548,7 @@
           "store": "Quality Computer",
           "price": 185599,
           "url": "https://qualitycomputer.com.np/shop/apple-iphone-17-1-year-warranty-52079?category=833&order=create_date+desc",
-          "checked_at": "2026-12-31",
+          "checked_at": "2027-01-01",
           "warranty": null
         }
       ],
@@ -1574,7 +1588,7 @@
         "ram": "256GB or 512GB",
         "camera": "48MP Fusion, 26 mm, ƒ/1.6, sensor-shift OIS; 2x optical-quality zoom"
       },
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "b": "T",
       "bank": "Choose a Bank Machhchhapuchhre Bank Nabil Bank",
       "term (in month)": "Choose a term",
@@ -1874,6 +1888,10 @@
         {
           "date": "2026-12-31",
           "price": 185599
+        },
+        {
+          "date": "2027-01-01",
+          "price": 185599
         }
       ]
     },
@@ -1889,7 +1907,9 @@
           "price": 185597,
           "url": "https://brother-mart.com/products/apple-iphone-17-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/iPhone_17_grey_black.png?v=1759311645",
@@ -1912,9 +1932,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/apple-iphone-17-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -2125,7 +2145,7 @@
           "store": "Quality Computer",
           "price": 214999,
           "url": "https://qualitycomputer.com.np/shop/apple-iphone-17-pro-52081?category=833&order=create_date+desc",
-          "checked_at": "2026-12-31",
+          "checked_at": "2027-01-01",
           "warranty": null
         }
       ],
@@ -2166,7 +2186,7 @@
         "ram": "256GB or 512GB or 1TB",
         "camera": "48MP Fusion Main, 48MP Fusion Ultra Wide, 48MP Telephoto 4x (100 mm)"
       },
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "b": "T",
       "bank": "Choose a Bank Machhchhapuchhre Bank Nabil Bank",
       "term (in month)": "Choose a term",
@@ -2467,6 +2487,10 @@
         {
           "date": "2026-12-31",
           "price": 214999
+        },
+        {
+          "date": "2027-01-01",
+          "price": 214999
         }
       ]
     },
@@ -2482,7 +2506,9 @@
           "price": 296693,
           "url": "https://brother-mart.com/products/apple-iphone-17-pro-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/Buy_Now_Apple_iPhone_17_Pro_blue.png?v=1759311353",
@@ -2504,9 +2530,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/apple-iphone-17-pro-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -2718,7 +2744,9 @@
           "price": 214993,
           "url": "https://brother-mart.com/products/apple-iphone-17-pro-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/Buy_Now_Apple_iPhone_17_Pro_blue.png?v=1759311353",
@@ -2740,9 +2768,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/apple-iphone-17-pro-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -2954,7 +2982,9 @@
           "price": 255893,
           "url": "https://brother-mart.com/products/apple-iphone-17-pro-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/Buy_Now_Apple_iPhone_17_Pro_blue.png?v=1759311353",
@@ -2976,9 +3006,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/apple-iphone-17-pro-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -3189,7 +3219,7 @@
           "store": "Quality Computer",
           "price": 235399,
           "url": "https://qualitycomputer.com.np/shop/apple-iphone-17-pro-max-52082?category=833&order=create_date+desc",
-          "checked_at": "2026-12-31",
+          "checked_at": "2027-01-01",
           "warranty": null
         }
       ],
@@ -3232,7 +3262,7 @@
         "ram": "256GB or 512GB or 1TB or 2TB",
         "camera": "48MP Fusion, 24 mm, ƒ/1.78"
       },
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "b": "T",
       "bank": "Choose a Bank Machhchhapuchhre Bank Nabil Bank",
       "term (in month)": "Choose a term",
@@ -3535,6 +3565,10 @@
         {
           "date": "2026-12-31",
           "price": 235399
+        },
+        {
+          "date": "2027-01-01",
+          "price": 235399
         }
       ]
     },
@@ -3550,7 +3584,9 @@
           "price": 317599,
           "url": "https://brother-mart.com/products/apple-iphone-17-pro-max-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/iPhone_17_pro_max-orange-price_in_Nepal.png?v=1774766634",
@@ -3572,9 +3608,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/apple-iphone-17-pro-max-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -3818,7 +3854,9 @@
           "price": 276399,
           "url": "https://brother-mart.com/products/apple-iphone-17-pro-max-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/iPhone_17_pro_max-orange-price_in_Nepal.png?v=1774766634",
@@ -3840,9 +3878,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/apple-iphone-17-pro-max-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -4086,7 +4124,9 @@
           "price": 411399,
           "url": "https://brother-mart.com/products/apple-iphone-17-pro-max-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/iPhone_17_pro_max-orange-price_in_Nepal.png?v=1774766634",
@@ -4108,9 +4148,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/apple-iphone-17-pro-max-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -4354,7 +4394,9 @@
           "price": 284599,
           "url": "https://brother-mart.com/products/apple-iphone-17-pro-max-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/iPhone_17_pro_max-orange-price_in_Nepal.png?v=1774766634",
@@ -4376,9 +4418,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/apple-iphone-17-pro-max-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -4622,7 +4664,9 @@
           "price": 242499,
           "url": "https://brother-mart.com/products/apple-iphone-17-pro-max-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/iPhone_17_pro_max-orange-price_in_Nepal.png?v=1774766634",
@@ -4644,9 +4688,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/apple-iphone-17-pro-max-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -4890,7 +4934,9 @@
           "price": 284599,
           "url": "https://brother-mart.com/products/apple-iphone-17-pro-max-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/iPhone_17_pro_max-orange-price_in_Nepal.png?v=1774766634",
@@ -4912,9 +4958,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/apple-iphone-17-pro-max-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -5158,7 +5204,9 @@
           "price": 132499,
           "url": "https://brother-mart.com/products/apple-iphone-17e-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/buy-iphone-17e-256gb-nepal_jpg.png?v=1774511782",
@@ -5179,9 +5227,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/apple-iphone-17e-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -5425,7 +5473,9 @@
           "price": 175099,
           "url": "https://brother-mart.com/products/apple-iphone-17e-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/buy-iphone-17e-256gb-nepal_jpg.png?v=1774511782",
@@ -5446,9 +5496,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/apple-iphone-17e-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -5691,7 +5741,7 @@
           "store": "Quality Computer",
           "price": 252500,
           "url": "https://qualitycomputer.com.np/shop/apple-iphone-18-pro-53385?category=833&order=create_date+desc",
-          "checked_at": "2026-12-31",
+          "checked_at": "2027-01-01",
           "warranty": null
         }
       ],
@@ -5737,7 +5787,7 @@
         "ram": "256GB or 512GB or 1TB or 2TB",
         "camera": "48MP Fusion, variable aperture (ƒ/1.48, ƒ/1.8, ƒ/2.8, ƒ/4.0)"
       },
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "b": "T",
       "bank": "Choose a Bank Machhchhapuchhre Bank Nabil Bank",
       "term (in month)": "Choose a term",
@@ -6011,6 +6061,10 @@
         {
           "date": "2026-12-31",
           "price": 252500
+        },
+        {
+          "date": "2027-01-01",
+          "price": 252500
         }
       ]
     },
@@ -6025,7 +6079,7 @@
           "store": "Quality Computer",
           "price": 272900,
           "url": "https://qualitycomputer.com.np/shop/apple-iphone-18-pro-max-53386?category=833&order=create_date+desc",
-          "checked_at": "2026-12-31",
+          "checked_at": "2027-01-01",
           "warranty": null
         }
       ],
@@ -6071,7 +6125,7 @@
         "ram": "256GB or 512GB or 1TB or 2TB",
         "camera": "48MP Fusion, 24 mm, variable aperture (ƒ/1.48, ƒ/1.8, ƒ/2.8, ƒ/4.0)"
       },
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "b": "T",
       "bank": "Choose a Bank Machhchhapuchhre Bank Nabil Bank",
       "term (in month)": "Choose a term",
@@ -6377,6 +6431,10 @@
         {
           "date": "2026-12-31",
           "price": 272900
+        },
+        {
+          "date": "2027-01-01",
+          "price": 272900
         }
       ]
     },
@@ -6391,7 +6449,7 @@
           "store": "Quality Computer",
           "price": 190699,
           "url": "https://qualitycomputer.com.np/shop/apple-iphone-air-52080?category=833&order=create_date+desc",
-          "checked_at": "2026-12-31",
+          "checked_at": "2027-01-01",
           "warranty": null
         }
       ],
@@ -6431,7 +6489,7 @@
         "ram": "256GB or 512GB or 1TB",
         "camera": "18MP Center Stage, f/1.9"
       },
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "b": "T",
       "bank": "Choose a Bank Machhchhapuchhre Bank Nabil Bank",
       "term (in month)": "Choose a term",
@@ -6732,6 +6790,10 @@
         {
           "date": "2026-12-31",
           "price": 190699
+        },
+        {
+          "date": "2027-01-01",
+          "price": 190699
         }
       ]
     },
@@ -6747,7 +6809,9 @@
           "price": 190699,
           "url": "https://brother-mart.com/products/apple-iphone-air-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/Apple_iPhone_Air_shop_now_slim_lightweight_design_with_long_lasting_battery_life.png?v=1758989024",
@@ -6769,9 +6833,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/apple-iphone-air-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -7014,7 +7078,7 @@
           "store": "Quality Computer",
           "price": 419500,
           "url": "https://qualitycomputer.com.np/shop/apple-iphone-duo-fold-53487?category=833&order=create_date+desc",
-          "checked_at": "2026-12-31",
+          "checked_at": "2027-01-01",
           "warranty": null
         }
       ],
@@ -7050,7 +7114,7 @@
         "display": "4 inch",
         "camera": "48MP"
       },
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "b": "T",
       "bank": "Choose a Bank Machhchhapuchhre Bank Nabil Bank",
       "term (in month)": "Choose a term",
@@ -7215,6 +7279,10 @@
         {
           "date": "2026-12-31",
           "price": 419500
+        },
+        {
+          "date": "2027-01-01",
+          "price": 419500
         }
       ]
     },
@@ -7229,7 +7297,7 @@
           "store": "Oliz Store",
           "price": 145999,
           "url": "https://cdn.olizstore.com/product/iphone-15",
-          "checked_at": "2026-12-31",
+          "checked_at": "2027-01-01",
           "warranty": null
         },
         {
@@ -7275,7 +7343,7 @@
         "chipset": "Apple A16 Bionic chip with 6-core CPU, 5-core GPU, 16-core Neural Engine",
         "camera": "12 MP TrueDepth, Night mode, 4K Dolby Vision HDR recording"
       },
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "feature": "Details",
       "product type": "Smartphone",
       "processor": "Apple A16 Bionic chip with 6-core CPU, 5-core GPU, 16-core Neural Engine",
@@ -7292,9 +7360,9 @@
       "weight": "171 g",
       "color options": "Blue, Pink, Yellow, Green, Silver, Product(RED)",
       "warranty": "1-year manufacturer warranty",
-      "price": 127499,
-      "best_store": "GBN Store",
-      "best_url": "https://gbnstore.com/product/iphone-15",
+      "price": 145999,
+      "best_store": "Oliz Store",
+      "best_url": "https://cdn.olizstore.com/product/iphone-15",
       "price_count": 2,
       "price_is_stale": false,
       "fresh_offer_count": 1,
@@ -7555,6 +7623,10 @@
         {
           "date": "2026-12-31",
           "price": 145999
+        },
+        {
+          "date": "2027-01-01",
+          "price": 145999
         }
       ]
     },
@@ -7569,7 +7641,7 @@
           "store": "Oliz Store",
           "price": 165099,
           "url": "https://cdn.olizstore.com/product/iphone-16",
-          "checked_at": "2026-12-31",
+          "checked_at": "2027-01-01",
           "warranty": null
         },
         {
@@ -7615,7 +7687,7 @@
         "chipset": "Apple A18 chip with 6-core CPU, 5-core GPU, 16-core Neural Engine",
         "camera": "12 MP TrueDepth, Night mode, 4K Dolby Vision HDR recording"
       },
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "feature": "Details",
       "product type": "Smartphone",
       "processor": "Apple A18 chip with 6-core CPU, 5-core GPU, 16-core Neural Engine",
@@ -7632,9 +7704,9 @@
       "weight": "170 grams",
       "color options": "Black, White, Blue, Pink, Green",
       "warranty": "1-year manufacturer warranty",
-      "price": 146599,
-      "best_store": "GBN Store",
-      "best_url": "https://gbnstore.com/product/iphone-16",
+      "price": 165099,
+      "best_store": "Oliz Store",
+      "best_url": "https://cdn.olizstore.com/product/iphone-16",
       "price_count": 2,
       "price_is_stale": false,
       "fresh_offer_count": 1,
@@ -7859,6 +7931,10 @@
         {
           "date": "2026-12-31",
           "price": 165099
+        },
+        {
+          "date": "2027-01-01",
+          "price": 165099
         }
       ]
     },
@@ -7873,7 +7949,7 @@
           "store": "Oliz Store",
           "price": 185599,
           "url": "https://cdn.olizstore.com/product/iphone-17-price-in-nepal",
-          "checked_at": "2026-12-31",
+          "checked_at": "2027-01-01",
           "warranty": null
         },
         {
@@ -7911,7 +7987,7 @@
         "battery": "All-day battery; USB-C wired; MagSafe/Qi2 wireless charging",
         "camera": "48MP Main + Ultra Wide; Night mode; Smart HDR; 2× optical-quality crop"
       },
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "feature": "Details",
       "chip": "A19 for fast performance and efficiency",
       "rear cameras": "48MP Main + Ultra Wide; Night mode; Smart HDR; 2× optical-quality crop",
@@ -7923,9 +7999,9 @@
       "durability": "Ceramic Shield front; water and dust resistance",
       "storage options": "256GB & 512GB",
       "os": "iOS 26 with Apple Intelligence features",
-      "price": 173499,
-      "best_store": "GBN Store",
-      "best_url": "https://gbnstore.com/product/iphone-17",
+      "price": 185599,
+      "best_store": "Oliz Store",
+      "best_url": "https://cdn.olizstore.com/product/iphone-17-price-in-nepal",
       "price_count": 2,
       "price_is_stale": false,
       "fresh_offer_count": 1,
@@ -8186,6 +8262,10 @@
         {
           "date": "2026-12-31",
           "price": 185599
+        },
+        {
+          "date": "2027-01-01",
+          "price": 185599
         }
       ]
     },
@@ -8200,7 +8280,7 @@
           "store": "Oliz Store",
           "price": 214999,
           "url": "https://cdn.olizstore.com/product/apple-iphone-17-pro-price-in-nepal",
-          "checked_at": "2026-12-31",
+          "checked_at": "2027-01-01",
           "warranty": null
         },
         {
@@ -8237,7 +8317,7 @@
         "os": "iOS 26 with Apple Intelligence features",
         "camera": "48MP Main + 48MP Ultra Wide + new 48MP Telephoto; up to 8× optical-quality zoom"
       },
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "feature": "Details",
       "resolution / ppi": "2622 × 1206 at 460 ppi",
       "chip": "A19 Pro with vapor-chamber cooling",
@@ -8428,6 +8508,10 @@
         {
           "date": "2026-12-31",
           "price": 214999
+        },
+        {
+          "date": "2027-01-01",
+          "price": 214999
         }
       ]
     },
@@ -8442,7 +8526,7 @@
           "store": "Oliz Store",
           "price": 235399,
           "url": "https://cdn.olizstore.com/product/iphone-17-pro-max-price-in-nepal",
-          "checked_at": "2026-12-31",
+          "checked_at": "2027-01-01",
           "warranty": null
         },
         {
@@ -8481,7 +8565,7 @@
         "battery": "All-day battery; USB-C wired & MagSafe/Qi2 wireless charging",
         "camera": "48 MP Main + 48 MP Ultra-Wide + 48 MP Telephoto"
       },
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "feature": "Details",
       "chip": "A19 Pro",
       "rear cameras": "48 MP Main + 48 MP Ultra-Wide + 48 MP Telephoto",
@@ -8757,6 +8841,10 @@
         {
           "date": "2026-12-31",
           "price": 235399
+        },
+        {
+          "date": "2027-01-01",
+          "price": 235399
         }
       ]
     },
@@ -8900,7 +8988,7 @@
           "store": "Oliz Store",
           "price": 252500,
           "url": "https://cdn.olizstore.com/product/iphone-18-pro-price-in-nepal",
-          "checked_at": "2026-12-31",
+          "checked_at": "2027-01-01",
           "warranty": null
         },
         {
@@ -8968,7 +9056,7 @@
         "chipset": "6-core CPU",
         "camera": "48MP Fusion Main with variable aperture"
       },
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "specification": "Details",
       "product": "Apple iPhone 18 Pro",
       "chip": "Apple A20 Pro",
@@ -9272,6 +9360,10 @@
         {
           "date": "2026-12-31",
           "price": 252500
+        },
+        {
+          "date": "2027-01-01",
+          "price": 252500
         }
       ]
     },
@@ -9286,7 +9378,7 @@
           "store": "Oliz Store",
           "price": 272900,
           "url": "https://cdn.olizstore.com/product/phone-18-pro-max-price-in-nepal",
-          "checked_at": "2026-12-31",
+          "checked_at": "2027-01-01",
           "warranty": null
         },
         {
@@ -9354,7 +9446,7 @@
         "chipset": "6-core CPU",
         "camera": "48MP Fusion Main with variable aperture"
       },
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "specification": "Details",
       "product": "Apple iPhone 18 Pro Max",
       "chip": "Apple A20 Pro",
@@ -9657,6 +9749,10 @@
         },
         {
           "date": "2026-12-31",
+          "price": 272900
+        },
+        {
+          "date": "2027-01-01",
           "price": 272900
         }
       ]
@@ -10318,7 +10414,9 @@
           "price": 129999,
           "url": "https://brother-mart.com/products/honor-600-pro-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/buy-honor-600-pro-online-nepal_webp.png?v=1779627942",
@@ -10342,9 +10440,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/honor-600-pro-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -10588,7 +10686,9 @@
           "price": 149999,
           "url": "https://brother-mart.com/products/honor-600-pro-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/buy-honor-600-pro-online-nepal_webp.png?v=1779627942",
@@ -10612,9 +10712,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/honor-600-pro-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -10858,7 +10958,9 @@
           "price": 28999,
           "url": "https://brother-mart.com/products/honor-x5d-plus-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/honor-x5d-plus-smartphone-nepal_jpg.png?v=1788597040",
@@ -10882,9 +10984,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/honor-x5d-plus-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -11128,7 +11230,9 @@
           "price": 39999,
           "url": "https://brother-mart.com/products/honor-x7e-4g-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/honor-x7e-4g-smartphone-7500mah-battery-nepal_jpg-honor-watch-x5i-smartwatch-nepal_jpg-watch-x5i-420mah-battery-smartwatch-nepal_jpg-watch-x5i-109-sports-modes-nepal_jpg.png?v=1788369167",
@@ -11151,9 +11255,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/honor-x7e-4g-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -11397,7 +11501,9 @@
           "price": 50999,
           "url": "https://brother-mart.com/products/honor-x7e-plus-4g-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/honor-x7e-plus-4g-price-in-nepal-6gb-256gb.webp_80a10234-d10a-42b4-8631-ed6cd4892a40.png?v=1796636897",
@@ -11421,9 +11527,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/honor-x7e-plus-4g-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-12-08",
@@ -11789,7 +11895,9 @@
           "price": 59999,
           "url": "https://brother-mart.com/products/honor-600-lite-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/honor600lite5g6520mahbatterynepal.png?v=1777134480",
@@ -11810,9 +11918,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/honor-600-lite-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -12443,7 +12551,9 @@
           "price": 267000,
           "url": "https://brother-mart.com/products/honor-magic-v-fold-elite-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/GetHonorMagicVFoldElite5Gwith7.95inchAMOLEDdisplay.png?v=1758644832",
@@ -12466,9 +12576,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/honor-magic-v-fold-elite-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -13228,7 +13338,9 @@
           "price": 69999,
           "url": "https://brother-mart.com/products/infinix-gt-30-pro-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/GetInfinixGT30Pro24GBRAMUFS4.0storageflagshipsmartphoneonline.png?v=1764568873",
@@ -13250,9 +13362,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/infinix-gt-30-pro-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -13496,7 +13608,9 @@
           "price": 65999,
           "url": "https://brother-mart.com/products/infinix-gt-30-pro-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/GetInfinixGT30Pro24GBRAMUFS4.0storageflagshipsmartphoneonline.png?v=1764568873",
@@ -13518,9 +13632,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/infinix-gt-30-pro-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -14022,7 +14136,9 @@
           "price": 33999,
           "url": "https://brother-mart.com/products/infinix-hot-70-4g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/buy-infinix-hot-70-nepal_webp.png?v=1781088170",
@@ -14044,9 +14160,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/infinix-hot-70-4g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -14290,7 +14406,9 @@
           "price": 36999,
           "url": "https://brother-mart.com/products/infinix-hot-70-4g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/buy-infinix-hot-70-nepal_webp.png?v=1781088170",
@@ -14312,9 +14430,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/infinix-hot-70-4g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -14687,7 +14805,9 @@
           "price": 52999,
           "url": "https://brother-mart.com/products/infinix-hot-70-pro-5g-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/infinix-hot-70-pro-5g-6000mah-battery-nepal_jpg.png?v=1790264996",
@@ -14709,9 +14829,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/infinix-hot-70-pro-5g-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -14955,7 +15075,9 @@
           "price": 56999,
           "url": "https://brother-mart.com/products/infinix-hot-70-pro-5g-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/infinix-hot-70-pro-5g-6000mah-battery-nepal_jpg.png?v=1790264996",
@@ -14977,9 +15099,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/infinix-hot-70-pro-5g-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -15352,7 +15474,9 @@
           "price": 54999,
           "url": "https://brother-mart.com/products/infinix-note-60-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/latest-infinix-note-60-nepal_jpg.png?v=1773997590",
@@ -15375,9 +15499,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/infinix-note-60-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -15621,7 +15745,9 @@
           "price": 59999,
           "url": "https://brother-mart.com/products/infinix-note-60-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/latest-infinix-note-60-nepal_jpg.png?v=1773997590",
@@ -15644,9 +15770,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/infinix-note-60-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -16148,7 +16274,9 @@
           "price": 43999,
           "url": "https://brother-mart.com/products/infinix-note-edge-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/infinix-note-edge-nepal-buy-now_jpg.png?v=1774009637",
@@ -16171,9 +16299,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/infinix-note-edge-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -16417,7 +16545,9 @@
           "price": 47999,
           "url": "https://brother-mart.com/products/infinix-note-edge-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/infinix-note-edge-nepal-buy-now_jpg.png?v=1774009637",
@@ -16440,9 +16570,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/infinix-note-edge-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -16944,7 +17074,9 @@
           "price": 79999,
           "url": "https://brother-mart.com/products/motorola-edge-70-fusion-5g-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/motorola-edge-70-fusion-5g-1-5k-amoled-display_jpg.png?v=1788071237",
@@ -16968,9 +17100,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/motorola-edge-70-fusion-5g-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -17214,7 +17346,9 @@
           "price": 89999,
           "url": "https://brother-mart.com/products/motorola-edge-70-fusion-5g-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/motorola-edge-70-fusion-5g-1-5k-amoled-display_jpg.png?v=1788071237",
@@ -17238,9 +17372,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/motorola-edge-70-fusion-5g-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -17613,7 +17747,9 @@
           "price": 31999,
           "url": "https://brother-mart.com/products/motorola-moto-g06-power-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/motorola-moto-g06-power-price-in-nepal_webp.png?v=1778223160",
@@ -17637,9 +17773,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/motorola-moto-g06-power-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -17883,7 +18019,9 @@
           "price": 31999,
           "url": "https://brother-mart.com/products/motorola-moto-g06-power-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/motorola-moto-g06-power-price-in-nepal_webp.png?v=1778223160",
@@ -17907,9 +18045,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/motorola-moto-g06-power-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -18153,7 +18291,9 @@
           "price": 31999,
           "url": "https://brother-mart.com/products/motorola-moto-g06-power-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/motorola-moto-g06-power-price-in-nepal_webp.png?v=1778223160",
@@ -18177,9 +18317,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/motorola-moto-g06-power-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -18423,7 +18563,9 @@
           "price": 31999,
           "url": "https://brother-mart.com/products/motorola-moto-g06-power-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/motorola-moto-g06-power-price-in-nepal_webp.png?v=1778223160",
@@ -18447,9 +18589,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/motorola-moto-g06-power-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -19141,7 +19283,9 @@
           "price": 96999,
           "url": "https://brother-mart.com/products/nothing-phone-4a-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/Nothing_Phone_4a_5G_Smartphone_with_EMI.png?v=1789648729",
@@ -19165,9 +19309,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/nothing-phone-4a-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -19411,7 +19555,9 @@
           "price": 70999,
           "url": "https://brother-mart.com/products/nothing-phone-4b-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/Nothing_Phone_4b_5G_Smartphone_BUY_ON_EMI.png?v=1789646738",
@@ -19434,9 +19580,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/nothing-phone-4b-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -19679,7 +19825,7 @@
           "store": "Oliz Store",
           "price": 75699,
           "url": "https://cdn.olizstore.com/product/nothing-phone-2",
-          "checked_at": "2026-12-31",
+          "checked_at": "2027-01-01",
           "warranty": null
         }
       ],
@@ -19718,7 +19864,7 @@
         "chipset": "Qualcomm Snapdragon 8+ Gen 1",
         "camera": "50 MP main (f/1.8, OIS), 50 MP ultra-wide (f/2.0, 114° FoV)"
       },
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "feature": "Details",
       "processor": "Qualcomm Snapdragon 8+ Gen 1",
       "gpu": "Adreno 730",
@@ -19907,6 +20053,10 @@
         },
         {
           "date": "2026-12-31",
+          "price": 75699
+        },
+        {
+          "date": "2027-01-01",
           "price": 75699
         }
       ]
@@ -20258,7 +20408,9 @@
           "price": 109999,
           "url": "https://brother-mart.com/products/nothing-phone-4a-pro-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/latest-nothing-phone-4a-pro-nepal-glyph-interface.png?v=1777281544",
@@ -20280,9 +20432,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/nothing-phone-4a-pro-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-11-04",
@@ -20522,7 +20674,9 @@
           "price": 109999,
           "url": "https://brother-mart.com/products/nothing-phone-4a-pro-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/latest-nothing-phone-4a-pro-nepal-glyph-interface.png?v=1777281544",
@@ -20544,9 +20698,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/nothing-phone-4a-pro-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -20790,7 +20944,9 @@
           "price": 109999,
           "url": "https://brother-mart.com/products/nothing-phone-4a-pro-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/latest-nothing-phone-4a-pro-nepal-glyph-interface.png?v=1777281544",
@@ -20812,9 +20968,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/nothing-phone-4a-pro-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -22090,7 +22246,9 @@
           "price": 139999,
           "url": "https://brother-mart.com/products/oneplus-12-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/OnePlus-12-5g-Smartphone-Price-in-Nepal.jpg?v=1770795823",
@@ -22114,9 +22272,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/oneplus-12-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -22360,7 +22518,9 @@
           "price": 141999,
           "url": "https://brother-mart.com/products/oneplus-13-mobile-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/OnePlus_13_Best_Price_in_Nepal_Mid_Night_Oceans.jpg?v=1770658139",
@@ -22384,9 +22544,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/oneplus-13-mobile-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -22630,7 +22790,9 @@
           "price": 83999,
           "url": "https://brother-mart.com/products/oneplus-13r-discount-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/OnePlus13RSmarterwithOnePlusAIWith12GBRAM_256GBStoragePriceinNepal.png?v=1739944211",
@@ -22653,9 +22815,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/oneplus-13r-discount-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -22899,7 +23061,9 @@
           "price": 119999,
           "url": "https://brother-mart.com/products/oneplus-13s-5g-flagship-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/oneplus-13s-5g-price-in-nepal-buy-now_jpg.png?v=1791218640",
@@ -22923,9 +23087,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/oneplus-13s-5g-flagship-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -23169,7 +23333,9 @@
           "price": 189999,
           "url": "https://brother-mart.com/products/oneplus-15-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/OnePlus1516GB512GBshopnow.png?v=1764258486",
@@ -23191,9 +23357,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/oneplus-15-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -23565,7 +23731,7 @@
           "store": "Oliz Store",
           "price": 64999,
           "url": "https://cdn.olizstore.com/product/oneplus-nord-2t-5g",
-          "checked_at": "2026-12-31",
+          "checked_at": "2027-01-01",
           "warranty": null
         }
       ],
@@ -23604,7 +23770,7 @@
         "chipset": "MediaTek Dimensity 1300 (6 nm)",
         "camera": "Triple: 50 MP main (f/1.9, OIS) + 8 MP ultra-wide (f/2.2) + 2 MP mono (f/2.4)"
       },
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "feature": "Details",
       "processor": "MediaTek Dimensity 1300 (6 nm)",
       "gpu": "Mali-G77 MC9",
@@ -23794,6 +23960,10 @@
         {
           "date": "2026-12-31",
           "price": 64999
+        },
+        {
+          "date": "2027-01-01",
+          "price": 64999
         }
       ]
     },
@@ -23898,7 +24068,9 @@
           "price": 79999,
           "url": "https://brother-mart.com/products/oneplus-nord-5-phone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/OnePlusNord5LaunchedinNepal.png?v=1775751513",
@@ -23920,9 +24092,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/oneplus-nord-5-phone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -24166,7 +24338,9 @@
           "price": 73999,
           "url": "https://brother-mart.com/products/oneplus-nord-5-phone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/OnePlusNord5LaunchedinNepal.png?v=1775751513",
@@ -24188,9 +24362,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/oneplus-nord-5-phone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -24563,7 +24737,9 @@
           "price": 64999,
           "url": "https://brother-mart.com/products/oneplus-nord-ce5-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/OnePlus_Nord_CE5_with_MediaTek_Dimensity_8350_Apex_processor.png?v=1758819397",
@@ -24587,9 +24763,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/oneplus-nord-ce5-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -25099,7 +25275,9 @@
           "price": 104999,
           "url": "https://brother-mart.com/products/poco-f8-pro-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/poco-f8-pro-price-in-nepal_jpg.png?v=1771822218",
@@ -25121,9 +25299,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/poco-f8-pro-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-12-22",
@@ -25308,7 +25486,9 @@
           "price": 58999,
           "url": "https://brother-mart.com/products/poco-m8-pro-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/BuyPOCOM8Pro5GinNepalwith6500mAhbatteryandSnapdragon7sGen4.png?v=1783141114",
@@ -25330,9 +25510,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/poco-m8-pro-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -25576,7 +25756,9 @@
           "price": 39999,
           "url": "https://brother-mart.com/products/poco-m8s-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/Official_POCO_M8s_5G_available_in_Nepal_with_6.9_inch_144Hz_AMOLED_display.png?v=1783251230",
@@ -25599,9 +25781,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/poco-m8s-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -25845,7 +26027,9 @@
           "price": 46999,
           "url": "https://brother-mart.com/products/poco-m8s-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/Official_POCO_M8s_5G_available_in_Nepal_with_6.9_inch_144Hz_AMOLED_display.png?v=1783251230",
@@ -25868,9 +26052,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/poco-m8s-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -26114,7 +26298,9 @@
           "price": 59999,
           "url": "https://brother-mart.com/products/poco-x7-pro-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/buy-poco-x7-pro-5g-online-nepal_jpg.png?v=1770900367",
@@ -26136,9 +26322,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/poco-x7-pro-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -26382,7 +26568,9 @@
           "price": 76999,
           "url": "https://brother-mart.com/products/poco-x8-pro-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/poco-x8-pro-dimensity-8500-ultra-nepal.png?v=1776240698",
@@ -26404,9 +26592,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/poco-x8-pro-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -26650,7 +26838,9 @@
           "price": 69999,
           "url": "https://brother-mart.com/products/poco-x8-pro-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/poco-x8-pro-dimensity-8500-ultra-nepal.png?v=1776240698",
@@ -26672,9 +26862,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/poco-x8-pro-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -26918,7 +27108,9 @@
           "price": 94999,
           "url": "https://brother-mart.com/products/poco-x8-max-price-in-nepa",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/Buy_POCO_X8_Pro_Max_on_0_EMI_in_Nepal_with_easy_monthly_installments.png?v=1784699900",
@@ -26940,9 +27132,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/poco-x8-max-price-in-nepa",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -27186,7 +27378,9 @@
           "price": 104999,
           "url": "https://brother-mart.com/products/poco-x8-max-price-in-nepa",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/Buy_POCO_X8_Pro_Max_on_0_EMI_in_Nepal_with_easy_monthly_installments.png?v=1784699900",
@@ -27208,9 +27402,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/poco-x8-max-price-in-nepa",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -27841,7 +28035,9 @@
           "price": 28999,
           "url": "https://brother-mart.com/products/realme-c100i-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/realme-c100i-smartphone-nepal-7000mah-battery_jpg.png?v=1789913275",
@@ -27865,9 +28061,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/realme-c100i-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -28369,7 +28565,9 @@
           "price": 39999,
           "url": "https://brother-mart.com/products/realme-c85-5g-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/realme-c85-5g-dimensity-6300-nepal_jpg.png?v=1789999881",
@@ -28392,9 +28590,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/realme-c85-5g-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -28638,7 +28836,9 @@
           "price": 44999,
           "url": "https://brother-mart.com/products/realme-c85-5g-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/realme-c85-5g-dimensity-6300-nepal_jpg.png?v=1789999881",
@@ -28661,9 +28861,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/realme-c85-5g-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -29165,7 +29365,9 @@
           "price": 149999,
           "url": "https://brother-mart.com/products/realme-gt-8-pro-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/buy-realme-gt-8-pro-online-nepal_webp.png?v=1777556096",
@@ -29187,9 +29389,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/realme-gt-8-pro-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -29820,7 +30022,9 @@
           "price": 23999,
           "url": "https://brother-mart.com/products/realme-note-80-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/realme-note-80-smartphone-6300mah-buy-now-nepal_webp.png?v=1789661090",
@@ -29842,9 +30046,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/realme-note-80-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -30475,7 +30679,9 @@
           "price": 76999,
           "url": "https://brother-mart.com/products/realme-p4-power-5g-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/realme-p4-power-5g-10001mah-battery-nepal_jpg.png?v=1790408776",
@@ -30499,9 +30705,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/realme-p4-power-5g-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -30745,7 +30951,9 @@
           "price": 32499,
           "url": "https://brother-mart.com/products/xiaomi-redmi-17-4g-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/Buy_Redmi_Note_17_4G_with_0_Intrest_in_Nepal.png?v=1789232592",
@@ -30768,9 +30976,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/xiaomi-redmi-17-4g-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -31014,7 +31222,9 @@
           "price": 37999,
           "url": "https://brother-mart.com/products/xiaomi-redmi-17-4g-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/Buy_Redmi_Note_17_4G_with_0_Intrest_in_Nepal.png?v=1789232592",
@@ -31037,9 +31247,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/xiaomi-redmi-17-4g-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -31283,7 +31493,9 @@
           "price": 37999,
           "url": "https://brother-mart.com/products/xiaomi-redmi-17-5g-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/0_Intrest_Redmi_Note_17_5G_in_Nepal.png?v=1789232251",
@@ -31305,9 +31517,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/xiaomi-redmi-17-5g-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -31551,7 +31763,9 @@
           "price": 41999,
           "url": "https://brother-mart.com/products/xiaomi-redmi-17-5g-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/0_Intrest_Redmi_Note_17_5G_in_Nepal.png?v=1789232251",
@@ -31573,9 +31787,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/xiaomi-redmi-17-5g-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -31819,7 +32033,9 @@
           "price": 45999,
           "url": "https://brother-mart.com/products/xiaomi-redmi-17-5g-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/0_Intrest_Redmi_Note_17_5G_in_Nepal.png?v=1789232251",
@@ -31841,9 +32057,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/xiaomi-redmi-17-5g-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -32603,7 +32819,9 @@
           "price": 23999,
           "url": "https://brother-mart.com/products/redmi-a7-pro-4g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/redmi-a7-pro-4g-price-in-nepal-buy-now_webp.png?v=1778158572",
@@ -32624,9 +32842,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/redmi-a7-pro-4g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -32870,7 +33088,9 @@
           "price": 21499,
           "url": "https://brother-mart.com/products/redmi-a7-pro-4g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/redmi-a7-pro-4g-price-in-nepal-buy-now_webp.png?v=1778158572",
@@ -32891,9 +33111,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/redmi-a7-pro-4g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -33137,7 +33357,9 @@
           "price": 23999,
           "url": "https://brother-mart.com/products/redmi-a7-pro-4g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/redmi-a7-pro-4g-price-in-nepal-buy-now_webp.png?v=1778158572",
@@ -33158,9 +33380,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/redmi-a7-pro-4g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -33404,7 +33626,9 @@
           "price": 21499,
           "url": "https://brother-mart.com/products/redmi-a7-pro-4g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/redmi-a7-pro-4g-price-in-nepal-buy-now_webp.png?v=1778158572",
@@ -33425,9 +33649,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/redmi-a7-pro-4g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -33671,7 +33895,9 @@
           "price": 69999,
           "url": "https://brother-mart.com/products/xiaomi-redmi-note-15-pro-plus-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/xiaomi-redmi-note-15-pro-plus-5g-nepal_jpg.png?v=1770308131",
@@ -33694,9 +33920,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/xiaomi-redmi-note-15-pro-plus-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -34069,7 +34295,9 @@
           "price": 42999,
           "url": "https://brother-mart.com/products/redmi-note-17-4g-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/Shop_Now_Xiaomi_Redmi_Note_17_4G_with_6.99_inch_FHD_AMOLED_Display_in_Nepal.png?v=1789224674",
@@ -34091,9 +34319,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/redmi-note-17-4g-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -34337,7 +34565,9 @@
           "price": 47999,
           "url": "https://brother-mart.com/products/redmi-note-17-4g-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/Shop_Now_Xiaomi_Redmi_Note_17_4G_with_6.99_inch_FHD_AMOLED_Display_in_Nepal.png?v=1789224674",
@@ -34359,9 +34589,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/redmi-note-17-4g-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -34734,7 +34964,9 @@
           "price": 47999,
           "url": "https://brother-mart.com/products/xiaomi-redmi-note-17-5g-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/Shop_Now_Xiaomi_Redmi_Note_17_5G_with_0_Intrest_and_9_Months_EMI.png?v=1789228951",
@@ -34758,9 +34990,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/xiaomi-redmi-note-17-5g-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -35004,7 +35236,9 @@
           "price": 52999,
           "url": "https://brother-mart.com/products/xiaomi-redmi-note-17-5g-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/Shop_Now_Xiaomi_Redmi_Note_17_5G_with_0_Intrest_and_9_Months_EMI.png?v=1789228951",
@@ -35028,9 +35262,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/xiaomi-redmi-note-17-5g-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -35403,7 +35637,9 @@
           "price": 64999,
           "url": "https://brother-mart.com/products/xiaomi-redmi-note-17-pro-5g-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/0_Intrest_on_Redmi_Note_17_Pro_Price_in_Nepal.png?v=1789229963",
@@ -35425,9 +35661,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/xiaomi-redmi-note-17-pro-5g-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -35671,7 +35907,9 @@
           "price": 57999,
           "url": "https://brother-mart.com/products/xiaomi-redmi-note-17-pro-5g-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/0_Intrest_on_Redmi_Note_17_Pro_Price_in_Nepal.png?v=1789229963",
@@ -35693,9 +35931,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/xiaomi-redmi-note-17-pro-5g-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -36068,7 +36306,9 @@
           "price": 79999,
           "url": "https://brother-mart.com/products/xiaomi-redmi-note-17-pro-max-5g-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/Buy_Redmi_Note_17_Pro_Max_on_EMI_with_0_Intrest.png?v=1789194155",
@@ -36090,9 +36330,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/xiaomi-redmi-note-17-pro-max-5g-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -36336,7 +36576,9 @@
           "price": 69999,
           "url": "https://brother-mart.com/products/xiaomi-redmi-note-17-pro-max-5g-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/Buy_Redmi_Note_17_Pro_Max_on_EMI_with_0_Intrest.png?v=1789194155",
@@ -36358,9 +36600,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/xiaomi-redmi-note-17-pro-max-5g-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -36792,7 +37034,9 @@
           "price": 29499,
           "url": "https://brother-mart.com/products/samsung-galaxy-a07-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/SamsungGalaxyA072026fulldisplaybuynow.png?v=1772079191",
@@ -36816,9 +37060,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-a07-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -37062,7 +37306,9 @@
           "price": 33499,
           "url": "https://brother-mart.com/products/samsung-galaxy-a07-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/SamsungGalaxyA072026fulldisplaybuynow.png?v=1772079191",
@@ -37086,9 +37332,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-a07-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -37420,7 +37666,7 @@
           "store": "Oliz Store",
           "price": 44999,
           "url": "https://cdn.olizstore.com/product/samsung-galaxy-a17-5g-price-in-nepal",
-          "checked_at": "2026-12-31",
+          "checked_at": "2027-01-01",
           "warranty": null
         },
         {
@@ -37457,7 +37703,7 @@
         "chipset": "Octa-core platform (Exynos class)",
         "camera": "50MP main (OIS) + 5MP ultra-wide + 2MP macro"
       },
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "feature": "Details",
       "processor": "Octa-core platform (Exynos class)",
       "memory / storage": "6GB / 8GB RAM; 128GB / 256GB storage; microSD support",
@@ -37729,6 +37975,10 @@
         {
           "date": "2026-12-31",
           "price": 44999
+        },
+        {
+          "date": "2027-01-01",
+          "price": 44999
         }
       ]
     },
@@ -37744,7 +37994,9 @@
           "price": 44999,
           "url": "https://brother-mart.com/products/samsung-galaxy-a17-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/Buy_Now_Samsung_Galaxy_A17_5G_Slim_7.5mm_Super_AMOLED_Display_Phone.png?v=1770354787",
@@ -37767,9 +38019,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-a17-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -38013,7 +38265,9 @@
           "price": 48999,
           "url": "https://brother-mart.com/products/samsung-galaxy-a17-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/Buy_Now_Samsung_Galaxy_A17_5G_Slim_7.5mm_Super_AMOLED_Display_Phone.png?v=1770354787",
@@ -38036,9 +38290,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-a17-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -38282,7 +38536,9 @@
           "price": 56999,
           "url": "https://brother-mart.com/products/samsung-galaxy-a17-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/Buy_Now_Samsung_Galaxy_A17_5G_Slim_7.5mm_Super_AMOLED_Display_Phone.png?v=1770354787",
@@ -38305,9 +38561,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-a17-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -38550,7 +38806,7 @@
           "store": "Oliz Store",
           "price": 42999,
           "url": "https://cdn.olizstore.com/product/samsung-galaxy-a25-price-in-nepal",
-          "checked_at": "2026-12-31",
+          "checked_at": "2027-01-01",
           "warranty": null
         }
       ],
@@ -38582,7 +38838,7 @@
         "chipset": "MediaTek Dimensity 6080 (Octa-core)",
         "camera": "Triple: 50 MP (wide) + 2 MP (macro) + 2 MP (depth)"
       },
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "feature": "Details",
       "type": "Smartphone",
       "processor": "MediaTek Dimensity 6080 (Octa-core)",
@@ -38764,6 +39020,10 @@
         },
         {
           "date": "2026-12-31",
+          "price": 42999
+        },
+        {
+          "date": "2027-01-01",
           "price": 42999
         }
       ]
@@ -39105,7 +39365,9 @@
           "price": 96999,
           "url": "https://brother-mart.com/products/samsung-galaxy-a37-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/samsunggalaxya375gpricenepalbuynow_jpg.png?v=1775387149",
@@ -39127,9 +39389,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-a37-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -39373,7 +39635,9 @@
           "price": 74999,
           "url": "https://brother-mart.com/products/samsung-galaxy-a37-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/samsunggalaxya375gpricenepalbuynow_jpg.png?v=1775387149",
@@ -39395,9 +39659,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-a37-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -39641,7 +39905,9 @@
           "price": 86999,
           "url": "https://brother-mart.com/products/samsung-galaxy-a37-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/samsunggalaxya375gpricenepalbuynow_jpg.png?v=1775387149",
@@ -39663,9 +39929,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-a37-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -40038,7 +40304,9 @@
           "price": 107999,
           "url": "https://brother-mart.com/products/samsung-galaxy-a57-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/samsunggalaxya575g69mmultraslim_jpg.png?v=1775395083",
@@ -40059,9 +40327,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-a57-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -40305,7 +40573,9 @@
           "price": 96999,
           "url": "https://brother-mart.com/products/samsung-galaxy-a57-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/samsunggalaxya575g69mmultraslim_jpg.png?v=1775395083",
@@ -40326,9 +40596,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-a57-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -40700,7 +40970,7 @@
           "store": "Oliz Store",
           "price": 85999,
           "url": "https://cdn.olizstore.com/product/samsung-galaxy-s23-fe-price-in-nepal",
-          "checked_at": "2026-12-31",
+          "checked_at": "2027-01-01",
           "warranty": null
         }
       ],
@@ -40732,7 +41002,7 @@
         "chipset": "Qualcomm Snapdragon 8 Gen 1 / Exynos 2200 (region-dependent)",
         "camera": "10 MP (f/2.4)"
       },
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "feature": "Details",
       "processor": "Qualcomm Snapdragon 8 Gen 1 / Exynos 2200 (region-dependent)",
       "rear cameras": "Triple: 50 MP (OIS, f/1.8) + 12 MP Ultra Wide (f/2.2) + 8 MP Telephoto (3x Optical Zoom, f/2.4)",
@@ -40915,6 +41185,10 @@
         {
           "date": "2026-12-31",
           "price": 85999
+        },
+        {
+          "date": "2027-01-01",
+          "price": 85999
         }
       ]
     },
@@ -40929,7 +41203,7 @@
           "store": "Oliz Store",
           "price": 142999,
           "url": "https://cdn.olizstore.com/product/samsung-galaxy-s24",
-          "checked_at": "2026-12-31",
+          "checked_at": "2027-01-01",
           "warranty": null
         }
       ],
@@ -40963,7 +41237,7 @@
         "chipset": "Qualcomm Snapdragon 8 Gen 3 for Galaxy (Octa-core, 4nm)",
         "camera": "12 MP"
       },
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "feature": "Details",
       "type": "Smartphone",
       "processor": "Qualcomm Snapdragon 8 Gen 3 for Galaxy (Octa-core, 4nm)",
@@ -41036,6 +41310,10 @@
         {
           "date": "2026-12-31",
           "price": 142999
+        },
+        {
+          "date": "2027-01-01",
+          "price": 142999
         }
       ]
     },
@@ -41051,7 +41329,9 @@
           "price": 107999,
           "url": "https://brother-mart.com/products/samsung-galaxy-s25-fe-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/BuySamsungGalaxyS25FESmartphoneinNepal.png?v=1762271862",
@@ -41075,9 +41355,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-s25-fe-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -41320,7 +41600,7 @@
           "store": "Neo Store",
           "price": 139999,
           "url": "https://www.neostore.com.np/product/samsung-galaxy-s26-",
-          "checked_at": "2026-12-31",
+          "checked_at": "2027-01-01",
           "warranty": null
         },
         {
@@ -41375,7 +41655,7 @@
         "storage": "256GB 12GB RAM,",
         "camera": "50 MP, f/1.8, 24mm (wide), 1/1.56\", 1.0µm, dual pixel PDAF, OIS"
       },
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "network": "GSM / CDMA / HSPA / EVDO / LTE / 5G",
       "body": "149.6 x 71.7 x 7.2 mm (5.89 x 2.82 x 0.28 in)",
       "weight": "167 g (5.89 oz)",
@@ -41681,6 +41961,10 @@
         {
           "date": "2026-12-31",
           "price": 139999
+        },
+        {
+          "date": "2027-01-01",
+          "price": 139999
         }
       ]
     },
@@ -41696,7 +41980,9 @@
           "price": 139999,
           "url": "https://brother-mart.com/products/samsung-galaxy-s26-smartphone-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/Samsung_Galaxy_S26_on_EMI_with_12_Months_and_24_Months_plan.png?v=1789663787",
@@ -41720,9 +42006,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-s26-smartphone-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -42094,7 +42380,7 @@
           "store": "Neo Store",
           "price": 182999,
           "url": "https://www.neostore.com.np/product/samsung-galaxy-s26-plus",
-          "checked_at": "2026-12-31",
+          "checked_at": "2027-01-01",
           "warranty": null
         }
       ],
@@ -42141,7 +42427,7 @@
         "storage": "256GB 12GB RAM,",
         "camera": "50 MP, f/1.8, 24mm (wide), 1/1.56\", 1.0µm, dual pixel PDAF, OIS"
       },
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "network": "GSM / CDMA / HSPA / EVDO / LTE / 5G",
       "launch": "2026, February 25",
       "body": "158.4 x 75.8 x 7.3 mm (6.24 x 2.98 x 0.29 in)",
@@ -42448,6 +42734,10 @@
         {
           "date": "2026-12-31",
           "price": 182999
+        },
+        {
+          "date": "2027-01-01",
+          "price": 182999
         }
       ]
     },
@@ -42463,7 +42753,9 @@
           "price": 159999,
           "url": "https://brother-mart.com/products/samsung-galaxy-s26-plus-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/samsung-galaxy-s26-plus-5g-price-in-nepal_webp.png?v=1779262511",
@@ -42480,9 +42772,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-s26-plus-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -42726,7 +43018,9 @@
           "price": 182999,
           "url": "https://brother-mart.com/products/samsung-galaxy-s26-plus-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/samsung-s26-plus-shop-now-nepal_jpg.png?v=1773250967",
@@ -42749,9 +43043,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-s26-plus-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -43187,7 +43481,9 @@
           "price": 323999,
           "url": "https://brother-mart.com/products/samsung-galaxy-s26-ultra-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/Samsung_Galaxy_S26_Ultra_on_EMI.png?v=1789663405",
@@ -43209,9 +43505,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-s26-ultra-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -43455,7 +43751,9 @@
           "price": 254999,
           "url": "https://brother-mart.com/products/samsung-galaxy-s26-ultra-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/Samsung_Galaxy_S26_Ultra_on_EMI.png?v=1789663405",
@@ -43477,9 +43775,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-s26-ultra-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -43723,7 +44021,9 @@
           "price": 289999,
           "url": "https://brother-mart.com/products/samsung-galaxy-s26-ultra-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/Samsung_Galaxy_S26_Ultra_on_EMI.png?v=1789663405",
@@ -43745,9 +44045,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-s26-ultra-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -44378,7 +44678,9 @@
           "price": 299999,
           "url": "https://brother-mart.com/products/samsung-galaxy-z-fold8-ultra-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/samsung-galaxy-z-fold8-ultra-5g-price-nepal_jpg.png?v=1786811545",
@@ -44400,9 +44702,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-z-fold8-ultra-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -44646,7 +44948,9 @@
           "price": 339999,
           "url": "https://brother-mart.com/products/samsung-galaxy-z-fold8-ultra-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/samsung-galaxy-z-fold8-ultra-5g-price-nepal_jpg.png?v=1786811545",
@@ -44668,9 +44972,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/samsung-galaxy-z-fold8-ultra-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -45172,7 +45476,9 @@
           "price": 62999,
           "url": "https://brother-mart.com/products/vivo-v70-fe-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/buy-vivo-v70-fe-nepal_webp.png?v=1779348358",
@@ -45192,9 +45498,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/vivo-v70-fe-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -45438,7 +45744,9 @@
           "price": 72999,
           "url": "https://brother-mart.com/products/vivo-v70-fe-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/buy-vivo-v70-fe-nepal_webp.png?v=1779348358",
@@ -45458,9 +45766,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/vivo-v70-fe-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -45886,7 +46194,9 @@
           "price": 184999,
           "url": "https://brother-mart.com/products/vivo-x200-pro-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/BuynowVivoX200Pro5GsmartphoneinNepalwithofficialwarrantyandfreedelivery.png?v=1761303492",
@@ -45907,9 +46217,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/vivo-x200-pro-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -46282,7 +46592,9 @@
           "price": 179999,
           "url": "https://brother-mart.com/products/vivo-x300-pro-5g-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/BuyNowvivoX300Pro5GsmartphoneinEliteBlackfeaturing200MPZEISSAPOcamerawithgimbalOIS16GBRAM512GBstorage1.5KAMOLEDdisplayandpremiumglassdesignperfectforphotographylove.png?v=1765645703",
@@ -46305,9 +46617,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/vivo-x300-pro-5g-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -46937,7 +47249,7 @@
           "store": "Oliz Store",
           "price": 64999,
           "url": "https://cdn.olizstore.com/product/xiaomi-14t-price-in-nepal",
-          "checked_at": "2026-12-31",
+          "checked_at": "2027-01-01",
           "warranty": null
         }
       ],
@@ -46971,7 +47283,7 @@
         "chipset": "MediaTek Dimensity 8300 Ultra",
         "camera": "50MP Sony IMX906 sensor, Leica Summilux lens"
       },
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "feature": "Details",
       "type": "Flagship smartphone",
       "processor": "MediaTek Dimensity 8300 Ultra",
@@ -47045,6 +47357,10 @@
         {
           "date": "2026-12-31",
           "price": 64999
+        },
+        {
+          "date": "2027-01-01",
+          "price": 64999
         }
       ]
     },
@@ -47059,7 +47375,7 @@
           "store": "Oliz Store",
           "price": 149999,
           "url": "https://cdn.olizstore.com/product/xiaomi-15-ultra-price-in-nepal",
-          "checked_at": "2026-12-31",
+          "checked_at": "2027-01-01",
           "warranty": null
         }
       ],
@@ -47093,7 +47409,7 @@
         "chipset": "Snapdragon 8 Elite processor",
         "camera": "50MP Sony LYT-900 sensor, Leica Summilux 23mm f/1.63 lens"
       },
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "feature": "Details",
       "type": "Flagship smartphone",
       "processor": "Qualcomm Snapdragon 8 Elite Mobile Platform (3nm), Prime core up to 4.32GHz, Adreno GPU",
@@ -47279,6 +47595,10 @@
         {
           "date": "2026-12-31",
           "price": 149999
+        },
+        {
+          "date": "2027-01-01",
+          "price": 149999
         }
       ]
     },
@@ -47423,7 +47743,9 @@
           "price": 199999,
           "url": "https://brother-mart.com/products/xiaomi-17-ultra-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/xiaomi-17-ultra-price-in-nepal_jpg_with_discount.png?v=1774766578",
@@ -47445,9 +47767,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/xiaomi-17-ultra-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -47820,7 +48142,9 @@
           "price": 92999,
           "url": "https://brother-mart.com/products/xiaomi-17t-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/Xiaomi_17T_5G_Leica_Telephoto_Smartphone_on_EMI.png?v=1790236121",
@@ -47844,9 +48168,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/xiaomi-17t-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -48090,7 +48414,9 @@
           "price": 99999,
           "url": "https://brother-mart.com/products/xiaomi-17t-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/Xiaomi_17T_5G_Leica_Telephoto_Smartphone_on_EMI.png?v=1790236121",
@@ -48114,9 +48440,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/xiaomi-17t-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
@@ -48359,7 +48685,7 @@
           "store": "Neo Store",
           "price": 34999,
           "url": "https://www.neostore.com.np/product/xiaomi-mi-11-lite-6gb-128gb-",
-          "checked_at": "2026-12-31",
+          "checked_at": "2027-01-01",
           "warranty": null
         }
       ],
@@ -48394,7 +48720,7 @@
         "battery": "4250mAh battery",
         "camera": "64MP primary camera f/1.79, 6P lens"
       },
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "product": "Mi 11 Lite",
       "category": "Mobile",
       "color": "Blue, Pink, Black",
@@ -48688,6 +49014,10 @@
         {
           "date": "2026-12-31",
           "price": 34999
+        },
+        {
+          "date": "2027-01-01",
+          "price": 34999
         }
       ]
     },
@@ -48703,7 +49033,9 @@
           "price": 20499,
           "url": "https://brother-mart.com/products/redmi-a7-price-in-nepal",
           "checked_at": "2026-12-31",
-          "warranty": null
+          "warranty": null,
+          "stale": true,
+          "stale_reason": "retailer-refresh-incomplete"
         }
       ],
       "image": "https://cdn.shopify.com/s/files/1/0258/7862/6349/files/redmi-a7-for-students-nepal.png?v=1777825570",
@@ -48725,9 +49057,9 @@
       "best_store": "Brother Mart",
       "best_url": "https://brother-mart.com/products/redmi-a7-price-in-nepal",
       "price_count": 1,
-      "price_is_stale": false,
-      "fresh_offer_count": 1,
-      "stale_offer_count": 0,
+      "price_is_stale": true,
+      "fresh_offer_count": 0,
+      "stale_offer_count": 1,
       "history": [
         {
           "date": "2026-10-24",
