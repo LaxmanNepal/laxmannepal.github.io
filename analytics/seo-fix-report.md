@@ -1,6 +1,6 @@
 # SEO Fix Report
 
-Generated from the latest analytics snapshot: 2027-01-01T07:10:49.817278+00:00.
+Generated from the latest analytics snapshot: 2027-01-01T20:00:05.815155+00:00.
 
 This report is review-only. It does not modify published pages. Recommendations use page metadata and Search Console query signals.
 
@@ -33,6 +33,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about repo.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: repo.html
+- Top queries: No page-query rows
+
+### /yatrahetauda/ — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: yatrahetauda | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about yatrahetauda with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: yatrahetauda
 - Top queries: No page-query rows
 
 ### /2024/01/kalimati-formati-by-laxman-nepal.html — SEO score 0/100
@@ -95,6 +105,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: p/disclaimer.html
 - Top queries: No page-query rows
 
+### /p/terms-and-conditions.html — SEO score 0/100
+- Issues: HTTP status is not 200
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Missing
+- Recommended title: p/terms and conditions.html | Laxman Nepal
+- Current description: Missing
+- Recommended description: Learn about p/terms and conditions.html with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: p/terms and conditions.html
+- Top queries: No page-query rows
+
 ### /2025/01/25-trusted-sites-that-pay-in-usd-for.html — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -133,16 +153,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Missing
 - Recommended description: Learn about p/privacy policy.html with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: p/privacy policy.html
-- Top queries: No page-query rows
-
-### /p/terms-and-conditions.html — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: p/terms and conditions.html | Laxman Nepal
-- Current description: Missing
-- Recommended description: Learn about p/terms and conditions.html with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: p/terms and conditions.html
 - Top queries: No page-query rows
 
 ### /2023/09/bs-to-ad-nepali-date-converter-ad-to-bs.html — SEO score 0/100
@@ -1565,16 +1575,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: jobs/national intern full or part time peace brigades international
 - Top queries: No page-query rows
 
-### /jobs/national-intern-full-or-part-time-peace-brigades-international/ — SEO score 0/100
-- Issues: HTTP status is not 200
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Missing
-- Recommended title: jobs/national intern full or part time peace brigades inter…
-- Current description: Missing
-- Recommended description: Learn about jobs/national intern full or part time peace brigades international with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: jobs/national intern full or part time peace brigades international
-- Top queries: No page-query rows
-
 ### /jobs/physiotherapist-handicap-international — SEO score 0/100
 - Issues: HTTP status is not 200
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2065,16 +2065,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: Blogger Post Extractor
 - Top queries: No page-query rows
 
-### /jobs/ — SEO score 40/100
-- Issues: Title length 10, Description length 21, Noindex, Thin content (93 words)
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Nepal Jobs
-- Recommended title: Nepal Jobs | Laxman Nepal
-- Current description: Nepal Jobs has moved.
-- Recommended description: Learn about Nepal Jobs with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Nepal Jobs
-- Top queries: No page-query rows
-
 ### /apps/details/ — SEO score 40/100
 - Issues: Title length 26, Description length 59, Noindex, Thin content (48 words)
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -2083,6 +2073,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: App details, features and official links from Laxman Nepal.
 - Recommended description: Learn about App details with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: App details
+- Top queries: No page-query rows
+
+### /jobs/ — SEO score 40/100
+- Issues: Title length 10, Description length 21, Noindex, Thin content (93 words)
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Nepal Jobs
+- Recommended title: Nepal Jobs | Laxman Nepal
+- Current description: Nepal Jobs has moved.
+- Recommended description: Learn about Nepal Jobs with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Nepal Jobs
 - Top queries: No page-query rows
 
 ### /2025/11/youtube-nepal-trend-explorer.html — SEO score 40/100
@@ -2123,16 +2123,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Extracting description...
 - Recommended description: Learn about YouTube Description Extractor with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: YouTube Description Extractor
-- Top queries: No page-query rows
-
-### /2025/11/youtube-title-generator.html — SEO score 40/100
-- Issues: Title length 23, Description length 57, Noindex, Thin content (129 words)
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: YouTube Title Generator
-- Recommended title: YouTube Title Generator | Laxman Nepal
-- Current description: Generate compelling YouTube titles based on your keywords
-- Recommended description: Learn about YouTube Title Generator with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: YouTube Title Generator
 - Top queries: No page-query rows
 
 ### /privacy-policy/ — SEO score 40/100
@@ -6455,16 +6445,6 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Recommended H1: YouTube Thumbnail Downloader
 - Top queries: No page-query rows
 
-### /2026/02/youtube-tag-generator.html — SEO score 85/100
-- Issues: Noindex
-- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
-- Current title: Laxman Nepal - SEO Tag Generator
-- Recommended title: Rapid Tags Generator | Laxman Nepal
-- Current description: Boost your videos and blogs on LaxmanNepal.com.np. Generate optimized tags from YouTube & Google instantly.
-- Recommended description: Learn about Rapid Tags Generator with practical steps, useful tips and clear guidance from Laxman Nepal.
-- Recommended H1: Rapid Tags Generator
-- Top queries: No page-query rows
-
 ### /tech-news/how-to-free-up-whatsapp-storage/index.html — SEO score 85/100
 - Issues: Title length 64
 - Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
@@ -6503,6 +6483,16 @@ This report is review-only. It does not modify published pages. Recommendations 
 - Current description: Extract ultra high-quality thumbnails from any YouTube video with auto-fetch and multiple quality options
 - Recommended description: Learn about Advanced YouTube Thumbnail Generator with practical steps, useful tips and clear guidance from Laxman Nepal.
 - Recommended H1: Advanced YouTube Thumbnail Generator
+- Top queries: No page-query rows
+
+### /2026/02/youtube-tag-generator.html — SEO score 85/100
+- Issues: Noindex
+- Search: 0 clicks · 0 impressions · 0.0% CTR · position 0.0
+- Current title: Laxman Nepal - SEO Tag Generator
+- Recommended title: Rapid Tags Generator | Laxman Nepal
+- Current description: Boost your videos and blogs on LaxmanNepal.com.np. Generate optimized tags from YouTube & Google instantly.
+- Recommended description: Learn about Rapid Tags Generator with practical steps, useful tips and clear guidance from Laxman Nepal.
+- Recommended H1: Rapid Tags Generator
 - Top queries: No page-query rows
 
 ### /youtube-tools/archive/youtube-channel-info-extractor.html — SEO score 85/100
