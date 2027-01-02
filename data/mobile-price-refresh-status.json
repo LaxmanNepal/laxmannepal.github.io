@@ -1,20 +1,18 @@
 {
-  "updated_at": "2027-01-01T08:32:39.912687+00:00",
-  "date": "2027-01-01",
+  "updated_at": "2027-01-02T07:50:55.445363+00:00",
+  "date": "2027-01-02",
   "schedule": "daily",
   "model_variants": 233,
-  "fresh_offers": 27,
-  "stale_offers": 214,
+  "fresh_offers": 136,
+  "stale_offers": 103,
   "stores": {
     "Brother Mart": {
-      "candidates": 0,
-      "priced_offers_found": 0,
+      "candidates": 268,
+      "priced_offers_found": 111,
       "previous_offers": 111,
       "minimum_expected_offers": 39,
-      "status": "stale",
-      "errors": [
-        "https://brother-mart.com/collections/smartphones-mobilephones-price-in-nepal: HTTPError: 403 Client Error: Forbidden for url: https://brother-mart.com/collections/smartphones-mobilephones-price-in-nepal"
-      ]
+      "status": "complete",
+      "errors": []
     },
     "Daraz": {
       "candidates": 0,
@@ -58,8 +56,8 @@
       "errors": []
     },
     "Oliz Store": {
-      "candidates": 16,
-      "priced_offers_found": 15,
+      "candidates": 15,
+      "priced_offers_found": 13,
       "previous_offers": 15,
       "minimum_expected_offers": 6,
       "status": "complete",
